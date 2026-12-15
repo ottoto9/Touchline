@@ -2,6 +2,19 @@
 
 ## Unreleased
 
+### Play styles
+Mentality is replaced by six play styles plus a separate intensity setting.
+- **Styles:** Possession, Counter-attacking, Catenaccio, Wing play, Direct and High press. Each one changes how many chances you create and how many you concede.
+- **Style fit:** each style draws on different attributes in your XI, for example pace for Counter-attacking, passing and dribbling for Possession, and wingers plus a strong striker for Wing play. The Tactics screen shows a fit % for every style with your strength and weak spot. A good fit gives a small boost; a poor fit costs a little.
+- **Matchups:** every style beats two others and loses to two. Possession beats Catenaccio and Wing play. Counter-attacking beats Possession and High press. Catenaccio beats Counter-attacking and Direct. Wing play beats Catenaccio and High press. Direct beats Counter-attacking and Wing play. High press beats Possession and Direct.
+- **Opponents have styles:** every AI club picks a style that suits its squad and has its own identity. The next-match card and the match-day screen show how they play, which styles beat them, and let you switch style and intensity before kick-off.
+- **Intensity:** Cautious, Balanced or Go for it, on the Tactics screen, before kick-off and at half-time.
+- **Half-time:** change style as well as formation, intensity and pressing.
+- **High press:** creates the most chances, but players tire after the break and pick up more knocks.
+- **Familiarity:** a new style takes 3 to 4 matches to bed in. Styles you stop using fade slowly.
+- **Recruitment:** scouted player profiles show which styles a player suits. Transfer search has a Style filter to show players who fit yours.
+- Old saves: Defensive becomes Cautious, Attacking and All-out attack become Go for it, and your club starts on the style that best fits its XI.
+
 ### Transfers
 - **Pull out of talks:** a new button in any transfer or pre-contract negotiation ends the talks after you confirm. The club or agent won't reopen talks for 7 days during the window.
 
