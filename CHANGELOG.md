@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Match screen
+- **Swipeable panels:** during a match the screen fits on one page. Swipe left and right (or tap the tabs) between Stats, Feed and Team while it's running. At half-time the panels are Team, Tactics, Stats and Feed.
+- **Compact score bar** and stats rows, and the speed controls and Make a sub button on one row.
+- **Floating bench:** tap any player in the Team panel and your bench slides up from the bottom as a sideways-scrolling row, best fit first, with position, rating and form. Tap a card to make the sub. Nothing on the page moves.
+- Tapping a player while the match is running pauses it and opens the bench.
+- Half-time tactics (formation, style, intensity, pressing) sit in their own panel, with the opponent's style and what beats it.
+- Your panel and scroll position stay put while the match updates.
+
 ## 4.4
 
 ### Lineups
