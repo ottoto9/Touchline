@@ -180,6 +180,7 @@ tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-s
 .opc55{cursor:pointer}.oh55{display:flex;justify-content:space-between;align-items:baseline}.oh55 b{font-size:18px}.lv55{font-size:22px;font-weight:800}.lv55 small{font-size:12px;opacity:.6}.on55{font-weight:600;margin:2px 0 6px}.pips55{display:flex;gap:4px;margin-bottom:6px}.pips55 i{flex:1;height:6px;border-radius:3px;background:var(--ln)}.pips55 i.on{background:var(--ac)}.of55{display:flex;justify-content:space-between;align-items:center;font-size:13px}
 .nd55 h2{display:flex;align-items:center;gap:8px}.cnt55{background:var(--lose);color:#fff;border-radius:10px;font-size:12px;padding:1px 7px}.ni55{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--ln);cursor:pointer}.ni55>div{flex:1;min-width:0}.ni55 b{display:block}.ni55 small{display:block;opacity:.75;font-size:12px;line-height:1.3}.ni55 .ic{font-size:18px;width:24px;text-align:center}
 .spbar .lk{margin-left:auto}
+.sw55{display:flex;flex-direction:column;align-items:flex-start;text-align:left}.sw55 small{font-size:11px;opacity:.7;font-weight:400;text-transform:none;letter-spacing:0}
 </style></head><body>
 <div id="app"><header id="hd"></header><main id="main"></main><div id="cont"></div><nav id="tabs"></nav></div><div id="ov"></div><div id="toast" role="status"></div>
 <script>/* ===== TOUCHLINE 4.0 DATA: new leagues and second divisions (see the README files under data/) ===== */
@@ -2805,9 +2806,9 @@ function scoutMark40(p){p.skY=S.y;p.sk=1}
 function scoutPlayer40_old49(id){var p=P(id),sp=spS();if(!p)return'Player not found';if(knowL(p)>=2)return'Already scouted';var c=spCost40(p);
  if(sp.pts<c)return'Not enough scouting points ('+c+' needed, you have '+sp.pts+'). More arrive every week.';
  sp.pts-=c;var g=spLog40();g.spent+=c;g.rep++;scoutMark40(p);if(!S.short.includes(p.id))S.short.push(p.id);save();return'Scouted '+p.n+': OVR '+p.ovr+', potential '+p.pot}
-function sendScout(l){var sp=spS();if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'A league sweep needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
+function sendScout_old55(l){var sp=spS();if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'A league sweep needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
  sp.pts-=SP40.sweep;var g=spLog40();g.spent+=SP40.sweep;g.sweep++;S.scout={l:l,done:S.slot+4};return'Scout sent to '+LGN[l]+' ('+SP40.sweep+' points). Report in about 2 weeks.'}
-function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var l=S.scout.l;S.scout=null;
+function scoutTick_old55(){if(!S.scout||S.slot<S.scout.done)return;var l=S.scout.l;S.scout=null;
  var pool=Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&p.a<=24&&knowL(p)<1&&!scD48(p)}).sort(function(a,b){return(b.pot+R()*6)-(a.pot+R()*6)}).slice(0,6);
  pool.forEach(function(p){scoutMarkL49(p,1);if(!S.short.includes(p.id))S.short.push(p.id)});
  msg('scout','Scout report: '+LGN[l],pool.length?'Our '+LGN[l]+' sweep found '+pool.length+' young player'+(pool.length>1?'s':'')+' we had no reports on. They are on your shortlist with light reports. Open a profile to scout deeper.':'Our '+LGN[l]+' sweep found no young players we do not already know about.',null,{sw55:pool.map(function(p){return p.id})})}
@@ -3399,7 +3400,7 @@ document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.targe
  else if(a==='soff53x'){U.soff=null;renderOv()}});
 
 /* ---------- 4.5 Club Ops + mail on Home ---------- */
-function sweep55(){return'<section class="card"><h2>League sweep</h2><p class="sm mu">Send your chief scout to a league for two weeks ('+SP40.sweep+' points). He files light reports on six of the best young players there (under 25). To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+LGN[S.scout.l]+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+LGN.map(function(n,i){return'<button class="btn ghost" data-a="sendscout" data-v="'+i+'">Sweep '+n+'</button>'}).join('')+'</div>')+'</section>'}
+function sweep55(){return'<section class="card"><h2>Country sweep</h2><p class="sm mu">Send your chief scout to a country for two weeks ('+SP40.sweep+' points). He covers its top two divisions and files light reports on the best young players (under 25) you have no reports on: five from the top flight and three from the second tier, or six where there is one division. To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+CTY55[cty55(S.scout)].n+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+CTY55.map(function(c,i){return'<button class="btn ghost sw55" data-a="sendscout" data-v="'+i+'">Sweep '+c.n+'<small>'+c.l.map(function(l){return LGN[l]}).join(' + ')+'</small></button>'}).join('')+'</div>')+'</section>'}
 var OPS55=[['ov','All'],['coach','Coaching'],['train','Training'],['scout','Scouting']];
 function opsCard55(k,ti,lvl,nm,pts,ptl,txt){return'<section class="card opc55" data-a="ops55" data-v="'+k+'"><div class="oh55"><b>'+ti+'</b><span class="lv55">'+lvl+'<small>/5</small></span></div><div class="on55">'+esc(nm)+'</div><div class="pips55">'+[1,2,3,4,5].map(function(i){return'<i class="'+(i<=lvl?'on':'')+'"></i>'}).join('')+'</div><p class="sm mu">'+txt+'</p><div class="of55"><span>'+ptl+' <b>'+pts+'</b></span><span class="lk">Manage ›</span></div></section>'}
 function vOps(){var v=U.ops||'ov',s=st41(),n=snet40(),up=upk41(),sp=spS();
@@ -3429,8 +3430,20 @@ addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest
  else if(a==='mf55'){U.tab='inbox';U.mf=v;U.ov=null;render();window.scrollTo(0,0)}});
 
 
+
+var CTY55=[{n:'England',l:[1,9]},{n:'Spain',l:[0,10]},{n:'Germany',l:[2,11]},{n:'Italy',l:[5,13]},{n:'France',l:[3,12]},{n:'Portugal',l:[6]},{n:'Netherlands',l:[7]},{n:'Belgium',l:[8]},{n:'USA',l:[4]}];
+function cty55(sc){if(sc&&sc.cty!=null)return sc.cty;var l=sc?sc.l:0;for(var i=0;i<CTY55.length;i++)if(CTY55[i].l.indexOf(l)>=0)return i;return 0}
+function sendScout(c){c=+c;var sp=spS(),k=CTY55[c];if(!k)return'Unknown country';if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'A sweep needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
+ sp.pts-=SP40.sweep;var g=spLog40();g.spent+=SP40.sweep;g.sweep++;S.scout={l:k.l[0],cty:c,done:S.slot+4};return'Scout sent to '+k.n+' ('+SP40.sweep+' points). Report in about 2 weeks.'}
+function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var c=cty55(S.scout),k=CTY55[c];S.scout=null;
+ var two=k.l.length>1,pick=[];
+ k.l.forEach(function(l,j){var want=two?(j===0?5:3):6;
+  var pool=Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&p.a<=24&&knowL(p)<1&&!scD48(p)}).sort(function(a,b){return(b.pot+R()*6)-(a.pot+R()*6)}).slice(0,want);
+  pick=pick.concat(pool)});
+ pick.forEach(function(p){scoutMarkL49(p,1);if(!S.short.includes(p.id))S.short.push(p.id)});
+ msg('scout','Scout report: '+k.n,pick.length?'Our '+k.n+' sweep found '+pick.length+' young player'+(pick.length>1?'s':'')+' we had no reports on'+(two?' in '+k.l.map(function(l){return LGN[l]}).join(' and '):'')+'. They are on your shortlist with light reports. Open a profile to scout deeper.':'Our '+k.n+' sweep found no young players we do not already know about.',null,{sw55:pick.map(function(p){return p.id})})}
 var msgView_55=msgView;msgView=function(m){var h=msgView_55(m);if(!m||!m.data||!m.data.sw55||!m.data.sw55.length)return h;
- var t='<div class="tbl"><table class="dense"><tbody>'+m.data.sw55.map(function(id){var p=P(id);if(!p)return'';return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+' <small>'+p.a+' · '+(p.c>=0?esc(C(p.c).short):'Free')+'</small></td><td><b style="color:'+ovCol(p.ovr)+'">'+p.ovr+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td></tr>'}).join('')+'</tbody></table></div><button class="btn ghost full" data-a="sw55">Open shortlist</button>';
+ var t='<div class="tbl"><table class="dense"><tbody>'+m.data.sw55.map(function(id){var p=P(id);if(!p)return'';return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+' <small>'+p.a+' · '+(p.c>=0?esc(C(p.c).short)+(PARENT[C(p.c).lg]!=null?' (D2)':''):'Free')+'</small></td><td><b style="color:'+ovCol(p.ovr)+'">'+p.ovr+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td></tr>'}).join('')+'</tbody></table></div><button class="btn ghost full" data-a="sw55">Open shortlist</button>';
  var k=h.lastIndexOf('</div>');return k>=0?h.slice(0,k)+t+h.slice(k):h+t};
 addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=sw55]');if(!t||!S)return;U.ov=null;U.tab='trans';U.ts='short';render();window.scrollTo(0,0)});
 
