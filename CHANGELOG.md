@@ -1,5 +1,18 @@
 # Changelog
 
+## Unreleased
+
+### Transfer windows, day by day
+The summer and January windows now run one day at a time.
+- **Window first:** while a window is open, Home leads with a window panel. It shows the day (for example day 12 of 60), the days left to the deadline, your talks and the latest deals. The next match card sits below it.
+- **Next day, Sim 1 week, To deadline day:** sims stop for replies, bids for your players, loan offers and your matches. On deadline day, **Shut the window** closes it.
+- **Replies take time:** a bid to a club or a contract offer to an agent gets its answer one or two days later, delivered to your inbox. Board checks (budget, wage cap, spending rules) still answer straight away.
+- **Several talks at once:** you can work on deals with several clubs at the same time. Each one keeps its own history, and the panel shows whose move it is.
+- **Deadline:** on deadline day, answers come within hours. Offers still unanswered when the window shuts fall through.
+- **Deadline-day rush:** AI clubs do extra business on the last day.
+- The header date now moves day by day during the window.
+- Contract renewals, and pre-contract talks outside the window, are still answered on the spot.
+
 ## 4.2
 
 ### Manager record
