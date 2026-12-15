@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.4
 
 ### Lineups
 - **Your XI sticks:** the lineup you pick is now your preferred XI. If a starter is injured, only his position gets a stand-in (the best fit, with bench players preferred), and he goes straight back in when fit. Before, one injury replaced your whole lineup with an automatic pick for good.
