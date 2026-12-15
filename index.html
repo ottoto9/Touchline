@@ -1099,7 +1099,7 @@ var INJT=[
  {t:'Moderate injury',w:[6,16],n:['Hamstring tear','Ankle ligament damage','Thigh muscle tear','Knee sprain','Calf tear']},
  {t:'Serious injury',w:[17,43],n:['Broken foot','Torn hamstring tendon','Knee ligament damage','Fractured ankle','Stress fracture']},
  {t:'Season-ending',w:[55,85],n:['Ruptured ACL','Ruptured Achilles tendon','Broken leg']}];
-var INJP=[.47,.33,.165,.032,.003], INJBASE=.035;
+var INJP=[.47,.33,.165,.032,.003], INJBASE=.021;
 function injProne(p){if(p.ipr==null)p.ipr=R()<.1?1.5+R()*.6:.65+R()*.6;return p.ipr}
 function injRisk(p,sub){var r=INJBASE*injProne(p);if(p.pos==='GK')r*=.35;if(sub)r*=.4;if(p.a>=30)r*=1+(p.a-29)*.07;
  if(p.lms!=null&&S.slot-p.lms>=0&&S.slot-p.lms<=2)r*=1.35;if(p.shp>0)r*=1.25;return r}
@@ -1237,13 +1237,13 @@ function fitPen(pp,sp){if(pp===sp)return 0;const g1=PGRP[pp],g2=PGRP[sp];if(pp==
  if(g1===g2)return 4;if((g1==='DF'&&g2==='FW')||(g1==='FW'&&g2==='DF'))return 15;return 9}
 function effOvr(p,sp,mine){let o=p.ovr-fitPen(p.pos,sp);if(mine)o-=p.mor<30?3:p.mor<50?1:0;return o}
 function avail(p){return p&&p.inj<=0}
-function autoXI(ci,form){const slots=FORMS[form||'4-3-3'];const pool=S.clubs[ci].sq.map(P).filter(avail);const used=new Set,xi=Array(11).fill(null);
+function autoXI_53(ci,form){const slots=FORMS[form||'4-3-3'];const pool=S.clubs[ci].sq.map(P).filter(avail);const used=new Set,xi=Array(11).fill(null);
  const order=slots.map((s,i)=>i).sort((a,b)=>(slots[a]==='GK'?-1:0)-(slots[b]==='GK'?-1:0));
  // two passes: exact position first, then best fit
  for(const i of order){let best=null,bv=-1;for(const p of pool){if(used.has(p.id)||p.pos!==slots[i])continue;if(p.ovr>bv){bv=p.ovr;best=p}}if(best){xi[i]=best.id;used.add(best.id)}}
  for(const i of order){if(xi[i])continue;let best=null,bv=-99;for(const p of pool){if(used.has(p.id))continue;const v=effOvr(p,slots[i]);if(v>bv){bv=v;best=p}}if(best){xi[i]=best.id;used.add(best.id)}}
  return xi}
-function validXI(){const sq=new Set(C(S.my).sq);const xi=S.tac.xi||[];if(xi.length!==11||xi.some(id=>!id||!sq.has(id)||!avail(P(id)))||new Set(xi).size!==11){S.tac.xi=autoXI(S.my,S.tac.form)}return S.tac.xi}
+function validXI_53(){const sq=new Set(C(S.my).sq);const xi=S.tac.xi||[];if(xi.length!==11||xi.some(id=>!id||!sq.has(id)||!avail(P(id)))||new Set(xi).size!==11){S.tac.xi=autoXI(S.my,S.tac.form)}return S.tac.xi}
 const _ts={};
 function teamStr_43(ci,xi,form){const mine=ci===S.my;form=form||(mine?S.tac.form:'4-3-3');xi=xi||(mine?validXI():autoXI(ci,form));const slots=FORMS[form];let s=0,n=0;
  xi.forEach((id,i)=>{if(!id)return;s+=effOvr(P(id),slots[i],mine);n++});return n?(s+(11-n)*40)/11:40}
@@ -1514,7 +1514,6 @@ function newYear_46(){loansSeasonEnd();const y=S.y;
  finNewYear();
  S.y++;S.slot=0;try{trimSave40()}catch(e){}addMissingClubs();try{eqTick40();lwsInit40();potFix40()}catch(e){console.error(e)}newSeason(false);S.board.warned=0;
  Object.values(S.P).forEach(p=>p.val=valueOf(p));
- S.tac.xi=autoXI(S.my,S.tac.form);
  msg('board','New season '+S.y+'-'+String(S.y+1).slice(2),objText()+' Transfer budget: '+fmtM(C(S.my).tb)+'. The summer window is open.');
  youthIntake()}
 
@@ -1770,7 +1769,7 @@ document.addEventListener('click',ev=>{const t=ev.target.closest('[data-a]');if(
 document.addEventListener('change',ev=>{const t=ev.target;const a=t.dataset&&t.dataset.a;if(!a)return;
  if(a==='form'){S.tac.form=t.value;S.tac.xi=autoXI(S.my,S.tac.form);if(S.ac)acSync();render()}
  if(a==='ment'){S.tac.ment=t.value;render()}
- if(a==='xi'){const i=+t.dataset.v,id=+t.value;const xi=S.tac.xi;const j=xi.indexOf(id);if(j>=0)xi[j]=xi[i];xi[i]=id;render()}
+ if(a==='xi'){const i=+t.dataset.v,id=+t.value;S.tac.xi=validXI().slice();const xi=S.tac.xi;const j=xi.indexOf(id);if(j>=0)xi[j]=xi[i];xi[i]=id;render()}
  if(a==='tf'){const k=t.dataset.v;U.tf[k]=k==='q'?t.value:(parseFloat(t.value)||0);if(k==='maxA'&&!U.tf.maxA)U.tf.maxA=40;render()}
  if(a==='cl'){U.comp.l=+t.value;render()}
  if(a==='slider'){applySlider(+t.value);save();render()}});
@@ -1939,11 +1938,11 @@ function quickMatch(h,a,o){o=o||{};var hm=h===S.my,am=a===S.my;
  var sh=teamStr(h,xh,fh),sa=teamStr(a,xa,fa);var mh=hm?modsFor(S.tac.form,S.tac.ment):null,ma=am?modsFor(S.tac.form,S.tac.ment):null;
  var _s52=(hm||am)?styPair52(h,a,xh,xa,fh,fa,0):null;var lam=lambdas(sh,sa,o.neutral,_s52?mulM52(mh,_s52[0]):mh,_s52?mulM52(ma,_s52[1]):ma),lh=lam[0],la=lam[1];var hg=poisson(lh),ag=poisson(la),h0=hg,a0=ag,et=0,pw=null;
  if(o.agg&&o.agg[0]+hg===o.agg[1]+ag){et=1;hg+=poisson(lh/3);ag+=poisson(la/3);if(o.agg[0]+hg===o.agg[1]+ag)pw=penWinner(h,a)}
- var ev=[];var subH=hm?userAutoSubs(xh):benchSubs(h,xh,ri(3,5)),subA=am?userAutoSubs(xa):benchSubs(a,xa,ri(3,5));
+ var ev=[];var subH=hm?userAutoSubs(xh):benchSubs(h,xh,ri(3,5)),subA=am?userAutoSubs(xa):benchSubs(a,xa,ri(3,5));var io53=[];if(hm)qInj53(h,xh,subH,fh,io53);if(am)qInj53(a,xa,subA,fa,io53);
  for(var k=0;k<hg;k++){var s=(subH.length&&R()<.13)?subScorer(subH):scorer(xh);ev.push({side:0,m:k<h0?ri(1,90):ri(91,120),s:s,as:R()<(LASTGT==='pen'?0:.85)?assister(xh,s):null})}
  for(var k2=0;k2<ag;k2++){var s2=(subA.length&&R()<.13)?subScorer(subA):scorer(xa);ev.push({side:1,m:k2<a0?ri(1,90):ri(91,120),s:s2,as:R()<(LASTGT==='pen'?0:.85)?assister(xa,s2):null})}
  ev.sort(function(x,y){return x.m-y.m});
- var r={h:h,a:a,hg:hg,ag:ag,ev:ev,xh:xh,xa:xa,subH:subH,subA:subA,lh:lh,la:la};if(_s52)r.sty52=_s52[2];if(et)r.et=1;if(pw!=null)r.pw=pw;finishMatch(r,o);return r}
+ var r={h:h,a:a,hg:hg,ag:ag,ev:ev,xh:xh,xa:xa,subH:subH,subA:subA,lh:lh,la:la};if(_s52)r.sty52=_s52[2];r.io53=io53;if(et)r.et=1;if(pw!=null)r.pw=pw;QI53=(hm||am)?1:0;try{finishMatch(r,o)}finally{QI53=0}return r}
 /* ---------- per-competition stats + clean sheets ---------- */
 function compKey(o){var c=(o&&o.comp)||'';return c===CLN?'E':CUPN.indexOf(c)>=0?'C':'L'}
 function cst(p,k){p.s.c=p.s.c||{};return p.s.c[k]=p.s.c[k]||{ap:0,g:0,as:0,cs:0,rt:0}}
@@ -2025,11 +2024,11 @@ function makeLoan(p,to,dur,pct,fee,silent){var from=p.c;fee=r1(fee||0);C(from).s
  wcnt(from).lo++;wcnt(to).li++;
  var line=p.n+' ('+p.ovr+') '+C(from).short+' → '+C(to).short+' (loan, '+p.loan.pct+'% wages'+(fee?', '+fmtM(fee):'')+')';S.deals.unshift({t:line,y:S.y,sl:S.slot,fee:fee,ln:1});if(S.deals.length>80)S.deals.length=80;
  if(from===S.my||to===S.my)msg('transfer',p.n+' joins '+C(to).name+' on loan',p.n+' joins '+C(to).name+' on loan from '+C(from).name+' until '+loanEndTxt(p.loan)+'. '+C(to).short+' pay '+p.loan.pct+'% of his '+fmtK(p.wg)+' wage'+(fee?'; loan fee '+fmtM(fee):'')+'.');
- if(to===S.my&&S.tac.xi&&S.tac.xi.length)S.tac.xi=autoXI(S.my,S.tac.form)}
+ }
 function endLoan(p,why){var L=p.loan;if(!L)return;var cur=p.c;if(cur>=0)C(cur).sq=C(cur).sq.filter(function(i){return i!==p.id});C(L.f).sq.push(p.id);p.c=L.f;delete p.loan;S.loans=S.loans.filter(function(i){return i!==p.id});
  if(L.f===S.my)msg('transfer',p.n+' is back from '+C(L.t).short,p.n+' has returned from his loan at '+C(L.t).name+(why?' ('+why+')':'')+'.');
  else if(L.t===S.my)msg('transfer',p.n+' returns to '+C(L.f).short,p.n+"'s loan has ended"+(why?' ('+why+')':'')+'. He is back at '+C(L.f).name+'.');
- if((L.t===S.my||L.f===S.my)&&S.tac.xi)S.tac.xi=autoXI(S.my,S.tac.form)}
+ }
 function loanTick(){if(!S.loans||!S.loans.length)return;var now=S.y*94+S.slot;S.loans.slice().forEach(function(id){var p=S.P[id];if(!p||!p.loan){S.loans=S.loans.filter(function(i){return i!==id});return}if(p.loan.e%94!==93&&now>=p.loan.e)endLoan(p,'loan expired')})}
 function loansSeasonEnd(){S.loans=(S.loans||[]).filter(function(id){return S.P[id]&&S.P[id].loan});var lim=S.y*94+93;S.loans.slice().forEach(function(id){var p=S.P[id];if(p.loan.e<=lim)endLoan(p,'end of season')})}
 function recallFee(p){var L=p.loan,now=S.y*94+S.slot;return r1(L.rf*clamp((L.e-now)/Math.max(1,L.e-L.s),0,1))}
@@ -2197,8 +2196,8 @@ function liveAutoSub(s,why){var xi=M.x[s],ci=s?M.pu.a:M.pu.h;if(M.subs[s].length
 function planSubs(){if(M.asPlan)return;var n=clamp(optS().autoSubs,0,5),mk=function(k,a,b){var a2=[];for(var i=0;i<k;i++)a2.push(ri(a,b));return a2.sort(function(x,y){return x-y})};M.asPlan=[[],[]];M.autoMade=[0,0];
  M.asPlan[M.me]=mk(n,55,80);M.asPlan[1-M.me]=mk(ri(3,5),55,85)}
 function minute(){minute0();if(!M||M.done)return;planSubs();var m=M.min;
- if(R()<.002){var s=R()<.5?0:1;var c=M.x[s].filter(function(id){var p=S.P[id];return p&&(p.pos!=='GK'||R()<.35)&&!(M.injP||[]).includes(id)});if(c.length){var id=pick(c);M.injP=M.injP||[];M.injP.push(id);var p=S.P[id];injApply(p,Math.max(1,injTier()),1);feed(m,'Injury: '+p.n+' is hurt.','y');
-   if(s!==M.me)liveAutoSub(s,'injury');else if(M.autoMade[s]<Math.max(0,optS().autoSubs-(M.subs[s].length-M.autoMade[s])))liveAutoSub(s,'injury');else feed(m,p.n+' is struggling. Consider a substitution.')}}
+ if(R()<.0012){var s=R()<.5?0:1;var c=M.x[s].filter(function(id){var p=S.P[id];return p&&(p.pos!=='GK'||R()<.35)&&!(M.injP||[]).includes(id)});if(c.length){var id=pick(c);M.injP=M.injP||[];M.injP.push(id);var p=S.P[id];injApply(p,Math.max(1,injTier()),1);feed(m,'Injury: '+p.n+' is hurt.','y');
+   if(liveAutoSub(s,'injury'))M.autoMade[s]--;else feed(m,p.n+' is struggling, but there are no substitutions left.')}}
  for(var s2=0;s2<2;s2++){var plan=M.asPlan[s2];while(plan.length&&plan[0]<=m&&!M.ht){plan.shift();if(s2===M.me){var manual=M.subs[s2].length-M.autoMade[s2];if(M.autoMade[s2]>=Math.max(0,optS().autoSubs-manual))continue}liveAutoSub(s2,s2===M.me?'auto':'')}}}
 function sub(off,on){var s=M.me;if(M.subs[s].length>=5)return toast('No subs left (5 per match).');var i=M.x[s].indexOf(off);if(i<0)return;M.x[s][i]=on;M.subs[s].push({off:off,on:on});feed(M.min,'Sub: '+P(on).n+' replaces '+P(off).n+'.');calcLam()}
 /* ---------- pressing + half-time ---------- */
@@ -2668,7 +2667,7 @@ function xiView40_0(){var xi=validXI(),bench=validBench40(),slots=FORMS[S.tac.fo
  h+='<section class="card"><h2>Reserves</h2>'+(res.length?'<div class="xl2">'+res.map(function(p){return row(p,'r'+p.id,'')}).join('')+'</div>':'<p class="sm mu">Everyone is in the matchday squad.</p>')+'</section>';
  return h}
 function xiRef40(k){var xi=S.tac.xi,b=S.tac.bench;if(k[0]==='x')return{t:'x',i:+k.slice(1),id:xi[+k.slice(1)]};if(k[0]==='b')return{t:'b',i:+k.slice(1),id:b[+k.slice(1)]};return{t:'r',id:+k.slice(1)}}
-function xiSwap40(ka,kb){if(ka===kb)return;var a=xiRef40(ka),b=xiRef40(kb),xi=S.tac.xi,bn=S.tac.bench;if(a.t==='r'&&b.t==='r')return;
+function xiSwap40_53(ka,kb){if(ka===kb)return;var a=xiRef40(ka),b=xiRef40(kb),xi=S.tac.xi,bn=S.tac.bench;if(a.t==='r'&&b.t==='r')return;
  if((a.t==='x'&&!avail(P(b.id)))||(b.t==='x'&&!avail(P(a.id))))return toast('Injured players cannot start.');
  if((a.t==='b'&&!avail(P(b.id)))||(b.t==='b'&&!avail(P(a.id))))return toast('Injured players cannot be on the bench.');
  var put=function(r,id){if(r.t==='x')xi[r.i]=id;else if(r.t==='b')bn[r.i]=id};put(a,b.id);put(b,a.id);
@@ -3302,6 +3301,41 @@ function styKnown52(p){return p.c===S.my||knowL(p)>=1||scD48(p)>=1}
 function profileView(id){var h=profileView_52(id),p=P(id);if(!p||p.pos==='GK')return h;if(!styKnown52(p)){var k0=h.indexOf('<div class="kv">'),l0='<p class="sm mu" style="margin:8px 0">Scout him to see which play styles he suits.</p>';return k0<0?h+l0:h.slice(0,k0)+l0+h.slice(k0)}var su=suits52(p),mine=tacSty52();
  var line='<p class="sm" style="margin:8px 0">Suits: <b>'+(su.length?su.map(function(k){return k===mine?k+' ✓':k}).join(', '):'no style in particular')+'</b>'+(p.c!==S.my&&su.indexOf(mine)>=0?' · fits our '+esc(mine):'')+'</p>';
  var k=h.indexOf('<div class="kv">');return k<0?h+line:h.slice(0,k)+line+h.slice(k)}
+
+/* ===== 4.4 lineups: a real best XI, a preferred XI that sticks, injury subs, fewer injuries ===== */
+function okFor53(p,ci){return p&&avail(p)&&!(p.loan&&p.loan.t!==ci)}
+function xiScore53(p,slot,mine){return effOvr(p,slot,mine)+(mine?.15*((p.frm||6.7)-6.7):0)}
+/* best XI: take the strongest player-slot pairs first, then swap until nothing improves */
+function bestXI53(ci,form){var slots=FORMS[form||'4-3-3']||FORMS['4-3-3'],mine=ci===S.my,pool=S.clubs[ci].sq.map(P).filter(function(p){return okFor53(p,ci)}),n=pool.length;
+ var sc=slots.map(function(sl){return pool.map(function(p){return xiScore53(p,sl,mine)})}),idx=[],used=[],i,j,k;for(i=0;i<11;i++)idx.push(-1);for(j=0;j<n;j++)used.push(false);
+ for(k=0;k<11&&k<n;k++){var bv=-1e9,bi=-1,bj=-1;for(i=0;i<11;i++){if(idx[i]>=0)continue;for(j=0;j<n;j++){if(!used[j]&&sc[i][j]>bv){bv=sc[i][j];bi=i;bj=j}}}if(bi<0)break;idx[bi]=bj;used[bj]=true}
+ for(var it=0;it<30;it++){var imp=false;
+  for(i=0;i<11;i++)for(var i2=i+1;i2<11;i2++){var a=idx[i],b=idx[i2];if(a<0||b<0)continue;if(sc[i][b]+sc[i2][a]>sc[i][a]+sc[i2][b]+.01){idx[i]=b;idx[i2]=a;imp=true}}
+  for(i=0;i<11;i++)for(j=0;j<n;j++){if(used[j])continue;var c=idx[i];if(c<0||sc[i][j]>sc[i][c]+.01){if(c>=0)used[c]=false;idx[i]=j;used[j]=true;imp=true}}
+  if(!imp)break}
+ return idx.map(function(j2){return j2>=0?pool[j2].id:null})}
+function autoXI(ci,form){return bestXI53(ci,form)}
+/* the XI you pick is your preferred XI: departed players are replaced for good, injured ones only for the day */
+function xiFix53(){var c=C(S.my),sq=new Set(c.sq),f=FORMS[S.tac.form],xi=S.tac.xi;if(!xi||xi.length!==11){S.tac.xi=autoXI(S.my,S.tac.form);return}
+ var seen=new Set(),bad=[];xi.forEach(function(id,i){var p=id!=null&&S.P[id];if(!p||!sq.has(id)||seen.has(id)||(p.loan&&p.loan.t!==S.my))bad.push(i);else seen.add(id)});
+ bad.forEach(function(i){var best=null,bv=-1e9;c.sq.forEach(function(id){if(seen.has(id))return;var p=S.P[id];if(!okFor53(p,S.my))return;var v=xiScore53(p,f[i],1);if(v>bv){bv=v;best=p}});xi[i]=best?best.id:null;if(best)seen.add(best.id)})}
+function validXI(){xiFix53();var f=FORMS[S.tac.form],xi=S.tac.xi.slice(),bench=S.tac.bench||[],used=new Set(xi.filter(function(id){return okFor53(id!=null&&S.P[id],S.my)}));
+ xi.forEach(function(id,i){if(okFor53(id!=null&&S.P[id],S.my))return;var best=null,bv=-1e9;C(S.my).sq.forEach(function(q){if(used.has(q))return;var p=S.P[q];if(!okFor53(p,S.my))return;var v=xiScore53(p,f[i],1)+(bench.indexOf(q)>=0?.5:0);if(v>bv){bv=v;best=p}});xi[i]=best?best.id:null;if(best)used.add(best.id)});
+ return xi}
+function standIns53(){if(!S||!S.tac||!S.tac.xi)return[];var eff=validXI(),f=FORMS[S.tac.form];return S.tac.xi.map(function(id,i){return id!==eff[i]&&S.P[id]&&eff[i]!=null?{i:i,slot:f[i],out:S.P[id],inn:S.P[eff[i]]}:null}).filter(Boolean)}
+function standTxt53(){var L=standIns53();if(!L.length)return'';return'<div class="banner">'+L.map(function(x){var why=x.out.inj>0?(x.out.ij?x.out.ij.n.toLowerCase():'injured')+', back around '+injBack(x.out.inj):'unavailable';return esc(surname40(x.inn.n))+' starts at '+x.slot+' for '+esc(x.out.n)+' ('+esc(why)+')'}).join('<br>')+'<br><small>Your picks go straight back in when fit.</small></div>'}
+function xiSwap40(ka,kb){S.tac.xi=validXI().slice();return xiSwap40_53(ka,kb)}
+var xiView40_53=xiView40;xiView40=function(){var h=xiView40_53(),b=standTxt53();return b?h.replace('<section class="card">','<section class="card">'+b):h};
+var preMatchView_53=preMatchView;preMatchView=function(){var h=preMatchView_53(),b=standTxt53();if(!b)return h;var k=h.indexOf('<button class="btn full" data-a="play"');return k<0?h+b:h.slice(0,k)+b+h.slice(k)};
+/* injuries: lower base rate, most knocks are played through */
+var QI53=0,KN53={play:.6};
+var injRisk_53=injRisk;injRisk=function(p,sub){var r=injRisk_53(p,sub);return QI53&&p.c===S.my?r*.5:r};
+var injApply_53=injApply;injApply=function(p,tier,live){if(tier===0&&!live&&R()<KN53.play){p.shp=Math.max(p.shp||0,1);if(p.c===S.my)news(p.n+' took a knock but is fit to play.');return}return injApply_53(p,tier,live)};
+/* quick sim: injuries can now happen during the match, and the best fit comes on */
+function qInj53(ci,xi,subs,form,out){var sl=FORMS[form]||FORMS['4-3-3'];xi.forEach(function(id,i){var p=id!=null&&S.P[id];if(!p||p.inj>0)return;if(R()>=injRisk(p,false)*.9)return;var t=injTier();if(t===0)return;
+  injApply_53(p,t,1);var m=ri(10,85),on=null;if(subs.length<5){var used=new Set(xi.concat(subs));on=benchBest(ci,xi,used,sl[i],p.pos==='GK');if(on!=null)subs.push(on)}out.push({c:ci,off:p.id,on:on,m:m})})}
+var qresView_53=qresView;qresView=function(x){var h=qresView_53(x);if(!x||!x.r||!x.r.io53)return h;var L=x.r.io53.filter(function(o){return o.c===S.my});if(!L.length)return h;
+ var t='<p class="sm"><b>Injuries:</b> '+L.map(function(o){return esc(P(o.off).n)+' went off injured ('+o.m+"')"+(o.on!=null?', '+esc(P(o.on).n)+' came on':', no subs left')}).join('; ')+'.</p>';var k=h.indexOf('<button class="btn full" data-a="qdone">');return k<0?h+t:h.slice(0,k)+t+h.slice(k)};
 
 boot40();
 </script>

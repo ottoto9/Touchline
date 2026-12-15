@@ -2,6 +2,18 @@
 
 ## Unreleased
 
+### Lineups
+- **Your XI sticks:** the lineup you pick is now your preferred XI. If a starter is injured, only his position gets a stand-in (the best fit, with bench players preferred), and he goes straight back in when fit. Before, one injury replaced your whole lineup with an automatic pick for good.
+- **Stand-ins are shown:** the Starting XI screen and the match-day screen list who is covering for whom, and when the missing player is due back.
+- **No more surprise resets:** signings, loans and the start of a new season no longer reset your lineup. Players who leave are replaced in their position only.
+- **Auto pick finds the best XI:** it counts secondary positions, uses form to break ties, and swaps players until no change makes the team stronger. For example, at Chelsea it now starts Cole Palmer, whom the old auto pick left out. AI clubs use it too.
+
+### Injuries
+- About 40% fewer injuries that cost playing time, roughly 10 to 16 a season for a top club (it was 19 to 27).
+- Most knocks are now played through: the player stays available, slightly below his best for a match.
+- Injured players in played matches are always replaced straight away by the best fit for the position. This no longer uses up your automatic subs.
+- Quick-simmed matches can now have injuries during the match too. The best fit comes on, and the result screen shows who went off and who replaced him.
+
 ### Play styles
 Mentality is replaced by six play styles plus a separate intensity setting.
 - **Styles:** Possession, Counter-attacking, Catenaccio, Wing play, Direct and High press. Each one changes how many chances you create and how many you concede.
