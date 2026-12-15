@@ -3411,7 +3411,7 @@ function vOps(){var v=U.ops||'ov',s=st41(),n=snet40(),up=upk41(),sp=spS();
  h+='<section class="card"><h2>Club Ops</h2><p class="sm">Where your money goes off the pitch. Coaching improves the team, training improves individual players and scouting finds new ones. Upgrades come out of the transfer budget now and every season; cutting back below your usual staff saves money every season.</p><div class="kv"><div><span>Transfer budget</span><b>'+fmtM(C(S.my).tb)+'</b></div><div><span>Cost vs usual staff</span><b>'+(up?(up>0?'+':'−')+fmtM(Math.abs(up))+'/season':'None')+'</b></div></div></section>';
  h+=opsCard55('coach','Coaching',s.coach.lvl,DEPT41.coach.lv[s.coach.lvl],s.coach.pts,'Coaching points','Squad-wide growth, squad sessions and tactical drills before big games.');
  h+=opsCard55('train','Training',s.train.lvl,DEPT41.train.lv[s.train.lvl],s.train.pts,'Training points','Develop individual players: focus training, new positions, veteran care.');
- h+=opsCard55('scout','Scouting',n.lvl,SNET40[n.lvl].n,sp.pts,'Scouting points','Scout reports on targets, and scouring countries for young talent.');
+ h+=opsCard55('scout','Scouting',n.lvl,SNET40[n.lvl].n,sp.pts,'Scouting points','Scout reports on targets, and Scour for talent to find young players country by country.');
  return h}
 /* mail */
 function mfOk55(m,f){if(f==='act')return m.act&&!m.done;if(f==='tr')return/transfer|bid|contract/.test(m.k);if(f==='sc')return/scout|youth/.test(m.k);if(f==='cl')return!/transfer|bid|contract|scout|youth/.test(m.k);return true}
@@ -3433,7 +3433,7 @@ addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest
 
 var CTY55=[{n:'England',l:[1,9]},{n:'Spain',l:[0,10]},{n:'Germany',l:[2,11]},{n:'Italy',l:[5,13]},{n:'France',l:[3,12]},{n:'Portugal',l:[6]},{n:'Netherlands',l:[7]},{n:'Belgium',l:[8]},{n:'USA',l:[4]}];
 function cty55(sc){if(sc&&sc.cty!=null)return sc.cty;var l=sc?sc.l:0;for(var i=0;i<CTY55.length;i++)if(CTY55[i].l.indexOf(l)>=0)return i;return 0}
-function sendScout(c){c=+c;var sp=spS(),k=CTY55[c];if(!k)return'Unknown country';if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'Scouring for talent needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
+function sendScout(c){c=+c;var sp=spS(),k=CTY55[c];if(!k)return'Unknown country';if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'Scour for talent needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
  sp.pts-=SP40.sweep;var g=spLog40();g.spent+=SP40.sweep;g.sweep++;S.scout={l:k.l[0],cty:c,done:S.slot+4};return'Scout sent to '+k.n+' ('+SP40.sweep+' points). Report in about 2 weeks.'}
 function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var c=cty55(S.scout),k=CTY55[c];S.scout=null;
  var two=k.l.length>1,pick=[];
@@ -3441,7 +3441,7 @@ function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var c=cty55(S.scout
   var pool=Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&p.a<=24&&knowL(p)<1&&!scD48(p)}).sort(function(a,b){return(b.pot+R()*6)-(a.pot+R()*6)}).slice(0,want);
   pick=pick.concat(pool)});
  pick.forEach(function(p){scoutMarkL49(p,1);if(!S.short.includes(p.id))S.short.push(p.id)});
- msg('scout','Scout report: '+k.n,pick.length?'Scouring '+k.n+' turned up '+pick.length+' young player'+(pick.length>1?'s':'')+' we had no reports on'+(two?' in '+k.l.map(function(l){return LGN[l]}).join(' and '):'')+'. They are on your shortlist with light reports. Open a profile to scout deeper.':'Scouring '+k.n+' turned up no young players we do not already know about.',null,{sw55:pick.map(function(p){return p.id})})}
+ msg('scout','Scout report: '+k.n,pick.length?'Scour for talent in '+k.n+' turned up '+pick.length+' young player'+(pick.length>1?'s':'')+' we had no reports on'+(two?' in '+k.l.map(function(l){return LGN[l]}).join(' and '):'')+'. They are on your shortlist with light reports. Open a profile to scout deeper.':'Scour for talent in '+k.n+' turned up no young players we do not already know about.',null,{sw55:pick.map(function(p){return p.id})})}
 var msgView_55=msgView;msgView=function(m){var h=msgView_55(m);if(!m||!m.data||!m.data.sw55||!m.data.sw55.length)return h;
  var t='<div class="tbl"><table class="dense"><tbody>'+m.data.sw55.map(function(id){var p=P(id);if(!p)return'';return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+' <small>'+p.a+' · '+(p.c>=0?esc(C(p.c).short)+(PARENT[C(p.c).lg]!=null?' (D2)':''):'Free')+'</small></td><td><b style="color:'+ovCol(p.ovr)+'">'+p.ovr+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td></tr>'}).join('')+'</tbody></table></div><button class="btn ghost full" data-a="sw55">Open shortlist</button>';
  var k=h.lastIndexOf('</div>');return k>=0?h.slice(0,k)+t+h.slice(k):h+t};
