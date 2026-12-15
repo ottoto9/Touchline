@@ -1237,7 +1237,7 @@ function autoXI(ci,form){const slots=FORMS[form||'4-3-3'];const pool=S.clubs[ci]
  return xi}
 function validXI(){const sq=new Set(C(S.my).sq);const xi=S.tac.xi||[];if(xi.length!==11||xi.some(id=>!id||!sq.has(id)||!avail(P(id)))||new Set(xi).size!==11){S.tac.xi=autoXI(S.my,S.tac.form)}return S.tac.xi}
 const _ts={};
-function teamStr(ci,xi,form){const mine=ci===S.my;form=form||(mine?S.tac.form:'4-3-3');xi=xi||(mine?validXI():autoXI(ci,form));const slots=FORMS[form];let s=0,n=0;
+function teamStr_43(ci,xi,form){const mine=ci===S.my;form=form||(mine?S.tac.form:'4-3-3');xi=xi||(mine?validXI():autoXI(ci,form));const slots=FORMS[form];let s=0,n=0;
  xi.forEach((id,i)=>{if(!id)return;s+=effOvr(P(id),slots[i],mine);n++});return n?(s+(11-n)*40)/11:40}
 function lambdas(sh,sa,neutral,mh,ma){let d=sh-sa+(neutral?0:2.5)+gauss()*2.2;d=17*Math.tanh(d/17);
  let lh=1.32*Math.exp(.052*d),la=1.32*Math.exp(-.052*d);mh=mh||[1,1];ma=ma||[1,1];
@@ -2817,54 +2817,69 @@ function snetCard40(){var n=snet40(),L=n.lvl,nx=SNET40[L+1];
   '<div class="row">'+(nx?'<button class="btn" data-a="snetup">Upgrade to '+nx.n+' ('+fmtM(nx.cost)+')</button>':'')+(L>1?'<button class="btn ghost" data-a="snetdown">Cut back</button>':'')+'</div><p class="sm mu">The network belongs to the club. Upgrading during a window adds the extra points straight away. Cutting back saves upkeep but gives no refund.</p></section>'}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=snetup],[data-a=snetdown]');if(!t)return;toast(t.dataset.a==='snetup'?snetUp40():snetDown40());render()});
 
-/* ===== 4.1 staff: coaching department (alongside the scouting network) =====
-   Each department has 5 levels, bought and maintained from the transfer budget. Passive effects are measured against the
-   club's starting level, so AI clubs (who never change level) are unaffected and the world stays balanced. */
+/* ===== 4.1 staff: scouting finds players, coaching improves the team, training improves individuals =====
+   Coaching and training each have 5 levels, bought and maintained from the transfer budget. Passive effects and upkeep are
+   measured against the club's usual level, so AI clubs (who never change level) are unaffected. */
 var DEPT41={
- coach:{n:'Coaching',lv:['','Basic','Qualified','Professional','Elite','World-class'],cost:[0,0,2,6,15,35],up:[0,0,.3,1.2,3.5,8.5],wk:[0,1,2,3,4,5],cap:[0,20,30,40,50,60]}};
-var CP41={focus:10,focusGp:.5,learn:25,vet:8};
-function st41(){if(!S)return null;var s=S.st41;if(!s||s.ci!==S.my){var d=snetDef40(S.my);s=S.st41={ci:S.my,coach:{lvl:d,def:d,pts:0},log:{}}}return s}
-function stLog41(){var L=st41().log;return L[S.y]||(L[S.y]={cEarn:0,cSpent:0,focus:0,learn:0,vet:0,upk:0,inv:0,gpAdd:0,cLost:0})}
+ coach:{n:'Coaching',pn:'Coaching points',lv:['','Basic','Qualified','Professional','Elite','World-class'],cost:[0,0,3,8,18,40],up:[0,0,.4,1.5,4,10],wk:[0,1,1,2,2,3],cap:[0,20,25,30,35,40]},
+ train:{n:'Training',pn:'Training points',lv:['','Basic','Modern','Advanced','Elite','State of the art'],cost:[0,0,1.5,4,10,25],up:[0,0,.2,.8,2.5,6],wk:[0,1,2,3,4,5],cap:[0,20,30,40,50,60]}};
+var CP41={sess:14,sessGp:.06,sessCd:12,drill:10,drillDur:6,drillB:1,focus:10,focusGp:.5,learn:25,vet:8};
+function st41(){if(!S)return null;var s=S.st41,d=snetDef40(S.my);if(!s||s.ci!==S.my)s=S.st41={ci:S.my,coach:{lvl:d,def:d,pts:0},log:{}};if(!s.train)s.train={lvl:d,def:d,pts:0};return s}
+function stLog41(){var L=st41().log;return L[S.y]||(L[S.y]={cEarn:0,cSpent:0,cLost:0,tEarn:0,tSpent:0,tLost:0,sess:0,drill:0,focus:0,learn:0,vet:0,upk:0,inv:0,gpPass:0,gpSess:0,gpFocus:0})}
 function stTick41(sl){var s=st41(),g=stLog41();
  if(sl<=17&&s.paid!==S.y){s.paid=S.y;var up=upk41();if(up){var c=C(S.my);c.tb=Math.round((c.tb-up)*100)/100;g.upk+=up;try{msg('finance',up>0?'Staff upkeep: '+fmtM(up):'Staff savings: '+fmtM(-up),up>0?'Your staff above the club\'s usual level costs '+fmtM(up)+' this season, taken from the transfer budget.':'Running leaner staff than usual frees '+fmtM(-up)+' for the transfer budget this season.')}catch(e){}}}
- if(sl%2===0&&s.wk!==S.y*1000+sl){s.wk=S.y*1000+sl;var D=DEPT41.coach,d=s.coach,add=D.wk[d.lvl],got=Math.min(add,Math.max(0,D.cap[d.lvl]-d.pts));d.pts+=got;g.cEarn+=add;g.cLost+=add-got}}
-function upk41(){var s=st41(),n=snet40(),d=snetDef40(S.my);return Math.round(((DEPT41.coach.up[s.coach.lvl]-DEPT41.coach.up[s.coach.def])+(SNET40[n.lvl].up-SNET40[d].up))*100)/100}
-function stUp41(k){var s=st41(),d=s[k],D=DEPT41[k],c=C(S.my);if(d.lvl>=5)return D.n+' is already at the top level.';var cost=D.cost[d.lvl+1];if(c.tb<cost)return'Not enough transfer budget ('+fmtM(cost)+' needed).';
+ if(sl%2===0&&s.wk!==S.y*1000+sl){s.wk=S.y*1000+sl;[['coach','c'],['train','t']].forEach(function(x){var D=DEPT41[x[0]],d=s[x[0]],add=D.wk[d.lvl],got=Math.min(add,Math.max(0,D.cap[d.lvl]-d.pts));d.pts+=got;g[x[1]+'Earn']+=add;g[x[1]+'Lost']+=add-got})}}
+function upk41(){var s=st41(),n=snet40(),d=snetDef40(S.my);return Math.round(((DEPT41.coach.up[s.coach.lvl]-DEPT41.coach.up[s.coach.def])+(DEPT41.train.up[s.train.lvl]-DEPT41.train.up[s.train.def])+(SNET40[n.lvl].up-SNET40[d].up))*100)/100}
+function stUp41(k){var s=st41(),d=s[k],D=DEPT41[k],c=C(S.my);if(!D)return'';if(d.lvl>=5)return D.n+' is already at the top level.';var cost=D.cost[d.lvl+1];if(c.tb<cost)return'Not enough transfer budget ('+fmtM(cost)+' needed).';
  c.tb=Math.round((c.tb-cost)*100)/100;d.lvl++;stLog41().inv+=cost;save();return D.n+' upgraded to '+D.lv[d.lvl]+' ('+fmtM(cost)+').'}
-function stDown41(k){var d=st41()[k],D=DEPT41[k];if(d.lvl<=1)return'Already at the lowest level.';d.lvl--;d.pts=Math.min(d.pts,D.cap[d.lvl]);save();return D.n+' cut back to '+D.lv[d.lvl]+'. Lower upkeep from next season.'}
-/* coaching: passive growth and the three uses of coaching points */
+function stDown41(k){var d=st41()[k],D=DEPT41[k];if(!D)return'';if(d.lvl<=1)return'Already at the lowest level.';d.lvl--;d.pts=Math.min(d.pts,D.cap[d.lvl]);save();return D.n+' cut back to '+D.lv[d.lvl]+'. Lower upkeep from next season.'}
+function now41(){return S.y*200+S.slot}
+function dt41(t){return fmtDate(t%200,Math.floor(t/200))}
 function growRate41(p){var ea=p.a-(p.tmp||0)*(p.a<=23?1.5:.6);return ea<=20?.075:ea<=23?.055:ea<=26?.035:ea<=29?.012:0}
+function gpAdd41(p,add){p.gp=Math.max(-1,(p.gp||0)+add);var up=0;while(p.gp>=1&&p.ovr<p.pot){p.gp-=1;bump(p,1);up++}return up}
+/* coaching: the whole team */
 function monthlyGrowth(){monthlyGrowth_42();var s=st41(),dc=s.coach.lvl-s.coach.def;if(!dc)return;var g=stLog41();
- squad(S.my).forEach(function(p){var gap=p.pot-p.ovr,r=growRate41(p);if(gap<=0||!r)return;var add=gap*r*.12*dc;p.gp=Math.max(-1,(p.gp||0)+add);g.gpAdd+=add;while(p.gp>=1&&p.ovr<p.pot){p.gp-=1;bump(p,1)}})}
-function focusOk41(p){return p&&p.c===S.my&&p.pot>p.ovr&&p.a<=29&&!(p.inj>0)&&!(p.fcs>=S.slot)}
-function coachFocus41(id){var p=P(id),d=st41().coach;if(!focusOk41(p))return p&&p.fcs>=S.slot?'He had a focus session recently. Try again in a few weeks.':'Focus training needs a fit player aged 29 or under who is below his potential.';
- if(d.pts<CP41.focus)return'Not enough coaching points ('+CP41.focus+' needed).';d.pts-=CP41.focus;var g=stLog41();g.cSpent+=CP41.focus;g.focus++;
- var add=CP41.focusGp*(p.a<=23?1:.7);p.gp=(p.gp||0)+add;g.gpAdd+=add;var up=0;while(p.gp>=1&&p.ovr<p.pot){p.gp-=1;bump(p,1);up++}p.fcs=S.slot+7;save();return up?p.n+' improves to '+p.ovr+'!':p.n+' worked hard: he is closer to his next rating point.'}
+ squad(S.my).forEach(function(p){var gap=p.pot-p.ovr,r=growRate41(p);if(gap<=0||!r)return;var add=gap*r*.12*dc;g.gpPass+=add;gpAdd41(p,add)})}
+function sessOk41(){var s=st41();return!(s.sessCd>=now41())}
+function coachSession41(){var s=st41(),d=s.coach;if(!sessOk41())return'The squad had a session recently. Next one from '+dt41(s.sessCd+1)+'.';if(d.pts<CP41.sess)return'Not enough coaching points ('+CP41.sess+' needed).';
+ d.pts-=CP41.sess;var g=stLog41();g.cSpent+=CP41.sess;g.sess++;s.sessCd=now41()+CP41.sessCd;var ups=[];
+ squad(S.my).forEach(function(p){if(p.pot<=p.ovr||p.a>29||p.inj>0)return;var add=CP41.sessGp*(p.a<=23?1:.6);g.gpSess+=add;if(gpAdd41(p,add))ups.push(p.n+' '+p.ovr)});
+ save();return'Squad session done.'+(ups.length?' Improved: '+ups.join(', ')+'.':' Every developing player took a step forward.')}
+function drillOn41(){var s=S&&S.st41;return!!(s&&s.drill>=now41()&&s.ci===S.my)}
+function coachDrill41(){var s=st41(),d=s.coach;if(drillOn41())return'Tactical drills are already running.';if(d.pts<CP41.drill)return'Not enough coaching points ('+CP41.drill+' needed).';
+ d.pts-=CP41.drill;var g=stLog41();g.cSpent+=CP41.drill;g.drill++;s.drill=now41()+CP41.drillDur;save();return'Tactical drills: +'+CP41.drillB+' team strength until '+dt41(s.drill)+'.'}
+function teamStr(ci,xi,form){var v=teamStr_43(ci,xi,form);return ci===S.my&&drillOn41()?v+CP41.drillB:v}
+/* training: individual players */
+function focusOk41(p){return p&&p.c===S.my&&p.pot>p.ovr&&p.a<=29&&!(p.inj>0)&&!(p.fcs>=now41())}
+function focusMult41(){var t=st41().train;return 1+.1*(t.lvl-t.def)}
+function trainFocus41(id){var p=P(id),d=st41().train;if(!focusOk41(p))return p&&p.fcs>=now41()?'He had a focus session recently. Try again in a few weeks.':'Focus training needs a fit player aged 29 or under who is below his potential.';
+ if(d.pts<CP41.focus)return'Not enough training points ('+CP41.focus+' needed).';d.pts-=CP41.focus;var g=stLog41();g.tSpent+=CP41.focus;g.focus++;
+ var add=CP41.focusGp*(p.a<=23?1:.7)*focusMult41();g.gpFocus+=add;var up=gpAdd41(p,add);p.fcs=now41()+7;save();return up?p.n+' improves to '+p.ovr+'!':p.n+' worked hard: he is closer to his next rating point.'}
 function learnOpts41(p){if(!p||p.pos==='GK')return[];var have=p2Of(p);if(have.length>=3)return[];return POS.filter(function(q){return q!=='GK'&&q!==p.pos&&have.indexOf(q)<0&&fitPen(p.pos,q)<=4})}
-function coachLearn41(id,q){var p=P(id),d=st41().coach;if(!p||p.c!==S.my)return'Not your player.';if(learnOpts41(p).indexOf(q)<0)return'He cannot learn that position.';
- if(d.pts<CP41.learn)return'Not enough coaching points ('+CP41.learn+' needed).';d.pts-=CP41.learn;var g=stLog41();g.cSpent+=CP41.learn;g.learn++;p2Of(p).push(q);save();return p.n+' can now play '+q+' without a penalty.'}
-function coachVet41(id){var p=P(id),d=st41().coach;if(!p||p.c!==S.my||p.a<30)return'Veteran care is for players aged 30 or over.';if(p.vc===S.y)return'He already has a veteran programme this season.';
- if(d.pts<CP41.vet)return'Not enough coaching points ('+CP41.vet+' needed).';d.pts-=CP41.vet;var g=stLog41();g.cSpent+=CP41.vet;g.vet++;p.vc=S.y;save();return p.n+' starts a veteran programme: his decline this summer will be halved.'}
+function trainLearn41(id,q){var p=P(id),d=st41().train;if(!p||p.c!==S.my)return'Not your player.';if(learnOpts41(p).indexOf(q)<0)return'He cannot learn that position.';
+ if(d.pts<CP41.learn)return'Not enough training points ('+CP41.learn+' needed).';d.pts-=CP41.learn;var g=stLog41();g.tSpent+=CP41.learn;g.learn++;p2Of(p).push(q);save();return p.n+' can now play '+q+' without a penalty.'}
+function trainVet41(id){var p=P(id),d=st41().train;if(!p||p.c!==S.my||p.a<30)return'Veteran care is for players aged 30 or over.';if(p.vc===S.y)return'He already has a veteran programme this season.';
+ if(d.pts<CP41.vet)return'Not enough training points ('+CP41.vet+' needed).';d.pts-=CP41.vet;var g=stLog41();g.tSpent+=CP41.vet;g.vet++;p.vc=S.y;save();return p.n+' starts a veteran programme: his decline this summer will be halved.'}
 /* UI */
-function deptCard41(k){var s=st41(),d=s[k],D=DEPT41[k],L=d.lvl;
- var eff=k==='coach'?(L-d.def?'Player growth '+(L>d.def?'+':'')+(12*(L-d.def))+'% vs the club\'s usual staff. ':'Player growth at the club\'s usual rate. '):'';
+function deptCard41(k){var s=st41(),d=s[k],D=DEPT41[k],L=d.lvl,dl=L-d.def;
+ var eff=k==='coach'?(dl?'Squad growth '+(dl>0?'+':'')+(12*dl)+'% vs the club\'s usual staff. ':'Squad growth at the club\'s usual rate. '):(dl?'Focus sessions '+(dl>0?'+':'')+(10*dl)+'% more effective than usual. ':'Focus sessions at the usual effect. ');
  var rows=D.lv.slice(1).map(function(n,i){var l=i+1;return'<tr'+(l===L?' class="on"':'')+'><td class="l">'+l+' · '+n+'</td><td>'+D.wk[l]+'</td><td>'+D.cap[l]+'</td><td>'+(D.cost[l]?fmtM(D.cost[l]):'-')+'</td><td>'+(D.up[l]?fmtM(D.up[l]):'-')+'</td></tr>'}).join('');
- return'<section class="card"><h2>'+D.n+'</h2><div class="spbar"><span>Coaching points</span><b>'+d.pts+'</b><small>+'+D.wk[L]+' a week (up to '+D.cap[L]+')</small></div><p class="sm">Level '+L+' · <b>'+D.lv[L]+'</b>. '+eff+(D.up[L]-D.up[d.def]?(D.up[L]>D.up[d.def]?'Extra upkeep ':'Saving ')+fmtM(Math.abs(D.up[L]-D.up[d.def]))+' a season vs usual.':'Usual staff: no extra upkeep.')+'</p>'+
+ var act=k==='coach'?'<div class="row"><button class="btn'+(sessOk41()?'':' ghost')+'" data-a="csess"'+(sessOk41()?'':' disabled')+'>Squad session ('+CP41.sess+')</button><button class="btn'+(drillOn41()?' ghost':'')+'" data-a="cdrill"'+(drillOn41()?' disabled':'')+'>Tactical drills ('+CP41.drill+')</button></div>'+(drillOn41()?'<p class="sm"><b>Drills running:</b> +'+CP41.drillB+' team strength until '+dt41(s.drill)+'.</p>':''):'';
+ return'<section class="card"><h2>'+D.n+'</h2><div class="spbar"><span>'+D.pn+'</span><b>'+d.pts+'</b><small>+'+D.wk[L]+' a week (up to '+D.cap[L]+')</small></div>'+act+'<p class="sm">Level '+L+' · <b>'+D.lv[L]+'</b>. '+eff+(D.up[L]-D.up[d.def]?(D.up[L]>D.up[d.def]?'Extra upkeep ':'Saving ')+fmtM(Math.abs(D.up[L]-D.up[d.def]))+' a season vs usual.':'Usual staff: no extra upkeep.')+'</p>'+
   '<div class="tbl"><table class="dense snet"><thead><tr><th class="l">Level</th><th>Week</th><th>Max</th><th>Cost</th><th>Upkeep</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
   '<div class="row">'+(L<5?'<button class="btn" data-a="stup" data-v="'+k+'">Upgrade to '+D.lv[L+1]+' ('+fmtM(D.cost[L+1])+')</button>':'')+(L>1?'<button class="btn ghost" data-a="stdown" data-v="'+k+'">Cut back</button>':'')+'</div>'+
-  '<p class="sm mu">'+(k==='coach'?'Spend coaching points from a player\'s profile: focus training ('+CP41.focus+' pts, a push towards his next rating point), learn a new position ('+CP41.learn+' pts) or veteran care ('+CP41.vet+' pts, halves his decline this summer).':'')+'</p></section>'}
+  '<p class="sm mu">'+(k==='coach'?'Coaching works on the whole team. Squad session ('+CP41.sess+' pts, every '+(CP41.sessCd/2)+' weeks at most): every developing player takes a small step. Tactical drills ('+CP41.drill+' pts): +'+CP41.drillB+' team strength for about '+(CP41.drillDur/2)+' weeks. Save them for the big games.':'Training works on one player at a time, from his profile: focus training ('+CP41.focus+' pts, a push towards his next rating point), learn a new position ('+CP41.learn+' pts) or veteran care ('+CP41.vet+' pts, halves his decline this summer).')+'</p></section>'}
 function staffView41(){var s=st41(),n=snet40(),up41=upk41();
- return'<section class="card"><h2>Staff</h2><p class="sm">Scouting and coaching compete for the same transfer budget. Your club starts with its usual staff at no extra cost. Upgrades cost money now and every season; cutting back below the usual level saves money every season.</p><div class="kv"><div><span>Scouting</span><b>'+n.lvl+' · '+SNET40[n.lvl].n+'</b></div><div><span>Coaching</span><b>'+s.coach.lvl+' · '+DEPT41.coach.lv[s.coach.lvl]+'</b></div><div><span>Cost vs usual staff</span><b>'+(up41?(up41>0?'+':'−')+fmtM(Math.abs(up41))+'/season':'None')+'</b></div></div><p class="sm mu">The scouting network is managed from Transfers › Scouts.</p></section>'+deptCard41('coach')}
-function trainCard41(p){if(!p||p.c!==S.my||!S)return'';var s=st41(),cp=s.coach.pts,h='';
- var lo=learnOpts41(p);
- h+='<div class="row">'+'<button class="btn'+(focusOk41(p)?'':' ghost')+'" data-a="cfocus" data-v="'+p.id+'"'+(focusOk41(p)?'':' disabled')+'>Focus training ('+CP41.focus+')</button>'+(p.a>=30?'<button class="btn ghost" data-a="cvet" data-v="'+p.id+'"'+(p.vc===S.y?' disabled':'')+'>Veteran care ('+CP41.vet+')</button>':'')+'</div>';
- if(lo.length)h+='<div class="row"><select id="clq">'+lo.map(function(q){return'<option>'+q+'</option>'}).join('')+'</select><button class="btn ghost" data-a="clearn" data-v="'+p.id+'">Learn position ('+CP41.learn+')</button></div>';
- return'<section class="card"><h3>Training</h3><p class="sm mu">Coaching points <b>'+cp+'</b>'+(p.vc===S.y?' · on a veteran programme':'')+'</p>'+h+'</section>'}
+ return'<section class="card"><h2>Staff</h2><p class="sm">Scouting finds new players, coaching improves the team and training improves individual players. All three compete for the same transfer budget. Your club starts with its usual staff at no extra cost; upgrades cost money now and every season, and cutting back below the usual level saves money every season.</p><div class="kv"><div><span>Scouting</span><b>'+n.lvl+' · '+SNET40[n.lvl].n+'</b></div><div><span>Coaching</span><b>'+s.coach.lvl+' · '+DEPT41.coach.lv[s.coach.lvl]+'</b></div><div><span>Training</span><b>'+s.train.lvl+' · '+DEPT41.train.lv[s.train.lvl]+'</b></div><div><span>Cost vs usual staff</span><b>'+(up41?(up41>0?'+':'−')+fmtM(Math.abs(up41))+'/season':'None')+'</b></div></div><p class="sm mu">The scouting network is managed from Transfers › Scouts.</p></section>'+deptCard41('coach')+deptCard41('train')}
+function trainCard41(p){if(!p||p.c!==S.my||!S)return'';var s=st41(),tp=s.train.pts,h='';var lo=learnOpts41(p);
+ h+='<div class="row"><button class="btn'+(focusOk41(p)?'':' ghost')+'" data-a="tfocus" data-v="'+p.id+'"'+(focusOk41(p)?'':' disabled')+'>Focus training ('+CP41.focus+')</button>'+(p.a>=30?'<button class="btn ghost" data-a="tvet" data-v="'+p.id+'"'+(p.vc===S.y?' disabled':'')+'>Veteran care ('+CP41.vet+')</button>':'')+'</div>';
+ if(lo.length)h+='<div class="row"><select id="clq">'+lo.map(function(q){return'<option>'+q+'</option>'}).join('')+'</select><button class="btn ghost" data-a="tlearn" data-v="'+p.id+'">Learn position ('+CP41.learn+')</button></div>';
+ return'<section class="card"><h3>Training</h3><p class="sm mu">Training points <b>'+tp+'</b>'+(p.vc===S.y?' · on a veteran programme':'')+'</p>'+h+'</section>'}
 function profileView(id){var h=profileView_42(id),p=P(id);if(p&&p.c===S.my){var t=trainCard41(p);var k=h.indexOf('<div class="tbl"><table class="dense"><thead><tr><th class="l">Season</th>');h=k>=0?h.slice(0,k)+t+h.slice(k):h+t}return h}
 function vClub(){var h=vClub_42();if(U.club==='staff')h+=staffView41();return h}
 function slotTick(sl){try{spTick40(sl);stTick41(sl)}catch(e){console.error(e)}return slotTick_41(sl)}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t)return;var a=t.dataset.a,v=t.dataset.v,r=null;
- if(a==='stup')r=stUp41(v);else if(a==='stdown')r=stDown41(v);else if(a==='cfocus')r=coachFocus41(+v);else if(a==='cvet')r=coachVet41(+v);else if(a==='clearn'){var sel=document.getElementById('clq');r=coachLearn41(+v,sel?sel.value:'')}else return;
+ if(a==='stup')r=stUp41(v);else if(a==='stdown')r=stDown41(v);else if(a==='csess')r=coachSession41();else if(a==='cdrill')r=coachDrill41();else if(a==='tfocus')r=trainFocus41(+v);else if(a==='tvet')r=trainVet41(+v);else if(a==='tlearn'){var sel=document.getElementById('clq');r=trainLearn41(+v,sel?sel.value:'')}else return;
  toast(r);if(U.ov)renderOv();else render()});
 
 boot40();
