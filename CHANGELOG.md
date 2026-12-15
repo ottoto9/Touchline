@@ -64,6 +64,19 @@ New card at the top of Club › Records:
 ### Search
 - **New Contract filter in Transfers › Search:** Ends this season, Ends next season, or Open to pre-contract.
 
+### Youth development
+- **Bell-curve potential:** academy prospects now get potential from a bell curve instead of tiers that handed out 90+ potential freely.
+  - A better academy and a bigger club shift the curve up, but 85+ potential is rare.
+  - Before, an elite academy at a top club gave 5% of prospects 90–94 potential and 10% 85–89.
+- **Fewer gems, more busts:** the chance of a big potential jump is lower, and the jumps are smaller (+3 to +7). Stalls are more common.
+- **Steadier growth:** playing time still raises potential, but more slowly.
+- **AI youth players:** potential now builds on their current rating plus a bell curve, with more upside at bigger clubs. Before, it was their rating plus a flat 6–16, which created a lot of 90-rated youngsters.
+- **Result (simulated, 14 seasons at Barça with an elite academy, every prospect taken):**
+  - Academy graduates who become solid first-teamers (peak 80+) average about 82–83.
+  - About 1–2 reach 85–89, and 90+ is very rare. Before, 9 reached 85+ and 3 reached 90+.
+  - The world's elite stays about steady (11 players rated 90+, as at the start).
+- **Existing saves:** current players keep their ratings. The new rules apply to future prospects and development.
+
 ### Other
 - Saves from 4.0 load automatically.
 - The negotiation header no longer shows a player's true overall before he has been scouted.
