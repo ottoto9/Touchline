@@ -1093,11 +1093,11 @@ var INJT=[
  {t:'Season-ending',w:[55,85],n:['Ruptured ACL','Ruptured Achilles tendon','Broken leg']}];
 var INJP=[.47,.33,.165,.032,.003], INJBASE=.035;
 function injProne(p){if(p.ipr==null)p.ipr=R()<.1?1.5+R()*.6:.65+R()*.6;return p.ipr}
-function injRisk_42(p,sub){var r=INJBASE*injProne(p);if(p.pos==='GK')r*=.35;if(sub)r*=.4;if(p.a>=30)r*=1+(p.a-29)*.07;
+function injRisk(p,sub){var r=INJBASE*injProne(p);if(p.pos==='GK')r*=.35;if(sub)r*=.4;if(p.a>=30)r*=1+(p.a-29)*.07;
  if(p.lms!=null&&S.slot-p.lms>=0&&S.slot-p.lms<=2)r*=1.35;if(p.shp>0)r*=1.25;return r}
 function injTier(){var x=R(),a=0;for(var i=0;i<INJP.length;i++){a+=INJP[i];if(x<a)return i}return 0}
 function injLog(){var y=S.y;S.injLog=S.injLog||{};return S.injLog[y]=S.injLog[y]||{c:[0,0,0,0,0],cut:0,gk:0}}
-function injApply_42(p,tier,live){var T=INJT[tier],sl=ri(T.w[0],T.w[1]);var name=pick(T.n);p.inj=Math.max(p.inj||0,sl);p.ij={n:name,t:tier,s:S.slot,y:S.y,out:sl};
+function injApply(p,tier,live){var T=INJT[tier],sl=ri(T.w[0],T.w[1]);var name=pick(T.n);p.inj=Math.max(p.inj||0,sl);p.ij={n:name,t:tier,s:S.slot,y:S.y,out:sl};
  p.ih=(p.ih||[]).concat([{n:name,t:tier,y:S.y,w:Math.max(1,Math.round(sl/2))}]).slice(-8);var L=injLog();L.c[tier]++;if(p.pos==='GK')L.gk++;
  var cut=0;if(tier===4&&R()<.5)cut=ri(2,5);else if(tier===3&&R()<.06)cut=ri(1,2);if(cut&&p.a<=30&&p.pot>p.ovr){var np=Math.max(p.ovr,p.pot-cut);if(np<p.pot){p.pdc=(p.pdc||0)-(p.pot-np);p.pot=np;L.cut++;p.ij.cut=1}}
  if(p.c===S.my)msg('med',p.n+': '+name,T.t+'. Expected back around '+injBack(sl)+' (about '+Math.max(1,Math.round(sl/2))+' week(s)).'+(p.ij.cut?' The medical team fear it may limit his long-term potential.':''));
@@ -2817,22 +2817,18 @@ function snetCard40(){var n=snet40(),L=n.lvl,nx=SNET40[L+1];
   '<div class="row">'+(nx?'<button class="btn" data-a="snetup">Upgrade to '+nx.n+' ('+fmtM(nx.cost)+')</button>':'')+(L>1?'<button class="btn ghost" data-a="snetdown">Cut back</button>':'')+'</div><p class="sm mu">The network belongs to the club. Upgrading during a window adds the extra points straight away. Cutting back saves upkeep but gives no refund.</p></section>'}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=snetup],[data-a=snetdown]');if(!t)return;toast(t.dataset.a==='snetup'?snetUp40():snetDown40());render()});
 
-/* ===== 4.1 staff: coaching and medical departments (scouting is the third) =====
+/* ===== 4.1 staff: coaching department (alongside the scouting network) =====
    Each department has 5 levels, bought and maintained from the transfer budget. Passive effects are measured against the
    club's starting level, so AI clubs (who never change level) are unaffected and the world stays balanced. */
 var DEPT41={
- coach:{n:'Coaching',lv:['','Basic','Qualified','Professional','Elite','World-class'],cost:[0,0,2,6,15,35],up:[0,0,.3,1.2,3.5,8.5],wk:[0,1,2,3,4,5],cap:[0,20,30,40,50,60]},
- med:{n:'Medical',lv:['','Physio','Clinic','Sports science','Performance centre','Elite lab'],cost:[0,0,1.5,4,10,25],up:[0,0,.2,.8,2.5,6],wk:[0,1,2,2,3,4],cap:[0,15,20,25,30,40]}};
-var CP41={focus:10,focusGp:.5,learn:25,vet:8,rehab:[2,3,5,8,12],rest:5};
-function st41(){if(!S)return null;var s=S.st41;if(!s||s.ci!==S.my){var d=snetDef40(S.my);s=S.st41={ci:S.my,coach:{lvl:d,def:d,pts:0},med:{lvl:d,def:d,pts:0},log:{}}}return s}
-function stLog41(){var L=st41().log;return L[S.y]||(L[S.y]={cEarn:0,cSpent:0,mEarn:0,mSpent:0,focus:0,learn:0,vet:0,rehab:0,rest:0,upk:0,inv:0,gpAdd:0,injMine:0,cLost:0,mLost:0})}
+ coach:{n:'Coaching',lv:['','Basic','Qualified','Professional','Elite','World-class'],cost:[0,0,2,6,15,35],up:[0,0,.3,1.2,3.5,8.5],wk:[0,1,2,3,4,5],cap:[0,20,30,40,50,60]}};
+var CP41={focus:10,focusGp:.5,learn:25,vet:8};
+function st41(){if(!S)return null;var s=S.st41;if(!s||s.ci!==S.my){var d=snetDef40(S.my);s=S.st41={ci:S.my,coach:{lvl:d,def:d,pts:0},log:{}}}return s}
+function stLog41(){var L=st41().log;return L[S.y]||(L[S.y]={cEarn:0,cSpent:0,focus:0,learn:0,vet:0,upk:0,inv:0,gpAdd:0,cLost:0})}
 function stTick41(sl){var s=st41(),g=stLog41();
  if(sl<=17&&s.paid!==S.y){s.paid=S.y;var up=upk41();if(up){var c=C(S.my);c.tb=Math.round((c.tb-up)*100)/100;g.upk+=up;try{msg('finance',up>0?'Staff upkeep: '+fmtM(up):'Staff savings: '+fmtM(-up),up>0?'Your staff above the club\'s usual level costs '+fmtM(up)+' this season, taken from the transfer budget.':'Running leaner staff than usual frees '+fmtM(-up)+' for the transfer budget this season.')}catch(e){}}}
- if(sl%2===0&&s.wk!==S.y*1000+sl){s.wk=S.y*1000+sl;['coach','med'].forEach(function(k){var D=DEPT41[k],d=s[k],add=D.wk[d.lvl],room=Math.max(0,D.cap[d.lvl]-d.pts),got=Math.min(add,room);d.pts+=got;g[k==='coach'?'cEarn':'mEarn']+=add;g[k==='coach'?'cLost':'mLost']+=add-got})}
- // medical: recovery speed for my players, relative to the starting level
- var dm=s.med.lvl-s.med.def;if(dm!==0)squad(S.my).forEach(function(p){if(!(p.inj>0))return;if(dm>0&&R()<.12*dm)p.inj=Math.max(0,p.inj-1);else if(dm<0&&R()<.12*-dm)p.inj++});
- if(s.rest)Object.keys(s.rest).forEach(function(id){if(s.rest[id]<S.slot)delete s.rest[id]})}
-function upk41(){var s=st41(),n=snet40(),d=snetDef40(S.my);return Math.round(((DEPT41.coach.up[s.coach.lvl]-DEPT41.coach.up[s.coach.def])+(DEPT41.med.up[s.med.lvl]-DEPT41.med.up[s.med.def])+(SNET40[n.lvl].up-SNET40[d].up))*100)/100}
+ if(sl%2===0&&s.wk!==S.y*1000+sl){s.wk=S.y*1000+sl;var D=DEPT41.coach,d=s.coach,add=D.wk[d.lvl],got=Math.min(add,Math.max(0,D.cap[d.lvl]-d.pts));d.pts+=got;g.cEarn+=add;g.cLost+=add-got}}
+function upk41(){var s=st41(),n=snet40(),d=snetDef40(S.my);return Math.round(((DEPT41.coach.up[s.coach.lvl]-DEPT41.coach.up[s.coach.def])+(SNET40[n.lvl].up-SNET40[d].up))*100)/100}
 function stUp41(k){var s=st41(),d=s[k],D=DEPT41[k],c=C(S.my);if(d.lvl>=5)return D.n+' is already at the top level.';var cost=D.cost[d.lvl+1];if(c.tb<cost)return'Not enough transfer budget ('+fmtM(cost)+' needed).';
  c.tb=Math.round((c.tb-cost)*100)/100;d.lvl++;stLog41().inv+=cost;save();return D.n+' upgraded to '+D.lv[d.lvl]+' ('+fmtM(cost)+').'}
 function stDown41(k){var d=st41()[k],D=DEPT41[k];if(d.lvl<=1)return'Already at the lowest level.';d.lvl--;d.pts=Math.min(d.pts,D.cap[d.lvl]);save();return D.n+' cut back to '+D.lv[d.lvl]+'. Lower upkeep from next season.'}
@@ -2849,37 +2845,26 @@ function coachLearn41(id,q){var p=P(id),d=st41().coach;if(!p||p.c!==S.my)return'
  if(d.pts<CP41.learn)return'Not enough coaching points ('+CP41.learn+' needed).';d.pts-=CP41.learn;var g=stLog41();g.cSpent+=CP41.learn;g.learn++;p2Of(p).push(q);save();return p.n+' can now play '+q+' without a penalty.'}
 function coachVet41(id){var p=P(id),d=st41().coach;if(!p||p.c!==S.my||p.a<30)return'Veteran care is for players aged 30 or over.';if(p.vc===S.y)return'He already has a veteran programme this season.';
  if(d.pts<CP41.vet)return'Not enough coaching points ('+CP41.vet+' needed).';d.pts-=CP41.vet;var g=stLog41();g.cSpent+=CP41.vet;g.vet++;p.vc=S.y;save();return p.n+' starts a veteran programme: his decline this summer will be halved.'}
-/* medical: injury risk relative to the starting level, plus rest and rehab */
-function injRisk(p,sub){var r=injRisk_42(p,sub);if(p.c===S.my&&S.st41){var s=S.st41,dm=s.med.lvl-s.med.def;r*=clamp(1-.07*dm,.6,1.4);if(s.rest&&s.rest[p.id]>=S.slot)r*=.7}return r}
-function injApply(p,tier,live){var r=injApply_42(p,tier,live);try{if(p.c===S.my)stLog41().injMine++}catch(e){}return r}
-function injKey41(p){return p.ij?p.ij.y*1000+p.ij.s:0}
-function rehabCost41(p){return CP41.rehab[p.ij&&p.ij.t!=null?p.ij.t:1]}
-function medRehab41(id){var p=P(id),d=st41().med;if(!p||p.c!==S.my||!(p.inj>2))return'Fast-track rehab is for players out for more than a week.';if(p.rhb===injKey41(p))return'He is already on fast-track rehab.';var c=rehabCost41(p);
- if(d.pts<c)return'Not enough medical points ('+c+' needed).';d.pts-=c;var g=stLog41();g.mSpent+=c;g.rehab++;var cut=Math.max(1,Math.round(p.inj*.3));p.inj-=cut;p.rhb=injKey41(p);save();return p.n+' is back about '+Math.ceil(cut/2)+' week(s) sooner: '+injTxt(p)}
-function medRest41(id){var p=P(id),s=st41(),d=s.med;if(!p||p.c!==S.my||p.inj>0)return'Rest and conditioning is for fit players.';s.rest=s.rest||{};if(s.rest[p.id]>=S.slot)return'He is already on a conditioning plan.';
- if(d.pts<CP41.rest)return'Not enough medical points ('+CP41.rest+' needed).';d.pts-=CP41.rest;var g=stLog41();g.mSpent+=CP41.rest;g.rest++;s.rest[p.id]=S.slot+8;save();return p.n+' starts a conditioning plan: 30% less injury risk for four weeks.'}
 /* UI */
 function deptCard41(k){var s=st41(),d=s[k],D=DEPT41[k],L=d.lvl;
- var eff=k==='coach'?(L-d.def?'Player growth '+(L>d.def?'+':'')+(12*(L-d.def))+'% vs the club\'s usual staff. ':'Player growth at the club\'s usual rate. '):(L-d.def?'Injury risk '+(L>d.def?'-':'+')+Math.abs(7*(L-d.def))+'%, recovery '+(L>d.def?'faster':'slower')+'. ':'Injury risk and recovery at the club\'s usual rate. ');
+ var eff=k==='coach'?(L-d.def?'Player growth '+(L>d.def?'+':'')+(12*(L-d.def))+'% vs the club\'s usual staff. ':'Player growth at the club\'s usual rate. '):'';
  var rows=D.lv.slice(1).map(function(n,i){var l=i+1;return'<tr'+(l===L?' class="on"':'')+'><td class="l">'+l+' · '+n+'</td><td>'+D.wk[l]+'</td><td>'+D.cap[l]+'</td><td>'+(D.cost[l]?fmtM(D.cost[l]):'-')+'</td><td>'+(D.up[l]?fmtM(D.up[l]):'-')+'</td></tr>'}).join('');
- return'<section class="card"><h2>'+D.n+'</h2><div class="spbar"><span>'+(k==='coach'?'Coaching':'Medical')+' points</span><b>'+d.pts+'</b><small>+'+D.wk[L]+' a week (up to '+D.cap[L]+')</small></div><p class="sm">Level '+L+' · <b>'+D.lv[L]+'</b>. '+eff+(D.up[L]-D.up[d.def]?(D.up[L]>D.up[d.def]?'Extra upkeep ':'Saving ')+fmtM(Math.abs(D.up[L]-D.up[d.def]))+' a season vs usual.':'Usual staff: no extra upkeep.')+'</p>'+
+ return'<section class="card"><h2>'+D.n+'</h2><div class="spbar"><span>Coaching points</span><b>'+d.pts+'</b><small>+'+D.wk[L]+' a week (up to '+D.cap[L]+')</small></div><p class="sm">Level '+L+' · <b>'+D.lv[L]+'</b>. '+eff+(D.up[L]-D.up[d.def]?(D.up[L]>D.up[d.def]?'Extra upkeep ':'Saving ')+fmtM(Math.abs(D.up[L]-D.up[d.def]))+' a season vs usual.':'Usual staff: no extra upkeep.')+'</p>'+
   '<div class="tbl"><table class="dense snet"><thead><tr><th class="l">Level</th><th>Week</th><th>Max</th><th>Cost</th><th>Upkeep</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
   '<div class="row">'+(L<5?'<button class="btn" data-a="stup" data-v="'+k+'">Upgrade to '+D.lv[L+1]+' ('+fmtM(D.cost[L+1])+')</button>':'')+(L>1?'<button class="btn ghost" data-a="stdown" data-v="'+k+'">Cut back</button>':'')+'</div>'+
-  '<p class="sm mu">'+(k==='coach'?'Spend coaching points from a player\'s profile: focus training ('+CP41.focus+' pts, a push towards his next rating point), learn a new position ('+CP41.learn+' pts) or veteran care ('+CP41.vet+' pts, halves his decline this summer).':'Spend medical points from a player\'s profile: fast-track rehab ('+CP41.rehab.join('/')+' pts by injury severity, about 30% off the time out) or rest and conditioning ('+CP41.rest+' pts, 30% less injury risk for four weeks).')+'</p></section>'}
+  '<p class="sm mu">'+(k==='coach'?'Spend coaching points from a player\'s profile: focus training ('+CP41.focus+' pts, a push towards his next rating point), learn a new position ('+CP41.learn+' pts) or veteran care ('+CP41.vet+' pts, halves his decline this summer).':'')+'</p></section>'}
 function staffView41(){var s=st41(),n=snet40(),up41=upk41();
- return'<section class="card"><h2>Staff</h2><p class="sm">Three departments compete for the same transfer budget. Your club starts with its usual staff at no extra cost. Upgrades cost money now and every season; cutting back below the usual level saves money every season.</p><div class="kv"><div><span>Scouting</span><b>'+n.lvl+' · '+SNET40[n.lvl].n+'</b></div><div><span>Coaching</span><b>'+s.coach.lvl+' · '+DEPT41.coach.lv[s.coach.lvl]+'</b></div><div><span>Medical</span><b>'+s.med.lvl+' · '+DEPT41.med.lv[s.med.lvl]+'</b></div><div><span>Cost vs usual staff</span><b>'+(up41?(up41>0?'+':'−')+fmtM(Math.abs(up41))+'/season':'None')+'</b></div></div><p class="sm mu">The scouting network is managed from Transfers › Scouts.</p></section>'+deptCard41('coach')+deptCard41('med')}
-function trainCard41(p){if(!p||p.c!==S.my||!S)return'';var s=st41(),cp=s.coach.pts,mp=s.med.pts,h='';
+ return'<section class="card"><h2>Staff</h2><p class="sm">Scouting and coaching compete for the same transfer budget. Your club starts with its usual staff at no extra cost. Upgrades cost money now and every season; cutting back below the usual level saves money every season.</p><div class="kv"><div><span>Scouting</span><b>'+n.lvl+' · '+SNET40[n.lvl].n+'</b></div><div><span>Coaching</span><b>'+s.coach.lvl+' · '+DEPT41.coach.lv[s.coach.lvl]+'</b></div><div><span>Cost vs usual staff</span><b>'+(up41?(up41>0?'+':'−')+fmtM(Math.abs(up41))+'/season':'None')+'</b></div></div><p class="sm mu">The scouting network is managed from Transfers › Scouts.</p></section>'+deptCard41('coach')}
+function trainCard41(p){if(!p||p.c!==S.my||!S)return'';var s=st41(),cp=s.coach.pts,h='';
  var lo=learnOpts41(p);
  h+='<div class="row">'+'<button class="btn'+(focusOk41(p)?'':' ghost')+'" data-a="cfocus" data-v="'+p.id+'"'+(focusOk41(p)?'':' disabled')+'>Focus training ('+CP41.focus+')</button>'+(p.a>=30?'<button class="btn ghost" data-a="cvet" data-v="'+p.id+'"'+(p.vc===S.y?' disabled':'')+'>Veteran care ('+CP41.vet+')</button>':'')+'</div>';
  if(lo.length)h+='<div class="row"><select id="clq">'+lo.map(function(q){return'<option>'+q+'</option>'}).join('')+'</select><button class="btn ghost" data-a="clearn" data-v="'+p.id+'">Learn position ('+CP41.learn+')</button></div>';
- var med=p.inj>2?'<button class="btn ghost" data-a="mrehab" data-v="'+p.id+'"'+(p.rhb===injKey41(p)?' disabled':'')+'>Fast-track rehab ('+rehabCost41(p)+')</button>':(!(p.inj>0)?'<button class="btn ghost" data-a="mrest" data-v="'+p.id+'"'+(s.rest&&s.rest[p.id]>=S.slot?' disabled':'')+'>Rest &amp; conditioning ('+CP41.rest+')</button>':'');
- if(med)h+='<div class="row">'+med+'</div>';
- return'<section class="card"><h3>Training &amp; medical</h3><p class="sm mu">Coaching points <b>'+cp+'</b> · medical points <b>'+mp+'</b>'+(p.vc===S.y?' · on a veteran programme':'')+(s.rest&&s.rest[p.id]>=S.slot?' · on a conditioning plan':'')+'</p>'+h+'</section>'}
+ return'<section class="card"><h3>Training</h3><p class="sm mu">Coaching points <b>'+cp+'</b>'+(p.vc===S.y?' · on a veteran programme':'')+'</p>'+h+'</section>'}
 function profileView(id){var h=profileView_42(id),p=P(id);if(p&&p.c===S.my){var t=trainCard41(p);var k=h.indexOf('<div class="tbl"><table class="dense"><thead><tr><th class="l">Season</th>');h=k>=0?h.slice(0,k)+t+h.slice(k):h+t}return h}
 function vClub(){var h=vClub_42();if(U.club==='staff')h+=staffView41();return h}
 function slotTick(sl){try{spTick40(sl);stTick41(sl)}catch(e){console.error(e)}return slotTick_41(sl)}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t)return;var a=t.dataset.a,v=t.dataset.v,r=null;
- if(a==='stup')r=stUp41(v);else if(a==='stdown')r=stDown41(v);else if(a==='cfocus')r=coachFocus41(+v);else if(a==='cvet')r=coachVet41(+v);else if(a==='clearn'){var sel=document.getElementById('clq');r=coachLearn41(+v,sel?sel.value:'')}else if(a==='mrehab')r=medRehab41(+v);else if(a==='mrest')r=medRest41(+v);else return;
+ if(a==='stup')r=stUp41(v);else if(a==='stdown')r=stDown41(v);else if(a==='cfocus')r=coachFocus41(+v);else if(a==='cvet')r=coachVet41(+v);else if(a==='clearn'){var sel=document.getElementById('clq');r=coachLearn41(+v,sel?sel.value:'')}else return;
  toast(r);if(U.ov)renderOv();else render()});
 
 boot40();
