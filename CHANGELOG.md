@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.3
 
 ### Transfer windows, day by day
 The summer and January windows now run one day at a time.

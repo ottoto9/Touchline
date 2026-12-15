@@ -1,6 +1,6 @@
 # Touchline
 
-Single-file mobile soccer career game (4.2).
+Single-file mobile soccer career game (4.3).
 
 14 leagues: La Liga, Premier League, Bundesliga, Ligue 1, MLS, Serie A, Liga Portugal, Eredivisie and the Belgian Pro League, plus five second divisions (Championship, Segunda, 2. Bundesliga, Ligue 2, Serie B) with promotion, relegation and play-offs. The Champions Cup has 32 clubs.
 
