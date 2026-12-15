@@ -156,7 +156,7 @@ tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-s
 #toast{background:var(--ink);color:var(--bg);border-radius:0}
 .acpitch{border-radius:0;border:2px solid var(--ink)}.acslot .acov{color:#fff}
 .chip{border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;font-weight:700}.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.pbw{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;flex:none}.p2s{display:block;font:700 8.5px/1.1 var(--body);color:var(--mu);letter-spacing:.02em;margin-top:2px;white-space:nowrap}.row.col>.btn{flex:none}.ovb.est{opacity:.55}.spbar{display:flex;align-items:baseline;gap:8px;padding:8px 12px;border-bottom:2px solid var(--ink,#161412);font:700 12px var(--body)}.spbar span{text-transform:uppercase;letter-spacing:.06em;font-size:11px}.spbar b{font:22px var(--hd)}.spbar small{color:var(--mu);font-weight:400;margin-left:auto}</style></head><body>
+.pbw{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;flex:none}.p2s{display:block;font:700 8.5px/1.1 var(--body);color:var(--mu);letter-spacing:.02em;margin-top:2px;white-space:nowrap}.row.col>.btn{flex:none}.ovb.est{opacity:.55}.spbar{display:flex;align-items:baseline;gap:8px;padding:8px 12px;border-bottom:2px solid var(--ink,#161412);font:700 12px var(--body)}.spbar span{text-transform:uppercase;letter-spacing:.06em;font-size:11px}.spbar b{font:22px var(--hd)}.spbar small{color:var(--mu);font-weight:400;margin-left:auto}table.snet tr.on td{font-weight:800;background:rgba(0,0,0,.06)}</style></head><body>
 <div id="app"><header id="hd"></header><main id="main"></main><div id="cont"></div><nav id="tabs"></nav></div><div id="ov"></div><div id="toast" role="status"></div>
 <script>/* ===== TOUCHLINE 4.0 DATA: new leagues and second divisions (see the README files under data/) ===== */
 /* Touchline Liga Portugal data block, 2026-27, 18 clubs. DATA ONLY: merge as described in newleagues/README.md.
@@ -1610,7 +1610,7 @@ function vTrans0(){let h=budgetPanel()+'<div class="seg">'+[['search','Search'],
   let rows=Object.values(S.P).filter(p=>p.c!==S.my&&p.c!==-2&&(f.lg==-1||(f.lg==9?p.c===-1:p.c>=0&&C(p.c).lg==f.lg))&&posMatch(p,f.pos)&&p.a<=f.maxA&&ovrV(p)>=f.minO&&(!f.maxF||valueOf(p)<=f.maxF)&&(!f.q||p.n.toLowerCase().includes(f.q.toLowerCase())));
   h+=playerTable(rows,'tsort')}
  if(ts==='short')h+=playerTable(S.short.map(P).filter(p=>p&&p.c!==S.my),'tsort');
- if(ts==='scout')h+='<section class="card"><h2>Scouting</h2><p class="sm mu">League sweep: send your chief scout to a league for two weeks ('+SP40.sweep+' points). He fully scouts six of the best young players there (under 25). To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+LGN[S.scout.l]+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+LGN.map((n,i)=>'<button class="btn ghost" data-a="sendscout" data-v="'+i+'">Sweep '+n+'</button>').join('')+'</div>')+'</section>';
+ if(ts==='scout')h+=snetCard40()+'<section class="card"><h2>Scouting</h2><p class="sm mu">League sweep: send your chief scout to a league for two weeks ('+SP40.sweep+' points). He fully scouts six of the best young players there (under 25). To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+LGN[S.scout.l]+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+LGN.map((n,i)=>'<button class="btn ghost" data-a="sendscout" data-v="'+i+'">Sweep '+n+'</button>').join('')+'</div>')+'</section>';
  if(ts==='deals')h+='<section class="card"><h2>Latest deals</h2><ul class="nl">'+(S.deals.slice(0,40).map(d=>'<li>'+esc(d.t)+' <small class="mu">'+fmtDate(d.sl,d.y)+'</small></li>').join('')||'<li class="mu">No deals yet.</li>')+'</ul></section>';
  if(ts==='sell'){const l=squad(S.my).filter(p=>p.ls);h+='<section class="card"><h2>Transfer list</h2><p class="sm mu">Listed players attract far more bids from AI clubs while a window is open. Bids arrive in your inbox.</p>'+(l.map(p=>'<div class="jr" data-a="profile" data-v="'+p.id+'">'+posB(p.pos)+'<div><b>'+esc(p.n)+'</b><small>'+p.ovr+' OVR · value '+fmtM(valueOf(p))+'</small></div></div>').join('')||'<p class="mu">Nobody listed. Open a player profile and tap Transfer list.</p>')+'</section>';
   const bids=S.inbox.filter(m=>m.act==='bid'&&!m.done);h+='<section class="card"><h2>Open bids</h2>'+(bids.map(m=>'<div class="jr" data-a="msg" data-v="'+m.id+'"><span class="ic">€</span><div><b>'+esc(m.ti)+'</b></div></div>').join('')||'<p class="mu">None right now.</p>')+'</section>'}
@@ -2788,10 +2788,34 @@ function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var l=S.scout.l;S.s
  msg('scout','Scout report: '+LGN[l],'Our scout recommends: '+pool.map(function(p){return p.n+' ('+p.pos+', '+p.a+', OVR '+p.ovr+' / POT '+p.pot+', '+C(p.c).short+')'}).join('; ')+'. Added to your shortlist, fully scouted.')}
 function slotTick(sl){try{spTick40(sl)}catch(e){console.error(e)}return slotTick_41(sl)}
 function cell(k,p){if(k==='ovr'){var kl=knowL(p);return'<td><b class="ovb'+(kl?'':' est')+'" style="background:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td>'}return cell_41(k,p)}
-function spBar40(){var sp=spS();return'<div class="spbar"><span>Scouting points</span><b>'+sp.pts+'</b><small>'+(inWindow(S.slot)?'':'next lump: '+(S.slot<52?'January':'summer')+' · ')+'+'+SP40.wk+' a week (up to '+SP40.cap+')</small></div>'}
+function spBar40(){var sp=spS();return'<div class="spbar"><span>Scouting points</span><b>'+sp.pts+'</b><small>'+(inWindow(S.slot)?'':'next lump: '+(S.slot<52?'January':'summer')+' · ')+'+'+snetWk40(snet40().lvl)+' a week (up to '+SP40.cap+')</small></div>'}
 function vTrans(){var h=vTrans_41();return spBar40()+h}
 function spCard40(p){if(!p||p.c===S.my||p.c<=-2)return'';var k=knowL(p);if(k>=2)return p.skY!=null&&p.c!==S.my?'<p class="sm mu">Scouted in '+p.skY+'-'+String(p.skY+1).slice(2)+'. The report stays valid until the end of the '+(p.skY+SP40.keep)+'-'+String(p.skY+SP40.keep+1).slice(2)+' season.</p>':'';
  return'<section class="card"><h3>Scouting</h3><p class="sm">'+(k===1?'Well known: his overall is public, but his attributes and exact potential need a scout report.':'Unscouted: his overall is a rough estimate'+(p.c>=0&&C(p.c).lg===C(S.my).lg?' (closer, because he plays in your league)':'')+'. Players at smaller clubs often turn out better than they look. Attributes and potential are unknown.')+'</p><div class="row"><button class="btn" data-a="scoutp" data-v="'+p.id+'">Scout ('+spCost40(p)+' pts)</button><small class="mu">You have '+spS().pts+' points</small></div></section>'}
+
+/* ===== 4.1 scouting network: a club investment that sets scouting points ===== */
+var SNET40=[null,{n:'Local',cost:0,up:0},{n:'Regional',cost:2,up:.3},{n:'National',cost:6,up:1.2},{n:'Continental',cost:15,up:3.5},{n:'Global',cost:35,up:8.5}];
+function snetDef40(ci){var p=C(ci).pres||1;return p>=5?4:p>=3?3:p>=2?2:1}
+function snet40(){var sp=spS();if(!sp.net||sp.net.ci!==S.my)sp.net={ci:S.my,lvl:snetDef40(S.my)};return sp.net}
+function snetSum40(l){return 12+10*l}
+function snetJan40(l){return Math.round(snetSum40(l)/2)}
+function snetWk40(l){return 1}
+function spGrant40(sl){var sp=S.sp,n=snet40(),L=n.lvl,c=C(S.my);
+ if(sl<=17&&sp.ly!==S.y){sp.ly=S.y;var up=SNET40[L].up;if(up>0&&n.paid!==S.y){n.paid=S.y;c.tb=Math.round((c.tb-up)*100)/100;spLog40().upk=up}
+  var a=snetSum40(L);spAdd40(a,'lump');try{msg('scout','Summer scouting budget: '+a+' points','Your '+SNET40[L].n+' scouting network (level '+L+') has '+a+' points for the summer window'+(up>0?'. Network upkeep this season: '+fmtM(up)+' from the transfer budget':'')+'. Points above '+SP40.cap+' expire when the window closes. Each scout report costs '+SP40.cost.std+' points ('+SP40.cost.own+' in your own league or for free agents, '+SP40.cost.fam+' for well-known players).')}catch(e){}}
+ if(sl>=52&&sl<=61&&sp.lj!==S.y){sp.lj=S.y;var b=snetJan40(L);spAdd40(b,'lump');try{msg('scout','January scouting budget: '+b+' points','Your scouting network has '+b+' points for the January window. Points above '+SP40.cap+' expire when the window closes.')}catch(e){}}}
+function spTick40(sl){var sp=spS();spExpire40(sl);spGrant40(sl);if(sl%2===0&&sp.wk!==S.y*1000+sl){sp.wk=S.y*1000+sl;spAdd40(snetWk40(snet40().lvl),'wk')}}
+function snetUp40(){var n=snet40(),c=C(S.my);if(n.lvl>=5)return'Your scouting network is already Global.';var nx=SNET40[n.lvl+1];if(c.tb<nx.cost)return'Not enough transfer budget ('+fmtM(nx.cost)+' needed).';
+ c.tb=Math.round((c.tb-nx.cost)*100)/100;n.lvl++;n.paid=S.y;var g=spLog40();g.inv=(g.inv||0)+nx.cost;
+ var extra=0;if(inWindow(S.slot)){extra=Math.round((snetSum40(n.lvl)-snetSum40(n.lvl-1))*(S.slot<=17?1:.5));if(extra>0)spAdd40(extra,'lump')}
+ save();return'Scouting network upgraded to '+nx.n+' ('+fmtM(nx.cost)+').'+(extra?' +'+extra+' points for this window.':'')}
+function snetDown40(){var n=snet40();if(n.lvl<=1)return'Already at the lowest level.';n.lvl--;save();return'Scouting network cut back to '+SNET40[n.lvl].n+'. Lower upkeep from next season.'}
+function snetCard40(){var n=snet40(),L=n.lvl,nx=SNET40[L+1];
+ var rows=SNET40.slice(1).map(function(x,i){var l=i+1;return'<tr'+(l===L?' class="on"':'')+'><td class="l">'+l+' · '+x.n+'</td><td>'+snetSum40(l)+'</td><td>'+snetJan40(l)+'</td><td>'+snetWk40(l)+'</td><td>'+(x.cost?fmtM(x.cost):'-')+'</td><td>'+(x.up?fmtM(x.up):'-')+'</td></tr>'}).join('');
+ return'<section class="card"><h2>Scouting network</h2><p class="sm">Level '+L+' · <b>'+SNET40[L].n+'</b>: '+snetSum40(L)+' points each summer, '+snetJan40(L)+' each January and '+snetWk40(L)+' a week'+(SNET40[L].up?'. Upkeep '+fmtM(SNET40[L].up)+' a season from the transfer budget':'')+'.</p>'+
+  '<div class="tbl"><table class="dense snet"><thead><tr><th class="l">Level</th><th>Summer</th><th>Jan</th><th>Week</th><th>Cost</th><th>Upkeep</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+  '<div class="row">'+(nx?'<button class="btn" data-a="snetup">Upgrade to '+nx.n+' ('+fmtM(nx.cost)+')</button>':'')+(L>1?'<button class="btn ghost" data-a="snetdown">Cut back</button>':'')+'</div><p class="sm mu">The network belongs to the club. Upgrading during a window adds the extra points straight away. Cutting back saves upkeep but gives no refund.</p></section>'}
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=snetup],[data-a=snetdown]');if(!t)return;toast(t.dataset.a==='snetup'?snetUp40():snetDown40());render()});
 
 boot40();
 </script>
