@@ -1,5 +1,13 @@
 # Changelog
 
+## Unreleased
+
+### Scouting
+- League sweeps now find players you have no reports on. Before, a sweep of a big league mostly turned up famous players you already had light reports on, so nothing new appeared.
+- Sweeping the same league again finds different players.
+- The sweep report lists the players with their light-report ratings. Tap a player to open his profile, or Open shortlist to see them all.
+- The report no longer reveals exact potential.
+
 ## 4.5
 
 ### Club Ops

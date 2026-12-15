@@ -2808,9 +2808,9 @@ function scoutPlayer40_old49(id){var p=P(id),sp=spS();if(!p)return'Player not fo
 function sendScout(l){var sp=spS();if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'A league sweep needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
  sp.pts-=SP40.sweep;var g=spLog40();g.spent+=SP40.sweep;g.sweep++;S.scout={l:l,done:S.slot+4};return'Scout sent to '+LGN[l]+' ('+SP40.sweep+' points). Report in about 2 weeks.'}
 function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var l=S.scout.l;S.scout=null;
- var pool=Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&p.a<=24&&knowL(p)<2}).sort(function(a,b){return(b.pot+R()*6)-(a.pot+R()*6)}).slice(0,6);
+ var pool=Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&p.a<=24&&knowL(p)<1&&!scD48(p)}).sort(function(a,b){return(b.pot+R()*6)-(a.pot+R()*6)}).slice(0,6);
  pool.forEach(function(p){scoutMarkL49(p,1);if(!S.short.includes(p.id))S.short.push(p.id)});
- msg('scout','Scout report: '+LGN[l],'Our scout recommends: '+pool.map(function(p){return p.n+' ('+p.pos+', '+p.a+', OVR '+p.ovr+' / POT '+p.pot+', '+C(p.c).short+')'}).join('; ')+'. Added to your shortlist with light reports. Open a profile to scout deeper.')}
+ msg('scout','Scout report: '+LGN[l],pool.length?'Our '+LGN[l]+' sweep found '+pool.length+' young player'+(pool.length>1?'s':'')+' we had no reports on. They are on your shortlist with light reports. Open a profile to scout deeper.':'Our '+LGN[l]+' sweep found no young players we do not already know about.',null,{sw55:pool.map(function(p){return p.id})})}
 
 function cell_49(k,p){if(k==='ovr'){var kl=knowL(p);return'<td><b class="ovb'+(kl?'':' est')+'" style="background:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td>'}return cell_41(k,p)}
 function spBar40(){var sp=spS();return'<div class="spbar"><span>Scouting points</span><b>'+sp.pts+'</b><small>'+(inWindow(S.slot)?'':'next lump: '+(S.slot<52?'January':'summer')+' · ')+'+'+snetWk40(snet40().lvl)+' a week (up to '+SP40.cap+')</small>'+(U.tab==='trans'?'<button class="lk" data-a="ops55" data-v="scout">Network ›</button>':'')+'</div>'}
@@ -3427,6 +3427,12 @@ function vInbox(){var f=U.mf||'all';var fs=[['all','All'],['act','Needs you'],['
 addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t||!S)return;var a=t.dataset.a,v=t.dataset.v;
  if(a==='ops55'){U.tab='ops';U.ops=v;U.ov=null;render();window.scrollTo(0,0)}
  else if(a==='mf55'){U.tab='inbox';U.mf=v;U.ov=null;render();window.scrollTo(0,0)}});
+
+
+var msgView_55=msgView;msgView=function(m){var h=msgView_55(m);if(!m||!m.data||!m.data.sw55||!m.data.sw55.length)return h;
+ var t='<div class="tbl"><table class="dense"><tbody>'+m.data.sw55.map(function(id){var p=P(id);if(!p)return'';return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+' <small>'+p.a+' · '+(p.c>=0?esc(C(p.c).short):'Free')+'</small></td><td><b style="color:'+ovCol(p.ovr)+'">'+p.ovr+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td></tr>'}).join('')+'</tbody></table></div><button class="btn ghost full" data-a="sw55">Open shortlist</button>';
+ var k=h.lastIndexOf('</div>');return k>=0?h.slice(0,k)+t+h.slice(k):h+t};
+addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=sw55]');if(!t||!S)return;U.ov=null;U.tab='trans';U.ts='short';render();window.scrollTo(0,0)});
 
 boot40();
 </script>
