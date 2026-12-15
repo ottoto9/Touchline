@@ -137,7 +137,7 @@ tr.me{background:var(--ac)!important;color:var(--ac-ink)}tr.me td,tr.me .stk{bac
 tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-shadow:inset 4px 0 #1F5FAF}tr.pz td:first-child{box-shadow:inset 4px 0 #1E7A43}tr.po td:first-child{box-shadow:inset 4px 0 #B07800}tr.rz td:first-child{box-shadow:inset 4px 0 #B3261E}
 .pb{border-radius:0}.pb-GK{background:#E8B931}.pb-DF{background:#6FA8E8}.pb-MF{background:#5CC28A}.pb-FW{background:#EE7D6E}
 .ovb{border-radius:0;color:#fff}.tag,.mk{border-radius:0}.mk{background:#3A342D;color:#F1EDE4}
-.nm.mk-gold,td.mk-gold .nm{color:#8F5F00;text-shadow:none;font-weight:800}.nm.mk-silver,td.mk-silver .nm{color:#5E636B;text-shadow:none;font-weight:800}td.mk-gold{box-shadow:inset 4px 0 0 #B88A1E}.stk{overflow:hidden}td.stk:has(.tag) .nm{max-width:84px}td.mk-silver{box-shadow:inset 4px 0 0 #8E959E}
+.nm.mk-gold,td.mk-gold .nm{color:#8F5F00;text-shadow:none;font-weight:800}.nm.mk-silver,td.mk-silver .nm{color:#5E636B;text-shadow:none;font-weight:800}td.mk-gold{box-shadow:inset 4px 0 0 #B88A1E}.stk{overflow:hidden}.stp{display:flex;align-items:stretch}.stp input{flex:1;text-align:center;border-left:0;border-right:0}.stp button{flex:none;min-width:46px;min-height:42px;border:2px solid var(--ink);background:var(--pn2);color:var(--ink);font:700 20px/1 var(--body);padding:0}.pdots{letter-spacing:2px;color:var(--ac)}td.stk:has(.tag) .nm{max-width:84px}td.mk-silver{box-shadow:inset 4px 0 0 #8E959E}
 .mk-pg{color:#8F5F00}.mk-ps{color:#5E636B}.mk-pb{color:#8A4B1C}
 .bt{border:1px solid var(--ln2);border-radius:0;background:var(--pn)}.bt:after{border-top:1px solid var(--ln2)}.bh{font-weight:800;letter-spacing:.1em;opacity:1;color:var(--ac)}.br.me{box-shadow:inset 4px 0 0 var(--ac)}
 .tstr b{font:400 26px var(--hd);color:var(--ac)}
@@ -928,13 +928,13 @@ function doTransfer(p,to,fee,silent,wage){var from=p.c;fee=fee||0;var bk=bookVal
  if(from===S.my&&fee>0)C(S.my).tb=r1(C(S.my).tb-(1-saleKeep(C(S.my)))*(fee-sell))}
 function saleKeep(c){return c.pres<=3?.9:SALEKEEP}
 /* ---------- user negotiations: untouchables, board sign-off ---------- */
-function startNeg(pid,renew){var p=P(pid);if(!renew&&p&&p.c>=0&&p.c!==S.my&&inWindow(S.slot)){var st=keyStat(p);
+function startNeg_401(pid,renew){var p=P(pid);if(!renew&&p&&p.c>=0&&p.c!==S.my&&inWindow(S.slot)){var st=keyStat(p);
   if(st==='U'&&!(p.rc>0))return C(p.c).name+' consider '+p.n+' untouchable. They will not discuss a transfer.'}
  return startNeg_34(pid,renew)}
-function clubOffer(fee,sellOn,swapId){var n=S.neg;if(n&&!n.renew){var sw=swapId?P(swapId):null;var chk=ffpCheck(S.my,Math.round(n.demand)-(sw?sw.wg:0),fee,n.years,swapId?[swapId]:[]);
+function clubOffer_401(fee,sellOn,swapId){var n=S.neg;if(n&&!n.renew){var sw=swapId?P(swapId):null;var chk=ffpCheck(S.my,Math.round(n.demand)-(sw?sw.wg:0),fee,n.years,swapId?[swapId]:[]);
   if(!chk.ok){n.log.push('The board will not sanction this deal: '+chk.why);return n.log[n.log.length-1]}}
  return clubOffer_34(fee,sellOn,swapId)}
-function playerOffer(o){var n=S.neg;if(n){var p=P(n.pid);var chk=n.renew?ffpCheck(S.my,o.wage-p.wg,0,o.years,[]):ffpCheck(S.my,o.wage-(n.swap?P(n.swap).wg:0),n.fee,o.years,n.swap?[n.swap]:[]);
+function playerOffer_401(o){var n=S.neg;if(n){var p=P(n.pid);var chk=n.renew?ffpCheck(S.my,o.wage-p.wg,0,o.years,[]):ffpCheck(S.my,o.wage-(n.swap?P(n.swap).wg:0),n.fee,o.years,n.swap?[n.swap]:[]);
   if(!chk.ok){n.rounds++;n.offer=o;n.log.push('The board blocks these terms: '+chk.why);return n.log[n.log.length-1]}}
  return playerOffer_34(o)}
 function applySlider(pct){var c=C(S.my),tb0=c.tb,wb0=c.wb;applySlider_34(pct);var cap=Math.max(tb0,boardTB(c,S.board.conf)),wcap=Math.max(wb0,Math.round(wcapOf(c)*(c.rev+eqA(c))*1000/52));
@@ -1036,7 +1036,7 @@ function affLine(n){var p=P(n.pid);if(!p||n.stage==='done'||n.stage==='dead')ret
  var bad=null;if(!n.renew&&fee>c.tb)bad='Over budget by '+fmtM(fee-c.tb);else if(bill>c.wb)bad='Breaks wage budget by '+fmtK(bill-c.wb);else if(!chk.ok)bad=chk.w>chk.wc?'Breaks wage cap ('+Math.round(wcapOf(c)*100)+'% of revenue)':'Breaks squad-cost limit ('+Math.round(ccapOf(c)*100)+'% of revenue)';
  var t=bad?'❌ '+bad:'✅ Affordable: '+(n.renew?'':fmtM(c.tb-fee)+' left in budget, ')+'wages within cap';
  return'<div class="aff" style="padding:8px 10px;margin:0 0 8px;border-radius:8px;font-weight:600;background:'+(bad?'rgba(220,60,60,.18)':'rgba(40,180,90,.18)')+'">'+esc(t)+'<div class="sm mu" style="font-weight:400">Fee '+fmtM(fee)+' · wage '+fmtK(wage)+' · budget '+fmtM(c.tb)+'</div></div>'}
-function negView(){var h=negView_34(),n=S.neg;if(!n)return h;var p=P(n.pid),top=affLine(n);if(p&&!n.renew&&p.c>=0&&p.c!==S.my)top+='<details class="pbd"><summary class="sm">Price breakdown</summary>'+priceCard(p)+'</details>';return top+h}
+function negView_401(){var h=negView_34(),n=S.neg;if(!n)return h;var p=P(n.pid),top=affLine(n);if(p&&!n.renew&&p.c>=0&&p.c!==S.my)top+='<details class="pbd"><summary class="sm">Price breakdown</summary>'+priceCard(p)+'</details>';return top+h}
 function devCard(p){var s=devStatus(p);if(!s)return'';var col=s==='Progressing well'?'var(--win)':s==='Steady'?'#c8c8c8':'#f0a020';var ch=p.pdc?' · potential '+(p.pdc>0?'+':'')+p.pdc+' from form, minutes and injuries':'';return'<section class="card"><h3>Development</h3><p class="sm"><b style="color:'+col+'">'+s+'</b> <small class="mu">(development score '+Math.round(p.dv||0)+ch+')</small></p><p class="sm mu">Young players grow with minutes, good form, morale and good facilities. Long injuries and bench time slow them down and can lower their potential. The window closes between 24 and 27.</p></section>'}
 function profileView(id){var h=profileView_34(id),p=P(id);if(!p)return h;h+=devCard(p)+injCard(p);if(p.c===S.my)return h;return h+'<section class="card"><h3>Transfer value</h3>'+priceCard(p)+'</section>'}
 /* ---------- transfer search: position chips and sort chips ---------- */
@@ -1427,17 +1427,17 @@ function willing_34(p){const diff=clubRep(S.my)-clubRep(p.c);if(p.ovr>=78&&diff<
  return{ok:1,prem:diff<-.6?1.3:diff<0?1.12:1}}
 function startNeg0(pid,renew){const p=P(pid);if(!renew&&!inWindow(S.slot))return'The transfer window is closed.';
  if(!renew){if(p.c===S.my)return'Already ours';if(S.blocked&&S.blocked[pid]===S.y*100+(S.slot<40?0:1))return C(p.c).name+' are refusing to talk about '+p.n+' until the next window.';const w=willing(p);if(!w.ok)return w.why}
- S.neg={pid,stage:renew||p.c<0?'player':'club',renew:!!renew,pat:3,rounds:0,log:[],ask:renew||p.c<0?0:askingPrice(p),fee:0,sellOn:0,swap:null,
+ S.neg={pid,stage:renew||p.c<0?'player':'club',renew:!!renew,pat:PAT40,rounds:0,log:[],ask:renew||p.c<0?0:askingPrice(p),fee:0,sellOn:0,swap:null,
   demand:Math.round(wageFor(p.ovr,C(S.my).lg)*(renew?1.05:(willing(p).prem||1))*(p.a>=30?1.1:1)),years:p.a>=31?2:4};
  S.neg.offer={fee:S.neg.ask?Math.round(S.neg.ask*.8*10)/10:0,wage:Math.round(S.neg.demand*.85),years:S.neg.years,rc:0,appB:0,goalB:0};
  return null}
 function swapVal(p,club){const need=clubNeedsOvr(club);return valueOf(p)*(p.ovr>=need-2?.9:.45)}
 function clubOffer0(fee,sellOn,swapId){const n=S.neg,p=P(n.pid);n.rounds++;const sw=swapId?P(swapId):null;
  if(fee>C(S.my).tb)return say('You only have '+fmtM(C(S.my).tb)+' to spend.');
- if(p.rc&&fee>=p.rc){n.fee=fee;n.stage='player';n.pat=3;n.rounds=0;return say(C(p.c).name+': the release clause has been met. You can talk to the player.')}
+ if(p.rc&&fee>=p.rc){n.fee=fee;n.stage='player';n.pat=PAT40;n.rounds=0;return say(C(p.c).name+': the release clause has been met. You can talk to the player.')}
  const eff=fee+(sw?swapVal(sw,p.c):0)+sellOn/100*valueOf(p)*.6;const A=n.ask;n.offer.fee=fee;
- if(eff>=A){n.fee=fee;n.sellOn=sellOn;n.swap=swapId||null;n.stage='player';n.pat=3;n.rounds=0;return say(C(p.c).name+' accept: '+fmtM(fee)+(sw?' + '+sw.n:'')+(sellOn?' + '+sellOn+'% sell-on':'')+'. Now agree personal terms with '+p.n+'.')}
- if(eff>=A*.85){n.pat-=.5;n.ask=Math.round((A*(.99-.02*n.rounds))*10)/10;if(n.ask<=eff){n.fee=fee;n.sellOn=sellOn;n.swap=swapId||null;n.stage='player';n.pat=3;n.rounds=0;return say(C(p.c).name+' accept: '+fmtM(fee)+(sw?' + '+sw.n:'')+(sellOn?' + '+sellOn+'% sell-on':'')+'. Now agree personal terms with '+p.n+'.')}}
+ if(eff>=A){n.fee=fee;n.sellOn=sellOn;n.swap=swapId||null;n.stage='player';n.pat=PAT40;n.rounds=0;return say(C(p.c).name+' accept: '+fmtM(fee)+(sw?' + '+sw.n:'')+(sellOn?' + '+sellOn+'% sell-on':'')+'. Now agree personal terms with '+p.n+'.')}
+ if(eff>=A*.85){n.pat-=.5;n.ask=Math.round((A*(.99-.02*n.rounds))*10)/10;if(n.ask<=eff){n.fee=fee;n.sellOn=sellOn;n.swap=swapId||null;n.stage='player';n.pat=PAT40;n.rounds=0;return say(C(p.c).name+' accept: '+fmtM(fee)+(sw?' + '+sw.n:'')+(sellOn?' + '+sellOn+'% sell-on':'')+'. Now agree personal terms with '+p.n+'.')}}
  else if(eff>=A*.65){n.pat-=1;}
  else{n.pat-=2;say(C(p.c).name+' call that offer insulting.')}
  if(n.pat<=0){S.blocked=S.blocked||{};S.blocked[n.pid]=S.y*100+(S.slot<40?0:1);n.stage='dead';return say(C(p.c).name+' have walked away from talks for '+p.n+'.')}
@@ -1620,9 +1620,9 @@ function playerTable(rows,sk){const st=U[sk];sortRows(rows,TCOLS,st);const n=row
 /* ---------- negotiation ---------- */
 function negView0(){const n=S.neg;if(!n)return'';const p=P(n.pid);let h='<div class="neg"><div class="jr">'+posB(p.pos)+'<div><b>'+esc(p.n)+'</b><small>'+p.ovr+' OVR · '+potTxt(p)+' POT · age '+p.a+' · '+(p.c>=0?esc(C(p.c).name):'free agent')+'</small></div><b class="ovb" style="background:'+ovCol(p.ovr)+'">'+p.ovr+'</b></div>';
  h+='<div class="steps"><span class="'+(n.stage==='club'?'on':'dn')+'">1 · Club fee</span><span class="'+(n.stage==='player'?'on':n.stage==='done'?'dn':'')+'">2 · Personal terms</span></div>';
- if(n.stage==='club'){const mine=squad(S.my).sort((a,b)=>b.ovr-a.ovr);h+='<p class="sm">Value '+fmtM(valueOf(p))+(p.rc?' · release clause '+fmtM(p.rc):'')+' · your budget '+fmtM(C(S.my).tb)+(n.rounds?' · <b>they want '+fmtM(n.ask)+'</b>':'')+' · patience '+'●'.repeat(Math.max(0,Math.ceil(n.pat)))+'</p>'+
-  '<label class="fl">Fee (€M)<input id="nFee" type="number" step="0.5" min="0" value="'+n.offer.fee+'"></label><div class="frow"><label class="fl">Sell-on for them<select id="nSell">'+[0,10,15,20,25].map(v=>'<option value="'+v+'"'+(v===n.sellOn?' selected':'')+'>'+v+'%</option>').join('')+'</select></label><label class="fl">Swap player<select id="nSwap"><option value="">None</option>'+mine.map(q=>'<option value="'+q.id+'">'+esc(q.n)+' ('+q.ovr+', '+fmtM(valueOf(q))+')</option>').join('')+'</select></label></div><button class="btn full" data-a="negclub">Submit bid</button>'}
- if(n.stage==='player'){const o=n.offer;h+='<p class="sm">'+esc(p.n)+' wants about <b>'+fmtK(n.demand)+'</b>. Wage room: '+fmtK(C(S.my).wb-wageBill(S.my)+(n.renew?p.wg:0))+'. Bonuses and a release clause lower what he needs in base wage.</p>'+
+ if(n.stage==='club'){const mine=squad(S.my).sort((a,b)=>b.ovr-a.ovr);h+='<p class="sm">Value '+fmtM(valueOf(p))+(p.rc?' · release clause '+fmtM(p.rc):'')+' · your budget '+fmtM(C(S.my).tb)+(n.rounds?' · <b>they want '+fmtM(n.ask)+'</b>':'')+' · patience '+pdots40(n.pat)+'</p>'+
+  '<label class="fl">Fee (€M)<input id="nFee" type="number" step="0.5" min="0" value="'+n.offer.fee+'"></label><div class="frow"><label class="fl">Sell-on for them<select id="nSell">'+[0,10,15,20,25].map(v=>'<option value="'+v+'"'+(v===(n.offer.sellOn!=null?n.offer.sellOn:n.sellOn)?' selected':'')+'>'+v+'%</option>').join('')+'</select></label><label class="fl">Swap player<select id="nSwap"><option value="">None</option>'+mine.map(q=>'<option value="'+q.id+'"'+(q.id===n.offer.swap?' selected':'')+'>'+esc(q.n)+' ('+q.ovr+', '+fmtM(valueOf(q))+')</option>').join('')+'</select></label></div><button class="btn full" data-a="negclub">Submit bid</button>'}
+ if(n.stage==='player'){const o=n.offer;h+='<p class="sm">'+esc(p.n)+' wants about <b>'+fmtK(n.demand)+'</b>. Wage room: '+fmtK(C(S.my).wb-wageBill(S.my)+(n.renew?p.wg:0))+'. '+rcNote40(n,p)+' Patience '+pdots40(n.pat)+'</p>'+
   '<div class="frow"><label class="fl">Wage (€K/wk)<input id="nW" type="number" min="1" value="'+o.wage+'"></label><label class="fl">Years<select id="nY">'+[1,2,3,4,5].map(v=>'<option'+(v===o.years?' selected':'')+'>'+v+'</option>').join('')+'</select></label></div><div class="frow"><label class="fl">Release clause €M (0 = none)<input id="nRC" type="number" min="0" value="'+(o.rc||0)+'"></label></div><div class="frow"><label class="fl">Appearance bonus €K<input id="nAB" type="number" min="0" value="'+(o.appB||0)+'"></label><label class="fl">Goal bonus €K<input id="nGB" type="number" min="0" value="'+(o.goalB||0)+'"></label></div><button class="btn full" data-a="negplayer">Offer contract</button>'}
  if(n.stage==='done'||n.stage==='dead')h+='<button class="btn full" data-a="close">Close</button>';
  h+='<ul class="log">'+n.log.slice().reverse().map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>';return h}
@@ -2122,7 +2122,7 @@ function playerOffer_34(o){var n=S.neg;n.idle=0;if(n.rival&&!n.renew){var p=P(n.
  var r=playerOffer0(o);if(n.stage==='dead'&&n.rival)rivalSigns(n);return r}
 function negView_34(){var n=S.neg;var h=negView0();if(n&&n.rival&&n.stage!=='done'&&n.stage!=='dead')h='<div class="banner">Bidding war: '+esc(C(n.rival.c).name)+' bid '+fmtM(n.rival.fee)+' and offer him '+fmtK(n.rival.wage)+'. Each week you wait gives them a chance to close the deal.</div>'+h;return h}
 /* ---------- the slot tick shared by quick sim and played matches ---------- */
-function slotTick(sl){Object.values(S.P).forEach(function(p){if(p.inj>0)p.inj--});
+function slotTick(sl){try{rcTick40()}catch(e){console.error(e)}Object.values(S.P).forEach(function(p){if(p.inj>0)p.inj--});
  if(sl===18){msg('transfer','Summer transfer window closed','The window is shut until January.');aiTrim()}
  if(sl===52)msg('transfer','January transfer window open','You can buy, sell and loan players until the end of January.');
  if(sl===62){msg('transfer','January window closed','No more deals until the summer.');aiTrim()}
@@ -2156,7 +2156,7 @@ function compStatsView(l){var sc=U.comp.sc||'L';var h='<div class="seg">'+[['L',
  var top=function(key,n){return pl.filter(function(p){return g(p)[key]>0}).sort(function(a,b){return g(b)[key]-g(a)[key]||g(b).g-g(a).g}).slice(0,n)};
  h+=tbl('Top scorers','g',top('g',20),'Gls')+tbl('Assists','as',top('as',10),'Ast')+tbl('Clean sheets','cs',pl.filter(function(p){return p.pos==='GK'&&g(p).cs>0}).sort(function(a,b){return g(b).cs-g(a).cs}).slice(0,10),'CS');
  if(sc==='E')h+='<p class="sm mu">Group tables and the knockout bracket (both legs and aggregate) are under the '+CLN+' tab.</p>';if(sc==='C')h+='<p class="sm mu">Cup rounds and results are under the Cup tab.</p>';return h}
-function msgView(m){var h=msgView0(m);if(m.act==='loanoffer'&&!m.done)h+=loanOfferMsgActs(m);if(m.act==='loanoffer'&&m.done&&m.res)h+='<p class="sm mu">'+esc(m.res)+'</p>';return h}
+function msgView_401(m){var h=msgView0(m);if(m.act==='loanoffer'&&!m.done)h+=loanOfferMsgActs(m);if(m.act==='loanoffer'&&m.done&&m.res)h+='<p class="sm mu">'+esc(m.res)+'</p>';return h}
 function renderOv(){var o=U.ov;if(o&&o.t==='lneg'){var el=$('#ov');el.className='on';el.innerHTML='<div class="sheet"><div class="shd"><b>Loan talks</b><button class="x" data-a="close" aria-label="Close">✕</button></div><div class="sbody">'+lnegView()+'</div></div>';return}renderOv0()}
 document.addEventListener('click',function(ev){var t=ev.target.closest('[data-a]');if(!t||t.tagName==='SELECT'||t.tagName==='INPUT')return;var a=t.dataset.a,v=t.dataset.v;
  switch(a){case'close':if(S&&S.lneg&&S.lneg.stage!=='talk')S.lneg=null;break;
@@ -2561,6 +2561,79 @@ function applyTheme(){var t=TT.CLUBS[S.my];document.documentElement.setAttribute
 /* ---------- 4.0.1: potential follows age (the source data gave many veterans potential above their rating) ---------- */
 function potCap40(a){return a>=30?0:a===29?1:a>=27?3:99}
 function potFix40(){if(!S||!S.P)return;Object.values(S.P).forEach(function(p){var c=potCap40(p.a);if(p.pot>p.ovr+c)p.pot=p.ovr+c;if(p.pot<p.ovr)p.pot=p.ovr})}
+/* ===== 4.1 negotiations: more patience, counter-offers fill the form, steppers, release clause demands and triggers ===== */
+var PAT40=5;
+function pdots40(x){var n=Math.max(0,Math.ceil(x));return '<span class="pdots" title="Patience">'+'●'.repeat(Math.min(PAT40,n))+'○'.repeat(Math.max(0,PAT40-n))+'</span>'}
+function nice40(x){var L=[.5,1,2,5,10,20,25,50,100,200];for(var i=0;i<L.length;i++)if(L[i]>=x*.8)return L[i];return 250}
+function xiAvg40(ci){var s=squad(ci).map(function(p){return p.ovr}).sort(function(a,b){return b-a}).slice(0,11);return s.length?s.reduce(function(a,b){return a+b},0)/s.length:60}
+/* does the player insist on a release clause? Stars and fast risers at clubs below their level do */
+function ensureRc40(n){if(!n||n.stage!=='player'||n.rcD!==undefined)return;var p=P(n.pid);n.rcD=0;
+ if(n.trig){if(!(n.offer.rc>0))n.offer.rc=r1(n.trig.fee*1.25);return}
+ var xi=xiAvg40(S.my),g=Math.max(p.ovr-xi,p.a<=24?p.pot-xi-3:-99);
+ if(p.a<=31&&g>=3){var v=valueOf(p);n.rcD=Math.max(1,Math.round(v*clamp(3.2-g*.15,1.5,3)));if(!(n.offer.rc>0))n.offer.rc=n.rcD}}
+function wageGr40(p){return PGRP[p.pos]==='FW'?.45:PGRP[p.pos]==='MF'?.15:.03}
+function util40(n,p,o){var D=n.demand,u=o.wage+o.appB*.5+o.goalB*wageGr40(p)*.9;
+ if(n.trig){var f=n.trig.fee;if(!o.rc)u-=D*.35;else if(o.rc>f*1.25)u-=D*Math.min(.45,(o.rc/(f*1.25)-1)*.3)}
+ else if(n.rcD){if(!o.rc)u-=D*.25;else if(o.rc>n.rcD)u-=D*Math.min(.3,(o.rc/n.rcD-1)*.3);else u+=D*Math.min(.06,(1-o.rc/n.rcD)*.1)}
+ else if(o.rc){var r=o.rc/Math.max(.1,valueOf(p));u+=D*(r<=1.5?.12:r<=2.5?.06:.02)}
+ if(p.a>=30&&o.years<2)u*=.9;if(p.a<=23&&o.years>=5)u*=.97;return u}
+function rcNote40(n,p){ensureRc40(n);
+ if(n.trig)return '<b>'+esc(C(n.trig.c).name)+'</b> have paid his '+fmtM(n.trig.fee)+' release clause. To keep him the new clause must be at least <b>'+fmtM(r1(n.trig.fee*1.1))+'</b>, and the higher you set it the more he wants. With no clause at all he wants far more.';
+ if(n.rcD)return 'He insists on a release clause of no more than <b>'+fmtM(n.rcD)+'</b>. A higher clause, or none, costs more in wages.';
+ return 'Bonuses and a release clause lower what he needs in base wage.'}
+function playerOffer0(o){var n=S.neg,p=P(n.pid);n.rounds++;n.ctr=0;ensureRc40(n);
+ var curBill=wageBill(S.my)-(n.renew?p.wg:0)-(n.swap?P(n.swap).wg:0);
+ if(curBill+o.wage>C(S.my).wb)return say('That wage would take the wage bill to '+fmtK(curBill+o.wage)+', above your wage budget of '+fmtK(C(S.my).wb)+'. Use the budget slider or offer less.');
+ if(n.renew&&!n.trig&&p.mor<25&&p.ce<=S.y+1){n.stage='dead';return say(p.n+' refuses to sign a new deal. He wants to leave.')}
+ n.offer=o;
+ if(n.trig&&o.rc>0&&o.rc<n.trig.fee*1.1){n.pat-=.3;if(n.pat<=0){n.stage='dead';return say(p.n+' has ended talks.')}n.ctr=1;return say(p.n+"'s agent: a clause of "+fmtM(o.rc)+' would not stop him; '+C(n.trig.c).short+' have already paid '+fmtM(n.trig.fee)+'.')}
+ var u=util40(n,p,o),D=n.demand;
+ if(u>=D*.97)return completeDeal(o);
+ n.pat-=u>=D*.85?.6:1.2;if(n.pat<=0){n.stage='dead';return say(p.n+' has ended talks.')}
+ n.demand=Math.round(D*(u>=D*.85?.99:1.02));n.ctr=1;
+ return say(p.n+"'s agent: he wants "+fmtK(n.demand)+(n.trig?' with a clause he can live with':n.rcD?' and a release clause of no more than '+fmtM(n.rcD):' (or more in bonuses or a release clause)')+'.')}
+/* fill the form with what they asked for */
+function fillPlayer40(n){var p=P(n.pid),f=Object.assign({},n.offer);
+ if(n.trig&&(!(f.rc>0)||f.rc<n.trig.fee*1.1))f.rc=r1(n.trig.fee*1.25);
+ if(n.rcD&&(!(f.rc>0)||f.rc>n.rcD))f.rc=n.rcD;
+ var g=0;while(util40(n,p,f)<n.demand&&g++<40)f.wage=Math.max(1,Math.ceil(f.wage+Math.max(1,n.demand-util40(n,p,f))));
+ if(n.rival&&!n.renew){var rr=clubRep(n.rival.c)-clubRep(S.my);var need=n.rival.wage*(1+.08*Math.max(0,rr))*(rr<-.5?.92:1);f.wage=Math.max(f.wage,Math.ceil(need))}
+ n.offer=f}
+function clubExtras40(n,sellOn,swapId){var p=P(n.pid),sw=swapId?P(swapId):null;return (sw?swapVal(sw,p.c):0)+sellOn/100*valueOf(p)*.6}
+function startNeg(pid,renew){var e=startNeg_401(pid,renew);if(e)return e;var n=S.neg;if(n&&renew){var m=rcPending40(pid);if(m&&!n.trig){n.trig={c:m.data.club,fee:m.data.fee,mid:m.id};n.demand=Math.round(Math.max(n.demand,P(pid).wg*1.3,wageFor(P(pid).ovr,C(m.data.club).lg)*1.1));n.offer.wage=Math.round(n.demand*.9);n.pat=PAT40}}return null}
+function clubOffer(fee,sellOn,swapId){var n=S.neg,r=clubOffer_401(fee,sellOn,swapId);n=S.neg;
+ if(n&&n.stage==='club'){n.offer.sellOn=sellOn;n.offer.swap=swapId||null;if(n.ask&&/counter|insulting|want/.test(r||''))n.offer.fee=Math.max(0,r1(n.ask-clubExtras40(n,sellOn,swapId)))}
+ return r}
+function playerOffer(o){var r=playerOffer_401(o),n=S.neg;if(!n)return r;
+ if(n.stage==='player'&&(n.ctr||/'s agent:/.test(r||'')))fillPlayer40(n);
+ if(n.trig){var m=S.inbox.find(function(x){return x.id===n.trig.mid});if(m&&!m.done){if(n.stage==='done'){m.done=1;m.res='He signed a new deal and stays';news(P(n.pid).n+' rejects '+C(n.trig.c).name+' and signs a new deal')}else if(n.stage==='dead')rcExec40(m)}}
+ return r}
+function negView(){var h=negView_401(),n=S.neg;if(!n)return h;ensureRc40(n);var p=P(n.pid),v=valueOf(p);
+ var st={nFee:nice40(Math.max(.5,v*.05)),nW:nice40(Math.max(1,n.demand*.03)),nRC:nice40(Math.max(1,v*.1)),nAB:nice40(Math.max(1,n.demand*.05)),nGB:nice40(Math.max(1,n.demand*.05))};
+ return h.replace(/<input id="(nFee|nW|nRC|nAB|nGB)" type="number"[^>]*>/g,function(inp,id){var s=st[id];return '<div class="stp"><button type="button" data-a="stp" data-v="'+id+'" data-s="-'+s+'" aria-label="Decrease">−</button>'+inp+'<button type="button" data-a="stp" data-v="'+id+'" data-s="'+s+'" aria-label="Increase">+</button></div>'})}
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=stp]');if(!t)return;var el=document.getElementById(t.dataset.v);if(!el)return;var s=+t.dataset.s,a=Math.abs(s),v=parseFloat(el.value)||0;
+ var nv=Math.round((v+s)/a)*a;if(s<0&&nv>=v)nv=v-a;if(s>0&&nv<=v)nv=v+a;nv=Math.max(+(el.min||0),Math.round(nv*10)/10);el.value=nv});
+/* ---------- AI clubs trigger release clauses on your players ---------- */
+function rcPending40(pid){return S.inbox.find(function(m){return m.act==='rctrig'&&!m.done&&m.data.pid===pid})}
+function rcExec40(m){var d=m.data,p=P(d.pid);m.done=1;if(!p||p.c!==S.my){m.res='No longer at the club';return}
+ if(S.neg&&S.neg.pid===p.id&&S.neg.stage!=='done'){S.neg.stage='dead';say(p.n+' has left for '+C(d.club).name+'.')}
+ doTransfer(p,d.club,d.fee);m.res='Sold to '+C(d.club).name+' for '+fmtM(d.fee);news(C(d.club).name+' trigger '+p.n+"'s release clause ("+fmtM(d.fee)+')');
+ msg('transfer',p.n+' joins '+C(d.club).name,p.n+' has left for '+C(d.club).name+', who paid his '+fmtM(d.fee)+' release clause.')}
+function rcTick40(){if(!S||!S.inbox)return;S.inbox.forEach(function(m){if(m.act==='rctrig'&&!m.done&&(S.slot>=m.data.until||!inWindow(S.slot)))rcExec40(m)});
+ if(!inWindow(S.slot))return;
+ var mine=squad(S.my).filter(function(p){return p.rc>0&&!p.loan&&!isNewSigning(p)&&!rcPending40(p.id)});
+ for(var i=0;i<mine.length;i++){var p=mine[i],v=valueOf(p),r=p.rc/Math.max(.1,v);if(r>3)continue;
+  var ch=(r<=1.2?.06:r<=1.8?.03:r<=2.5?.012:.004)*(p.ovr>=80?1.5:1);if(R()>ch)continue;
+  var bs=S.clubs.filter(function(c){return c.i!==S.my&&aiBudget(c)>=p.rc&&clubNeedsOvr(c.i)<p.ovr&&clubRep(c.i)>=clubRep(S.my)-.3});if(!bs.length)continue;
+  var b=pick(bs),until=Math.min(S.slot+2,S.slot<=17?18:62);
+  msg('transfer',C(b.i).name+' trigger '+p.n+"'s release clause",C(b.i).name+' have paid the '+fmtM(p.rc)+' release clause in '+p.n+"'s contract. Unless he agrees a new deal with a higher clause, he leaves on "+fmtDate(until)+'. Higher clauses cost more in wages or bonuses.','rctrig',{pid:p.id,club:b.i,fee:p.rc,until:until});
+  break}}
+function msgView(m){var h=msgView_401(m);if(m.act!=='rctrig')return h;
+ if(m.done)return h+'<p class="sm mu">'+esc(m.res||'Closed')+'</p>';
+ return h+'<div class="row"><button class="btn" data-a="rcrenew" data-v="'+m.data.pid+'">Renegotiate</button><button class="btn ghost" data-a="rclet" data-v="'+m.id+'">Let him go</button></div>'}
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t)return;var a=t.dataset.a,v=t.dataset.v;
+ if(a==='rcrenew'){var e=startNeg(+v,true);if(e)toast(e);else{U.ov={t:'neg'};renderOv()}}
+ else if(a==='rclet'){var m=S.inbox.find(function(x){return x.id===+v});if(m&&!m.done){rcExec40(m);save();toast(m.res);U.ov=null;render()}}});
 boot40();
 </script>
 </body></html>
