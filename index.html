@@ -156,7 +156,7 @@ tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-s
 #toast{background:var(--ink);color:var(--bg);border-radius:0}
 .acpitch{border-radius:0;border:2px solid var(--ink)}.acslot .acov{color:#fff}
 .chip{border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;font-weight:700}.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-</style></head><body>
+.pbw{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;flex:none}.p2s{display:block;font:700 8.5px/1.1 var(--body);color:var(--mu);letter-spacing:.02em;margin-top:2px;white-space:nowrap}</style></head><body>
 <div id="app"><header id="hd"></header><main id="main"></main><div id="cont"></div><nav id="tabs"></nav></div><div id="ov"></div><div id="toast" role="status"></div>
 <script>/* ===== TOUCHLINE 4.0 DATA: new leagues and second divisions (see the README files under data/) ===== */
 /* Touchline Liga Portugal data block, 2026-27, 18 clubs. DATA ONLY: merge as described in newleagues/README.md.
@@ -954,7 +954,7 @@ function aiMarket(n){var ids=Object.keys(S.P),slots=FORMS['4-3-3'];
   var xi=autoXI(buyer.i,'4-3-3'),wi=-1,wv=99;xi.forEach(function(id,i){var p=id&&S.P[id];var v=p?p.ovr:40;if(v<wv){wv=v;wi=i}});
   var wantPos=depth?null:slots[wi],minO=depth?clubNeedsOvr(buyer.i)-2:wv+2,maxO=depth?minO+8:wv+12,room=buyer.wb*1.05-wageBill(buyer.i);
   var best=null,bs=-1;
-  for(var t=0;t<60;t++){var p=S.P[pick(ids)];if(!p||p.c===buyer.i||p.c===S.my||p.c<-1||p.loan||isNewSigning(p)||p.inj>0||p.a>33||p.ovr<minO||p.ovr>maxO)continue;if(wantPos&&fitPen(p.pos,wantPos)>2)continue;
+  for(var t=0;t<60;t++){var p=S.P[pick(ids)];if(!p||p.c===buyer.i||p.c===S.my||p.c<-1||p.loan||isNewSigning(p)||p.inj>0||p.a>33||p.ovr<minO||p.ovr>maxO)continue;if(wantPos&&fitPenP(p,wantPos)>2)continue;
    var fee=0;if(p.c>=0){var sel=C(p.c);if(sel.sq.length<=19||wcnt(sel.i).so>=4)continue;var rk=rankIn(p,sel.i),st=keyStat(p);if(st==='U')continue;
     if(p.ovr>=80&&clubRep(buyer.i)<clubRep(sel.i)-.5)continue;if(clubRep(sel.i)>clubRep(buyer.i)+.8&&rk<14)continue;if(st==='K'&&clubRep(buyer.i)<clubRep(sel.i))continue;
     var cash=sel.bal<0||wageBill(sel.i)>sel.wb*1.08;
@@ -1580,7 +1580,7 @@ function vSquad(){let h='<div class="seg">'+[['players','Players'],['tactics','T
  h+='<section class="card np"><div class="tbl"><table class="dense"><thead><tr>'+cols.map(c=>'<th data-a="sort" data-v="'+c[0]+'" class="'+(c[0]==='n'?'l stk':'')+(U.sort.k===c[0]?' sorted':'')+'">'+c[1]+(U.sort.k===c[0]?(U.sort.d<0?'▼':'▲'):'')+'</th>').join('')+'</tr></thead><tbody>'+
  rows.map(p=>'<tr data-a="profile" data-v="'+p.id+'" class="'+(xi.has(p.id)?'xi':'')+'">'+cols.map(c=>cell(c[0],p)).join('')+'</tr>').join('')+'</tbody></table></div><p class="sm mu pad">'+sq.length+' players · wage bill '+fmtK(wageBill(S.my))+' · gold bar = starting XI · tap a column to sort, a row for the profile.</p>'+markLegend()+'</section>';
  return h}
-function cell(k,p){switch(k){case'pos':return'<td>'+posB(p.pos)+'</td>';case'n':return'<td class="l stk'+(pTier(p)?' '+pTier(p):'')+'">'+pName(p)+(p.ls?'<span class="tag ls">LIST</span>':'')+(p.lls?'<span class="tag ls">LOAN-LIST</span>':'')+'</td>';
+function cell(k,p){switch(k){case'pos':return'<td>'+posB2(p)+'</td>';case'n':return'<td class="l stk'+(pTier(p)?' '+pTier(p):'')+'">'+pName(p)+(p.ls?'<span class="tag ls">LIST</span>':'')+(p.lls?'<span class="tag ls">LOAN-LIST</span>':'')+'</td>';
  case'a':return'<td>'+p.a+'</td>';case'ovr':return'<td><b class="ovb" style="background:'+ovCol(p.ovr)+'">'+p.ovr+'</b></td>';case'pot':return'<td style="color:'+potCol(p)+'">'+potTxt(p)+'</td>';case'frm':return'<td style="color:'+rtCol(p.frm)+'">'+p.frm.toFixed(1)+'</td>';case'mor':return'<td><i class="mo" style="background:'+morCol(p.mor)+'"></i></td>';
  case'ap':return'<td>'+p.s.ap+'</td>';case'g':return'<td>'+p.s.g+'</td>';case'as':return'<td>'+p.s.as+'</td>';case'rt':return'<td style="color:'+(p.s.ap?rtCol(p.s.rt/p.s.ap):'inherit')+'">'+(p.s.ap?(p.s.rt/p.s.ap).toFixed(2):'-')+'</td>';case'val':return'<td>'+fmtM(valueOf(p))+'</td>';case'wg':return'<td>'+fmtK(p.wg).replace('/wk','')+'</td>';case'ce':return'<td>'+p.ce+'</td>';
  case'club':return'<td class="l">'+(p.c>=0?crest(p.c,14)+' '+esc(C(p.c).short):'Free')+'</td>'}return'<td></td>'}
@@ -1590,7 +1590,7 @@ function vTactics(){const xi=validXI();const slots=FORMS[S.tac.form];const sq=sq
  return h}
 /* ---------- player profile ---------- */
 function profileView0(id){const p=P(id);if(!p)return'<p>Player not found.</p>';const mine=p.c===S.my;const face=p.pos==='GK'?GKFACE:FACE;
- let h='<div class="fut" style="--cc:'+ovCol(p.ovr)+'"><div class="fl1"><b class="big">'+p.ovr+'</b><span>'+p.pos+'</span>'+(p.c>=0?crest(p.c,26):'')+'<small>'+esc(p.nat||'')+'</small></div><div class="fl2"><h2>'+pName(p)+'</h2><small>'+(p.c>=0?esc(C(p.c).name):p.c===-2?'Academy':'Free agent')+' · Age '+p.a+'</small><div class="face">'+p.st.map((v,i)=>'<div><b style="color:'+statCol(v)+'">'+v+'</b><span>'+face[i]+'</span></div>').join('')+'</div></div></div>';
+ let h='<div class="fut" style="--cc:'+ovCol(p.ovr)+'"><div class="fl1"><b class="big">'+p.ovr+'</b><span>'+p.pos+'</span>'+(p.c>=0?crest(p.c,26):'')+'<small>'+esc(p.nat||'')+'</small></div><div class="fl2"><h2>'+pName(p)+'</h2><small>'+(p.c>=0?esc(C(p.c).name):p.c===-2?'Academy':'Free agent')+' · Age '+p.a+(p2Of(p).length?' · Also plays '+p2Of(p).join(', '):'')+'</small><div class="face">'+p.st.map((v,i)=>'<div><b style="color:'+statCol(v)+'">'+v+'</b><span>'+face[i]+'</span></div>').join('')+'</div></div></div>';
  h+='<div class="kv"><div><span>Potential</span><b>'+potTxt(p)+'</b></div><div><span>Stars</span><b>'+stars(p.ovr)+'★</b></div><div><span>Value</span><b>'+fmtM(valueOf(p))+'</b></div><div><span>Wage</span><b>'+fmtK(p.wg)+'</b></div><div><span>Contract to</span><b>'+p.ce+'</b></div><div><span>Release clause</span><b>'+(p.rc?fmtM(p.rc):'None')+'</b></div><div><span>Morale</span><b style="color:'+morCol(p.mor)+'">'+Math.round(p.mor)+'</b></div><div><span>Form</span><b style="color:'+rtCol(p.frm)+'">'+p.frm.toFixed(1)+'</b></div></div>';
  h+='<div class="tbl"><table class="dense"><thead><tr><th class="l">Season</th><th>Apps</th><th>Gls</th><th>Ast</th><th>Rat</th></tr></thead><tbody><tr><td class="l">'+S.y+'-'+String(S.y+1).slice(2)+'</td><td>'+p.s.ap+'</td><td>'+p.s.g+'</td><td>'+p.s.as+'</td><td>'+(p.s.ap?(p.s.rt/p.s.ap).toFixed(2):'-')+'</td></tr>'+p.hist.slice().reverse().map(x=>'<tr><td class="l">'+x.y+' '+esc(C(x.c).short)+'</td><td>'+x.ap+'</td><td>'+x.g+'</td><td>'+x.as+'</td><td></td></tr>').join('')+'<tr><td class="l"><b>Career</b></td><td>'+p.car.ap+'</td><td>'+p.car.g+'</td><td>'+p.car.as+'</td><td></td></tr></tbody></table></div>';
  if(mine&&!p.loan)h+='<div class="row"><button class="btn" data-a="renew" data-v="'+id+'">Renew contract</button><button class="btn ghost" data-a="listp" data-v="'+id+'">'+(p.ls?'Remove from transfer list':'Transfer list')+'</button></div>'+(p.cl&&p.cl.sell?'<p class="sm mu">'+esc(C(p.cl.sell.club).short)+' are owed '+p.cl.sell.pct+'% of any future fee.</p>':'');
@@ -2084,7 +2084,7 @@ function aiMarket_34(n){var ids=Object.keys(S.P),slots=FORMS['4-3-3'];
   var xi=autoXI(buyer.i,'4-3-3'),wi=-1,wv=99;xi.forEach(function(id,i){var p=id&&S.P[id];var v=p?p.ovr:40;if(v<wv){wv=v;wi=i}});
   var wantPos=depth?null:slots[wi],minO=depth?clubNeedsOvr(buyer.i)-2:wv+2,maxO=depth?minO+8:wv+12,room=buyer.wb*1.05-wageBill(buyer.i);
   var best=null,bs=-1;
-  for(var t=0;t<60;t++){var p=S.P[pick(ids)];if(!p||p.c===buyer.i||p.c===S.my||p.c<-1||p.loan||isNewSigning(p)||p.inj>0||p.a>33||p.ovr<minO||p.ovr>maxO)continue;if(wantPos&&fitPen(p.pos,wantPos)>2)continue;
+  for(var t=0;t<60;t++){var p=S.P[pick(ids)];if(!p||p.c===buyer.i||p.c===S.my||p.c<-1||p.loan||isNewSigning(p)||p.inj>0||p.a>33||p.ovr<minO||p.ovr>maxO)continue;if(wantPos&&fitPenP(p,wantPos)>2)continue;
    var fee=0;if(p.c>=0){var sel=C(p.c);if(sel.sq.length<=19||wcnt(sel.i).so>=4)continue;var rk=rankIn(p,sel.i);
     if(p.ovr>=80&&clubRep(buyer.i)<clubRep(sel.i)-.5)continue;if(clubRep(sel.i)>clubRep(buyer.i)+.8&&rk<14)continue;
     var m=rk<3?1.4:rk<10?1.15:rk<15?1:.85,cash=sel.bal<0||wageBill(sel.i)>sel.wb*1.08;if(cash)m*=.85;
@@ -2175,7 +2175,7 @@ Object.assign(window.TL,{finView:finView,makeLoan:makeLoan,endLoan:endLoan,start
 function optS(){S.opt=S.opt||{};if(S.opt.htPause==null)S.opt.htPause=1;if(S.opt.autoSubs==null)S.opt.autoSubs=3;return S.opt}
 function migrate34b(s){s.opt=s.opt||{};if(s.opt.htPause==null)s.opt.htPause=1;if(s.opt.autoSubs==null)s.opt.autoSubs=3}
 /* ---------- auto subs ---------- */
-function benchBest(ci,xi,used,slotPos,allowGK){var best=null,bv=-1e9;S.clubs[ci].sq.forEach(function(id){if(xi.indexOf(id)>=0||used.has(id))return;var p=S.P[id];if(!avail(p))return;if(p.pos==='GK'&&!allowGK)return;if(p.loan&&p.loan.t!==ci)return;var v=p.ovr-fitPen(p.pos,slotPos)*2+(p.frm-6.3)*2;if(v>bv){bv=v;best=id}});return best}
+function benchBest(ci,xi,used,slotPos,allowGK){var best=null,bv=-1e9;S.clubs[ci].sq.forEach(function(id){if(xi.indexOf(id)>=0||used.has(id))return;var p=S.P[id];if(!avail(p))return;if(p.pos==='GK'&&!allowGK)return;if(p.loan&&p.loan.t!==ci)return;var v=p.ovr-fitPenP(p,slotPos)*2+(p.frm-6.3)*2;if(v>bv){bv=v;best=id}});return best}
 function userAutoSubs(xi){var n=clamp(optS().autoSubs,0,5),ci=S.my,form=S.tac.form,slots=FORMS[form]||FORMS['4-3-3'];var used=new Set(),ons=[];
  var offs=xi.map(function(id,i){return{id:id,i:i,p:S.P[id]}}).filter(function(o){return o.p&&o.p.pos!=='GK'}).sort(function(a,b){return(a.p.frm*3+a.p.ovr/4+a.p.mor/40)-(b.p.frm*3+b.p.ovr/4+b.p.mor/40)});
  for(var k=0;k<offs.length&&ons.length<n;k++){var on=benchBest(ci,xi,used,slots[offs[k].i]||offs[k].p.pos,false);if(!on)break;used.add(on);ons.push(on)}return ons}
@@ -2643,7 +2643,7 @@ function validBench40(){var xi=validXI(),inXI=new Set(xi),sq=new Set(C(S.my).sq)
  if(b.length<BENCHN){var used=new Set(b);autoBench40(xi).forEach(function(id){if(b.length<BENCHN&&!used.has(id)){b.push(id);used.add(id)}})}
  S.tac.bench=b.slice(0,BENCHN);return S.tac.bench}
 /* the bench you pick is the pool for your subs */
-function benchBest(ci,xi,used,slotPos,allowGK){var bs=ci===S.my?benchSet40():null;var best=null,bv=-1e9;S.clubs[ci].sq.forEach(function(id){if(xi.indexOf(id)>=0||used.has(id))return;if(bs&&!bs.has(id))return;var p=S.P[id];if(!avail(p))return;if(p.pos==='GK'&&!allowGK)return;if(p.loan&&p.loan.t!==ci)return;var v=p.ovr-fitPen(p.pos,slotPos)*2+(p.frm-6.3)*2;if(v>bv){bv=v;best=id}});return best}
+function benchBest(ci,xi,used,slotPos,allowGK){var bs=ci===S.my?benchSet40():null;var best=null,bv=-1e9;S.clubs[ci].sq.forEach(function(id){if(xi.indexOf(id)>=0||used.has(id))return;if(bs&&!bs.has(id))return;var p=S.P[id];if(!avail(p))return;if(p.pos==='GK'&&!allowGK)return;if(p.loan&&p.loan.t!==ci)return;var v=p.ovr-fitPenP(p,slotPos)*2+(p.frm-6.3)*2;if(v>bv){bv=v;best=id}});return best}
 /* pitch coordinates for each slot of a formation */
 function slotXY40(form){var sl=FORMS[form],n3cb=sl.filter(function(x){return x==='CB'}).length>=3,cnt={},seen={};sl.forEach(function(s){cnt[s]=(cnt[s]||0)+1});
  var Y={GK:91,CB:73,LB:n3cb&&form==='3-5-2'?48:70,RB:n3cb&&form==='3-5-2'?48:70,CDM:58,CM:47,CAM:35,LW:24,RW:24,ST:12},X={LB:12,RB:88,LW:15,RW:85};
@@ -2652,9 +2652,9 @@ function slotXY40(form){var sl=FORMS[form],n3cb=sl.filter(function(x){return x==
 function surname40(n){var a=String(n).split(' ');if(a.length<2)return n;if(/^(jr\.?|junior|filho|neto|sr\.?)$/i.test(a[a.length-1]))return a.slice(-2).join(' ');return a.slice(1).join(' ')}
 function xiView40_0(){var xi=validXI(),bench=validBench40(),slots=FORMS[S.tac.form],xy=slotXY40(S.tac.form),inXI=new Set(xi),inB=new Set(bench);
  var sel=U.xsel||'';var h='<section class="card"><div class="tstr">'+esc(S.tac.form)+' · team strength <b>'+teamStr(S.my).toFixed(1)+'</b><button class="btn sm ghost" data-a="xiauto">Auto pick</button></div>';
- h+='<div class="xpitch">'+slots.map(function(s,i){var p=P(xi[i]),e=effOvr(p,s,1),k='x'+i;return '<div class="xt'+(sel===k?' sel':'')+'" data-xk="'+k+'" style="left:'+xy[i].x+'%;top:'+xy[i].y+'%"><b class="acov" style="background:'+ovCol(e)+'">'+e+'</b><span class="xn">'+esc(surname40(p.n))+'</span><small'+(p.pos!==s?' class="oop"':'')+'>'+s+(p.pos!==s?' · '+p.pos:'')+'</small></div>'}).join('')+'</div>';
+ h+='<div class="xpitch">'+slots.map(function(s,i){var p=P(xi[i]),e=effOvr(p,s,1),k='x'+i;return '<div class="xt'+(sel===k?' sel':'')+'" data-xk="'+k+'" style="left:'+xy[i].x+'%;top:'+xy[i].y+'%"><b class="acov" style="background:'+ovCol(e)+'">'+e+'</b><span class="xn">'+esc(surname40(p.n))+'</span><small'+(fitPenP(p,s)>1?' class="oop"':'')+'>'+s+(p.pos!==s?' · '+p.pos:'')+'</small></div>'}).join('')+'</div>';
  h+='<p class="sm mu">Drag a player onto another to swap them, or tap one and then the other. Out-of-position players lose rating.</p></section>';
- var row=function(p,k,lab){return '<div class="xr'+(sel===k?' sel':'')+(avail(p)?'':' xinj')+'" data-xk="'+k+'">'+(lab?'<span class="xl">'+lab+'</span>':'')+posB(p.pos)+'<span class="xrn">'+esc(p.n)+(p.inj>0?' <span class="tag inj">INJ</span>':'')+'</span><small>'+p.a+'</small><b class="ovb" style="background:'+ovCol(p.ovr)+'">'+p.ovr+'</b></div>'};
+ var row=function(p,k,lab){return '<div class="xr'+(sel===k?' sel':'')+(avail(p)?'':' xinj')+'" data-xk="'+k+'">'+(lab?'<span class="xl">'+lab+'</span>':'')+posB2(p)+'<span class="xrn">'+esc(p.n)+(p.inj>0?' <span class="tag inj">INJ</span>':'')+'</span><small>'+p.a+'</small><b class="ovb" style="background:'+ovCol(p.ovr)+'">'+p.ovr+'</b></div>'};
  h+='<section class="card"><h2>Substitutes</h2><div class="xl2">'+bench.map(function(id,i){return row(P(id),'b'+i,String(i+1))}).join('')+'</div></section>';
  var res=squad(S.my).filter(function(p){return !inXI.has(p.id)&&!inB.has(p.id)}).sort(function(a,b){return b.ovr-a.ovr});
  h+='<section class="card"><h2>Reserves</h2>'+(res.length?'<div class="xl2">'+res.map(function(p){return row(p,'r'+p.id,'')}).join('')+'</div>':'<p class="sm mu">Everyone is in the matchday squad.</p>')+'</section>';
@@ -2686,7 +2686,7 @@ document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.targe
 function benchSet40(){if(!S.tac.bench||!S.tac.bench.length){var x=S.tac.xi;validBench40();S.tac.xi=x}return new Set(S.tac.bench)}
 function subScore40(p,slot){return effOvr(p,slot,1)+((p.frm||6.5)-6.3)*2}
 function subSugg40(ids,slot){return ids.map(function(id){var p=P(id);return{p:p,e:effOvr(p,slot,1),sc:subScore40(p,slot)}}).sort(function(a,b){return b.sc-a.sc})}
-function subRow40(x,slot,act,v,tag){var p=x.p,oop=p.pos!==slot&&fitPen(p.pos,slot)>0;return '<button class="ssr" data-a="'+act+'" data-v="'+v+'"><span class="ssg">'+(tag||'')+'</span>'+posB(p.pos)+'<span class="ssn">'+esc(p.n)+'<small>'+(oop?'plays '+slot+' out of position · ':'')+'form '+(p.frm||6.5).toFixed(1)+'</small></span><b class="ovb" style="background:'+ovCol(x.e)+'">'+x.e+'</b></button>'}
+function subRow40(x,slot,act,v,tag){var p=x.p,oop=p.pos!==slot&&fitPenP(p,slot)>1,sec=p.pos!==slot&&!oop&&p2Of(p).indexOf(slot)>=0;return '<button class="ssr" data-a="'+act+'" data-v="'+v+'"><span class="ssg">'+(tag||'')+'</span>'+posB2(p)+'<span class="ssn">'+esc(p.n)+'<small>'+(oop?'plays '+slot+' out of position · ':sec?slot+' is a secondary position · ':'')+'form '+(p.frm||6.5).toFixed(1)+'</small></span><b class="ovb" style="background:'+ovCol(x.e)+'">'+x.e+'</b></button>'}
 function livePicker40(){var s=M.me,xi=M.x[s],slots=FORMS[M.f[s]]||FORMS['4-3-3'],left=5-M.subs[s].length;
  var used=new Set(M.subs[s].flatMap(function(x){return[x.on,x.off]})),bs=benchSet40();
  var bench=C(S.my).sq.filter(function(id){return xi.indexOf(id)<0&&!used.has(id)&&avail(P(id))&&(!bs||bs.has(id))});
@@ -2725,6 +2725,31 @@ function budgetPanel(){var r=sliderRange40(),c=r.c,pct=r.T>0?Math.round(c.tb/r.T
 document.addEventListener('input',function(ev){var t=ev.target;if(!t||t.id!=='slider')return;var x=sliderSplit40(+t.value);var a=document.getElementById('bT'),b=document.getElementById('bW');if(a)a.textContent=fmtM(x.tb);if(b)b.textContent=fmtK(x.wb)});
 /* one-off repair for budgets lost to the old slider: give back what the board can release */
 function sliderRepair40(){if(!S||S.sl40fix)return;S.sl40fix=1;var c=C(S.my);if(!c)return;var b=boardTB(c,S.board.conf);if(c.tb<b)c.tb=r1(b)}
+/* ===== 4.1 secondary positions ===== */
+function p2H40(p,k){var s=String(p.n||'')+'|'+(p.nat||'')+'|'+k,h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return((h>>>0)%10000)/10000}
+var P2N40=null;
+function p2Norm40(){if(P2N40)return P2N40;var acc={};Object.values(S.P).forEach(function(p){if(p.pos==='GK'||!p.st||p.st.length<6)return;var a=acc[p.pos]||(acc[p.pos]={n:0,s:[0,0,0,0,0,0],q:[0,0,0,0,0,0]});a.n++;p.st.forEach(function(v,i){var d=v-p.ovr;a.s[i]+=d;a.q[i]+=d*d})});
+ P2N40={};Object.keys(acc).forEach(function(k){var a=acc[k];P2N40[k]={m:a.s.map(function(v){return v/a.n}),sd:a.q.map(function(v,i){var m=a.s[i]/a.n;return Math.max(3,Math.sqrt(Math.max(0,v/a.n-m*m)))})}});return P2N40}
+var P2R40={CB:[['FB',[0,3],0],['CDM',[2,3],.1]],
+ LB:[['OS',[],.3],['CB',[4,5],-.2],['WS',[0,3],0],['CM',[2,3],-.4]],RB:[['OS',[],.3],['CB',[4,5],-.2],['WS',[0,3],0],['CM',[2,3],-.4]],
+ CDM:[['CB',[4,5],0],['CM',[2,3],.3]],CM:[['CDM',[4,5],.1],['CAM',[1,2,3],.1],['WD',[0,3],-.45]],
+ CAM:[['CM',[2,4],.15],['ST',[1],0],['WD',[0,3],0]],LW:[['OS',[3],.3],['ST',[1,5],0],['CAM',[2],0]],RW:[['OS',[3],.3],['ST',[1,5],0],['CAM',[2],0]],
+ ST:[['WD',[0,3],0],['CAM',[2,3],0]]};
+function p2Gen40(p){if(p.pos==='GK'||!p.st||p.st.length<6||!P2R40[p.pos])return[];var N=p2Norm40()[p.pos];if(!N)return[];
+ var z=p.st.map(function(v,i){return(v-p.ovr-N.m[i])/N.sd[i]}),side=p2H40(p,'side')<.5?'L':'R',own=p.pos[0];
+ var L=P2R40[p.pos].map(function(r){var q=r[0];if(q==='FB')q=side+'B';else if(q==='WD')q=side+'W';else if(q==='OS')q=(own==='L'?'R':'L')+p.pos[1];else if(q==='WS')q=own+'W';
+  var f=r[1].length?r[1].reduce(function(s,i){return s+z[i]},0)/r[1].length:0;return{q:q,s:r[2]+f*.8+(p2H40(p,q)-.5)*.8}});
+ var max=p2H40(p,'n')<.3?1:2;
+ return L.filter(function(x){return x.s>P2T40}).sort(function(a,b){return b.s-a.s}).slice(0,max).map(function(x){return x.q})}
+var P2T40=.3;
+function p2Of(p){if(!p)return[];if(!Array.isArray(p.p2))p.p2=p2Gen40(p);return p.p2}
+function fitPenP(p,sp){if(!p)return 0;if(p.pos===sp)return 0;var b=fitPen(p.pos,sp);return p2Of(p).indexOf(sp)>=0?Math.min(b,1):b}
+function effOvr(p,sp,mine){var o=p.ovr-fitPenP(p,sp);if(mine)o-=p.mor<30?3:p.mor<50?1:0;return o}
+function p2Txt40(p){var a=p2Of(p);return a.length?a.join(' · '):''}
+function posB2(p){var a=p2Of(p);return a.length?'<span class="pbw">'+posB(p.pos)+'<small class="p2s">'+a.join(' ')+'</small></span>':posB(p.pos)}
+function posMatch(p,f){if(!f)return true;var g=PGRPS[f];return g?g.indexOf(p.pos)>=0:(p.pos===f||p2Of(p).indexOf(f)>=0)}
+function p2All40(){if(!S||!S.P)return;Object.values(S.P).forEach(p2Of)}
+
 boot40();
 </script>
 </body></html>
