@@ -1028,7 +1028,7 @@ function tkoCard(){var c=C(S.my),h='<section class="card"><h2>Financial takeover
 function finView(){return finView_34()+ffpCard()+tkoCard()}
 
 /* ---------- price breakdown on player and negotiation screens ---------- */
-function priceCard(p){if(!p||p.c===S.my)return'';var b=priceBreak(p,S.my);var tr=p.vd?(p.vd>0?'<b style="color:var(--win)">▲ +'+fmtM(p.vd)+'</b>':'<b style="color:var(--lose)">▼ -'+fmtM(-p.vd)+'</b>')+' last change':'no recent change';
+function priceCard_49(p){if(!p||p.c===S.my)return'';var b=priceBreak(p,S.my);var tr=p.vd?(p.vd>0?'<b style="color:var(--win)">▲ +'+fmtM(p.vd)+'</b>':'<b style="color:var(--lose)">▼ -'+fmtM(-p.vd)+'</b>')+' last change':'no recent change';
  var ss=p.vs!=null?' · '+(b.v>=p.vs?'+':'-')+fmtM(Math.abs(b.v-p.vs))+' this season':'';
  if(p.c<0)return'<div class="sm mu" style="margin:6px 0">Market value '+fmtM(b.v)+' ('+tr+ss+') · free agent: no fee</div>';
  return'<div class="pbk sm" style="margin:6px 0;padding:8px;border:1px solid #D9D1C1;border-radius:8px"><div>Base value <b>'+fmtM(b.v)+'</b> <small class="mu">('+tr+ss+')</small></div><div>League ('+esc(LGN[C(p.c).lg])+') <b>×'+b.lm.toFixed(2)+'</b></div><div>Club <b>×'+b.cm.toFixed(2)+'</b> <small class="mu">'+esc(b.why)+'</small></div><div>Asking price <b>'+fmtM(b.fin)+'</b>'+(p.rc?' · release clause '+fmtM(p.rc):'')+'</div>'+(b.st==='U'?'<div class="sm" style="color:var(--lose)">Untouchable: '+esc(C(p.c).name)+' will not sell'+(p.rc?' unless the release clause is paid':'')+'.</div>':'')+'</div>'}
@@ -1518,7 +1518,7 @@ const $=s=>document.querySelector(s);
 const crest=(ci,s)=>TT.crestSVG(TT.CLUBS[ci],s||22);
 function ovCol(o){return o>=85?'#e8c766':o>=80?'#3ddc97':o>=75?'#8fd16a':o>=70?'#d9d36a':o>=65?'#e8a15a':'#e07a6a'}
 function statCol(v){return v>=85?'#3ddc97':v>=75?'#8fd16a':v>=65?'#d9d36a':v>=50?'#e8a15a':'#e07a6a'}
-function potTxt(p){if(p.c===S.my||p.sk||p.c===-2)return String(p.pot);const lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}
+function potTxt_old49(p){if(p.c===S.my||p.sk||p.c===-2)return String(p.pot);const lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}
 function posB(pos){return '<span class="pb pb-'+PGRP[pos]+'">'+pos+'</span>'}
 function save(){try{localStorage.setItem(SAVEKEY,JSON.stringify(S,(k,v)=>k==='val'?undefined:typeof v==='number'&&!Number.isInteger(v)?Math.round(v*100)/100:v));return 1}catch(e){toast('Save failed: storage full');return 0}}
 function load0(){try{const r=localStorage.getItem(SAVEKEY);if(!r)return null;const s=JSON.parse(r);if(!s||s.v!==VER)return null;try{migrate31(s)}catch(e){}return s}catch(e){return null}}
@@ -1591,8 +1591,8 @@ function vTactics(){const xi=validXI();const slots=FORMS[S.tac.form];const sq=sq
  return h}
 /* ---------- player profile ---------- */
 function profileView0(id){const p=P(id);if(!p)return'<p>Player not found.</p>';const mine=p.c===S.my;const face=p.pos==='GK'?GKFACE:FACE;
- let h='<div class="fut" style="--cc:'+ovCol(ovrV(p))+'"><div class="fl1"><b class="big">'+ovrTxt(p)+'</b><span>'+p.pos+'</span>'+(p.c>=0?crest(p.c,26):'')+'<small>'+esc(p.nat||'')+'</small></div><div class="fl2"><h2>'+pName(p)+'</h2><small>'+(p.c>=0?esc(C(p.c).name):p.c===-2?'Academy':'Free agent')+' · Age '+p.a+(p2Of(p).length?' · Also plays '+p2Of(p).join(', '):'')+'</small><div class="face">'+p.st.map((v,i)=>(knowL(p)<2?'<div><b class="mu">?</b>':'<div><b style="color:'+statCol(v)+'">'+v+'</b>')+'<span>'+face[i]+'</span></div>').join('')+'</div></div></div>';
- h+='<div class="kv"><div><span>Potential</span><b>'+potTxt(p)+'</b></div><div><span>Stars</span><b>'+stars(ovrV(p))+'★</b></div><div><span>Value</span><b>'+fmtM(valueOf(p))+'</b></div><div><span>Wage</span><b>'+fmtK(p.wg)+'</b></div><div><span>Contract to</span><b>'+p.ce+'</b></div><div><span>Release clause</span><b>'+(p.rc?fmtM(p.rc):'None')+'</b></div><div><span>Morale</span><b style="color:'+morCol(p.mor)+'">'+Math.round(p.mor)+'</b></div><div><span>Form</span><b style="color:'+rtCol(p.frm)+'">'+p.frm.toFixed(1)+'</b></div></div>';
+ let h='<div class="fut" style="--cc:'+ovCol(ovrV(p))+'"><div class="fl1"><b class="big">'+ovrTxt(p)+'</b><span>'+p.pos+'</span>'+(p.c>=0?crest(p.c,26):'')+'<small>'+esc(p.nat||'')+'</small></div><div class="fl2"><h2>'+pName(p)+'</h2><small>'+(p.c>=0?esc(C(p.c).name):p.c===-2?'Academy':'Free agent')+' · Age '+p.a+(p2Of(p).length?' · Also plays '+p2Of(p).join(', '):'')+'</small><div class="face">'+p.st.map((v,i)=>(knowL(p)<2?(scD48(p)===2?'<div><b class="mu">~'+Math.round(v/5)*5+'</b>':'<div><b class="mu">?</b>'):'<div><b style="color:'+statCol(v)+'">'+v+'</b>')+'<span>'+face[i]+'</span></div>').join('')+'</div></div></div>';
+ h+='<div class="kv"><div><span>Potential</span><b>'+potTxt(p)+'</b></div><div><span>Stars</span><b>'+stars(ovrV(p))+'★</b></div><div><span>Value</span><b>'+valTxt49(p)+'</b></div><div><span>Wage</span><b>'+fmtK(p.wg)+'</b></div><div><span>Contract to</span><b>'+p.ce+'</b></div><div><span>Release clause</span><b>'+(p.rc?fmtM(p.rc):'None')+'</b></div><div><span>Morale</span><b style="color:'+morCol(p.mor)+'">'+Math.round(p.mor)+'</b></div><div><span>Form</span><b style="color:'+rtCol(p.frm)+'">'+p.frm.toFixed(1)+'</b></div></div>';
  h+=spCard40(p);h+='<div class="tbl"><table class="dense"><thead><tr><th class="l">Season</th><th>Apps</th><th>Gls</th><th>Ast</th><th>Rat</th></tr></thead><tbody><tr><td class="l">'+S.y+'-'+String(S.y+1).slice(2)+'</td><td>'+p.s.ap+'</td><td>'+p.s.g+'</td><td>'+p.s.as+'</td><td>'+(p.s.ap?(p.s.rt/p.s.ap).toFixed(2):'-')+'</td></tr>'+p.hist.slice().reverse().map(x=>'<tr><td class="l">'+x.y+' '+esc(C(x.c).short)+'</td><td>'+x.ap+'</td><td>'+x.g+'</td><td>'+x.as+'</td><td></td></tr>').join('')+'<tr><td class="l"><b>Career</b></td><td>'+p.car.ap+'</td><td>'+p.car.g+'</td><td>'+p.car.as+'</td><td></td></tr></tbody></table></div>';
  if(mine&&!p.loan)h+='<div class="row"><button class="btn" data-a="renew" data-v="'+id+'">Renew contract</button><button class="btn ghost" data-a="listp" data-v="'+id+'">'+(p.ls?'Remove from transfer list':'Transfer list')+'</button></div>'+(p.cl&&p.cl.sell?'<p class="sm mu">'+esc(C(p.cl.sell.club).short)+' are owed '+p.cl.sell.pct+'% of any future fee.</p>':'');
  else if(p.c!==-2&&!p.loan)h+='<div class="row"><button class="btn" data-a="offer" data-v="'+id+'">'+(p.c<0?'Offer contract':'Make offer')+'</button><button class="btn ghost" data-a="shortl" data-v="'+id+'">'+(S.short.includes(id)?'Remove from shortlist':'Shortlist')+'</button>'+''+'</div>';
@@ -1608,10 +1608,10 @@ function vTrans0(){let h=budgetPanel()+'<div class="seg">'+[['search','Search'],
  const ts=U.ts||'search';
  if(!inWindow(S.slot))h+='<div class="banner">Transfer window closed. Next: '+(S.slot<52?'January':'summer')+'. You can still scout and shortlist.</div>';
  if(ts==='search'){const f=U.tf;h+='<section class="card">'+searchChips(f)+'<div class="frow"><label class="fl">League<select data-a="tf" data-v="lg"><option value="-1">All</option>'+LGN.map((n,i)=>'<option value="'+i+'"'+(f.lg==i?' selected':'')+'>'+n+'</option>').join('')+'<option value="9"'+(f.lg==9?' selected':'')+'>Free agents</option></select></label><label class="fl">Pos<select data-a="tf" data-v="pos"><option value="">All</option>'+POS.map(p=>'<option'+(f.pos===p?' selected':'')+'>'+p+'</option>').join('')+'</select></label><label class="fl">Contract<select data-a="tf" data-v="ct"><option value="0">Any</option><option value="1"'+(f.ct==1?' selected':'')+'>Ends this season</option><option value="2"'+(f.ct==2?' selected':'')+'>Ends next season</option><option value="3"'+(f.ct==3?' selected':'')+'>Open to pre-contract</option></select></label></div><div class="frow"><label class="fl">Max age<input type="number" data-a="tf" data-v="maxA" value="'+f.maxA+'"></label><label class="fl">Min OVR<input type="number" data-a="tf" data-v="minO" value="'+f.minO+'"></label><label class="fl">Max €M<input type="number" data-a="tf" data-v="maxF" value="'+(f.maxF||'')+'" placeholder="any"></label></div><label class="fl">Name<input type="search" data-a="tf" data-v="q" value="'+esc(f.q)+'" placeholder="Search players"></label></section>';
-  let rows=Object.values(S.P).filter(p=>p.c!==S.my&&p.c!==-2&&(f.lg==-1||(f.lg==9?p.c===-1:p.c>=0&&C(p.c).lg==f.lg))&&posMatch(p,f.pos)&&p.a<=f.maxA&&ovrV(p)>=f.minO&&(!f.maxF||valueOf(p)<=f.maxF)&&(!f.ct||(p.c>=0&&(f.ct==1?p.ce<=S.y+1:f.ct==2?p.ce===S.y+2:(p.ce<=S.y+1&&p.nr43===S.y&&!p.pre43&&!p.loan&&S.slot>=52))))&&(!f.q||p.n.toLowerCase().includes(f.q.toLowerCase())));
+  let rows=Object.values(S.P).filter(p=>p.c!==S.my&&p.c!==-2&&(f.lg==-1||(f.lg==9?p.c===-1:p.c>=0&&C(p.c).lg==f.lg))&&posMatch(p,f.pos)&&p.a<=f.maxA&&ovrV(p)>=f.minO&&(!f.maxF||valSort49(p)<=f.maxF)&&(!f.ct||(p.c>=0&&(f.ct==1?p.ce<=S.y+1:f.ct==2?p.ce===S.y+2:(p.ce<=S.y+1&&p.nr43===S.y&&!p.pre43&&!p.loan&&S.slot>=52))))&&(!f.q||p.n.toLowerCase().includes(f.q.toLowerCase())));
   h+=playerTable(rows,'tsort')}
  if(ts==='short')h+=playerTable(S.short.map(P).filter(p=>p&&p.c!==S.my),'tsort');
- if(ts==='scout')h+=snetCard40()+'<section class="card"><h2>Scouting</h2><p class="sm mu">League sweep: send your chief scout to a league for two weeks ('+SP40.sweep+' points). He fully scouts six of the best young players there (under 25). To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+LGN[S.scout.l]+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+LGN.map((n,i)=>'<button class="btn ghost" data-a="sendscout" data-v="'+i+'">Sweep '+n+'</button>').join('')+'</div>')+'</section>';
+ if(ts==='scout')h+=snetCard40()+'<section class="card"><h2>Scouting</h2><p class="sm mu">League sweep: send your chief scout to a league for two weeks ('+SP40.sweep+' points). He files light reports on six of the best young players there (under 25). To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+LGN[S.scout.l]+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+LGN.map((n,i)=>'<button class="btn ghost" data-a="sendscout" data-v="'+i+'">Sweep '+n+'</button>').join('')+'</div>')+'</section>';
  if(ts==='deals')h+='<section class="card"><h2>Latest deals</h2><ul class="nl">'+(S.deals.slice(0,40).map(d=>'<li>'+esc(d.t)+' <small class="mu">'+fmtDate(d.sl,d.y)+'</small></li>').join('')||'<li class="mu">No deals yet.</li>')+'</ul></section>';
  if(ts==='sell'){const l=squad(S.my).filter(p=>p.ls);h+='<section class="card"><h2>Transfer list</h2><p class="sm mu">Listed players attract far more bids from AI clubs while a window is open. Bids arrive in your inbox.</p>'+(l.map(p=>'<div class="jr" data-a="profile" data-v="'+p.id+'">'+posB(p.pos)+'<div><b>'+esc(p.n)+'</b><small>'+p.ovr+' OVR · value '+fmtM(valueOf(p))+'</small></div></div>').join('')||'<p class="mu">Nobody listed. Open a player profile and tap Transfer list.</p>')+'</section>';
   const bids=S.inbox.filter(m=>m.act==='bid'&&!m.done);h+='<section class="card"><h2>Open bids</h2>'+(bids.map(m=>'<div class="jr" data-a="msg" data-v="'+m.id+'"><span class="ic">€</span><div><b>'+esc(m.ti)+'</b></div></div>').join('')||'<p class="mu">None right now.</p>')+'</section>'}
@@ -2218,7 +2218,7 @@ function finView_34(){var c=C(S.my),f=c.fy||newLedger(),wk=wageBill(S.my),bill=w
 function clubView(ci){var c=C(ci);var sq=squad(ci).filter(Boolean).sort(function(a,b){return ovrV(b)-ovrV(a)});var wk=wageBill(ci);
  var h='<div class="jr">'+crest(ci,40)+'<div><b>'+esc(c.name)+'</b><small>'+LGN[c.lg]+' · reputation '+clubRep(ci).toFixed(1)+' · strength '+Math.round(teamStr(ci))+'</small></div></div>';
  h+='<div class="kv"><div><span>Wage bill</span><b>'+fmtK(wk)+'</b><small class="mu"> '+fmtM(wk*52/1000)+'/yr</small></div><div><span>Bank balance</span><b>'+fmtM(c.bal)+'</b></div><div><span>Revenue / season</span><b>'+fmtM(c.rev)+'</b></div><div><span>Squad</span><b>'+sq.length+'</b></div></div>';
- h+='<div class="tbl"><table class="dense"><thead><tr><th></th><th class="l">Player</th><th>Age</th><th>OVR</th><th>Value</th><th>Wage</th></tr></thead><tbody>'+sq.map(function(p){return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+(p.loan?'<span class="tag ln">LOAN</span>':'')+'</td><td>'+p.a+'</td><td><b style="color:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td><td>'+fmtM(valueOf(p))+'</td><td>'+fmtK(p.loan&&p.loan.t===ci?p.wg*p.loan.pct/100:p.wg)+'</td></tr>'}).join('')+'</tbody></table></div>';
+ h+='<div class="tbl"><table class="dense"><thead><tr><th></th><th class="l">Player</th><th>Age</th><th>OVR</th><th>Value</th><th>Wage</th></tr></thead><tbody>'+sq.map(function(p){return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+(p.loan?'<span class="tag ln">LOAN</span>':'')+'</td><td>'+p.a+'</td><td><b style="color:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td><td>'+valTxt49(p)+'</td><td>'+fmtK(p.loan&&p.loan.t===ci?p.wg*p.loan.pct/100:p.wg)+'</td></tr>'}).join('')+'</tbody></table></div>';
  var out=(S.loans||[]).map(P).filter(function(p){return p&&p.loan.f===ci});if(out.length)h+='<p class="sm mu">Out on loan: '+out.map(function(p){return esc(p.n)+' ('+esc(C(p.c).short)+')'}).join(', ')+'</p>';return h}
 /* ---------- one-tap quick sim ---------- */
 var LASTMY=null;
@@ -2285,13 +2285,13 @@ function ovCol(o){return col5(o>=85?0:o>=78?1:o>=70?2:o>=62?3:4)}
 function statCol(v){return col5(v>=85?0:v>=75?1:v>=65?2:v>=50?3:4)}
 function rtCol(r){return col5(r>=8?0:r>=7?1:r>=6.5?2:r>=6?3:4)}
 function morCol(m){return col5(m>=80?0:m>=60?1:m>=45?2:m>=30?3:4)}
-function potCol(p){var n=parseInt(String(potTxt(p)).replace(/<[^>]*>/g,''),10);return isNaN(n)?'inherit':ovCol(n)}
+function potCol_old49(p){var n=parseInt(String(potTxt(p)).replace(/<[^>]*>/g,''),10);return isNaN(n)?'inherit':ovCol(n)}
 
 /* ---------- player markers (shared helper; add new markers to MARKERS) ---------- */
 function curWin(){return S.slot>=52?S.y*2+1:S.y*2}
 function isNewSigning(p){return!!p&&p.nsw!=null&&p.nsw===curWin()&&!p.loan}
 function formAvg(p){var a=p.l5||[];if(a.length<3)return null;return a.reduce(function(s,x){return s+x},0)/a.length}
-function visPot(p){if(p.c===S.my||p.sk)return p.pot;var n=parseInt(String(potTxt(p)).replace(/<[^>]*>/g,''),10);return isNaN(n)?0:n}
+function visPot_old49(p){if(p.c===S.my||p.sk)return p.pot;var n=parseInt(String(potTxt(p)).replace(/<[^>]*>/g,''),10);return isNaN(n)?0:n}
 var _mk={k:null};
 function mkCache(){var k=S.y*100+S.slot+'|'+(S.myCap||'')+'|'+S.mid;if(_mk.k===k)return _mk;var c={k:k,cap:{},lead:{}};
  S.clubs.forEach(function(cl){var best=null,bv=-1;cl.sq.forEach(function(id){var p=S.P[id];if(!p||p.loan||p.a<23)return;var v=p.ovr+Math.min(p.a,32)*.15+(p.hist||[]).filter(function(h){return h.c===cl.i}).length*.8;if(v>bv){bv=v;best=id}});c.cap[cl.i]=best});
@@ -2761,37 +2761,37 @@ function spLog40(){var L=S.sp.log,k=S.y;return L[k]||(L[k]={earn:0,lump:0,wk:0,s
 function spAdd40(n,kind){var sp=S.sp,g=spLog40(),got=kind==='lump'?n:Math.min(Math.max(0,SP40.cap-sp.pts),n);sp.pts+=got;g.earn+=n;g[kind]+=n;g.lost+=n-got;return got}
 function spExpire40(sl){var sp=S.sp;if((sl===18||sl===62)&&sp.xp!==S.y*1000+sl){sp.xp=S.y*1000+sl;var over=sp.pts-SP40.cap;if(over>0){sp.pts=SP40.cap;var g=spLog40();g.lost+=over;g.exp=(g.exp||0)+over;try{msg('scout','Window budget expired: '+over+' points','The '+(sl===18?'summer':'January')+' window has closed. Unspent window points above '+SP40.cap+' have expired.')}catch(e){}}}}
 function spGrant40(sl){var sp=S.sp,m=spMult40();
- if(sl<=17&&sp.ly!==S.y){sp.ly=S.y;var a=Math.round(SP40.sum*m),got=spAdd40(a,'lump');try{msg('scout','Summer scouting budget: '+a+' points','Your scouting network has '+a+' points for the summer window'+'. Points above '+SP40.cap+' expire when the window closes. Each scout report costs '+SP40.cost.std+' points ('+SP40.cost.own+' in your own league or for free agents, '+SP40.cost.fam+' for well-known players). More points arrive every week.')}catch(e){}}
+ if(sl<=17&&sp.ly!==S.y){sp.ly=S.y;var a=Math.round(SP40.sum*m),got=spAdd40(a,'lump');try{msg('scout','Summer scouting budget: '+a+' points','Your scouting network has '+a+' points for the summer window'+'. Points above '+SP40.cap+' expire when the window closes. Scout reports: light 4, half 5, full 8 points (less in your own league). Only a full report shows exact value and gets the best price. More points arrive every week.')}catch(e){}}
  if(sl>=52&&sl<=61&&sp.lj!==S.y){sp.lj=S.y;var b=Math.round(SP40.jan*m),g2=spAdd40(b,'lump');try{msg('scout','January scouting budget: '+b+' points','Your scouting network has '+b+' points for the January window'+'. Points above '+SP40.cap+' expire when the window closes.')}catch(e){}}}
 function spTick40(sl){var sp=spS();spExpire40(sl);spGrant40(sl);if(sl%2===0&&sp.wk!==S.y*1000+sl){sp.wk=S.y*1000+sl;spAdd40(SP40.wk,'wk')}}
 function fame40(p){var r=p.c>=0?clubRep(p.c):2.5;return p.ovr+(r-4)*1.5}
 function famous40(p){return fame40(p)>=82||(p.a<=21&&p.ovr>=75&&p.pot>=87)}
 function knowL(p){if(!p||!S)return 2;if(p.c===S.my||p.c<=-2)return 2;if(p.loan&&(p.loan.f===S.my||p.loan.t===S.my))return 2;
- if(p.sk&&p.skY==null)p.skY=S.y;if(p.skY!=null&&S.y-p.skY<=SP40.keep)return 2;return famous40(p)?1:0}
+ if(p.sk&&p.skY==null)p.skY=S.y;if(p.skY!=null&&S.y-p.skY<=SP40.keep){var L=p.skL||3;if(L>=3)return 2;if(L===2)return 1}return famous40(p)?1:0}
 var _ca40={k:null,m:{}};function clubAvg40(ci){var k=S.y*1000+(S.slot>>3);if(_ca40.k!==k){_ca40={k:k,m:{}}}var v=_ca40.m[ci];if(v==null){var o=S.clubs[ci].sq.map(function(id){return S.P[id]}).filter(function(q){return q&&!famous40(q)}).map(function(q){return q.ovr});v=_ca40.m[ci]=o.reduce(function(a,b){return a+b},0)/Math.max(1,o.length)}return v}
-function ovrEst40(p){var r=ovrRaw40(p),m=p.c>=0?clubAvg40(p.c):r;return clamp(Math.round(r-.22*(r-m)),40,99)}
-function ovrRaw40(p){var h=Math.imul((p.id|0)+1,2654435761)^Math.imul(S.y,40503);h=(h^(h>>>15))>>>0;var amp=p.c>=0&&C(p.c).lg===C(S.my).lg?5:9,o=Math.round(((h%9973)/9973-.5)*amp);return clamp(p.ovr+o,40,99)}
+function ovrEst40_old49(p){var r=ovrRaw40(p),m=p.c>=0?clubAvg40(p.c):r;return clamp(Math.round(r-.22*(r-m)),40,99)}
+function ovrRaw40_old49(p){var h=Math.imul((p.id|0)+1,2654435761)^Math.imul(S.y,40503);h=(h^(h>>>15))>>>0;var amp=p.c>=0&&C(p.c).lg===C(S.my).lg?5:9,o=Math.round(((h%9973)/9973-.5)*amp);return clamp(p.ovr+o,40,99)}
 function ovrV(p){return knowL(p)>=1?p.ovr:ovrEst40(p)}
 function ovrTxt(p){return knowL(p)>=1?String(p.ovr):'~'+ovrEst40(p)}
-function potTxt(p){var k=knowL(p);if(k===2)return String(p.pot);if(k===1){var lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}return'?'}
-function visPot(p){var k=knowL(p);if(k===2)return p.pot;if(k===1)return Math.max(p.ovr,p.pot-3-(p.id%3));return 0}
-function potCol(p){var k=knowL(p);if(k===0)return'var(--mu)';return ovCol(visPot(p))}
-function spCost40(p){if(famous40(p))return SP40.cost.fam;if(p.c===-1)return SP40.cost.fa;if(p.c>=0&&C(p.c).lg===C(S.my).lg)return SP40.cost.own;return SP40.cost.std}
+function potTxt_old49(p){var k=knowL(p);if(k===2)return String(p.pot);if(k===1){var lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}return'?'}
+function visPot_old49(p){var k=knowL(p);if(k===2)return p.pot;if(k===1)return Math.max(p.ovr,p.pot-3-(p.id%3));return 0}
+function potCol_old49(p){var k=knowL(p);if(k===0)return'var(--mu)';return ovCol(visPot(p))}
+function spCost40_old49(p){if(famous40(p))return SP40.cost.fam;if(p.c===-1)return SP40.cost.fa;if(p.c>=0&&C(p.c).lg===C(S.my).lg)return SP40.cost.own;return SP40.cost.std}
 function scoutMark40(p){p.skY=S.y;p.sk=1}
-function scoutPlayer40(id){var p=P(id),sp=spS();if(!p)return'Player not found';if(knowL(p)>=2)return'Already scouted';var c=spCost40(p);
+function scoutPlayer40_old49(id){var p=P(id),sp=spS();if(!p)return'Player not found';if(knowL(p)>=2)return'Already scouted';var c=spCost40(p);
  if(sp.pts<c)return'Not enough scouting points ('+c+' needed, you have '+sp.pts+'). More arrive every week.';
  sp.pts-=c;var g=spLog40();g.spent+=c;g.rep++;scoutMark40(p);if(!S.short.includes(p.id))S.short.push(p.id);save();return'Scouted '+p.n+': OVR '+p.ovr+', potential '+p.pot}
 function sendScout(l){var sp=spS();if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'A league sweep needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
  sp.pts-=SP40.sweep;var g=spLog40();g.spent+=SP40.sweep;g.sweep++;S.scout={l:l,done:S.slot+4};return'Scout sent to '+LGN[l]+' ('+SP40.sweep+' points). Report in about 2 weeks.'}
 function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var l=S.scout.l;S.scout=null;
  var pool=Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&p.a<=24&&knowL(p)<2}).sort(function(a,b){return(b.pot+R()*6)-(a.pot+R()*6)}).slice(0,6);
- pool.forEach(function(p){scoutMark40(p);if(!S.short.includes(p.id))S.short.push(p.id)});
- msg('scout','Scout report: '+LGN[l],'Our scout recommends: '+pool.map(function(p){return p.n+' ('+p.pos+', '+p.a+', OVR '+p.ovr+' / POT '+p.pot+', '+C(p.c).short+')'}).join('; ')+'. Added to your shortlist, fully scouted.')}
+ pool.forEach(function(p){scoutMarkL49(p,1);if(!S.short.includes(p.id))S.short.push(p.id)});
+ msg('scout','Scout report: '+LGN[l],'Our scout recommends: '+pool.map(function(p){return p.n+' ('+p.pos+', '+p.a+', OVR '+p.ovr+' / POT '+p.pot+', '+C(p.c).short+')'}).join('; ')+'. Added to your shortlist with light reports. Open a profile to scout deeper.')}
 
-function cell(k,p){if(k==='ovr'){var kl=knowL(p);return'<td><b class="ovb'+(kl?'':' est')+'" style="background:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td>'}return cell_41(k,p)}
+function cell_49(k,p){if(k==='ovr'){var kl=knowL(p);return'<td><b class="ovb'+(kl?'':' est')+'" style="background:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td>'}return cell_41(k,p)}
 function spBar40(){var sp=spS();return'<div class="spbar"><span>Scouting points</span><b>'+sp.pts+'</b><small>'+(inWindow(S.slot)?'':'next lump: '+(S.slot<52?'January':'summer')+' · ')+'+'+snetWk40(snet40().lvl)+' a week (up to '+SP40.cap+')</small></div>'}
 function vTrans(){var h=vTrans_41();return spBar40()+vTrans_46b(h)}
-function spCard40(p){if(!p||p.c===S.my||p.c<=-2)return'';var k=knowL(p);if(k>=2)return p.skY!=null&&p.c!==S.my?'<p class="sm mu">Scouted in '+p.skY+'-'+String(p.skY+1).slice(2)+'. The report stays valid until the end of the '+(p.skY+SP40.keep)+'-'+String(p.skY+SP40.keep+1).slice(2)+' season.</p>':'';
+function spCard40_49(p){if(!p||p.c===S.my||p.c<=-2)return'';var k=knowL(p);if(k>=2)return p.skY!=null&&p.c!==S.my?'<p class="sm mu">Scouted in '+p.skY+'-'+String(p.skY+1).slice(2)+'. The report stays valid until the end of the '+(p.skY+SP40.keep)+'-'+String(p.skY+SP40.keep+1).slice(2)+' season.</p>':'';
  return'<section class="card"><h3>Scouting</h3><p class="sm">'+(k===1?'Well known: his overall is public, but his attributes and exact potential need a scout report.':'Unscouted: his overall is a rough estimate'+(p.c>=0&&C(p.c).lg===C(S.my).lg?' (closer, because he plays in your league)':'')+'. Players at smaller clubs often turn out better than they look. Attributes and potential are unknown.')+'</p><div class="row"><button class="btn" data-a="scoutp" data-v="'+p.id+'">Scout ('+spCost40(p)+' pts)</button><small class="mu">You have '+spS().pts+' points</small></div></section>'}
 
 /* ===== 4.1 scouting network: a club investment that sets scouting points ===== */
@@ -2803,7 +2803,7 @@ function snetJan40(l){return Math.round(snetSum40(l)/2)}
 function snetWk40(l){return 1}
 function spGrant40(sl){var sp=S.sp,n=snet40(),L=n.lvl,c=C(S.my);
  if(sl<=17&&sp.ly!==S.y){sp.ly=S.y;var up=0;
-  var a=snetSum40(L);spAdd40(a,'lump');try{msg('scout','Summer scouting budget: '+a+' points','Your '+SNET40[L].n+' scouting network (level '+L+') has '+a+' points for the summer window'+'. Points above '+SP40.cap+' expire when the window closes. Each scout report costs '+SP40.cost.std+' points ('+SP40.cost.own+' in your own league or for free agents, '+SP40.cost.fam+' for well-known players).')}catch(e){}}
+  var a=snetSum40(L);spAdd40(a,'lump');try{msg('scout','Summer scouting budget: '+a+' points','Your '+SNET40[L].n+' scouting network (level '+L+') has '+a+' points for the summer window'+'. Points above '+SP40.cap+' expire when the window closes. Scout reports: light 4, half 5, full 8 points (less in your own league). Only a full report shows exact value and gets the best price.')}catch(e){}}
  if(sl>=52&&sl<=61&&sp.lj!==S.y){sp.lj=S.y;var b=snetJan40(L);spAdd40(b,'lump');try{msg('scout','January scouting budget: '+b+' points','Your scouting network has '+b+' points for the January window. Points above '+SP40.cap+' expire when the window closes.')}catch(e){}}}
 function spTick40(sl){var sp=spS();spExpire40(sl);spGrant40(sl);if(sl%2===0&&sp.wk!==S.y*1000+sl){sp.wk=S.y*1000+sl;spAdd40(snetWk40(snet40().lvl),'wk')}}
 function snetUp40(){var n=snet40(),c=C(S.my);if(n.lvl>=5)return'Your scouting network is already Global.';var nx=SNET40[n.lvl+1];if(c.tb<nx.cost)return'Not enough transfer budget ('+fmtM(nx.cost)+' needed).';
@@ -3020,14 +3020,66 @@ function renewDemand48(p){var lg=C(S.my).lg,mkt=wageEst(p,lg)*(p.a>=30?1.08:1),w
  var d=mkt>wg?wg+(last?CD48.shareLast:CD48.share)*(mkt-wg):Math.max(mkt,wg*.9);
  if(mkt>wg)d=Math.max(d,wg*CD48.minRaise);d*=1-loyalty48(p);return Math.max(1,Math.round(d))}
 function wbFlex48(n,p){if(!n||!n.renew||!p)return 1;return rankIn(p,S.my)<CD48.flexTop?CD48.flex:1}
-function startNeg(pid,renew){var e=startNeg_48(pid,renew);if(e)return e;var n=S.neg,p=P(pid);
+function startNeg_49(pid,renew){var e=startNeg_48(pid,renew);if(e)return e;var n=S.neg,p=P(pid);
  if(n&&n.renew&&!n.trig&&p){n.demand=renewDemand48(p);n.offer.wage=Math.round(n.demand*.9);n.loy=loyalty48(p);n.flex=wbFlex48(n,p)}
  return null}
-function negView(){var h=negView_48(),n=S.neg;if(!n||!n.renew)return h;var p=P(n.pid);if(!p)return h;var bits=[];
+function negView_49(){var h=negView_48(),n=S.neg;if(!n||!n.renew)return h;var p=P(n.pid);if(!p)return h;var bits=[];
  var t=tenure48(p);if(n.loy>0)bits.push('Loyalty: '+(t?t+(t===1?' season':' seasons')+' at the club':'')+((p.yth||p.ac)?(t?', ':'')+'academy graduate':'')+' (asks '+Math.round(n.loy*100)+'% less)');
  if(n.flex>1)bits.push('Key player: the board allows the wage bill to go up to '+Math.round((n.flex-1)*100)+'% over budget to keep him');
  bits.push('Current wage '+fmtK(p.wg));
  return bits.length?h.replace(/(<div class="steps">)/,'<p class="sm mu" style="margin:6px 0">'+bits.map(esc).join(' · ')+'</p>$1'):h}
+
+/* ===== 4.1 scouting depth: light / half / full reports, value ranges, and an asking-price edge for full reports ===== */
+var SC49={cost:{1:4,2:5,3:8},own:.75,famFull:6,range:{0:.35,1:.2,2:.1},ask:{0:1.10,1:1.06,2:1.03,3:.95},famAsk:1.03,name:{1:'Light',2:'Half',3:'Full'}};
+function scD48(p){if(!p||!S)return 3;if(knowL(p)>=2)return 3;if(p.skY!=null&&S.y-p.skY<=SP40.keep&&p.skL)return p.skL;return 0}
+function valKnown49(p){return!p||p.c===S.my||p.c<-1||scD48(p)>=3||famous40(p)}
+function scCostAt49(p,l){if(l<=0)return 0;var own=p.c===-1||(p.c>=0&&C(p.c).lg===C(S.my).lg);var c=famous40(p)?(l>=3?SC49.famFull:0):SC49.cost[l];return Math.max(1,Math.round(c*(own?SC49.own:1)))}
+function scCost49(p,l){var cur=famous40(p)?0:scD48(p);if(cur>=l)return 0;return Math.max(1,scCostAt49(p,l)-scCostAt49(p,cur))}
+function spCost40(p){return scCost49(p,3)}
+function scBias49(p){var h=Math.imul((p.id|0)+7,2246822519)^Math.imul(S.y,3266489917);h=(h^(h>>>13))>>>0;return(h%10007)/10007-.5}
+function valMid49(p,v){var d=scD48(p),w=SC49.range[d]||0;return v*(1+scBias49(p)*w)}
+function rangeTxt49(p,v){if(valKnown49(p))return fmtM(v);var d=scD48(p),w=SC49.range[d],c=valMid49(p,v);return fmtM(Math.max(.1,c*(1-w)))+'–'+fmtM(c*(1+w))}
+function valTxt49(p){return rangeTxt49(p,valueOf(p))}
+function valSort49(p){var v=valueOf(p);return valKnown49(p)?v:valMid49(p,v)}
+function askM49(p){var d=scD48(p);if(d>=3)return SC49.ask[3];if(famous40(p))return Math.min(SC49.famAsk,SC49.ask[d]);return SC49.ask[d]}
+XSORT.ask=function(p){if(p.c<0)return 0;var a=askingPrice(p);return valKnown49(p)?a:valMid49(p,a)};
+/* table, search filter */
+function cell(k,p){if(k==='val'&&p&&p.c!==S.my)return'<td>'+(valKnown49(p)?fmtM(valueOf(p)):'<span class="mu">'+valTxt49(p)+'</span>')+'</td>';return cell_49(k,p)}
+/* knowledge from a report */
+function scoutMarkL49(p,l){var cur=scD48(p);l=Math.max(cur,l);p.skY=S.y;p.skL=l;if(l>=3)p.sk=1}
+function ovrRaw40(p){var h=Math.imul((p.id|0)+1,2654435761)^Math.imul(S.y,40503);h=(h^(h>>>15))>>>0;var d=scD48(p),amp=d===1?3:p.c>=0&&C(p.c).lg===C(S.my).lg?5:9,o=Math.round(((h%9973)/9973-.5)*amp);return clamp(p.ovr+o,40,99)}
+function ovrEst40(p){var r=ovrRaw40(p);if(scD48(p)===1)return r;var m=p.c>=0?clubAvg40(p.c):r;return clamp(Math.round(r-.22*(r-m)),40,99)}
+function potTxt(p){var k=knowL(p);if(k===2)return String(p.pot);if(k===1){var lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}if(scD48(p)===1){var l2=Math.max(40,p.pot-5-(p.id%5)),h2=Math.min(99,l2+10);return l2+'-'+h2}return'?'}
+function visPot(p){var k=knowL(p);if(k===2)return p.pot;if(k===1)return Math.max(p.ovr,p.pot-3-(p.id%3));if(scD48(p)===1)return Math.max(40,p.pot-5-(p.id%5));return 0}
+function potCol(p){if(knowL(p)===0&&scD48(p)<1)return'var(--mu)';return ovCol(visPot(p))}
+function scoutPlayer40(id,lvl){var p=P(id),sp=spS();lvl=lvl||3;if(!p)return'Player not found';
+ if(famous40(p)&&lvl<3)lvl=3;var cur=scD48(p);if(cur>=lvl)return'Already scouted to that level';
+ var c=scCost49(p,lvl);if(sp.pts<c)return'Not enough scouting points ('+c+' needed, you have '+sp.pts+'). More arrive every week.';
+ sp.pts-=c;var g=spLog40();g.spent+=c;g.rep++;scoutMarkL49(p,lvl);if(!S.short.includes(p.id))S.short.push(p.id);save();
+ if(lvl>=3)return'Full report on '+p.n+': OVR '+p.ovr+', potential '+p.pot+', value '+fmtM(valueOf(p))+(p.c>=0?', asking price '+fmtM(askingPrice(p)*SC49.ask[3]):'');
+ if(lvl===2)return'Half report on '+p.n+': OVR '+p.ovr+', potential '+potTxt(p)+', value '+valTxt49(p);
+ return'Light report on '+p.n+': OVR about '+ovrEst40(p)+', potential '+potTxt(p)+', value '+valTxt49(p)}
+/* price card */
+function priceCard(p){if(!p||p.c===S.my)return'';if(valKnown49(p)){var h=priceCard_49(p);if(p.c>=0&&scD48(p)>=3)h+='<div class="sm" style="margin:4px 0;color:var(--win)">Full scout report: clubs ask about '+Math.round((1-SC49.ask[3])*100)+'% less when you know exactly what he is worth.</div>';else if(p.c>=0)h+='<div class="sm mu" style="margin:4px 0">Well known: value is public, but a full scout report would get you about '+Math.round((SC49.famAsk-SC49.ask[3])*100)+'% off the asking price.</div>';return h}
+ var d=scD48(p);if(p.c<0)return'<div class="sm mu" style="margin:6px 0">Market value about '+valTxt49(p)+' · free agent: no fee</div>';
+ return'<div class="pbk sm" style="margin:6px 0;padding:8px;border:1px solid #D9D1C1;border-radius:8px"><div>Estimated value <b>'+valTxt49(p)+'</b></div><div>Asking price around <b>'+rangeTxt49(p,askingPrice(p)*askM49(p))+'</b>'+(p.rc?' · release clause '+fmtM(p.rc):'')+'</div><div class="mu" style="margin-top:4px">'+(d===0?'No scout report: a ballpark only, and clubs ask about '+Math.round((SC49.ask[0]-1)*100)+'% more from buyers who do not know the player.':SC49.name[d]+' report: the range narrows, but only a full report shows his exact value and gets you the best price.')+'</div></div>'}
+/* profile scouting card */
+function spCard40(p){if(!p||p.c===S.my||p.c<=-2)return'';var d=scD48(p),fam=famous40(p);
+ var st=d>=3?'Full report':d===2?'Half report':d===1?'Light report':fam?'Well known':'Unscouted';
+ var know=d>=3?'You know everything: exact attributes, potential and value.'+(p.c>=0?' Clubs ask about '+Math.round((1-SC49.ask[3])*100)+'% less.':''):
+  d===2?'Exact overall, potential within a few points, rough attributes and a value range of ±'+Math.round(SC49.range[2]*100)+'%.':
+  d===1?'Overall within a couple of points, a wide potential range and a value range of ±'+Math.round(SC49.range[1]*100)+'%.':
+  fam?'His overall and value are public. Attributes and exact potential need a full report.':'Overall is a rough estimate'+(p.c>=0&&C(p.c).lg===C(S.my).lg?' (closer, because he plays in your league)':'')+'. Potential and attributes are unknown, and his value is a ballpark (±'+Math.round(SC49.range[0]*100)+'%).';
+ var exp=(d>=1&&p.skY!=null)?' Report valid until the end of '+(p.skY+SP40.keep)+'-'+String(p.skY+SP40.keep+1).slice(2)+'.':'';
+ var lv=fam?[3]:[1,2,3],btn=lv.filter(function(l){return l>d}).map(function(l){var c=scCost49(p,l);return'<button class="btn'+(l===3?'':' ghost')+'" data-a="scoutl" data-v="'+p.id+'" data-l="'+l+'">'+SC49.name[l]+' ('+c+(c===1?' pt':' pts')+')</button>'}).join('');
+ return'<section class="card"><h3>Scouting · '+st+'</h3><p class="sm">'+know+exp+'</p>'+(btn?'<div class="row col">'+btn+'</div><p class="sm mu">You have '+spS().pts+' points. Light, half and full reports cost about 4, 5 and 8 points (less in your own league); upgrading pays the difference.</p>':'')+'</section>'}
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a="scoutl"]');if(!t)return;var r=scoutPlayer40(+t.dataset.v,+t.dataset.l);toast(r);if(U.ov)renderOv();else render()});
+/* negotiation: asking price depends on what you know */
+function startNeg(pid,renew){var p=P(pid),fresh=!(S.neg&&S.neg.pid===pid&&!S.neg.renew&&S.neg.stage!=='done'&&S.neg.stage!=='dead');var e=startNeg_49(pid,renew);if(e)return e;var n=S.neg;
+ if(fresh&&n&&!n.renew&&!n.pre&&p&&p.c>=0&&n.ask&&!n.skm){n.skm=askM49(p);n.ask=r1(n.ask*n.skm);n.offer.fee=Math.round(n.ask*.8*10)/10;
+  var d=scD48(p);n.log.push(d>=3?'Your full scout report gives you an edge: '+C(p.c).short+' ask about '+Math.round((1-n.skm)*100)+'% less than they would otherwise.':'Without a full scout report, '+C(p.c).short+' are asking about '+Math.round((n.skm-SC49.ask[3])*100)+'% more than they would from a buyer who knows the player.')}
+ return null}
+function negView(){var h=negView_49(),n=S.neg;if(n&&n.stage==='club'){var p=P(n.pid);if(p&&!valKnown49(p))h=h.replace('Value '+fmtM(valueOf(p)),'Value about '+valTxt49(p))}return h}
 
 boot40();
 </script>

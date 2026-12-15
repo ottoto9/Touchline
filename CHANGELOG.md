@@ -16,9 +16,13 @@
   - A large lump sum arrives at the start of the summer window, and a smaller one in January.
   - A light weekly drop of 1 point comes in all season.
   - Weekly points stop building at 30. Anything above 30 is lost when a window closes, so spend your lump sums.
-- **Scout reports:** one player costs 2–3 points. A league sweep costs 10 and reports on six under-25s.
-  - A full report shows exact attributes and potential.
-  - It stays valid for a season.
+- **Scout reports come in three depths:** light (4 points), half (5) and full (8). They cost less for players in your own league and for free agents. Upgrading a report pays the difference.
+  - **Light:** overall within a couple of points, a wide potential range, value within ±20%.
+  - **Half:** exact overall, potential within a few points, rough attributes, value within ±10%.
+  - **Full:** exact attributes, potential, value and asking price.
+  - A 40-point lump covers about 5 full, 8 half or 10 light reports.
+  - Reports stay valid for a season.
+- **League sweep:** costs 10 points and gives light reports on six of the best under-25s in a league.
 - **Scouting network:** an investment that sets the size of your lump sums. It goes Local → Regional → National → Continental → Global.
   - Upgrading is paid from the transfer budget, plus yearly upkeep.
   - Bigger clubs start at a higher level.
@@ -84,6 +88,14 @@ New card at the top of Club › Records:
 - **Key players:** the board lets you go up to 5% over the wage budget to renew one of your top three players. The league wage cap still applies.
 - **Example:** at the start of a Barça career, Pedri asks €310K a week instead of €362K. A 93-rated Pedri in his final year, after 6 seasons at the club, asks about €365K instead of about €515K.
 - The renewal screen shows his current wage, any loyalty discount and the key-player allowance.
+
+### Scouting and transfer fees
+- **Values are hidden until you scout:** unscouted players show a ballpark value (±35%) and asking price. Well-known players' values are public.
+- **Scouting pays off in negotiations:**
+  - With a full report, the selling club asks about 5% less.
+  - Without any report, it asks about 10% more. A light report means about 6% more, and a half report 3%.
+  - For well-known players, value is public, but clubs still ask 3% more unless you have a full report.
+- Search filters and value sorting use the estimate, so they don't reveal true values.
 
 ### Other
 - Saves from 4.0 load automatically.
