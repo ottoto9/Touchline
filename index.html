@@ -1034,7 +1034,7 @@ function priceCard(p){if(!p||p.c===S.my)return'';var b=priceBreak(p,S.my);var tr
  return'<div class="pbk sm" style="margin:6px 0;padding:8px;border:1px solid #D9D1C1;border-radius:8px"><div>Base value <b>'+fmtM(b.v)+'</b> <small class="mu">('+tr+ss+')</small></div><div>League ('+esc(LGN[C(p.c).lg])+') <b>×'+b.lm.toFixed(2)+'</b></div><div>Club <b>×'+b.cm.toFixed(2)+'</b> <small class="mu">'+esc(b.why)+'</small></div><div>Asking price <b>'+fmtM(b.fin)+'</b>'+(p.rc?' · release clause '+fmtM(p.rc):'')+'</div>'+(b.st==='U'?'<div class="sm" style="color:var(--lose)">Untouchable: '+esc(C(p.c).name)+' will not sell'+(p.rc?' unless the release clause is paid':'')+'.</div>':'')+'</div>'}
 function affLine(n){var p=P(n.pid);if(!p||n.stage==='done'||n.stage==='dead')return'';var c=C(S.my),fee=n.renew?0:(n.stage==='club'?(n.ask||0):(n.fee||0)),sw=n.swap?P(n.swap):null;
  var wage=Math.round((n.offer&&n.stage==='player'&&n.offer.wage)||n.demand||0),dW=n.renew?wage-p.wg:wage-(sw?sw.wg:0);var chk=ffpCheck(S.my,dW,fee,n.years||4,sw?[sw.id]:[]);var bill=wageBill(S.my)+dW;
- var bad=null;if(!n.renew&&fee>c.tb)bad='Over budget by '+fmtM(fee-c.tb);else if(bill>c.wb)bad='Breaks wage budget by '+fmtK(bill-c.wb);else if(!chk.ok)bad=chk.w>chk.wc?'Breaks wage cap ('+Math.round(wcapOf(c)*100)+'% of revenue)':'Breaks squad-cost limit ('+Math.round(ccapOf(c)*100)+'% of revenue)';
+ var bad=null;if(!n.renew&&fee>c.tb)bad='Over budget by '+fmtM(fee-c.tb);else if(bill>c.wb*wbFlex48(n,p))bad='Breaks wage budget by '+fmtK(bill-c.wb*wbFlex48(n,p));else if(!chk.ok)bad=chk.w>chk.wc?'Breaks wage cap ('+Math.round(wcapOf(c)*100)+'% of revenue)':'Breaks squad-cost limit ('+Math.round(ccapOf(c)*100)+'% of revenue)';
  var t=bad?'❌ '+bad:'✅ Affordable: '+(n.renew?'':fmtM(c.tb-fee)+' left in budget, ')+'wages within cap';
  return'<div class="aff" style="padding:8px 10px;margin:0 0 8px;border-radius:8px;font-weight:600;background:'+(bad?'rgba(220,60,60,.18)':'rgba(40,180,90,.18)')+'">'+esc(t)+'<div class="sm mu" style="font-weight:400">Fee '+fmtM(fee)+' · wage '+fmtK(wage)+' · budget '+fmtM(c.tb)+'</div></div>'}
 function negView_401(){var h=negView_34(),n=S.neg;if(!n)return h;var p=P(n.pid),top=affLine(n);if(p&&!n.renew&&p.c>=0&&p.c!==S.my)top+='<details class="pbd"><summary class="sm">Price breakdown</summary>'+priceCard(p)+'</details>';return top+h}
@@ -1446,7 +1446,7 @@ function clubOffer0(fee,sellOn,swapId){const n=S.neg,p=P(n.pid);n.rounds++;const
 function say(t){S.neg.log.push(t);return t}
 function playerOffer0(o){const n=S.neg,p=P(n.pid);n.rounds++;
  const curBill=wageBill(S.my)-(n.renew?p.wg:0)-(n.swap?P(n.swap).wg:0);
- if(curBill+o.wage>C(S.my).wb)return say('That wage would take the wage bill to '+fmtK(curBill+o.wage)+', above your wage budget of '+fmtK(C(S.my).wb)+'. Use the budget slider or offer less.');
+ if(curBill+o.wage>C(S.my).wb*wbFlex48(n,p))return say('That wage would take the wage bill to '+fmtK(curBill+o.wage)+', above your wage budget of '+fmtK(C(S.my).wb)+'. Use the budget slider or offer less.');
  if(n.renew&&p.mor<25&&p.ce<=S.y+1){n.stage='dead';return say(p.n+' refuses to sign a new deal. He wants to leave.')}
  const gr=PGRP[p.pos]==='FW'?.45:PGRP[p.pos]==='MF'?.15:.03;
  let u=o.wage+o.appB*.5+o.goalB*gr*.9;if(o.rc){const r=o.rc/Math.max(.1,valueOf(p));u+=n.demand*(r<=1.5?.12:r<=2.5?.06:.02)}
@@ -2585,7 +2585,7 @@ function rcNote40(n,p){ensureRc40(n);
  return 'Bonuses and a release clause lower what he needs in base wage.'}
 function playerOffer0(o){var n=S.neg,p=P(n.pid);n.rounds++;n.ctr=0;ensureRc40(n);
  var curBill=wageBill(S.my)-(n.renew?p.wg:0)-(n.swap?P(n.swap).wg:0);
- if(curBill+o.wage>C(S.my).wb)return say('That wage would take the wage bill to '+fmtK(curBill+o.wage)+', above your wage budget of '+fmtK(C(S.my).wb)+'. Use the budget slider or offer less.');
+ if(curBill+o.wage>C(S.my).wb*wbFlex48(n,p))return say('That wage would take the wage bill to '+fmtK(curBill+o.wage)+', above your wage budget of '+fmtK(C(S.my).wb)+'. Use the budget slider or offer less.');
  if(n.renew&&!n.trig&&p.mor<25&&p.ce<=S.y+1){n.stage='dead';return say(p.n+' refuses to sign a new deal. He wants to leave.')}
  n.offer=o;
  if(n.trig&&o.rc>0&&o.rc<n.trig.fee*1.1){n.pat-=.3;if(n.pat<=0){n.stage='dead';return say(p.n+' has ended talks.')}n.ctr=1;return say(p.n+"'s agent: a clause of "+fmtM(o.rc)+' would not stop him; '+C(n.trig.c).short+' have already paid '+fmtM(n.trig.fee)+'.')}
@@ -2992,10 +2992,10 @@ function completeDeal(o){const n=S.neg;if(!n||!n.pre)return completeDeal_46(o);c
  preAgree46(p,S.my,{wage:o.wage,years:o.years,cl:{rc:o.rc||0,appB:o.appB,goalB:o.goalB}});
  msg('transfer','Pre-contract: '+p.n,p.n+' will join on a free from '+C(p.c).name+' in the summer, on '+fmtK(o.wage)+' for '+o.years+' years.');
  return say('Agreed! '+p.n+' joins on a free in the summer.')}
-function startNeg(pid,renew){const p=P(pid);if(renew&&p&&p.pre43&&p.pre43.c!==S.my)return p.n+' has already agreed to join '+C(p.pre43.c).name+' in the summer.';
+function startNeg_48(pid,renew){const p=P(pid);if(renew&&p&&p.pre43&&p.pre43.c!==S.my)return p.n+' has already agreed to join '+C(p.pre43.c).name+' in the summer.';
  if(!renew&&p&&p.pre43)return p.pre43.c===S.my?p.n+' has already agreed to join us in the summer.':p.n+' has agreed to join '+C(p.pre43.c).name+' in the summer. '+C(p.c).name+' will not sell.';
  return startNeg_46(pid,renew)}
-function negView(){let h=negView_46();const n=S.neg;if(n&&n.pre){const p=P(n.pid);h=h.replace('</small>',' · pre-contract</small>');
+function negView_48(){let h=negView_46();const n=S.neg;if(n&&n.pre){const p=P(n.pid);h=h.replace('</small>',' · pre-contract</small>');
   h=h.replace(/<div class="steps">[\s\S]*?<\/div>/,'<div class="steps"><span class="'+(n.stage==='done'?'dn':'on')+'">Pre-contract · personal terms</span></div>'+(n.stage!=='done'&&n.stage!=='dead'?'<p class="sm mu" style="margin:6px 0">No fee: he joins on a free when his contract at '+esc(C(p.c).name)+' ends in the summer. His wage starts then.</p>':''))}return h}
 function vTrans_46b(h){if(S.neg&&S.neg.pre)h=h.replace('data-a="offer" data-v="'+S.neg.pid+'">Resume','data-a="precon" data-v="'+S.neg.pid+'">Resume');return h}
 MARKERS.push({id:'pre',cls:'pre',txt:'✍',test:function(p){return!!p.pre43},lab:function(p){return'Agreed to join '+C(p.pre43.c).name+' on a free in the summer'}});
@@ -3011,6 +3011,23 @@ var PA47={ahead:5,sd:6};
 function potRollAI47(o,pres){var mu=Math.max(PB47.base+PB47.perQ*(pres||0),o+PA47.ahead+(pres||0));return clamp(Math.round(mu+PA47.sd*gauss()),o+1,PB47.max)}
 function potRoll(o,q){var mu=Math.max(PB47.base+PB47.perQ*(q||0),o+PB47.ahead);return clamp(Math.round(mu+PB47.sd*gauss()),o+1,PB47.max)}
 PDB.b=.018;PDB.u=.05;
+
+/* ===== 4.1 contract demands: anchored to current wage, loyalty discount, board flexibility for key players ===== */
+var CD48={share:.6,shareLast:.8,minRaise:1.05,loyPer:.02,loyMax:.12,homegrown:.03,flex:1.05,flexTop:3};
+function tenure48(p){var n=0,h=p.hist||[];for(var i=h.length-1;i>=0;i--){if(h[i].c===p.c)n++;else break}return n}
+function loyalty48(p){if(!p||p.c<0)return 0;var l=Math.min(CD48.loyMax,tenure48(p)*CD48.loyPer);if(p.yth||p.ac)l=Math.min(CD48.loyMax+CD48.homegrown,l+CD48.homegrown);return l}
+function renewDemand48(p){var lg=C(S.my).lg,mkt=wageEst(p,lg)*(p.a>=30?1.08:1),wg=p.wg||1,last=p.ce<=S.y+1;
+ var d=mkt>wg?wg+(last?CD48.shareLast:CD48.share)*(mkt-wg):Math.max(mkt,wg*.9);
+ if(mkt>wg)d=Math.max(d,wg*CD48.minRaise);d*=1-loyalty48(p);return Math.max(1,Math.round(d))}
+function wbFlex48(n,p){if(!n||!n.renew||!p)return 1;return rankIn(p,S.my)<CD48.flexTop?CD48.flex:1}
+function startNeg(pid,renew){var e=startNeg_48(pid,renew);if(e)return e;var n=S.neg,p=P(pid);
+ if(n&&n.renew&&!n.trig&&p){n.demand=renewDemand48(p);n.offer.wage=Math.round(n.demand*.9);n.loy=loyalty48(p);n.flex=wbFlex48(n,p)}
+ return null}
+function negView(){var h=negView_48(),n=S.neg;if(!n||!n.renew)return h;var p=P(n.pid);if(!p)return h;var bits=[];
+ var t=tenure48(p);if(n.loy>0)bits.push('Loyalty: '+(t?t+(t===1?' season':' seasons')+' at the club':'')+((p.yth||p.ac)?(t?', ':'')+'academy graduate':'')+' (asks '+Math.round(n.loy*100)+'% less)');
+ if(n.flex>1)bits.push('Key player: the board allows the wage bill to go up to '+Math.round((n.flex-1)*100)+'% over budget to keep him');
+ bits.push('Current wage '+fmtK(p.wg));
+ return bits.length?h.replace(/(<div class="steps">)/,'<p class="sm mu" style="margin:6px 0">'+bits.map(esc).join(' · ')+'</p>$1'):h}
 
 boot40();
 </script>

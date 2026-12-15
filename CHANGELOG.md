@@ -77,6 +77,14 @@ New card at the top of Club › Records:
   - The world's elite stays about steady (11 players rated 90+, as at the start).
 - **Existing saves:** current players keep their ratings. The new rules apply to future prospects and development.
 
+### Contract renewals
+- **Demands start from the current wage:** a player asks for his current wage plus part of the gap to his market rate. That's 60% of the gap normally and 80% in his final year, so renewing early is cheaper. He always asks for at least a 5% raise if his market rate is higher. Older players whose market rate has dropped can accept a small pay cut.
+- **Realistic market rate:** renewals use the same wage formula as the rest of the game, which is fitted to real wages. The old formula rose steeply at the top end.
+- **Loyalty discount:** players ask 2% less per season at the club, up to 12%. Academy graduates get another 3%.
+- **Key players:** the board lets you go up to 5% over the wage budget to renew one of your top three players. The league wage cap still applies.
+- **Example:** at the start of a Barça career, Pedri asks €310K a week instead of €362K. A 93-rated Pedri in his final year, after 6 seasons at the club, asks about €365K instead of about €515K.
+- The renewal screen shows his current wage, any loyalty discount and the key-player allowance.
+
 ### Other
 - Saves from 4.0 load automatically.
 - The negotiation header no longer shows a player's true overall before he has been scouted.
