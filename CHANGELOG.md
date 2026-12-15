@@ -44,6 +44,16 @@ New card at the top of Club › Records:
 - **Season bests:** most points, most wins, best goal difference, longest unbeaten run, longest winning run and your current unbeaten run.
   - Runs count all competitions. In an existing save, they start from the most recent 80 matches.
 
+### Contracts and free agents
+- **AI clubs keep their key players:** renewal now depends on how important a player is.
+  - Regular starters re-sign 98% of the time, rotation players 88% and fringe players 65%.
+  - Older players are less likely to get a new deal, and young high-potential players more likely.
+  - Before, every expiring contract was a flat 80% roll.
+- **Pre-contracts:** most good players (78+) who do leave have already agreed a move when the summer window opens.
+- **AI clubs sign free agents:** from week 2 of each window, AI clubs sign good free agents who would improve their squad and fit their wage budget. Bigger clubs get first pick.
+- **Result:** in testing, the summer free-agent pool went from up to 80 players rated 80+ (including 90-rated stars) to 0–5. All of them were signed before the window closed.
+- **Existing saves:** the backlog of free agents clears during your next transfer window.
+
 ### Other
 - Saves from 4.0 load automatically.
 - Fixed a layout bug where some buttons were stretched too wide.
