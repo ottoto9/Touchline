@@ -1,0 +1,46 @@
+# Changelog
+
+## 4.1
+
+### Secondary positions
+- Players now have real alternate positions, taken from FC 26 data for about 5,700 players. Generated players get alternates based on their stats.
+- A player in a secondary position plays at full strength, with no penalty.
+- Alternate positions show on the player profile ("Also plays"), in the squad list and in the Starting XI.
+- Suggested subs take secondary positions into account.
+
+### Scouting
+- **Hidden ratings:** other clubs' players show an estimated overall (e.g. "~80"). Their attributes and potential stay hidden until you scout them.
+  - Famous players and well-known wonderkids are always visible.
+  - Estimates are tighter for players in your own league.
+- **Scouting points:**
+  - A large lump sum arrives at the start of the summer window, and a smaller one in January.
+  - A light weekly drop of 1 point comes in all season.
+  - Weekly points stop building at 30. Anything above 30 is lost when a window closes, so spend your lump sums.
+- **Scout reports:** one player costs 2–3 points. A league sweep costs 10 and reports on six under-25s.
+  - A full report shows exact attributes and potential.
+  - It stays valid for a season.
+- **Scouting network:** an investment that sets the size of your lump sums. It goes Local → Regional → National → Continental → Global.
+  - Upgrading is paid from the transfer budget, plus yearly upkeep.
+  - Bigger clubs start at a higher level.
+
+### Staff: Coaching and Training
+Two new departments, found in Club › Staff:
+- **Coaching (the whole squad):**
+  - Passive growth bonus for the squad.
+  - **Squad session:** a growth boost for every young player not yet at their potential, with a cooldown of about 6 weeks.
+  - **Tactical drills:** +1 team strength for about 3 weeks. Useful before big matches.
+- **Training (individual players):**
+  - **Focus session:** a large growth boost for one player.
+  - **Learn a position:** teach a player a new secondary position.
+  - **Veteran care:** halves a player's age decline for the season.
+- Each department earns its own weekly points. Higher levels give more points and a higher cap.
+- **Costs:** upgrades are paid from the transfer budget. Upkeep is charged each summer, only for levels above your club's default.
+
+### Other
+- Saves from 4.0 load automatically.
+- Fixed a layout bug where some buttons were stretched too wide.
+
+### Balance (600 simulated seasons)
+- Full staff investment is worth about +2.5 squad OVR compared with no investment, and it doesn't snowball over time.
+- Scouting estimates are usually within 2 OVR of the true rating.
+- About 1 in 8 scouted signings turns out to be a bust.
