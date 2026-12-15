@@ -1009,7 +1009,7 @@ function monthlyGrowth(){Object.values(S.P).forEach(function(p){if(p.c<0)return;
 function devStatus(p){if(!p||p.a>27||p.c<0)return'';var dv=p.dv||0;if(p.inj>8)return'Injury setback';if(dv>=12)return'Progressing well';if(dv<=-8)return seaShare(p)<.3?'Needs minutes':'Stalling';return'Steady'}
 function potDrift(){var st={y:S.y,n:0,bloom:0,bust:0,up:0,down:0,ex:[]};Object.values(S.P).forEach(function(p){if(p.c<0||p.a<17||p.a>26)return;var c=C(p.c);if(!c)return;
   var sh=seaShare(p),dv=p.dv||0,u24=p.a<24;if(u24)st.n++;
-  var rt=p.s.ap?p.s.rt/p.s.ap:6.5;var pb=.032+Math.max(0,dv-5)*.002+(p.a>=20&&p.a<=25?.012:0)+(rt>=7&&sh>.5?.01:0),pu=.03+Math.max(0,-dv-8)*.0015+(p.pot>=85&&sh<.25?.04:0)+(p.pot-p.ovr>=12&&sh<.35?.01:0);
+  var rt=p.s.ap?p.s.rt/p.s.ap:6.5;var pb=PDB.b+Math.max(0,dv-5)*.002+(p.a>=20&&p.a<=25?.012:0)+(rt>=7&&sh>.5?.01:0),pu=PDB.u+Math.max(0,-dv-8)*.0015+(p.pot>=85&&sh<.25?.04:0)+(p.pot-p.ovr>=12&&sh<.35?.01:0);
   var hiF=p.pot>=84?Math.max(.15,(92-p.pot)/12):1;pb*=hiF*clamp(1+dv/20,.3,1.7);pu*=clamp(1-dv/20,.3,1.7);var r=R(),d,kind='';if(r<pb){d=ri(5,10);kind='b'}else if(r<pb+pu){d=-ri(5,12);kind='u'}else{d=clamp(Math.round(dv/16+gaussR()*.8),-3,3);if(d>0&&R()>hiF)d=0}
   var old=p.pot;p.pot=clamp(p.pot+d,p.ovr,Math.max(p.pot,94));var real=p.pot-old;if(u24){if(real>0)st.up++;if(real<0)st.down++}
   if(kind==='b'&&real>=5){if(u24)st.bloom++}else if(kind==='u'&&real<=-5){if(u24)st.bust++}else kind='';
@@ -1038,7 +1038,7 @@ function injTier(){var x=R(),a=0;for(var i=0;i<INJP.length;i++){a+=INJP[i];if(x<
 function injLog(){var y=S.y;S.injLog=S.injLog||{};return S.injLog[y]=S.injLog[y]||{c:[0,0,0,0,0],cut:0,gk:0}}
 function injApply(p,tier,live){var T=INJT[tier],sl=ri(T.w[0],T.w[1]);var name=pick(T.n);p.inj=Math.max(p.inj||0,sl);p.ij={n:name,t:tier,s:S.slot,y:S.y,out:sl};
  p.ih=(p.ih||[]).concat([{n:name,t:tier,y:S.y,w:Math.max(1,Math.round(sl/2))}]).slice(-8);var L=injLog();L.c[tier]++;if(p.pos==='GK')L.gk++;
- var cut=0;if(tier===4&&R()<.5)cut=ri(2,5);else if(tier===3&&R()<.12)cut=ri(1,2);if(cut&&p.a<=30&&p.pot>p.ovr){var np=Math.max(p.ovr,p.pot-cut);if(np<p.pot){p.pdc=(p.pdc||0)-(p.pot-np);p.pot=np;L.cut++;p.ij.cut=1}}
+ var cut=0;if(tier===4&&R()<.5)cut=ri(2,5);else if(tier===3&&R()<.06)cut=ri(1,2);if(cut&&p.a<=30&&p.pot>p.ovr){var np=Math.max(p.ovr,p.pot-cut);if(np<p.pot){p.pdc=(p.pdc||0)-(p.pot-np);p.pot=np;L.cut++;p.ij.cut=1}}
  if(p.c===S.my)msg('med',p.n+': '+name,T.t+'. Expected back around '+injBack(sl)+' (about '+Math.max(1,Math.round(sl/2))+' week(s)).'+(p.ij.cut?' The medical team fear it may limit his long-term potential.':''));
  else if(tier>=3&&p.ovr>=82)news(p.n+' ('+C(p.c).short+') faces '+Math.round(sl/2)+' weeks out: '+name.toLowerCase())}
 function injRoll(p,r,o){var sub=r.subH.indexOf(p.id)>=0||r.subA.indexOf(p.id)>=0;if(p.shp>0){var pen=.3;if(r.rate[p.id]!=null){r.rate[p.id]=Math.round((r.rate[p.id]-pen)*10)/10;p.s.rt-=pen}p.shp--}
@@ -1110,7 +1110,7 @@ function newWorld(myClub,mgr){
    p.wg=(rwg?Math.max(1,Math.round(+rwg)):Math.max(1,Math.round(wageEst(p,c.lg,p.val)*(.9+R()*.2))));if(rwg)p.rw=1;
    S.P[p.id]=p;cl.sq.push(p.id)})});
  Object.values(S.P).forEach(p=>{if(C(p.c).lg===0)p.rc=Math.round(p.val*ri(3,6)*10)/10;else if(R()<.15)p.rc=Math.round(p.val*ri(2,4)*10)/10;});
- S.clubs.forEach(c=>setBudgets(c.i,true));finInit();optS();
+ S.clubs.forEach(c=>setBudgets(c.i,true));finInit();optS();eqTick40();lwsInit40();
  newSeason(true);
  S.tac.xi=autoXI(S.my,S.tac.form);
  msg('board','Welcome to '+C(S.my).name,'The board welcomes you as manager. '+objText()+' Your transfer budget is '+fmtM(C(S.my).tb)+'. Use the budget slider on the Transfers screen to move money between transfers and wages.');
@@ -1429,13 +1429,13 @@ function newYear(){loansSeasonEnd();const y=S.y;
  // aging, decline, retire, contracts
  if(S.ac)acSeasonEnd();
  Object.values(S.P).forEach(p=>{p.a++;if(p.c===-2||p.c===-4){delete S.P[p.id];return}
-  if(p.a>=31){const d=Math.round((p.a-30)*.7+gauss()*.8);if(d>0)bump(p,-Math.min(d,5))}if(p.a>=30)p.pot=p.ovr;
+  if(p.a>=30){const d=Math.round((p.a-29)*.65+gauss()*.8);if(d>0)bump(p,-Math.min(d,5))}if(p.a>=30)p.pot=p.ovr;
   if(p.c>=0){p.hist.push({y,c:p.c,ap:p.s.ap,g:p.s.g,as:p.s.as});if(p.hist.length>10)p.hist.shift()}
   p.s=newSeaStats();p.askedLeave=0;p.promise=0;p.gp=0;
   const retire=(p.a>=36&&R()<.6)||(p.a>=34&&p.ovr<68&&R()<.5)||p.a>=40;
   if(retire){if(p.c>=0)C(p.c).sq=C(p.c).sq.filter(i=>i!==p.id);if(p.c===S.my)msg('player',p.n+' retires','After a long career, '+p.n+' has hung up his boots.');delete S.P[p.id];return}
   if(p.ce<=y+1&&p.c>=0){if(p.c===S.my){C(p.c).sq=C(p.c).sq.filter(i=>i!==p.id);p.c=-1;msg('contract',p.n+' leaves on a free','His contract has expired.')}
-   else if(R()<.8||C(p.c).sq.length<=20){p.ce=y+1+ri(1,4);p.wg=Math.round(Math.max(p.wg,wageEst(p,C(p.c).lg)*(.95+R()*.2)))}else{C(p.c).sq=C(p.c).sq.filter(i=>i!==p.id);p.c=-1}}
+   else{const c0=C(p.c),over=wageBill(c0.i)*52/1000>wcapOf(c0)*c0.rev;/* 4.0: AI renewals follow the wage cap too */if(R()<(over?.6:.8)||c0.sq.length<=20){p.ce=y+1+ri(1,4);if(!over)p.wg=Math.round(Math.max(p.wg,wageEst(p,c0.lg)*(.95+R()*.2)))}else{c0.sq=c0.sq.filter(i=>i!==p.id);p.c=-1}}}
   if(p.c===-1&&p.a>=33&&R()<.5)delete S.P[p.id];});
  _ids=null;
  // AI clubs fill squads with youth / free agents
@@ -1443,7 +1443,7 @@ function newYear(){loansSeasonEnd();const y=S.y;
    if(f){doTransfer(f,c.i,0,true)}else{const pos=pick(POS);const o=Math.round(need-8+R()*6);const p=mkPlayer({n:youthName(),nat:'',a:ri(17,20),pos,ovr:o,pot:Math.max(clamp(o+ri(4,18),o,92),potRoll(o,c.pres)),st:genStats(pos,o),c:c.i,ce:y+4,wg:Math.round(wageEst({ovr:o,a:18,pot:o+8},c.lg)),yth:1});S.P[p.id]=p;c.sq.push(p.id)}}});
  try{proRel40()}catch(e){console.error(e)}
  finNewYear();
- S.y++;S.slot=0;try{trimSave40()}catch(e){}addMissingClubs();newSeason(false);S.board.warned=0;
+ S.y++;S.slot=0;try{trimSave40()}catch(e){}addMissingClubs();try{eqTick40();lwsInit40()}catch(e){console.error(e)}newSeason(false);S.board.warned=0;
  Object.values(S.P).forEach(p=>p.val=valueOf(p));
  S.tac.xi=autoXI(S.my,S.tac.form);
  msg('board','New season '+S.y+'-'+String(S.y+1).slice(2),objText()+' Transfer budget: '+fmtM(C(S.my).tb)+'. The summer window is open.');
@@ -2443,6 +2443,28 @@ document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.targe
  else if(a==='sxgo'){var f=$('#sxf'),txt=$('#sxt').value;var go=function(code){importCode40(code).then(function(){U.ov=null;U.tab='hub';renderOv();render();toast('Career imported: '+C(S.my).name+' '+S.y+'-'+String(S.y+1).slice(2))}).catch(function(e){U.ov.err=e.message;renderOv()})};
   if(f&&f.files&&f.files[0]&&!txt.trim()){f.files[0].text().then(go)}else go(txt)}});
 
+/* ---------- 4.0 development balance ----------
+   With about 7,000 players the elite bands filled up far faster than in 3.5. Growth into the 84+ and 89+ bands now slows
+   when those bands hold more players than at the start of the career (and speeds up a little when they hold fewer),
+   so the world keeps roughly its real 2026 shape over a long career. */
+var PDB={b:.042,u:.037};
+function eqInit40(){if(!S.eq0){var P=Object.values(S.P).filter(function(p){return p.c>=0});S.eq0={o85:Math.max(40,P.filter(function(p){return p.ovr>=85}).length),o90:Math.max(6,P.filter(function(p){return p.ovr>=90}).length)}}}
+function eqTick40(){eqInit40();var P=Object.values(S.P).filter(function(p){return p.c>=0}),n85=P.filter(function(p){return p.ovr>=85}).length,n90=P.filter(function(p){return p.ovr>=90}).length;
+ var r85=n85/S.eq0.o85,r90=n90/S.eq0.o90;S.eqm={m85:clamp(Math.pow(r85,-4.5),.12,1.25),m90:clamp(Math.pow(r90,-4),.12,1.25),n85:n85,n90:n90}}
+function monthlyGrowth(){var eq=S.eqm||{m85:1,m90:1};Object.values(S.P).forEach(function(p){if(p.c<0)return;devTick(p);var gap=p.pot-p.ovr;if(gap<=0)return;var ea=p.a-(p.tmp||0)*(p.a<=23?1.5:.6);
+  var rate=ea<=20?.075:ea<=23?.055:ea<=26?.035:ea<=29?.012:0;if(!rate)return;
+  if(p.spt>0)p.spt--;else if(p.spt<0)p.spt++;else{var r=R();if(r<.1)p.spt=ri(1,3);else if(r<.22)p.spt=-ri(1,3)}var sp=p.spt>0?2.1:p.spt<0?.25:1;
+  var el=p.ovr>=88?eq.m90:p.ovr>=83?eq.m85:1;
+  p.gp+=gap*rate*clamp(.75+(p.dv||0)/50,.2,1.2)*sp*el;while(p.gp>=1&&p.ovr<p.pot){p.gp-=1;bump(p,1)}})}
+/* ---------- 4.0 wage estimates per league ----------
+   The wage estimate was fitted on the big leagues. Leagues that really pay less (Portugal, the Netherlands, Belgium and the
+   second divisions pay 0.5-0.9 of it) get it scaled down, measured from their real roster wages when the world is made.
+   A renewal pays the higher of the current wage and the estimate, so the estimate sits at the lower end of the league's
+   pay (75% of its level); otherwise half of each squad got a raise every summer. Leagues that pay more keep the 3.5 behaviour. */
+function wageRaw40(p,v){return Math.exp(-4.5043+0.2571*Math.log(Math.max(.05,v))+0.0997*p.ovr)}
+function wageEst(p,lg,v){v=v||estValue(p,lg);var k=(S&&S.lws&&lg!=null&&S.lws[lg])||1;return Math.max(1,wageRaw40(p,v)*k)}
+function lwsInit40(){S.lws=S.lws||[];var real={},est={};Object.values(S.P).forEach(function(p){if(p.c<0||!S.clubs[p.c])return;var l=S.clubs[p.c].lg;if(S.lws[l]!=null)return;real[l]=(real[l]||0)+p.wg;est[l]=(est[l]||0)+wageRaw40(p,valueOf(p))});
+ Object.keys(est).forEach(function(l){if(est[l]>0){var q=real[l]/est[l];S.lws[l]=q>=1?1:Math.round(clamp(q*.75,.25,1)*100)/100}})}
 function boot40(){var ls=null;try{ls=localStorage.getItem(SAVEKEY)}catch(e){}
  idbDo('readonly',function(st){return st.get('main')}).then(unpackSave).catch(function(e){console.error(e);return null}).then(function(j){
   if(j){SAVEJ=j;SAVEINFO.store='idb'}
@@ -2450,7 +2472,7 @@ function boot40(){var ls=null;try{ls=localStorage.getItem(SAVEKEY)}catch(e){}
    // move the 3.x save out of localStorage: write it to IndexedDB, read it back, and only then remove the old copy
    packSave(ls).then(function(rec){return idbDo('readwrite',function(st){return st.put(rec,'main')})}).then(function(){return idbDo('readonly',function(st){return st.get('main')})}).then(unpackSave)
     .then(function(back){if(back===ls){try{localStorage.removeItem(SAVEKEY)}catch(e){}SAVEINFO.store='idb'}}).catch(function(e){console.error('save move failed',e)})}
-  var sv=load();if(sv){S=sv;cupLink40(S.sea);U.tab='hub'}render()})}
+  var sv=load();if(sv){S=sv;cupLink40(S.sea);try{lwsInit40()}catch(e){}U.tab='hub'}render()})}
 
 
 /* ===== Touchline 3.5 tail ===== */
