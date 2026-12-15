@@ -156,7 +156,8 @@ tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-s
 #toast{background:var(--ink);color:var(--bg);border-radius:0}
 .acpitch{border-radius:0;border:2px solid var(--ink)}.acslot .acov{color:#fff}
 .chip{border:1.5px solid var(--ink);background:transparent;color:var(--ink);border-radius:0;font-weight:700}.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.pbw{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;flex:none}.p2s{display:block;font:700 8.5px/1.1 var(--body);color:var(--mu);letter-spacing:.02em;margin-top:2px;white-space:nowrap}.row.col>.btn{flex:none}.ovb.est{opacity:.55}.spbar{display:flex;align-items:baseline;gap:8px;padding:8px 12px;border-bottom:2px solid var(--ink,#161412);font:700 12px var(--body)}.spbar span{text-transform:uppercase;letter-spacing:.06em;font-size:11px}.spbar b{font:22px var(--hd)}.spbar small{color:var(--mu);font-weight:400;margin-left:auto}table.snet tr.on td{font-weight:800;background:rgba(0,0,0,.06)}</style></head><body>
+.pbw{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;flex:none}.p2s{display:block;font:700 8.5px/1.1 var(--body);color:var(--mu);letter-spacing:.02em;margin-top:2px;white-space:nowrap}.row.col>.btn{flex:none}.ovb.est{opacity:.55}.spbar{display:flex;align-items:baseline;gap:8px;padding:8px 12px;border-bottom:2px solid var(--ink,#161412);font:700 12px var(--body)}.spbar span{text-transform:uppercase;letter-spacing:.06em;font-size:11px}.spbar b{font:22px var(--hd)}.spbar small{color:var(--mu);font-weight:400;margin-left:auto}table.snet tr.on td{font-weight:800;background:rgba(0,0,0,.06)}.mr41{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--ink,#161412);border:2px solid var(--ink,#161412);margin-top:8px}.mr41>div{background:var(--bg);padding:8px 6px;text-align:center}.mr41 b{display:block;font:22px var(--hd)}.mr41 span{display:block;font:700 10px var(--body);text-transform:uppercase;letter-spacing:.06em}
+</style></head><body>
 <div id="app"><header id="hd"></header><main id="main"></main><div id="cont"></div><nav id="tabs"></nav></div><div id="ov"></div><div id="toast" role="status"></div>
 <script>/* ===== TOUCHLINE 4.0 DATA: new leagues and second divisions (see the README files under data/) ===== */
 /* Touchline Liga Portugal data block, 2026-27, 18 clubs. DATA ONLY: merge as described in newleagues/README.md.
@@ -2876,11 +2877,53 @@ function trainCard41(p){if(!p||p.c!==S.my||!S)return'';var s=st41(),tp=s.train.p
  if(lo.length)h+='<div class="row"><select id="clq">'+lo.map(function(q){return'<option>'+q+'</option>'}).join('')+'</select><button class="btn ghost" data-a="tlearn" data-v="'+p.id+'">Learn position ('+CP41.learn+')</button></div>';
  return'<section class="card"><h3>Training</h3><p class="sm mu">Training points <b>'+tp+'</b>'+(p.vc===S.y?' · on a veteran programme':'')+'</p>'+h+'</section>'}
 function profileView(id){var h=profileView_42(id),p=P(id);if(p&&p.c===S.my){var t=trainCard41(p);var k=h.indexOf('<div class="tbl"><table class="dense"><thead><tr><th class="l">Season</th>');h=k>=0?h.slice(0,k)+t+h.slice(k):h+t}return h}
-function vClub(){var h=vClub_42();if(U.club==='staff')h+=staffView41();return h}
-function slotTick(sl){try{spTick40(sl);stTick41(sl)}catch(e){console.error(e)}return slotTick_41(sl)}
+function vClub_44(){var h=vClub_42();if(U.club==='staff')h+=staffView41();return h}
+function slotTick_44(sl){try{spTick40(sl);stTick41(sl)}catch(e){console.error(e)}return slotTick_41(sl)}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t)return;var a=t.dataset.a,v=t.dataset.v,r=null;
  if(a==='stup')r=stUp41(v);else if(a==='stdown')r=stDown41(v);else if(a==='csess')r=coachSession41();else if(a==='cdrill')r=coachDrill41();else if(a==='tfocus')r=trainFocus41(+v);else if(a==='tvet')r=trainVet41(+v);else if(a==='tlearn'){var sel=document.getElementById('clq');r=trainLearn41(+v,sel?sel.value:'')}else return;
  toast(r);if(U.ov)renderOv();else render()});
+
+/* ===== 4.1 manager record: career totals, trophy cabinet, by club, streaks ===== */
+function mr41(){if(!S.mr41)S.mr41={k:-1,cur:0,curW:0,un:null,win:null,cl:null};return S.mr41}
+function mrScan41(){const m=mr41(),R=S.myRes||[];const clubs=new Set((S.mgr&&S.mgr.clubs)||[S.my]);clubs.add(S.my);
+ for(const r of R){const k=r.y*200+r.sl;if(k<=m.k)continue;m.k=k;
+  const me=r.h===S.my?0:r.a===S.my?1:clubs.has(r.h)?0:clubs.has(r.a)?1:-1;if(me<0)continue;const c=me?r.a:r.h;
+  if(m.cl!==c){m.cur=0;m.curW=0;m.cl=c}
+  const gf=me?r.ag:r.hg,ga=me?r.hg:r.ag;
+  if(gf>=ga){m.cur++;if(!m.un||m.cur>m.un.n)m.un={n:m.cur,c,y:r.y}}else{m.cur=0}
+  if(gf>ga){m.curW++;if(!m.win||m.curW>m.win.n)m.win={n:m.curW,c,y:r.y}}else{m.curW=0}}
+ return m}
+function slotTick(sl){const r=slotTick_44(sl);try{mrScan41()}catch(e){console.error(e)}return r}
+function mrSeasons41(){const out=(S.hist||[]).map(x=>({y:x.y,c:x.club,pos:x.pos,W:x.W||0,D:x.D||0,L:x.L||0,Pts:x.Pts||0,GF:x.GF,GA:x.GA,tr:x.trophies||[],live:0}));
+ try{const t=S.sea&&S.sea.lg[C(S.my).lg].tbl[S.my];if(t&&t.P>0&&!out.some(x=>x.y===S.y))out.push({y:S.y,c:S.my,pos:myPos(),W:t.W,D:t.D,L:t.L,Pts:t.Pts,GF:t.GF,GA:t.GA,tr:[],live:1})}catch(e){}
+ return out}
+function pct41(w,n){return n?Math.round(w/n*100)+'%':'-'}
+function sy41(y){return y+'-'+String(y+1).slice(2)}
+function mrCard41(){const m=mrScan41(),ss=mrSeasons41();if(!ss.length)return'<section class="card"><h2>Manager record</h2><p class="sm mu">Your record starts after your first league match.</p></section>';
+ const tot=ss.reduce((a,x)=>{a.W+=x.W;a.D+=x.D;a.L+=x.L;if(x.GF!=null){a.GF+=x.GF;a.GA+=x.GA}return a},{W:0,D:0,L:0,GF:0,GA:0});const P=tot.W+tot.D+tot.L;
+ const tr={};ss.forEach(x=>x.tr.forEach(n=>{(tr[n]=tr[n]||[]).push(x.y)}));const nT=Object.values(tr).reduce((a,v)=>a+v.length,0);
+ const cl={};ss.forEach(x=>{const o=cl[x.c]=cl[x.c]||{c:x.c,n:0,W:0,D:0,L:0,best:99,t:0,y0:x.y};o.n++;o.W+=x.W;o.D+=x.D;o.L+=x.L;o.best=Math.min(o.best,x.pos||99);o.t+=x.tr.length});
+ const done=ss.filter(x=>!x.live);
+ const best=(f)=>done.length?done.slice().sort((a,b)=>f(b)-f(a))[0]:null;
+ const bP=best(x=>x.Pts),bW=best(x=>x.W),bG=done.some(x=>x.GF!=null)?best(x=>x.GF!=null?x.GF-x.GA:-999):null;
+ const tile=(v,l)=>'<div><b>'+v+'</b><span>'+l+'</span></div>';
+ let h='<section class="card"><h2>Manager record</h2><p class="sm mu">League matches, '+(ss.some(x=>x.live)?'including this season so far':'all seasons')+'.</p><div class="mr41">'
+  +tile(ss.length,ss.length===1?'Season':'Seasons')+tile(Object.keys(cl).length,Object.keys(cl).length===1?'Club':'Clubs')+tile(nT,nT===1?'Trophy':'Trophies')
+  +tile(tot.W+'-'+tot.D+'-'+tot.L,'W-D-L')+tile(pct41(tot.W,P),'Win rate')+tile(tot.GF+'-'+tot.GA,'Goals')+'</div></section>';
+ h+='<section class="card"><h2>Trophy cabinet</h2>'+(nT?'<ul class="nl">'+Object.entries(tr).sort((a,b)=>b[1].length-a[1].length).map(([n,ys])=>'<li><b>'+esc(n)+' ×'+ys.length+'</b> <span class="sm mu">'+ys.map(sy41).join(', ')+'</span></li>').join('')+'</ul>':'<p class="sm mu">No trophies yet.</p>')+'</section>';
+ h+='<section class="card np"><div class="ihd"><b>By club</b></div><div class="tbl"><table class="dense"><thead><tr><th class="l">Club</th><th>Seasons</th><th>W-D-L</th><th>Win%</th><th>Best</th><th>Trophies</th></tr></thead><tbody>'
+  +Object.values(cl).sort((a,b)=>a.y0-b.y0).map(o=>'<tr><td class="l">'+esc(C(o.c).short)+'</td><td>'+o.n+'</td><td>'+o.W+'-'+o.D+'-'+o.L+'</td><td>'+pct41(o.W,o.W+o.D+o.L)+'</td><td>'+(o.best<99?o.best+(o.best===1?'st':o.best===2?'nd':o.best===3?'rd':'th'):'-')+'</td><td>'+o.t+'</td></tr>').join('')+'</tbody></table></div></section>';
+ const li=(l,v)=>'<li>'+l+': '+v+'</li>';
+ h+='<section class="card"><h2>Season bests</h2><ul class="nl">'
+  +li('Most points',bP?bP.Pts+' ('+esc(C(bP.c).short)+', '+sy41(bP.y)+')':'-')
+  +li('Most wins',bW?bW.W+' ('+esc(C(bW.c).short)+', '+sy41(bW.y)+')':'-')
+  +li('Best goal difference',bG&&bG.GF!=null?(bG.GF-bG.GA>0?'+':'')+(bG.GF-bG.GA)+' ('+esc(C(bG.c).short)+', '+sy41(bG.y)+')':'-')
+  +li('Longest unbeaten run',m.un?m.un.n+' matches ('+esc(C(m.un.c).short)+', '+sy41(m.un.y)+')':'-')
+  +li('Longest winning run',m.win?m.win.n+' matches ('+esc(C(m.win.c).short)+', '+sy41(m.win.y)+')':'-')
+  +li('Current unbeaten run',m.cur+(m.cur===1?' match':' matches'))
+  +'</ul><p class="sm mu">Runs count all competitions.</p></section>';
+ return h}
+function vClub(){var h=vClub_44();if(U.club==='rec'){const i=h.indexOf('<section class="card"><h2>Records</h2>');if(i>=0)h=h.slice(0,i)+mrCard41()+h.slice(i);h=h.replace(/<li>Most points \(your clubs\):.*?<\/li>/,'').replace(/<li>Trophies won:.*?<\/li>/,'')}return h}
 
 boot40();
 </script>

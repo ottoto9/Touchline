@@ -36,6 +36,14 @@ Two new departments, found in Club › Staff:
 - Each department earns its own weekly points. Higher levels give more points and a higher cap.
 - **Costs:** upgrades are paid from the transfer budget. Upkeep is charged each summer, only for levels above your club's default.
 
+### Manager record
+New card at the top of Club › Records:
+- **Career totals:** seasons, clubs managed, trophies, league W-D-L, win rate and goals. It includes the current season so far.
+- **Trophy cabinet:** every trophy grouped by competition, with the seasons you won it.
+- **By club:** seasons, W-D-L, win rate, best finish and trophies for each club you've managed.
+- **Season bests:** most points, most wins, best goal difference, longest unbeaten run, longest winning run and your current unbeaten run.
+  - Runs count all competitions. In an existing save, they start from the most recent 80 matches.
+
 ### Other
 - Saves from 4.0 load automatically.
 - Fixed a layout bug where some buttons were stretched too wide.
