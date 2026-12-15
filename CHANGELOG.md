@@ -5,7 +5,7 @@
 ### Scouting
 - **Scour for talent** replaces the league sweep. You send your scout to a country instead of a league, and he covers its top two divisions: England, Spain, Germany, Italy and France report five top-flight players and three from the second tier. Portugal, the Netherlands, Belgium and the USA have one division, so they report six players. It costs 10 points, the same as a sweep.
 - Scour for talent only finds players you have no reports on. The old league sweep mostly turned up famous players you already had light reports on, so nothing new appeared.
-- Scouring the same country again finds different players.
+- Using Scour for talent on the same country again finds different players.
 - The scout report lists the players with their light-report ratings and marks second-division players with (D2). Tap a player to open his profile, or Open shortlist to see them all.
 - The report no longer reveals exact potential.
 
