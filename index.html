@@ -1171,7 +1171,7 @@ function newWorld(myClub,mgr){
    p.wg=(rwg?Math.max(1,Math.round(+rwg)):Math.max(1,Math.round(wageEst(p,c.lg,p.val)*(.9+R()*.2))));if(rwg)p.rw=1;
    S.P[p.id]=p;cl.sq.push(p.id)})});
  Object.values(S.P).forEach(p=>{if(C(p.c).lg===0)p.rc=Math.round(p.val*ri(3,6)*10)/10;else if(R()<.15)p.rc=Math.round(p.val*ri(2,4)*10)/10;});
- S.clubs.forEach(c=>setBudgets(c.i,true));finInit();optS();eqTick40();lwsInit40();potFix40();
+ S.clubs.forEach(c=>setBudgets(c.i,true));finInit();optS();eqTick40();lwsInit40();potFix40();S.sl40fix=1;
  newSeason(true);
  S.tac.xi=autoXI(S.my,S.tac.form);
  msg('board','Welcome to '+C(S.my).name,'The board welcomes you as manager. '+objText()+' Your transfer budget is '+fmtM(C(S.my).tb)+'. Use the budget slider on the Transfers screen to move money between transfers and wages.');
@@ -2488,7 +2488,7 @@ function exportCode40(){saveNow40();var j=SAVEJ;return GZ?gz(j).then(function(b)
 function importCode40(code){code=String(code||'').replace(/\s+/g,'');var m=/^TL4([ZJ]):([A-Za-z0-9+/=]+)$/.exec(code);if(!m)return Promise.reject(new Error('That is not a Touchline save code. Codes start with TL4.'));
  var p;try{var buf=unb64(m[2]);p=m[1]==='Z'?(GZ?gunz(buf).catch(function(){throw new Error('The code is damaged or incomplete.')}):Promise.reject(new Error('This browser cannot unpack compressed codes. Update iOS/Safari and try again.'))):Promise.resolve(new TextDecoder().decode(buf))}catch(e){return Promise.reject(new Error('The code is damaged or incomplete.'))}
  return p.then(function(j){var s;try{s=JSON.parse(j)}catch(e){throw new Error('The code is damaged or incomplete.')}if(!s||s.v!==VER||!s.clubs||!s.P)throw new Error('This code is not a Touchline career save.');
-  var keep=SAVEJ;SAVEJ=j;var sv=load();if(!sv){SAVEJ=keep;throw new Error('The save could not be loaded.')}S=sv;cupLink40(S.sea);try{potFix40()}catch(e){}saveNow40();return S})}
+  var keep=SAVEJ;SAVEJ=j;var sv=load();if(!sv){SAVEJ=keep;throw new Error('The save could not be loaded.')}S=sv;cupLink40(S.sea);try{potFix40();sliderRepair40()}catch(e){}saveNow40();return S})}
 function saveCard40(){var i=SAVEINFO;return '<section class="card"><h2>Save</h2><p class="sm mu">Your career saves on this device automatically after every Continue'+(i.store==='idb'?' (browser database'+(i.kb?', '+(i.kb>=1024?(i.kb/1024).toFixed(1)+' MB':i.kb+' KB')+(i.raw&&i.raw!==i.kb?' compressed':''):'')+')':i.store==='ls'?' (local storage)':'')+'.</p><button class="btn ghost full" data-a="savenow">Save now</button>'
  +'<h3 style="margin-top:14px">Back up or move your career</h3><p class="sm mu">iPhone and iPad Safari can delete a website\'s data after about a week without a visit. Export a save code now and then, keep it in Notes or Files, and import it here or on another device.</p>'
  +'<button class="btn ghost full" data-a="sxout">Export save code</button><button class="btn ghost full" data-a="sxin">Import save code</button></section>'}
@@ -2534,7 +2534,7 @@ function boot40(){var ls=null;try{ls=localStorage.getItem(SAVEKEY)}catch(e){}
    // move the 3.x save out of localStorage: write it to IndexedDB, read it back, and only then remove the old copy
    packSave(ls).then(function(rec){return idbDo('readwrite',function(st){return st.put(rec,'main')})}).then(function(){return idbDo('readonly',function(st){return st.get('main')})}).then(unpackSave)
     .then(function(back){if(back===ls){try{localStorage.removeItem(SAVEKEY)}catch(e){}SAVEINFO.store='idb'}}).catch(function(e){console.error('save move failed',e)})}
-  var sv=load();if(sv){S=sv;cupLink40(S.sea);try{lwsInit40();potFix40()}catch(e){}U.tab='hub'}render()})}
+  var sv=load();if(sv){S=sv;cupLink40(S.sea);try{lwsInit40();potFix40();sliderRepair40()}catch(e){}U.tab='hub'}render()})}
 
 
 /* ===== Touchline 3.5 tail ===== */
@@ -2713,6 +2713,18 @@ function xiView40(){var h=xiView40_0();var k=U.xsel||'';if(k[0]!=='x')return h;v
  var box='<section class="card ssug"><h3>Replace '+esc(p.n)+' ('+slot+')</h3>'+L.map(function(x,n){var bi=bench.indexOf(x.p.id),key=bi>=0?'b'+bi:'r'+x.p.id;return subRow40(x,slot,'xpick',key,n===0?'Best fit':bi>=0?'Bench':'Reserve')}).join('')+'<p class="sm mu">Or tap any player below, or drag.</p></section>';
  return h.replace('<p class="sm mu">Drag a player onto another','</section>'+box+'<section class="card" style="border-top:0;padding-top:0"><p class="sm mu">Drag a player onto another')}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=xpick]');if(!t||!U.xsel)return;xiSwap40(U.xsel,t.dataset.v)});
+/* ===== 4.1 budget slider: stays within the board's limits and never loses money ===== */
+function sliderRange40(){var c=C(S.my),bill=wageBill(S.my),T=Math.max(0,c.tb+(c.wb-bill)*52/1000);
+ var tbMax=Math.max(c.tb,boardTB(c,S.board.conf)),wbMax=Math.max(c.wb,Math.round(wcapOf(c)*(c.rev+eqA(c))*1000/52));
+ var hi=T,lo=Math.max(0,Math.min(hi,T-Math.max(0,wbMax-bill)*52/1000));return{c:c,bill:bill,T:T,lo:lo,hi:hi}}
+function sliderSplit40(pct){var r=sliderRange40(),tb=r1(clamp(r.T*pct/100,r.lo,r.hi));return{tb:tb,wb:Math.round(r.bill+(r.T-tb)*1000/52),r:r}}
+function applySlider(pct){var x=sliderSplit40(pct),c=x.r.c;c.tb=x.tb;c.wb=x.wb}
+function budgetPanel(){var r=sliderRange40(),c=r.c,pct=r.T>0?Math.round(c.tb/r.T*100):100,lo=r.T>0?Math.floor(r.lo/r.T*100):0,hi=r.T>0?Math.ceil(r.hi/r.T*100):100;
+ var lim=[];if(lo>0)lim.push('wages cannot go above '+fmtK(r.bill+(r.T-r.lo)*1000/52)+' (wage cap)');
+ return '<section class="card"><h2>Budget</h2><div class="bsl"><div><span>Transfer</span><b id="bT">'+fmtM(c.tb)+'</b></div><div class="r"><span>Wage budget</span><b id="bW">'+fmtK(c.wb)+'</b></div></div><input type="range" min="0" max="100" value="'+pct+'" data-a="slider" id="slider" aria-label="Budget split"'+(r.T<=0?' disabled':'')+'><div class="sm mu">Current wage bill '+fmtK(r.bill)+' · total to split '+fmtM(r.T)+' (wage room counted over 52 weeks). Slide left for more wages, right for more transfer money.'+(lim.length?' Limits: '+lim.join('; ')+'.':'')+(r.T<=0.5?' <b>Nothing left to split until money comes in from sales or the next season.</b>':'')+'</div></section>'}
+document.addEventListener('input',function(ev){var t=ev.target;if(!t||t.id!=='slider')return;var x=sliderSplit40(+t.value);var a=document.getElementById('bT'),b=document.getElementById('bW');if(a)a.textContent=fmtM(x.tb);if(b)b.textContent=fmtK(x.wb)});
+/* one-off repair for budgets lost to the old slider: give back what the board can release */
+function sliderRepair40(){if(!S||S.sl40fix)return;S.sl40fix=1;var c=C(S.my);if(!c)return;var b=boardTB(c,S.board.conf);if(c.tb<b)c.tb=r1(b)}
 boot40();
 </script>
 </body></html>
