@@ -1,5 +1,20 @@
 # Changelog
 
+## Unreleased
+
+### Club Ops
+- New **Club Ops** tab in the bottom bar. It brings together everything you invest in off the pitch: Coaching, Training and Scouting.
+- The overview shows each department's level, its points and what it costs compared with your usual staff. Tap a card to manage it.
+- The scouting network and league sweeps moved here from Transfers › Scouts. The scouting-points bar on Transfers links straight to it.
+- Club › Staff is gone; coaching and training now live in Club Ops.
+
+### Mail on Home
+- The Inbox tab is gone. Mail is now part of Home.
+- **Needs you:** up to three messages waiting on a decision, each with a Respond button, plus a count of the rest.
+- **Latest mail:** the four newest messages, with a link to all mail.
+- All mail has filters: Needs you, Transfers, Scouting and Club.
+- The unread badge sits on the Home tab. Sims that stop for a decision now open on Home.
+
 ## 4.4.1
 
 ### Match screen
