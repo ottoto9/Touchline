@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+### Transfers
+- **Pull out of talks:** a new button in any transfer or pre-contract negotiation ends the talks after you confirm. The club or agent won't reopen talks for 7 days during the window.
+
 ## 4.3
 
 ### Transfer windows, day by day

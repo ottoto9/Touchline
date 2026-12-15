@@ -3108,9 +3108,9 @@ function allNegs50(){var a=[],m=negs50();if(S.neg&&!S.neg.renew)a.push(S.neg);fo
 function negOn50(pid){return allNegs50().some(function(n){return n.pid===pid&&act50(n)})}
 function stash50(pid,renew){var n=S.neg;if(n&&!n.renew&&(n.pid!==pid||!!renew)&&(act50(n)||inWindow(S.slot))){negs50()[n.pid]=n;S.neg=null}}
 function pull50(pid){var m=negs50(),n=m[pid];if(n&&act50(n)){delete m[pid];S.neg=n;return n}return null}
-function startNeg(pid,renew){stash50(pid,renew);if(!renew&&!(S.neg&&S.neg.pid===pid)&&pull50(pid))return null;
+function startNeg(pid,renew){if(!renew){var cd=po51(pid);if(cd)return cd}stash50(pid,renew);if(!renew&&!(S.neg&&S.neg.pid===pid)&&pull50(pid))return null;
  var e=startNeg_50(pid,renew);if(!e&&S.neg&&!S.neg.renew){delete negs50()[pid];if(S.neg.from==null){var p=P(pid);S.neg.from=p?p.c:null}}return e}
-function startPre46(pid){stash50(pid,false);if(!(S.neg&&S.neg.pid===pid)&&pull50(pid))return null;
+function startPre46(pid){var cd=po51(pid);if(cd)return cd;stash50(pid,false);if(!(S.neg&&S.neg.pid===pid)&&pull50(pid))return null;
  var e=startPre46_50(pid);if(!e&&S.neg){delete negs50()[pid];if(S.neg.from==null){var p=P(pid);S.neg.from=p?p.c:null}}return e}
 function openNeg50(pid){if(!(S.neg&&S.neg.pid===pid)){stash50(pid,false);if(!pull50(pid)){var n=negs50()[pid];if(n){delete negs50()[pid];S.neg=n}}}
  if(!S.neg||S.neg.pid!==pid){toast('Those talks have ended.');render();return}U.ov={t:'neg'};renderOv()}
@@ -3195,6 +3195,22 @@ function negView(){var h=negView_50(),n=S.neg;if(!n||n.renew)return h;
  return h}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a="tw50"],[data-a="tw50o"]');if(!t||!S)return;
  if(t.dataset.a==='tw50')twSim50(t.dataset.v);else{U.tab=U.tab||'hub';openNeg50(+t.dataset.v)}});
+
+/* ===== pull out of talks ===== */
+var PO51={days:7};
+function poKey51(){return S.y*1000+today50()}
+function po51(pid){var m=S.po51;if(!m||!m[pid])return null;var left=m[pid]-poKey51();if(left<=0||!inWindow(S.slot)){delete m[pid];return null}var p=P(pid);
+ return(p&&p.c>=0?C(p.c).name+' will not reopen talks about '+p.n:p.n+"'s agent will not reopen talks")+' for '+left+' more day'+(left===1?'':'s')+' after we pulled out.'}
+function pullOut51(pid){var n=S.neg&&S.neg.pid===pid?S.neg:negs50()[pid];if(!n||!act50(n)||n.renew)return;var p=P(pid);
+ n.stage='dead';n.wait=null;n.log.push('You pulled out of talks.');if(inWindow(S.slot)){S.po51=S.po51||{};S.po51[pid]=poKey51()+PO51.days}
+ S.inbox.forEach(function(m){if(m.act==='neg50'&&m.data&&m.data.pid===pid)m.done=1});
+ if(S.neg===n)S.neg=null;delete negs50()[pid];U.px51=null;save();U.ov=null;render();toast('Pulled out of talks for '+(p?p.n:'the player')+'.')}
+var negView_51=negView;negView=function(){var h=negView_51(),n=S.neg;if(!n||n.renew||!act50(n))return h;
+ var b=U.px51===n.pid?'<div class="row"><button class="btn full" data-a="tw51x" data-v="'+n.pid+'" style="background:#9e3a3a;border-color:#9e3a3a">Confirm: pull out</button><button class="btn ghost" data-a="tw51n">Keep talking</button></div><p class="sm mu">'+(inWindow(S.slot)?'They will not reopen talks for '+PO51.days+' days.':'')+'</p>':
+  '<button class="btn ghost full" data-a="tw51p" data-v="'+n.pid+'">Pull out of talks</button>';
+ var k=h.lastIndexOf('<ul class="log">');return k<0?h+b:h.slice(0,k)+b+h.slice(k)};
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a^="tw51"]');if(!t||!S)return;var a=t.dataset.a;
+ if(a==='tw51p'){U.px51=+t.dataset.v;renderOv()}else if(a==='tw51n'){U.px51=null;renderOv()}else if(a==='tw51x')pullOut51(+t.dataset.v)});
 
 boot40();
 </script>
