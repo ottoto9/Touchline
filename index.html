@@ -1188,7 +1188,7 @@ function assister0(xi,ex){const c=xi.filter(i=>i&&i!==ex);return pickW(c,p=>AW[p
 function benchSubs(ci,xi,n){const s=new Set(xi);return shuffle(C(ci).sq.filter(id=>!s.has(id)&&avail(P(id))&&P(id).pos!=='GK')).slice(0,n)}
 /* AI / quick match. Returns result object */
 function quickMatch(h,a,o){o=o||{};const hm=h===S.my,am=a===S.my;
- const fh=hm?S.tac.form:'4-3-3',fa=am?S.tac.form:'4-3-3';const xh=hm?validXI():autoXI(h,fh),xa=am?validXI():autoXI(a,fa);
+ const fh=hm?S.tac.form:'4-3-3',fa=am?S.tac.form:'4-3-3';const xh=hm?validXI():lightXI(h,fh),xa=am?validXI():lightXI(a,fa);
  const sh=teamStr(h,xh,fh),sa=teamStr(a,xa,fa);
  const mh=hm?modsFor(S.tac.form,S.tac.ment):null,ma=am?modsFor(S.tac.form,S.tac.ment):null;
  const [lh,la]=lambdas(sh,sa,o.neutral,mh,ma);const hg=poisson(lh),ag=poisson(la);
@@ -1690,7 +1690,7 @@ document.addEventListener('click',ev=>{const t=ev.target.closest('[data-a]');if(
  case'speed':M.speed=+v;break;case'dosub':{const off=+$('#subOff').value,on=+$('#subOn').value;if(on)sub(off,on);renderOv();break}
  case'half2':{const s=M.me;M.f[s]=$('#htF').value;M.mt[s]=$('#htM').value;resumeSecondHalf();break}
  case'matchdone':U.ov=null;M=null;render();break;
- case'savenow':toast(save()?'Saved':'Save failed');break;
+ case'savenow':toast(saveNow40()?'Saved':'Save failed');break;
  case'newcareer':if(confirm('Start a new career? This replaces your current save.')){S=null;wipeSave40();render()}break;
  case'loadgame':S=load();U.tab='hub';render();break;
  case'nl':NEWC.l=+v;NEWC.c=null;NEWC.name=($('#mgrName')||{}).value||'';render();break;
@@ -1865,7 +1865,7 @@ function scorer(xi){var r=R();if(r<.10){LASTGT='pen';var t=penTaker(xi);if(t)ret
 function subScorer(l){LASTGT='op';return pickW(l,function(p){return SW2[p.pos]*Math.pow((p.pos==='GK'?20:p.st[1])/70,3)})}
 function assister(xi,s){if(LASTGT==='pen')return null;if(LASTGT==='sp')return pickW(xi.filter(function(i){return i&&i!==s}),function(p){return p.pos==='GK'?0:Math.pow(p.st[2]/70,3)});return pickW(xi.filter(function(i){return i&&i!==s}),function(p){return AW[p.pos]*Math.pow((p.pos==='GK'?30:p.st[2])/70,3.2)})}
 function quickMatch(h,a,o){o=o||{};var hm=h===S.my,am=a===S.my;
- var fh=hm?S.tac.form:'4-3-3',fa=am?S.tac.form:'4-3-3';var xh=hm?validXI():autoXI(h,fh),xa=am?validXI():autoXI(a,fa);
+ var fh=hm?S.tac.form:'4-3-3',fa=am?S.tac.form:'4-3-3';var xh=hm?validXI():lightXI(h,fh),xa=am?validXI():lightXI(a,fa);
  var sh=teamStr(h,xh,fh),sa=teamStr(a,xa,fa);var mh=hm?modsFor(S.tac.form,S.tac.ment):null,ma=am?modsFor(S.tac.form,S.tac.ment):null;
  var lam=lambdas(sh,sa,o.neutral,mh,ma),lh=lam[0],la=lam[1];var hg=poisson(lh),ag=poisson(la),h0=hg,a0=ag,et=0,pw=null;
  if(o.agg&&o.agg[0]+hg===o.agg[1]+ag){et=1;hg+=poisson(lh/3);ag+=poisson(la/3);if(o.agg[0]+hg===o.agg[1]+ag)pw=penWinner(h,a)}
@@ -2400,23 +2400,33 @@ function gunz(buf){return new Response(new Blob([buf]).stream().pipeThrough(new 
 function packSave(str){return GZ?gz(str).then(function(b){return{z:1,d:b,v:VER,t:Date.now()}}):Promise.resolve({z:0,d:str,v:VER,t:Date.now()})}
 function unpackSave(rec){if(!rec)return Promise.resolve(null);if(typeof rec==='string')return Promise.resolve(rec);return rec.z?gunz(rec.d):Promise.resolve(rec.d)}
 function serial40(){return JSON.stringify(S,function(k,v){return k==='val'?undefined:typeof v==='number'&&!Number.isInteger(v)?Math.round(v*100)/100:v})}
-function save(){if(!S)return 0;try{SAVEJ=serial40()}catch(e){console.error(e);toast('Save failed');return 0}queueWrite40();return 1}
+/* saving serialises the whole world (4-6 MB), so it runs just after the screen updates; leaving the page saves at once */
+var SVT=null;
+function save(){if(!S)return 0;if(!SVT)SVT=setTimeout(saveNow40,60);return 1}
+function saveNow40(){if(SVT){clearTimeout(SVT);SVT=null}if(!S)return 0;try{SAVEJ=serial40()}catch(e){console.error(e);toast('Save failed');return 0}queueWrite40();return 1}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden'&&SVT)saveNow40()});
+window.addEventListener('pagehide',function(){if(SVT)saveNow40()});
+/* light sim: an AI club's best eleven only changes when its squad, ratings or injuries do, so reuse it */
+var XIC={};
+function lightXI(ci,form){if(ci===S.my)return autoXI(ci,form);var sq=C(ci).sq,sig=sq.length+':'+sq.reduce(function(a,id){return a+id},0),k=ci+'|'+form,c=XIC[k],t=S.y*100+S.slot;
+ if(c&&c.sig===sig&&t-c.t>=0&&t-c.t<8&&c.xi.every(function(id){var p=id==null?null:S.P[id];return id==null||(p&&p.c===ci&&avail(p))}))return c.xi.slice();
+ var xi=autoXI(ci,form);XIC[k]={t:t,sig:sig,xi:xi.slice()};return xi}
 function queueWrite40(){if(SVBUSY){SVQ=1;return}SVBUSY=1;SVQ=0;var j=SAVEJ;
  packSave(j).then(function(rec){return idbDo('readwrite',function(st){return st.put(rec,'main')}).then(function(){SAVEINFO={store:'idb',kb:Math.round((rec.z?rec.d.byteLength:j.length)/1024),raw:Math.round(j.length/1024),at:Date.now()}})})
  .catch(function(e){console.error(e);try{localStorage.setItem(SAVEKEY,j);SAVEINFO={store:'ls',kb:Math.round(j.length/1024),at:Date.now()}}catch(e2){toast('Save failed: this browser has no room for the save. Export a save code from Club > Settings.')}})
  .then(function(){SVBUSY=0;if(SVQ)queueWrite40()})}
-function load0(){if(!SAVEJ)return null;try{var s=JSON.parse(SAVEJ);if(!s||s.v!==VER)return null;try{migrate31(s)}catch(e){}return s}catch(e){return null}}
+function load0(){if(SVT&&S)saveNow40();if(!SAVEJ)return null;try{var s=JSON.parse(SAVEJ);if(!s||s.v!==VER)return null;try{migrate31(s)}catch(e){}return s}catch(e){return null}}
 function wipeSave40(){SAVEJ=null;try{localStorage.removeItem(SAVEKEY)}catch(e){}idbDo('readwrite',function(st){return st.delete('main')}).catch(function(){})}
 /* drop old detail nobody reads so the save stays small */
 function trimSave40(){var y=S.y;Object.values(S.P).forEach(function(p){if(p.ih&&p.ih.length){p.ih=p.ih.filter(function(x){return x.y>=y-3});if(!p.ih.length)delete p.ih}
   if(p.hist&&p.hist.length>8&&p.c!==S.my)p.hist=p.hist.slice(-8)});if(S.injLog&&S.injLog.length>200)S.injLog=S.injLog.slice(-200)}
 function b64(buf){var u=new Uint8Array(buf),s='',CH=0x8000;for(var i=0;i<u.length;i+=CH)s+=String.fromCharCode.apply(null,u.subarray(i,i+CH));return btoa(s)}
 function unb64(t){var s=atob(t),u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u.buffer}
-function exportCode40(){save();var j=SAVEJ;return GZ?gz(j).then(function(b){return'TL4Z:'+b64(b)}):Promise.resolve('TL4J:'+b64(new TextEncoder().encode(j)))}
+function exportCode40(){saveNow40();var j=SAVEJ;return GZ?gz(j).then(function(b){return'TL4Z:'+b64(b)}):Promise.resolve('TL4J:'+b64(new TextEncoder().encode(j)))}
 function importCode40(code){code=String(code||'').replace(/\s+/g,'');var m=/^TL4([ZJ]):([A-Za-z0-9+/=]+)$/.exec(code);if(!m)return Promise.reject(new Error('That is not a Touchline save code. Codes start with TL4.'));
  var p;try{var buf=unb64(m[2]);p=m[1]==='Z'?(GZ?gunz(buf).catch(function(){throw new Error('The code is damaged or incomplete.')}):Promise.reject(new Error('This browser cannot unpack compressed codes. Update iOS/Safari and try again.'))):Promise.resolve(new TextDecoder().decode(buf))}catch(e){return Promise.reject(new Error('The code is damaged or incomplete.'))}
  return p.then(function(j){var s;try{s=JSON.parse(j)}catch(e){throw new Error('The code is damaged or incomplete.')}if(!s||s.v!==VER||!s.clubs||!s.P)throw new Error('This code is not a Touchline career save.');
-  var keep=SAVEJ;SAVEJ=j;var sv=load();if(!sv){SAVEJ=keep;throw new Error('The save could not be loaded.')}S=sv;cupLink40(S.sea);save();return S})}
+  var keep=SAVEJ;SAVEJ=j;var sv=load();if(!sv){SAVEJ=keep;throw new Error('The save could not be loaded.')}S=sv;cupLink40(S.sea);saveNow40();return S})}
 function saveCard40(){var i=SAVEINFO;return '<section class="card"><h2>Save</h2><p class="sm mu">Your career saves on this device automatically after every Continue'+(i.store==='idb'?' (browser database'+(i.kb?', '+(i.kb>=1024?(i.kb/1024).toFixed(1)+' MB':i.kb+' KB')+(i.raw&&i.raw!==i.kb?' compressed':''):'')+')':i.store==='ls'?' (local storage)':'')+'.</p><button class="btn ghost full" data-a="savenow">Save now</button>'
  +'<h3 style="margin-top:14px">Back up or move your career</h3><p class="sm mu">iPhone and iPad Safari can delete a website\'s data after about a week without a visit. Export a save code now and then, keep it in Notes or Files, and import it here or on another device.</p>'
  +'<button class="btn ghost full" data-a="sxout">Export save code</button><button class="btn ghost full" data-a="sxin">Import save code</button></section>'}
