@@ -1497,7 +1497,7 @@ function newYear(){loansSeasonEnd();const y=S.y;
   const retire=(p.a>=36&&R()<.6)||(p.a>=34&&p.ovr<68&&R()<.5)||p.a>=40;
   if(retire){if(p.c>=0)C(p.c).sq=C(p.c).sq.filter(i=>i!==p.id);if(p.c===S.my)msg('player',p.n+' retires','After a long career, '+p.n+' has hung up his boots.');delete S.P[p.id];return}
   if(p.ce<=y+1&&p.c>=0){if(p.c===S.my){C(p.c).sq=C(p.c).sq.filter(i=>i!==p.id);p.c=-1;msg('contract',p.n+' leaves on a free','His contract has expired.')}
-   else{const c0=C(p.c),over=wageBill(c0.i)*52/1000>wcapOf(c0)*c0.rev;/* 4.0: AI renewals follow the wage cap too */if(R()<(over?.6:.8)||c0.sq.length<=20){p.ce=y+1+ri(1,4);if(!over)p.wg=Math.round(Math.max(p.wg,wageEst(p,c0.lg)*(.95+R()*.2)))}else{c0.sq=c0.sq.filter(i=>i!==p.id);p.c=-1}}}
+   else{const c0=C(p.c),over=wageBill(c0.i)*52/1000>wcapOf(c0)*c0.rev;/* 4.0: AI renewals follow the wage cap too */if(R()<renewP43(p,c0,over)||c0.sq.length<=20){p.ce=y+1+ri(1,4);if(!over)p.wg=Math.round(Math.max(p.wg,wageEst(p,c0.lg)*(.95+R()*.2)))}else{c0.sq=c0.sq.filter(i=>i!==p.id);p.c=-1}}}
   if(p.c===-1&&p.a>=33&&R()<.5)delete S.P[p.id];});
  _ids=null;
  // AI clubs fill squads with youth / free agents
@@ -2893,7 +2893,7 @@ function mrScan41(){const m=mr41(),R=S.myRes||[];const clubs=new Set((S.mgr&&S.m
   if(gf>=ga){m.cur++;if(!m.un||m.cur>m.un.n)m.un={n:m.cur,c,y:r.y}}else{m.cur=0}
   if(gf>ga){m.curW++;if(!m.win||m.curW>m.win.n)m.win={n:m.curW,c,y:r.y}}else{m.curW=0}}
  return m}
-function slotTick(sl){const r=slotTick_44(sl);try{mrScan41()}catch(e){console.error(e)}return r}
+function slotTick(sl){const r=slotTick_44(sl);try{mrScan41()}catch(e){console.error(e)}try{faMarket43(sl)}catch(e){console.error(e)}return r}
 function mrSeasons41(){const out=(S.hist||[]).map(x=>({y:x.y,c:x.club,pos:x.pos,W:x.W||0,D:x.D||0,L:x.L||0,Pts:x.Pts||0,GF:x.GF,GA:x.GA,tr:x.trophies||[],live:0}));
  try{const t=S.sea&&S.sea.lg[C(S.my).lg].tbl[S.my];if(t&&t.P>0&&!out.some(x=>x.y===S.y))out.push({y:S.y,c:S.my,pos:myPos(),W:t.W,D:t.D,L:t.L,Pts:t.Pts,GF:t.GF,GA:t.GA,tr:[],live:1})}catch(e){}
  return out}
@@ -2924,6 +2924,25 @@ function mrCard41(){const m=mrScan41(),ss=mrSeasons41();if(!ss.length)return'<se
   +'</ul><p class="sm mu">Runs count all competitions.</p></section>';
  return h}
 function vClub(){var h=vClub_44();if(U.club==='rec'){const i=h.indexOf('<section class="card"><h2>Records</h2>');if(i>=0)h=h.slice(0,i)+mrCard41()+h.slice(i);h=h.replace(/<li>Most points \(your clubs\):.*?<\/li>/,'').replace(/<li>Trophies won:.*?<\/li>/,'')}return h}
+
+/* ===== 4.1 contracts: AI clubs keep their key players; good free agents get signed ===== */
+function renewP43(p,c,over){const rk=rankIn(p,c.i);let b=rk<11?.98:rk<16?.88:.65;
+ if(p.a>=33)b*=.75;else if(p.a>=31)b*=.9;
+ if(p.a<=23&&p.pot>=p.ovr+5)b=Math.max(b,.9);
+ if(over)b*=rk<11?.95:.8;return b}
+function faFits43(p,ci){const c=C(ci);if(ci===S.my||c.sq.length>=28)return false;
+ if(p.ovr<clubNeedsOvr(ci)+1)return false;
+ const w=wageEst(p,c.lg)*1.1;return (wageBill(ci)+w)*52/1000<=wcapOf(c)*c.rev}
+function faPick43(p){const cand=S.clubs.filter(c=>faFits43(p,c.i));if(!cand.length)return null;
+ const wt=cand.map(c=>Math.pow(2,clubRep(c.i)));let r=R()*wt.reduce((a,b)=>a+b,0),k=0;while(k<cand.length-1&&(r-=wt[k])>0)k++;return cand[k]}
+function faSign43(p){const c=faPick43(p);if(!c)return 0;doTransfer(p,c.i,0,true,Math.round(wageEst(p,c.lg)*(1+R()*.25)));return 1}
+function faMarket43(sl){
+ if(sl<=17&&S.fa43y!==S.y){S.fa43y=S.y;/* pre-contracts: most good players leaving on a free have already agreed a move */
+  Object.values(S.P).filter(p=>p.c===-1&&p.ovr>=78&&!(S.neg&&S.neg.pid===p.id)).sort((a,b)=>b.ovr-a.ovr).forEach(p=>{if(R()<.7)faSign43(p)})}
+ if(!(sl>=2&&sl<=17)&&!(sl>=53&&sl<=61))return;
+ const fa=Object.values(S.P).filter(p=>p.c===-1&&p.ovr>=65&&!(S.neg&&S.neg.pid===p.id)).sort((a,b)=>b.ovr-a.ovr).slice(0,60);
+ for(const p of fa){if(R()>.2)continue;
+  faSign43(p)}}
 
 boot40();
 </script>
