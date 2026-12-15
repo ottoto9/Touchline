@@ -1,0 +1,575 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Martin Valjent,Mallorca,D,30,Slovakia,,,,2029-06-30,Active,,CB,2025-01-16,1,1,/player/martin-valjent-35044/,,EUR
+David López,Girona,D,36,Spain,,,,2027-06-30,Active,,CB,2026-07-17,1,1,/player/david-lopez-32790/,,EUR
+Carles Pérez,Girona,F,28,Spain,,,,2027-06-30,Active,,RW,2026-09-03,1,1,/player/carles-perez-35842/,,EUR
+Donny van de Beek,Girona,M,29,Netherlands,,,,2028-06-30,Active,,CM,2024-07-11,1,1,/player/donny-van-de-beek-35538/,,EUR
+Bryan Gil,Girona,F,25,Spain,,,,2030-06-30,Active,,LW,2025-09-01,1,1,/player/bryan-gil-36933/,,EUR
+Álex Moreno,Girona,D,33,Spain,,,,2027-06-30,Active,,LB,2025-08-22,1,1,/player/alex-moreno-34128/,,EUR
+Sergi Darder,Mallorca,M,32,Spain,,,,2028-06-30,Active,,CM,2023-08-11,1,1,/player/sergi-darder-34325/,,EUR
+Vladyslav Vanat,Girona,F,24,Ukraine,,,,2030-06-30,Active,,CF,2025-09-01,1,1,/player/vladyslav-vanat-37260/,,EUR
+Fran Beltrán,Girona,M,27,Spain,,,,2030-06-30,Active,,CM,2026-01-20,1,1,/player/fran-beltran-36194/,,EUR
+Stanko Juric,Valladolid,M,30,Croatia,,,,2027-06-30,Active,,DM,2024-07-01,1,1,/player/stanko-juric-35293/,,EUR
+Rubén Alcaraz,Granada,M,35,Spain,,,,2027-06-30,Active,,CM,2026-04-10,1,1,/player/ruben-alcaraz-33359/,,EUR
+Alberto Moreno,Mallorca,D,34,Spain,,,,2027-06-30,Active,,LB,2026-08-24,1,1,/player/alberto-moreno-33790/,,EUR
+Álvaro Morata,Leganes,F,33,Spain,,,,2027-06-30,Loan,,CF,2026-08-28,1,1,/player/alvaro-morata-33900/,,EUR
+Sandro Ramírez,Las Palmas,F,31,Spain,,,,2027-06-30,Active,,CF,2026-06-22,1,1,/player/sandro-ramirez-34889/,,EUR
+Aarón Escandell,Real Oviedo,GK,30,Spain,,,,2029-06-30,Active,,GK,2026-07-30,1,1,/player/aaron-escandell-34969/,,EUR
+Gerard Gumbau,Granada,M,31,Spain,,,,2027-06-30,Active,,DM,2023-07-27,1,1,/player/gerard-gumbau-34686/,,EUR
+Abel Ruiz,Girona,F,26,Spain,,,,2029-06-30,Active,,CF,2024-07-01,1,1,/player/abel-ruiz-36553/,,EUR
+Benedikt Gimber,Granada,D,29,Germany,,,,2028-06-30,Active,,CB,2026-08-19,1,1,/player/benedikt-gimber-35480/,,EUR
+Dani Calvo,Real Oviedo,D,32,Spain,,,,2027-06-30,Active,,CB,2023-02-24,1,1,/player/dani-calvo-34425/,,EUR
+Adam Buksa,Mallorca,F,30,Poland,,,,2027-06-30,Loan,,CF,2026-08-23,1,1,/player/adam-buksa-35258/,,EUR
+Josep Cerdà,Mallorca,F,23,Spain,,,,2030-06-30,Active,,LW,2026-08-07,1,1,/player/josep-cerda-37656/,,EUR
+Yassine Kechta,Leganes,M,24,Morocco,,,,2030-06-30,Active,,CM,2026-07-12,1,1,/player/yassine-kechta-37312/,,EUR
+Alberto Reina,Real Oviedo,M,28,Spain,,,,2027-06-30,Active,,CM,2025-07-06,1,1,/player/alberto-reina-35753/,,EUR
+Antonio Raíllo,Mallorca,D,34,Spain,,,,2027-06-30,Active,,CB,2026-01-13,1,1,/player/antonio-raillo-33519/,,EUR
+Sergio López,Granada,D,27,Spain,,,,2028-06-30,Active,,RB,2026-07-24,1,1,/player/sergio-lopez-36258/,,EUR
+Portu,Girona,F,34,Spain,,,,2027-06-30,Active,,RW,2023-09-01,1,1,/player/portu-33745/,,EUR
+Miguel Rubio,Valladolid,D,28,Spain,,,,2030-06-30,Active,,CB,2026-08-22,1,1,/player/miguel-rubio-35865/,,EUR
+Iván Alejo,Valladolid,D,31,Spain,,,,2027-06-30,Active,,RB,2025-07-09,1,1,/player/ivan-alejo-34740/,,EUR
+Unai Hernández,Girona,M,21,Spain,,,,2027-06-30,Loan,,CM,2026-08-14,1,1,/player/unai-hernandez-38335/,,EUR
+Juanmi Latasa,Valladolid,F,25,Spain,,,,2029-06-30,Active,,CF,2024-08-14,1,1,/player/juanmi-latasa-36973/,,EUR
+Julien Ponceau,Valladolid,M,25,France,,,,2028-06-30,Active,,CM,2025-07-19,1,1,/player/julien-ponceau-36858/,,EUR
+David Costas,Real Oviedo,D,31,Spain,,,,2028-06-30,Active,,CB,2026-01-15,1,1,/player/david-costas-34784/,,EUR
+Diego Pampín,Granada,D,26,Spain,,,,2027-06-30,Active,,LB,2026-07-25,1,1,/player/diego-pampin-36600/,,EUR
+Zito Luvumbo,Mallorca,F,24,Angola,,,,2027-06-30,Loan,,RW,2026-07-11,1,1,/player/zito-luvumbo-37324/,,EUR
+Rodrigo Ely,Almeria,D,32,Brazil,,,,2028-06-30,Active,,CB,2026-02-02,1,1,/player/rodrigo-ely-34276/,,EUR
+Nacho Vidal,Real Oviedo,D,31,Spain,,,,2027-06-30,Active,,RB,2025-01-22,1,1,/player/nacho-vidal-34723/,,EUR
+Mikel Vesga,Almeria,M,33,Spain,,,,2029-06-30,Active,,DM,2026-08-02,1,1,/player/mikel-vesga-34067/,,EUR
+Javi Muñoz,Almeria,M,31,Spain,,,,2028-06-30,Active,,CM,2026-08-28,1,1,/player/javi-munoz-34758/,,EUR
+Aïmen Moueffek,Cadiz,M,25,Morocco,,,,2027-06-30,Loan,,CM,2026-08-31,1,1,/player/aimen-moueffek-36990/,,EUR
+Adrián Fuentes,Mallorca,F,30,Spain,,,,2030-06-30,Active,,CF,2026-07-01,1,1,/player/adrian-fuentes-35263/,,EUR
+Paulo Gazzaniga,Girona,GK,34,Argentina,,,,2027-06-30,Active,,GK,2024-02-14,1,1,/player/paulo-gazzaniga-33605/,,EUR
+Toni Lato,Mallorca,D,28,Spain,,,,2027-06-30,Active,,LB,2023-07-01,1,1,/player/toni-lato-35755/,,EUR
+Ilyas Chaira,Real Oviedo,F,25,Morocco,,,,2028-06-30,Active,,LW,2025-07-11,1,1,/player/ilyas-chaira-36924/,,EUR
+Baïla Diallo,Granada,D,25,Senegal,,,,2028-06-30,Active,,LB,2025-07-03,1,1,/player/baila-diallo-37066/,,EUR
+Antonio Sánchez,Mallorca,M,29,Spain,,,,2027-06-30,Active,,CM,2024-03-27,1,1,/player/antonio-sanchez-35542/,,EUR
+Arnau Puigmal,Mallorca,F,25,Spain,,,,2029-06-30,Active,,RW,2026-07-07,1,1,/player/arnau-puigmal-36901/,,EUR
+Arnau Tenas,Mallorca,GK,25,Spain,,,,2027-06-30,Loan,,GK,2026-07-25,1,1,/player/arnau-tenas-37041/,,EUR
+Alejandro Marqués,Granada,F,26,Venezuela,,,,2027-06-30,Active,,CF,2026-07-24,1,1,/player/alejandro-marques-36742/,,EUR
+Iván Jaime,Las Palmas,F,25,Spain,,,,2027-06-30,Loan,,AM,2026-08-20,1,1,/player/ivan-jaime-36795/,,EUR
+Abdoul Kader Bamba,Granada,F,32,France,,,,2028-06-30,Active,,LW,2026-07-23,1,1,/player/abdoul-kader-bamba-34479/,,EUR
+Jorge Pascual,Granada,F,23,Spain,,,,2028-06-30,Active,,CF,2025-07-30,1,1,/player/jorge-pascual-37720/,,EUR
+Sergio Ruiz,Las Palmas,M,31,Spain,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/sergio-ruiz-34684/,,EUR
+Jon Morcillo,Almeria,F,27,Spain,,,,2030-06-30,Active,,LW,2026-01-15,1,1,/player/jon-morcillo-36053/,,EUR
+Mateu Morey Bauzà,Girona,D,26,Spain,,,,2029-06-30,Active,,RB,2026-08-31,1,1,/player/mateu-morey-bauza-36587/,,EUR
+Nico Melamed,Almeria,F,25,Spain,,,,2030-06-30,Active,,AM,2024-07-03,1,1,/player/nico-melamed-36992/,,EUR
+Raúl Lizoain,Granada,GK,35,Spain,,,,2028-06-30,Active,,GK,2026-07-17,1,1,/player/raul-lizoain-33265/,,EUR
+Abdul Mumin,Girona,D,28,Ghana,,,,2029-06-30,Active,,CB,2026-08-18,1,1,/player/abdul-mumin-35952/,,EUR
+José Manuel Arnáiz,Granada,F,31,Spain,,,,2027-06-30,Active,,LW,2025-07-17,1,1,/player/jose-manuel-arnaiz-34804/,,EUR
+Enzo Loiodice,Las Palmas,M,25,France,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/enzo-loiodice-36857/,,EUR
+Urko Izeta,Cadiz,F,26,Spain,,,,2031-06-30,Active,,CF,2026-07-11,1,1,/player/urko-izeta-36432/,,EUR
+Javi Ontiveros,Cadiz,F,28,Spain,,,,2028-06-30,Active,,LW,2024-07-01,1,1,/player/javi-ontiveros-35682/,,EUR
+Giorgi Gocholeishvili,Cadiz,D,25,Georgia,,,,2027-06-30,Loan,,RB,2026-08-20,1,1,/player/giorgi-gocholeishvili-36936/,,EUR
+Stefan Bajcetic,Celta Fortuna,M,21,Spain,,,,2029-06-30,Active,,DM,2026-08-31,1,1,/player/stefan-bajcetic-38282/,,EUR
+Álex Sola,Almeria,F,27,Spain,,,,2030-06-30,Active,,RW,2026-07-07,1,1,/player/alex-sola-36320/,,EUR
+Cristhian Stuani,Girona,F,39,Uruguay,,,,2027-06-30,Active,,CF,2026-07-27,1,1,/player/cristhian-stuani-31697/,,EUR
+Cristian Gutiérrez,Cadiz,D,25,Spain,,,,2027-06-30,Loan,,LB,2026-08-09,1,1,/player/cristian-gutierrez-36860/,,EUR
+Nicholas Opoku,Las Palmas,D,29,Ghana,,,,2028-06-30,Active,,CB,2026-08-07,1,1,/player/nicholas-opoku-35653/,,EUR
+Kirian Rodríguez,Las Palmas,F,30,Spain,,,,2028-06-30,Active,,AM,2024-02-14,1,1,/player/kirian-rodriguez-35129/,,EUR
+Luca Zidane,Leganes,GK,28,Algeria,,,,2027-06-30,Active,,GK,2026-08-07,1,1,/player/luca-zidane-35928/,,EUR
+Amadou Diawara,Leganes,M,29,Guinea,,,,2027-06-30,Active,,DM,2025-07-31,1,1,/player/amadou-diawara-35628/,,EUR
+Manu Morlanes,Mallorca,M,27,Spain,,,,2028-06-30,Active,,CM,2023-07-01,1,1,/player/manu-morlanes-36172/,,EUR
+Jefté Betancor,Las Palmas,F,33,Spain,,,,2029-06-30,Active,,CF,2026-07-23,1,1,/player/jefte-betancor-34156/,,EUR
+Yáser Asprilla,Girona,F,22,Colombia,,,,2030-06-30,Active,,RW,2024-08-23,1,1,/player/yaser-asprilla-37944/,,EUR
+Miguel de la Fuente,Almeria,F,27,Spain,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/miguel-de-la-fuente-36406/,,EUR
+Adrián Embarba,Almeria,F,34,Spain,,,,2028-06-30,Active,,RW,2022-08-24,1,1,/player/adrian-embarba-33731/,,EUR
+Kaj de Rooij,Valladolid,F,25,Netherlands,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/kaj-de-rooij-36855/,,EUR
+Luis Chacón,Valladolid,F,26,Spain,,,,2031-06-30,Active,,LW,2026-07-07,1,1,/player/luis-chacon-36676/,,EUR
+Álvaro García Pascual,Cadiz,F,24,Spain,,,,2028-06-30,Active,,CF,2025-07-04,1,1,/player/alvaro-garcia-pascual-37458/,,EUR
+Juan Cruz,Real Oviedo,D,34,Spain,,,,2028-06-30,Active,,LB,2026-07-24,1,1,/player/juan-cruz-33813/,,EUR
+Pablo Tomeo,Valladolid,D,26,Spain,,,,2027-06-30,Active,,CB,2025-07-16,1,1,/player/pablo-tomeo-36548/,,EUR
+Carlos Clerc,Valladolid,D,34,Spain,,,,2027-06-30,Active,,LB,2026-07-07,1,1,/player/carlos-clerc-33655/,,EUR
+Dani Villahermosa,Real Oviedo,M,25,Spain,,,,2029-06-30,Active,,CM,2026-07-25,1,1,/player/dani-villahermosa-36893/,,EUR
+Estanis Pedrola,Real Oviedo,F,23,Spain,,,,2030-06-30,Active,,LW,2026-08-03,1,1,/player/estanis-pedrola-37857/,,EUR
+Hugo Guillamón,Sporting Gijon,M,26,Spain,,,,2028-06-30,Active,,DM,2026-07-28,1,1,/player/hugo-guillamon-36556/,,EUR
+Robin van Duiven,Valladolid,F,20,Netherlands,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/robin-van-duiven-38815/,,EUR
+Iuri Tabatadze,Cadiz,F,26,Georgia,,,,2028-06-30,Active,,RW,2025-08-27,1,1,/player/iuri-tabatadze-36493/,,EUR
+Jesé,Las Palmas,F,33,Spain,,,,2028-06-30,Active,,LW,2026-06-25,1,1,/player/jese-34026/,,EUR
+José Antonio Caro,Las Palmas,GK,32,Spain,,,,2028-06-30,Active,,GK,2026-06-30,1,1,/player/jose-antonio-caro-34457/,,EUR
+Marc-Olivier Doué,Cadiz,M,25,France,,,,2030-06-30,Active,,CM,2026-09-01,1,1,/player/marc-olivier-doue-36810/,,EUR
+Gaspar Campos,Sporting Gijon,F,26,Spain,,,,2028-06-30,Active,,LW,2024-02-22,1,1,/player/gaspar-campos-36612/,,EUR
+Pablo Sáenz,Real Oviedo,F,25,Spain,,,,2028-06-30,Active,,RW,2026-07-01,1,1,/player/pablo-saenz-37033/,,EUR
+Álvaro Marín,Celta Fortuna,F,23,Spain,,,,2029-06-30,Active,,CF,2025-07-25,1,1,/player/alvaro-marin-37742/,,EUR
+Emanuel Gularte,Sporting Gijon,D,28,Uruguay,,,,2027-06-30,Loan,,CB,2026-07-07,1,1,/player/emanuel-gularte-35703/,,EUR
+Jérémy Mellot,Castellon,D,32,France,,,,2027-06-30,Active,,RB,2025-07-06,1,1,/player/jeremy-mellot-34421/,,EUR
+Federico Ceccherini,Castellon,D,34,Italy,,,,2027-06-30,Active,,CB,2026-08-28,1,1,/player/federico-ceccherini-33735/,,EUR
+Manu Fuster,Las Palmas,F,28,Spain,,,,2028-06-30,Active,,RW,2024-07-01,1,1,/player/manu-fuster-35725/,,EUR
+Sergio Rodelas,Granada,F,21,Spain,,,,2028-06-30,Active,,LW,2024-11-01,1,1,/player/sergio-rodelas-38322/,,EUR
+Iván Morante,Girona,M,25,Spain,,,,2029-06-30,Active,,CM,2026-07-09,1,1,/player/ivan-morante-36906/,,EUR
+Álex Sancris,Leganes,F,29,Spain,,,,2027-06-30,Loan,,RW,2026-08-25,1,1,/player/alex-sancris-35448/,,EUR
+Stefan Dzodic,Almeria,M,21,Serbia,,,,2032-06-30,Active,,CM,2026-10-08,1,1,/player/stefan-dzodic-38426/,,EUR
+Ale García,Las Palmas,F,23,Spain,,,,2029-06-30,Active,,RW,2025-07-29,1,1,/player/ale-garcia-37699/,,EUR
+Álex Suárez,Las Palmas,D,33,Spain,,,,2028-06-30,Active,,CB,2025-07-10,1,1,/player/alex-suarez-34046/,,EUR
+Álex Balboa,Valladolid,M,25,Equatorial Guinea,,,,2028-06-30,Active,,CM,2026-07-24,1,1,/player/alex-balboa-36956/,,EUR
+Ignasi Miquel,Leganes,D,33,Spain,,,,2027-06-30,Active,,CB,2025-07-03,1,1,/player/ignasi-miquel-33875/,,EUR
+Álvaro Tejero,Leganes,D,30,Spain,,,,2028-06-30,Active,,RB,2026-07-16,1,1,/player/alvaro-tejero-35266/,,EUR
+Aboubaka Soumahoro,Mallorca,D,21,France,,,,2027-06-30,Loan,,CB,2026-07-10,1,1,/player/aboubaka-soumahoro-38387/,,EUR
+Juan Bernat,Eibar,D,33,Spain,,,,2027-06-30,Active,,LB,2026-02-12,1,1,/player/juan-bernat-34029/,,EUR
+Rubén Yáñez,Sporting Gijon,GK,32,Spain,,,,2028-06-30,Active,,GK,2025-12-31,1,1,/player/ruben-yanez-34254/,,EUR
+Mathis Lachuer,Valladolid,M,26,France,,,,2029-06-30,Active,,DM,2026-06-09,1,1,/player/mathis-lachuer-36769/,,EUR
+Guille Fernández,Mallorca,M,18,Spain,,,,2031-06-30,Active,,CM,2026-09-01,1,1,/player/guille-fernandez-39617/,,EUR
+Pablo Torre,Mallorca,F,23,Spain,,,,2029-06-30,Active,,AM,2025-07-14,1,1,/player/pablo-torre-37714/,,EUR
+Juan Ferney Otero,Sporting Gijon,F,31,Colombia,,,,2027-06-30,Active,,CF,2024-07-12,1,1,/player/juan-ferney-otero-34845/,,EUR
+Carlos Fernández,Real Oviedo,F,30,Spain,,,,2028-06-30,Active,,CF,2026-07-25,1,1,/player/carlos-fernandez-35207/,,EUR
+Javi Castro,Cadiz,D,25,Spain,,,,2029-06-30,Active,,CB,2026-07-06,1,1,/player/javi-castro-36782/,,EUR
+Manu Lama,Granada,D,25,Spain,,,,2027-06-30,Active,,CB,2024-08-11,1,1,/player/manu-lama-36934/,,EUR
+Pau Casadesús,Granada,D,22,Spain,,,,2028-06-30,Active,,RB,2025-07-01,1,1,/player/pau-casadesus-37924/,,EUR
+Pedro Alemañ,Granada,M,24,Spain,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/pedro-aleman-37336/,,EUR
+Álex Millán,Leganes,F,26,Spain,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/alex-millan-36471/,,EUR
+Viti Rozada,Las Palmas,D,28,Spain,,,,2027-06-30,Active,,RB,2024-07-01,1,1,/player/viti-rozada-35689/,,EUR
+Marvin Park,Las Palmas,D,26,Spain,,,,2028-06-30,Active,,RB,2024-07-01,1,1,/player/marvin-park-36710/,,EUR
+Taisei Miyashiro,Las Palmas,F,26,Japan,,,,2030-06-30,Active,,RW,2026-07-01,1,1,/player/taisei-miyashiro-36672/,,EUR
+Federico Bonini,Almeria,D,25,Italy,,,,2031-06-30,Active,,CB,2025-08-08,1,1,/player/federico-bonini-37109/,,EUR
+Léo Baptistão,Almeria,F,34,Brazil,,,,2027-06-30,Active,,RW,2022-08-11,1,1,/player/leo-baptistao-33842/,,EUR
+Leonardo Lelo,Almeria,D,26,Portugal,,,,2027-06-30,Loan,,LB,2026-09-01,1,1,/player/leonardo-lelo-36615/,,EUR
+Sergio Arribas,Almeria,F,24,Spain,,,,2029-06-30,Active,,AM,2023-08-09,1,1,/player/sergio-arribas-37164/,,EUR
+Homam Al-Amin,Valladolid,D,27,Qatar,,,,2027-06-30,Loan,,LB,2026-08-20,1,1,/player/homam-al-amin-36397/,,EUR
+Guille Bueno,Valladolid,D,23,Spain,,,,2028-06-30,Active,,LB,2025-07-20,1,1,/player/guille-bueno-37517/,,EUR
+David Torres,Valladolid,D,23,Spain,,,,2030-06-30,Active,,CB,2026-05-11,1,1,/player/david-torres-37685/,,EUR
+Nacho Gil,Tenerife,F,30,Spain,,,,2027-06-30,Active,,LW,2025-07-16,1,1,/player/nacho-gil-34951/,,EUR
+Marc Mateu,Tenerife,D,36,Spain,,,,2027-06-30,Active,,LB,2025-07-01,1,1,/player/marc-mateu-33040/,,EUR
+Pau López,Andorra,GK,31,Spain,,,,2029-06-30,Active,,GK,2026-07-17,1,1,/player/pau-lopez-34681/,,EUR
+Enric Gallego,Tenerife,F,39,Spain,,,,2027-06-30,Active,,CF,2026-06-09,1,1,/player/enric-gallego-31667/,,EUR
+Pablo Vázquez,Sporting Gijon,D,31,Spain,,,,2027-06-30,Active,,CB,2025-07-11,1,1,/player/pablo-vazquez-34614/,,EUR
+Konrad de la Fuente,Sporting Gijon,F,25,United States,,,,2029-06-30,Active,,LW,2026-07-29,1,1,/player/konrad-de-la-fuente-37088/,,EUR
+Unai Vencedor,Burgos,M,25,Spain,,,,2027-06-30,Active,,CM,2026-09-01,1,1,/player/unai-vencedor-36845/,,EUR
+Damián Rodríguez,Cadiz,M,23,Spain,,,,2027-06-30,Loan,,DM,2026-08-01,1,1,/player/damian-rodriguez-37697/,,EUR
+Guille Rosas,Sporting Gijon,D,26,Spain,,,,2028-06-30,Active,,RB,2024-11-07,1,1,/player/guille-rosas-36663/,,EUR
+Jandro Orellana,Cadiz,M,26,Spain,,,,2030-06-30,Active,,DM,2026-08-25,1,1,/player/jandro-orellana-36745/,,EUR
+José Antonio de la Rosa,Cadiz,F,22,Spain,,,,2027-06-30,Active,,RW,2023-08-01,1,1,/player/jose-antonio-de-la-rosa-38196/,,EUR
+Manu Fernández,Cadiz,D,25,Spain,,,,2029-06-30,Active,,CB,2026-08-21,1,1,/player/manu-fernandez-37004/,,EUR
+Adam Jakobsen,Castellon,F,27,Denmark,,,,2030-06-30,Active,,CF,2025-09-01,1,1,/player/adam-jakobsen-36257/,,EUR
+Amir Saipi,Castellon,GK,26,Kosovo,,,,2030-06-30,Active,,GK,2026-07-14,1,1,/player/amir-saipi-36715/,,EUR
+Diego Barri,Castellon,M,30,Spain,,,,2028-06-30,Active,,CM,2026-08-11,1,1,/player/diego-barri-34961/,,EUR
+Andrés Ferrari,Sporting Gijon,F,23,Uruguay,,,,2027-06-30,Loan,,CF,2026-01-23,1,1,/player/andres-ferrari-37624/,,EUR
+Iñigo Córdoba,Castellon,F,29,Spain,,,,2028-06-30,Active,,LW,2026-07-04,1,1,/player/inigo-cordoba-35502/,,EUR
+Àlex Corredera,Sporting Gijon,M,30,Spain,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/alex-corredera-35143/,,EUR
+Alejo Sarco,Sporting Gijon,F,20,Argentina,,,,2030-06-30,Active,,CF,2026-07-21,1,1,/player/alejo-sarco-38723/,,EUR
+Kazunari Kita,Real Sociedad B,D,20,Japan,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/kazunari-kita-38611/,,EUR
+Gorka Carrera,Real Sociedad B,F,21,Spain,,,,2031-06-30,Active,,CF,2026-07-21,1,1,/player/gorka-carrera-38487/,,EUR
+Ramón Martínez,Valladolid,D,23,Spain,,,,2029-06-30,Active,,CB,2026-01-07,1,1,/player/ramon-martinez-37551/,,EUR
+Jacobo González,Real Oviedo,F,29,Spain,,,,2028-06-30,Active,,LW,2026-07-01,1,1,/player/jacobo-gonzalez-35514/,,EUR
+Jesús Vallejo,Albacete,D,29,Spain,,,,2029-06-30,Active,,CB,2026-07-14,1,1,/player/jesus-vallejo-35435/,,EUR
+Chris Ramos,Real Oviedo,F,29,Spain,,,,2027-06-30,Loan,,CF,2026-07-20,1,1,/player/chris-ramos-35448/,,EUR
+Carlos Domínguez,Real Oviedo,D,25,Spain,,,,2027-06-30,Loan,,CB,2026-08-11,1,1,/player/carlos-dominguez-36933/,,EUR
+Alexandru Ișfan,Real Oviedo,F,26,Romania,,,,2028-06-30,Active,,CF,2026-07-11,1,1,/player/alexandru-isfan-36556/,,EUR
+Víctor Barberá,Valladolid,F,22,Spain,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/victor-barbera-38219/,,EUR
+Miguel Calatayud,Mallorca,D,20,Spain,,,,2027-06-30,Active,,RB,2026-07-01,1,1,/player/miguel-calatayud-38833/,,EUR
+Thiago Ojeda,Valladolid,M,23,Argentina,,,,2030-06-30,Active,,CM,2026-07-10,1,1,/player/thiago-ojeda-37633/,,EUR
+Adu Ares,Eibar,F,24,Spain,,,,2030-06-30,Active,,RW,2025-08-17,1,1,/player/adu-ares-37176/,,EUR
+Antoniu Roca,Mallorca,F,23,Spain,,,,2027-06-30,Loan,,RW,2026-07-24,1,1,/player/antoniu-roca-37504/,,EUR
+Jon Bautista,Eibar,F,31,Spain,,,,2028-06-30,Active,,CF,2025-05-23,1,1,/player/jon-bautista-34883/,,EUR
+Álex Sala,Mallorca,M,25,Spain,,,,2027-06-30,Loan,,CM,2026-07-22,1,1,/player/alex-sala-36990/,,EUR
+Peru Nolaskoain,Eibar,M,27,Spain,,,,2030-06-30,Active,,DM,2026-05-19,1,1,/player/peru-nolaskoain-36093/,,EUR
+Unai Elgezabal,Eibar,D,33,Spain,,,,2027-06-30,Active,,CB,2026-08-05,1,1,/player/unai-elgezabal-34084/,,EUR
+Abdón Prats,Mallorca,F,33,Spain,,,,2028-06-30,Active,,CF,2024-11-12,1,1,/player/abdon-prats-33945/,,EUR
+Zico Buurmeester,Leganes,M,24,Netherlands,,,,2029-06-30,Active,,CM,2026-07-06,1,1,/player/zico-buurmeester-37414/,,EUR
+Miguel Atienza,Leganes,M,27,Spain,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/miguel-atienza-36307/,,EUR
+Alejandro Francés,Girona,D,24,Spain,,,,2029-06-30,Active,,CB,2024-07-26,1,1,/player/alejandro-frances-37469/,,EUR
+Francisco Montero,Leganes,D,27,Spain,,,,2028-06-30,Active,,CB,2026-08-29,1,1,/player/francisco-montero-36174/,,EUR
+Brian Cipenga,Almeria,F,28,Democratic Republic of the Congo,,,,2029-06-30,Active,,LW,2026-07-01,1,1,/player/brian-cipenga-35865/,,EUR
+Chumi,Almeria,D,27,Spain,,,,2028-06-30,Active,,CB,2025-07-14,1,1,/player/chumi-36221/,,EUR
+Giovanni Bonfanti,Las Palmas,D,23,Italy,,,,2027-06-30,Loan,,CB,2026-08-10,1,1,/player/giovanni-bonfanti-37638/,,EUR
+Jon Karrikaburu,Burgos,F,23,Spain,,,,2028-06-30,Active,,CF,2026-08-28,1,1,/player/jon-karrikaburu-37518/,,EUR
+Tay Abed,Valladolid,F,22,Israel,,,,2027-06-30,Loan,,RW,2026-09-01,1,1,/player/tay-abed-38202/,,EUR
+Jokin Ezkieta,Cadiz,GK,30,Spain,,,,2027-06-30,Loan,,GK,2026-07-05,1,1,/player/jokin-ezkieta-35294/,,EUR
+Curro Sánchez,Burgos,F,30,Spain,,,,2027-06-30,Active,,RW,2024-06-29,1,1,/player/curro-sanchez-35067/,,EUR
+Ibrahima Koné,Almeria,F,27,Mali,,,,2028-06-30,Active,,CF,2023-08-16,1,1,/player/ibrahima-kone-36327/,,EUR
+Álex Muñoz,Almeria,D,32,Spain,,,,2028-06-30,Active,,LB,2025-07-04,1,1,/player/alex-munoz-34545/,,EUR
+David Gil,Cadiz,GK,32,Spain,,,,2027-06-30,Active,,GK,2024-02-15,1,1,/player/david-gil-34345/,,EUR
+Jari Vlak,Castellon,M,28,Netherlands,,,,2029-06-30,Active,,CM,2026-07-08,1,1,/player/jari-vlak-36022/,,EUR
+Aisar Ahmed,Real Oviedo,D,25,Spain,,,,2028-06-30,Active,,RB,2026-07-01,1,1,/player/aisar-ahmed-37074/,,EUR
+Ousmane Camara,Castellon,F,24,Guinea,,,,2029-06-30,Active,,CF,2024-08-28,1,1,/player/ousmane-camara-37198/,,EUR
+Santiago Lencina,Burgos,F,20,Argentina,,,,2027-06-30,Loan,,AM,2026-08-06,1,1,/player/santiago-lencina-38599/,,EUR
+Fran Castillo,Castellon,M,29,Spain,,,,2029-06-30,Active,,CM,2026-07-03,1,1,/player/fran-castillo-35460/,,EUR
+Juan Díaz,Cadiz,D,20,Spain,,,,2030-06-30,Active,,RB,2026-09-18,1,1,/player/juan-diaz-38861/,,EUR
+Rodrigo Rêgo,Castellon,F,21,Portugal,,,,2027-06-30,Loan,,RW,2026-07-18,1,1,/player/rodrigo-rego-38355/,,EUR
+Fabricio,Tenerife,M,28,Brazil,,,,2028-06-30,Active,,CM,2026-02-05,1,1,/player/fabricio-35822/,,EUR
+Izan González,Girona,M,21,Spain,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/izan-gonzalez-38296/,,EUR
+Jerónimo Dómina,Cadiz,F,20,Argentina,,,,2030-06-30,Active,,CF,2026-01-02,1,1,/player/jeronimo-domina-38642/,,EUR
+Fabrizio Brignani,Castellon,D,28,Italy,,,,2029-06-30,Active,,CB,2025-07-15,1,1,/player/fabrizio-brignani-35808/,,EUR
+Dani Díaz,Real Sociedad B,F,20,Spain,,,,2029-06-30,Active,,RW,2025-11-03,1,1,/player/dani-diaz-38890/,,EUR
+Bojan Kovacevic,Cadiz,D,22,Serbia,,,,2029-06-30,Active,,CB,2025-07-01,1,1,/player/bojan-kovacevic-38129/,,EUR
+Borja Vázquez,Cadiz,F,21,Spain,,,,2029-06-30,Active,,CF,2026-08-20,1,1,/player/borja-vazquez-38370/,,EUR
+Matías Orozco,Castellon,M,18,Colombia,,,,2027-06-30,Loan,,DM,2026-09-01,1,1,/player/matias-orozco-39417/,,EUR
+Juanjo Nieto,Castellon,D,31,Spain,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/juanjo-nieto-34610/,,EUR
+Romain Matthys,Castellon,GK,28,Belgium,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/romain-matthys-35986/,,EUR
+Youness Lachhab,Real Oviedo,M,27,Morocco,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/youness-lachhab-36273/,,EUR
+Raúl Sánchez,Castellon,F,28,Spain,,,,2028-06-30,Active,,LW,2026-01-20,1,1,/player/raul-sanchez-35742/,,EUR
+Vladyslav Kopotun,Cadiz,F,25,Ukraine,,,,2030-06-30,Active,,CF,2026-07-05,1,1,/player/vladyslav-kopotun-36820/,,EUR
+Salvi Sánchez,Ceuta,F,35,Spain,,,,2027-06-30,Active,,RW,2025-09-04,1,1,/player/salvi-sanchez-33327/,,EUR
+Andrés Fernández,Almeria,GK,39,Spain,,,,2027-06-30,Active,,GK,2025-07-21,1,1,/player/andres-fernandez-31763/,,EUR
+Enric Franquesa,Leganes,D,29,Spain,,,,2028-06-30,Active,,LB,2026-03-26,1,1,/player/enric-franquesa-35487/,,EUR
+Jon Balda,Real Sociedad B,D,24,Spain,,,,2028-06-30,Active,,LB,2025-10-29,1,1,/player/jon-balda-37366/,,EUR
+Iñaki Rupérez,Real Sociedad B,D,23,Spain,,,,2029-06-30,Active,,RB,2025-10-08,1,1,/player/inaki-ruperez-37628/,,EUR
+Ekain Orobengoa,Real Sociedad B,F,22,Spain,,,,2028-06-30,Active,,CF,2025-10-21,1,1,/player/ekain-orobengoa-38155/,,EUR
+Aitor Fraga,Real Sociedad B,GK,23,Spain,,,,2029-06-30,Active,,GK,2025-01-29,1,1,/player/aitor-fraga-37689/,,EUR
+Yussi Diarra,Cadiz,M,27,Mali,,,,2029-06-30,Inactive,,CM,2025-07-30,1,1,/player/yussi-diarra-36051/,,EUR
+Lass Kourouma,Girona,M,22,Guinea,,,,2028-06-30,Active,,CM,2025-07-03,1,1,/player/lass-kourouma-38076/,,EUR
+Álex Petxa,Ceuta,D,29,Spain,,,,2028-06-30,Active,,RB,2026-07-10,1,1,/player/alex-petxa-35467/,,EUR
+Marcos Luna,Almeria,D,23,Spain,,,,2030-06-30,Active,,RB,2025-07-10,1,1,/player/marcos-luna-37716/,,EUR
+Edgar Sevikyan,Ceuta,F,25,Armenia,,,,2027-06-30,Loan,,RW,2026-09-01,1,1,/player/edgar-sevikyan-37111/,,EUR
+Dani Rodríguez,Leganes,F,38,Spain,,,,2027-06-30,Active,,AM,2026-06-03,1,1,/player/dani-rodriguez-32300/,,EUR
+Adam Arvelo,Las Palmas,F,21,Spain,,,,2027-06-30,Active,,RW,2025-07-01,1,1,/player/adam-arvelo-38503/,,EUR
+Jorge Sáenz,Sporting Gijon,D,29,Spain,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/jorge-saenz-35386/,,EUR
+Jorge Pulido,Almeria,D,35,Spain,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/jorge-pulido-33336/,,EUR
+Brandon Dominguès,Real Oviedo,F,26,France,,,,2028-06-30,Active,,LW,2025-07-01,1,1,/player/brandon-domingues-36683/,,EUR
+Aritz Aldasoro,Real Oviedo,M,27,Spain,,,,2027-06-30,Loan,,CM,2026-07-09,1,1,/player/aritz-aldasoro-36316/,,EUR
+Antoñito Cordero,Cadiz,F,19,Spain,,,,2027-06-30,Loan,,LW,2026-07-11,1,1,/player/antonito-cordero-39035/,,EUR
+Víctor Mollejo,Burgos,F,25,Spain,,,,2028-06-30,Active,,RW,2025-08-04,1,1,/player/victor-mollejo-36912/,,EUR
+Álex Martín,Cordoba,D,28,Spain,,,,2027-06-30,Active,,CB,2025-07-02,1,1,/player/alex-martin-35820/,,EUR
+Pablo Galdames,Burgos,M,29,Chile,,,,2027-06-30,Active,,CM,2026-01-20,1,1,/player/pablo-galdames-35429/,,EUR
+Oier Luengo,Burgos,D,28,Spain,,,,2029-06-30,Active,,CB,2026-07-08,1,1,/player/oier-luengo-35745/,,EUR
+Mamadou Loum,Sporting Gijon,M,29,Senegal,,,,2027-06-30,Active,,DM,2025-08-12,1,1,/player/mamadou-loum-35429/,,EUR
+Manu Rodríguez,Sporting Gijon,M,20,Spain,,,,2030-06-30,Active,,CM,2026-04-01,1,1,/player/manu-rodriguez-38672/,,EUR
+Nacho Martín,Sporting Gijon,M,24,Spain,,,,2029-06-30,Active,,CM,2025-06-24,1,1,/player/nacho-martin-37334/,,EUR
+Lucas Bergström,Mallorca,GK,23,Finland,,,,2027-06-30,Active,,GK,2025-07-15,1,1,/player/lucas-bergstrom-37504/,,EUR
+Justin Kalumba,Mallorca,F,21,France,,,,2029-06-30,Active,,RW,2026-01-16,1,1,/player/justin-kalumba-38346/,,EUR
+Jan Salas,Mallorca,M,21,Spain,,,,2029-06-30,Active,,CM,2026-07-17,1,1,/player/jan-salas-38574/,,EUR
+Iván Cuéllar,Mallorca,GK,42,Spain,,,,2027-06-30,Active,,GK,2026-07-10,1,1,/player/ivan-cuellar-30827/,,EUR
+Javi Llabrés,Burgos,F,23,Spain,,,,2029-06-30,Active,,LW,2026-07-01,1,1,/player/javi-llabres-37510/,,EUR
+Nikita Iosifov,Sporting Gijon,F,25,Russia,,,,2027-06-30,Active,,LW,2026-07-13,1,1,/player/nikita-iosifov-36992/,,EUR
+Pablo García,Sporting Gijon,D,26,Spain,,,,2028-06-30,Active,,LB,2025-02-12,1,1,/player/pablo-garcia-36682/,,EUR
+Yussi Diarra,Cordoba,M,27,Mali,,,,2027-06-30,Loan,,CM,2026-07-10,1,1,/player/yussi-diarra-36051/,,EUR
+Edgar González,Almeria,D,29,Spain,,,,2028-06-30,Inactive,,CB,2023-07-06,1,1,/player/edgar-gonzalez-35521/,,EUR
+David González,Burgos,F,24,Spain,,,,2031-06-30,Active,,RW,2026-10-19,1,1,/player/david-gonzalez-37429/,,EUR
+Anaitz Arbilla,Eibar,D,39,Spain,,,,2027-06-30,Active,,CB,2026-06-02,1,1,/player/anaitz-arbilla-31912/,,EUR
+Anthony Landázuri,Tenerife,D,29,Ecuador,,,,2027-06-30,Active,,CB,2025-06-05,1,1,/player/anthony-landazuri-35539/,,EUR
+Iván Gil,Eibar,F,26,Spain,,,,2029-06-30,Active,,AM,2026-07-08,1,1,/player/ivan-gil-36543/,,EUR
+Jair Amador,Eibar,D,37,Portugal,,,,2027-06-30,Active,,CB,2025-07-22,1,1,/player/jair-amador-32741/,,EUR
+Valentín Pezzolesi,Las Palmas,D,19,Spain,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/valentin-pezzolesi-39188/,,EUR
+Jon Magunazelaia,Eibar,F,25,Spain,,,,2028-06-30,Active,,AM,2025-07-01,1,1,/player/jon-magunazelaia-37085/,,EUR
+Álex Forés,Burgos,F,25,Spain,,,,2030-06-30,Active,,CF,2026-08-07,1,1,/player/alex-fores-36993/,,EUR
+Christian Gomis,Tenerife,F,26,Senegal,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/christian-gomis-36747/,,EUR
+Dani Martín,Tenerife,GK,28,Spain,,,,2028-06-30,Active,,GK,2025-07-01,1,1,/player/dani-martin-35984/,,EUR
+Adrián Liso,Mallorca,F,21,Spain,,,,2027-06-30,Loan,,LW,2026-08-13,1,1,/player/adrian-liso-38444/,,EUR
+Pejiño,Eibar,F,30,Spain,,,,2028-06-30,Active,,RW,2026-07-03,1,1,/player/pejino-35275/,,EUR
+Jeremía Recoba,Las Palmas,F,22,Uruguay,,,,2028-06-30,Active,,LW,2025-07-19,1,1,/player/jeremia-recoba-37902/,,EUR
+Sergio Álvarez,Eibar,M,34,Spain,,,,2028-06-30,Active,,DM,2026-04-15,1,1,/player/sergio-alvarez-33626/,,EUR
+Sergio Cubero,Eibar,D,26,Spain,,,,2027-06-30,Active,,RB,2025-05-14,1,1,/player/sergio-cubero-36408/,,EUR
+Iñaki González,Las Palmas,M,22,Spain,,,,2029-06-30,Active,,CM,2026-04-16,1,1,/player/inaki-gonzalez-38195/,,EUR
+Gerard Valentín,Tenerife,F,33,Spain,,,,2027-06-30,Active,,RW,2026-09-01,1,1,/player/gerard-valentin-34178/,,EUR
+Jorge Moreno,Tenerife,D,25,Spain,,,,2028-06-30,Active,,CB,2026-07-06,1,1,/player/jorge-moreno-37097/,,EUR
+Carlos Neva,Albacete,D,30,Spain,,,,2027-06-30,Active,,LB,2026-07-09,1,1,/player/carlos-neva-35228/,,EUR
+Enrique Clemente,Las Palmas,D,27,Spain,,,,2029-06-30,Active,,LB,2026-03-04,1,1,/player/enrique-clemente-36223/,,EUR
+José León,Tenerife,D,31,Spain,,,,2028-06-30,Active,,CB,2021-07-01,1,1,/player/jose-leon-34733/,,EUR
+Rubén Peña,Leganes,D,35,Spain,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/ruben-pena-33437/,,EUR
+Javi Martínez,Eldense,F,26,Spain,,,,2028-06-30,Active,,AM,2026-07-29,1,1,/player/javi-martinez-36516/,,EUR
+Raúl Fernández,Leganes,GK,38,Spain,,,,2027-06-30,Active,,GK,2026-07-07,1,1,/player/raul-fernandez-32215/,,EUR
+Patrick Soko,Leganes,F,28,Cameroon,,,,2027-06-30,Loan,,RW,2026-08-01,1,1,/player/patrick-soko-35734/,,EUR
+Mauro Pittón,Tenerife,M,32,Argentina,,,,2028-06-30,Active,,DM,2026-07-17,1,1,/player/mauro-pitton-34554/,,EUR
+Ismaël Gharbi,Leganes,F,22,Tunisia,,,,2027-06-30,Loan,,LW,2026-07-23,1,1,/player/ismael-gharbi-38087/,,EUR
+Agus Medina,Albacete,M,31,Spain,,,,2028-06-30,Active,,CM,2026-01-01,1,1,/player/agus-medina-34585/,,EUR
+Efe Akman,Andorra,M,20,Turkey,,,,2029-06-30,Active,,DM,2025-09-01,1,1,/player/efe-akman-38796/,,EUR
+César Gelabert,Sporting Gijon,F,25,Spain,,,,2028-06-30,Active,,AM,2025-07-01,1,1,/player/cesar-gelabert-36830/,,EUR
+Antonio Casas,Sporting Gijon,F,26,Spain,,,,2027-06-30,Loan,,CF,2026-08-23,1,1,/player/antonio-casas-36615/,,EUR
+Antonio Puertas,Albacete,F,34,Spain,,,,2027-06-30,Active,,RW,2025-07-01,1,1,/player/antonio-puertas-33655/,,EUR
+Andrés Cuenca,Sporting Gijon,D,19,Spain,,,,2027-06-30,Loan,,CB,2026-08-18,1,1,/player/andres-cuenca-39244/,,EUR
+Nélson Monte,Almeria,D,31,Portugal,,,,2028-06-30,Inactive,,CB,2025-07-21,1,1,/player/nelson-monte-34910/,,EUR
+Pipa,Sabadell,D,28,Spain,,,,2027-06-30,Active,,RB,2026-07-24,1,1,/player/pipa-35821/,,EUR
+Pere Pons,Sabadell,M,33,Spain,,,,2027-06-30,Active,,CM,2026-07-13,1,1,/player/pere-pons-34020/,,EUR
+Nicholas Gioacchini,Sabadell,F,26,United States,,,,2028-06-30,Active,,CF,2026-08-17,1,1,/player/nicholas-gioacchini-36732/,,EUR
+Edgar González,Sabadell,D,29,Spain,,,,2027-06-30,Loan,,CB,2026-08-05,1,1,/player/edgar-gonzalez-35521/,,EUR
+Sergi Puig,Girona,GK,27,Spain,,,,2027-06-30,Active,,GK,2026-07-15,1,1,/player/sergi-puig-36118/,,EUR
+Álvaro García,Castellon,F,26,Spain,,,,2028-06-30,Active,,CF,2026-01-23,1,1,/player/alvaro-garcia-36461/,,EUR
+Óscar Marcos,Celta Fortuna,F,20,Spain,,,,2027-06-30,Active,,AM,2024-07-01,1,1,/player/oscar-marcos-38767/,,EUR
+Rubén Pulido,Leganes,D,26,Spain,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/ruben-pulido-36771/,,EUR
+Ángel Baena,Sabadell,F,25,Spain,,,,2027-06-30,Active,,RW,2026-09-01,1,1,/player/angel-baena-36812/,,EUR
+Alex Lebarbier,Real Sociedad B,M,22,France,,,,2028-06-30,Active,,CM,2026-07-08,1,1,/player/alex-lebarbier-38222/,,EUR
+Joel López,Celta Fortuna,D,24,Spain,,,,2029-06-30,Active,,LB,2026-07-06,1,1,/player/joel-lopez-37346/,,EUR
+Mawuli Mensah,Ceuta,M,22,Ghana,,,,2028-06-30,Active,,CM,2026-08-21,1,1,/player/mawuli-mensah-37940/,,EUR
+Javier Boñar,Girona,D,21,Spain,,,,2030-06-30,Active,,RB,2026-08-27,1,1,/player/javier-bonar-38506/,,EUR
+José Gragera,Burgos,M,26,Spain,,,,2027-06-30,Loan,,CM,2026-07-25,1,1,/player/jose-gragera-36660/,,EUR
+Edward Cedeño,Las Palmas,M,23,Panama,,,,2028-06-30,Active,,DM,2025-07-10,1,1,/player/edward-cedeno-37807/,,EUR
+Martin Pecar,Tenerife,F,24,Slovenia,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/martin-pecar-37442/,,EUR
+Guilherme Fernandes,Cordoba,GK,25,Portugal,,,,2028-06-30,Active,,GK,2026-07-20,1,1,/player/guilherme-fernandes-36978/,,EUR
+Vladyslav Krapyvtsov,Girona,GK,21,Ukraine,,,,2029-06-30,Active,,GK,2025-01-01,1,1,/player/vladyslav-krapyvtsov-38528/,,EUR
+Iker Álvarez,Cordoba,GK,25,Andorra,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/iker-alvarez-37097/,,EUR
+Agustín Sienra,Castellon,D,27,Argentina,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/agustin-sienra-36355/,,EUR
+Manuel Nieto,Eldense,F,28,Spain,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/manuel-nieto-35883/,,EUR
+Mario Soberón,Albacete,F,29,Spain,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/mario-soberon-35568/,,EUR
+Lalo Aguilar,Leganes,D,24,Spain,,,,2029-06-30,Active,,CB,2025-10-04,1,1,/player/lalo-aguilar-37418/,,EUR
+Munir El Haddadi,Albacete,F,31,Morocco,,,,2028-06-30,Active,,RW,2026-08-20,1,1,/player/munir-el-haddadi-34943/,,EUR
+Ignasi Vilarrasa,Burgos,D,27,Spain,,,,2027-06-30,Active,,LB,2026-08-04,1,1,/player/ignasi-vilarrasa-36395/,,EUR
+David López,Mallorca,D,23,Spain,,,,2027-06-30,Active,,CB,2024-01-31,1,1,/player/david-lopez-37655/,,EUR
+Ibai Aguirre,Real Sociedad B,M,19,Spain,,,,2031-06-30,Active,,CM,2026-05-28,1,1,/player/ibai-aguirre-39092/,,EUR
+Coke Carrillo,Celta Fortuna,GK,24,Spain,,,,2029-06-30,Active,,GK,2025-06-14,1,1,/player/coke-carrillo-37263/,,EUR
+Julian Rijkhoff,Andorra,F,21,Netherlands,,,,2027-06-30,Loan,,CF,2026-07-27,1,1,/player/julian-rijkhoff-38377/,,EUR
+Fernando Martínez,Almeria,GK,36,Spain,,,,2027-06-30,Active,,GK,2025-07-02,1,1,/player/fernando-martinez-33034/,,EUR
+Tomy Carbonell,Real Sociedad B,M,21,Spain,,,,2028-06-30,Active,,CM,2025-10-22,1,1,/player/tomy-carbonell-38406/,,EUR
+Iván Garriel,Valladolid,D,21,Spain,,,,2029-06-30,Active,,LB,2026-03-02,1,1,/player/ivan-garriel-38445/,,EUR
+Adrián Arnu,Valladolid,F,19,Spain,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/adrian-arnu-39145/,,EUR
+Ander Madariaga,Eibar,M,24,Spain,,,,2028-06-30,Active,,CM,2026-01-06,1,1,/player/ander-madariaga-37326/,,EUR
+Dani Tasende,Cordoba,D,26,Spain,,,,2028-06-30,Active,,LB,2026-07-01,1,1,/player/dani-tasende-36713/,,EUR
+Ander Cantero,Burgos,GK,31,Spain,,,,2027-06-30,Active,,GK,2024-07-07,1,1,/player/ander-cantero-34708/,,EUR
+Fran Gámez,Albacete,D,35,Spain,,,,2027-06-30,Active,,RB,2025-07-10,1,1,/player/fran-gamez-33446/,,EUR
+Yeray Cabanzón,Valladolid,F,23,Spain,,,,2029-06-30,Active,,RW,2026-07-24,1,1,/player/yeray-cabanzon-37755/,,EUR
+Fidel,Eldense,F,36,Spain,,,,2027-06-30,Active,,LW,2025-07-25,1,1,/player/fidel-32808/,,EUR
+Daijiro Chirino,Almeria,D,24,Netherlands,,,,2030-06-30,Active,,RB,2025-07-06,1,1,/player/daijiro-chirino-37280/,,EUR
+Jordi Escobar,Ceuta,F,24,Spain,,,,2027-06-30,Active,,CF,2026-07-03,1,1,/player/jordi-escobar-37297/,,EUR
+Sergio Ortuño,Albacete,M,27,Spain,,,,2028-06-30,Active,,CM,2026-07-02,1,1,/player/sergio-ortuno-36221/,,EUR
+Dani Pérez,Valladolid,F,21,Spain,,,,2029-06-30,Active,,AM,2026-07-01,1,1,/player/dani-perez-38559/,,EUR
+Jon Guruzeta,Eibar,F,26,Spain,,,,2027-06-30,Active,,RW,2026-03-04,1,1,/player/jon-guruzeta-36619/,,EUR
+Enes Sali,Andorra,F,20,Romania,,,,2027-06-30,Active,,LW,2026-08-06,1,1,/player/enes-sali-38771/,,EUR
+Jonmi Magunagoitia,Eibar,GK,26,Spain,,,,2027-06-30,Active,,GK,2024-07-02,1,1,/player/jonmi-magunagoitia-36744/,,EUR
+Luken Beitia,Real Sociedad B,D,22,Spain,,,,2030-06-30,Active,,CB,2026-07-17,1,1,/player/luken-beitia-38168/,,EUR
+Thalys,Almeria,F,21,Brazil,,,,2031-06-30,Active,,CF,2025-09-01,1,1,/player/thalys-38405/,,EUR
+Alberto Flores,Granada,GK,22,Spain,,,,2029-06-30,Active,,GK,2026-08-10,1,1,/player/alberto-flores-37935/,,EUR
+Quim Junyent,Almeria,M,19,Spain,,,,2032-06-30,Active,,CM,2026-07-01,1,1,/player/quim-junyent-39166/,,EUR
+Dilan Zárate,Cadiz,M,19,Spain,,,,2027-06-30,Loan,,CM,2026-08-03,1,1,/player/dilan-zarate-39295/,,EUR
+Álvaro Martín,Castellon,M,25,Spain,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/alvaro-martin-36906/,,EUR
+Mikel Goti,Real Oviedo,F,24,Spain,,,,2027-06-30,Loan,,AM,2026-09-01,1,1,/player/mikel-goti-37399/,,EUR
+Ángel Arcos,Celta Fortuna,F,20,Spain,,,,2027-06-30,Active,,LW,2024-07-01,1,1,/player/angel-arcos-38825/,,EUR
+Higinio Marín,Albacete,F,32,Spain,,,,2027-06-30,Active,,CF,2025-06-20,1,1,/player/higinio-marin-34261/,,EUR
+Antonio Pacheco,Albacete,M,24,Spain,,,,2028-06-30,Active,,CM,2026-01-22,1,1,/player/antonio-pacheco-37259/,,EUR
+Andrés Rodríguez,Las Palmas,D,24,Spain,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/andres-rodriguez-37407/,,EUR
+Jesús Owono,Andorra,GK,25,Equatorial Guinea,,,,2029-06-30,Active,,GK,2026-08-26,1,1,/player/jesus-owono-36951/,,EUR
+Diego Fuoli,Sabadell,GK,28,Spain,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/diego-fuoli-35723/,,EUR
+Gastón Valles,Sabadell,F,25,Uruguay,,,,2028-06-30,Active,,CF,2026-07-30,1,1,/player/gaston-valles-37021/,,EUR
+Pau Cabanes,Eldense,F,21,Spain,,,,2028-06-30,Active,,CF,2026-08-05,1,1,/player/pau-cabanes-38400/,,EUR
+Carlos Marín,Albacete,GK,29,Spain,,,,2028-06-30,Active,,GK,2026-07-26,1,1,/player/carlos-marin-35481/,,EUR
+José Corpas,Albacete,F,35,Spain,,,,2028-06-30,Active,,RW,2026-07-01,1,1,/player/jose-corpas-33426/,,EUR
+Lluís López,Albacete,D,29,Spain,,,,2027-06-30,Active,,CB,2026-01-21,1,1,/player/lluis-lopez-35494/,,EUR
+Gui Guedes,Almeria,M,24,Portugal,,,,2028-06-30,Active,,CM,2022-07-01,1,1,/player/gui-guedes-37363/,,EUR
+Patrick Soko,Almeria,F,28,Cameroon,,,,2028-06-30,Inactive,,RW,2025-07-01,1,1,/player/patrick-soko-35734/,,EUR
+Hugo López,Andorra,F,19,Spain,,,,2027-06-30,Loan,,CF,2026-08-11,1,1,/player/hugo-lopez-39145/,,EUR
+Moró Sidibe,Andorra,F,24,Spain,,,,2027-06-30,Active,,CF,2026-07-02,1,1,/player/moro-sidibe-37249/,,EUR
+Nacho Quintana,Andorra,F,25,Spain,,,,2028-06-30,Active,,AM,2026-07-09,1,1,/player/nacho-quintana-36945/,,EUR
+Sergio Molina,Andorra,M,30,Spain,,,,2028-06-30,Active,,CM,2021-07-01,1,1,/player/sergio-molina-35113/,,EUR
+Ibon Sánchez,Cadiz,F,22,Spain,,,,2030-06-30,Active,,AM,2026-07-07,1,1,/player/ibon-sanchez-38054/,,EUR
+Kenan Toibibou,Cadiz,D,21,Comoros,,,,2030-06-30,Active,,CB,2026-07-05,1,1,/player/kenan-toibibou-38330/,,EUR
+Adrià Capdevila,Celta Fortuna,M,22,Spain,,,,2029-06-30,Active,,CM,2025-08-28,1,1,/player/adria-capdevila-37998/,,EUR
+Adrián Lapeña,Ceuta,D,30,Spain,,,,2028-06-30,Active,,CB,2026-08-18,1,1,/player/adrian-lapena-35171/,,EUR
+Ale Meléndez,Ceuta,M,27,Spain,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/ale-melendez-36293/,,EUR
+José Matos,Ceuta,D,31,Spain,,,,2027-06-30,Active,,LB,2025-07-21,1,1,/player/jose-matos-34825/,,EUR
+Toni Abad,Ceuta,D,29,Spain,,,,2027-06-30,Active,,RB,2026-09-01,1,1,/player/toni-abad-35372/,,EUR
+Diego Bri,Cordoba,D,23,Spain,,,,2028-06-30,Active,,LB,2026-07-02,1,1,/player/diego-bri-37511/,,EUR
+Eder García,Cordoba,M,22,Spain,,,,2027-06-30,Loan,,CM,2026-07-08,1,1,/player/eder-garcia-37990/,,EUR
+Juan Gutiérrez,Cordoba,D,26,Spain,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/juan-gutierrez-36553/,,EUR
+Nélson Monte,Cordoba,D,31,Portugal,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/nelson-monte-34910/,,EUR
+Rubén Alves,Cordoba,D,31,Spain,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/ruben-alves-34584/,,EUR
+Álvaro Rodríguez,Eibar,D,32,Spain,,,,2027-06-30,Active,,RB,2025-08-09,1,1,/player/alvaro-rodriguez-34537/,,EUR
+Imanol García de Albéniz,Eibar,D,26,Spain,,,,2029-06-30,Active,,LB,2026-07-09,1,1,/player/imanol-garcia-de-albeniz-36685/,,EUR
+Javier Martón,Eibar,F,27,Spain,,,,2028-06-30,Active,,CF,2025-07-16,1,1,/player/javier-marton-36286/,,EUR
+Lander Olaetxea,Eibar,M,33,Spain,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/lander-olaetxea-34071/,,EUR
+Aingeru Olabarrieta,Eldense,F,20,Spain,,,,2027-06-30,Loan,,RW,2026-08-31,1,1,/player/aingeru-olabarrieta-38670/,,EUR
+Carlos Guirao,Eldense,M,23,Spain,,,,2027-06-30,Loan,,DM,2026-08-08,1,1,/player/carlos-guirao-37738/,,EUR
+Jordi Martín,Eldense,D,25,Spain,,,,2028-06-30,Active,,LB,2026-07-29,1,1,/player/jordi-martin-36896/,,EUR
+Justin Smith,Eldense,M,23,Canada,,,,2029-06-30,Active,,CM,2026-07-08,1,1,/player/justin-smith-37656/,,EUR
+Roberto López,Eldense,F,26,Spain,,,,2027-06-30,Active,,AM,2026-09-01,1,1,/player/roberto-lopez-36640/,,EUR
+Waldo Rubio,Eldense,F,31,Spain,,,,2027-06-30,Active,,LW,2026-08-30,1,1,/player/waldo-rubio-34928/,,EUR
+Oleksandr Pyshchur,Girona,F,21,Ukraine,,,,2031-06-30,Active,,CF,2026-07-01,1,1,/player/oleksandr-pyshchur-38376/,,EUR
+Diego Hormigo,Granada,D,23,Spain,,,,2028-06-30,Active,,LB,2025-08-13,1,1,/player/diego-hormigo-37727/,,EUR
+Juanjo Flores,Granada,D,19,Spain,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/juanjo-flores-39110/,,EUR
+Marvel,Leganes,D,23,Spain,,,,2028-06-30,Active,,CB,2025-07-22,1,1,/player/marvel-37628/,,EUR
+Naim García,Leganes,F,24,Spain,,,,2027-06-30,Active,,RW,2021-12-07,1,1,/player/naim-garcia-37418/,,EUR
+Daniel Luna,Mallorca,F,23,Colombia,,,,2028-06-30,Active,,RW,2024-07-01,1,1,/player/daniel-luna-37748/,,EUR
+John Donald,Mallorca,D,25,Spain,,,,2027-06-30,Loan,,CB,2026-08-31,1,1,/player/john-donald-36794/,,EUR
+David Jiménez,Real Oviedo,D,22,Spain,,,,2029-06-30,Active,,RB,2026-08-31,1,1,/player/david-jimenez-38060/,,EUR
+Aimar Duñabeitia,Sporting Gijon,D,23,Spain,,,,2029-06-30,Active,,CB,2026-07-08,1,1,/player/aimar-dunabeitia-37678/,,EUR
+Diego Sánchez,Sporting Gijon,D,23,Spain,,,,2029-06-30,Active,,CB,2025-12-10,1,1,/player/diego-sanchez-37820/,,EUR
+Grant-Leon Ranos,Tenerife,F,23,Armenia,,,,2028-06-30,Active,,CF,2026-07-17,1,1,/player/grant-leon-ranos-37822/,,EUR
+Iván Chapela,Tenerife,F,27,Spain,,,,2028-06-30,Active,,RW,2026-02-02,1,1,/player/ivan-chapela-36301/,,EUR
+Jesús Álvarez,Tenerife,M,26,Spain,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/jesus-alvarez-36481/,,EUR
+Jesús de Miguel,Tenerife,F,29,Spain,,,,2028-06-30,Active,,CF,2025-07-08,1,1,/player/jesus-de-miguel-35329/,,EUR
+Juanjo Sánchez,Tenerife,M,26,Spain,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/juanjo-sanchez-36607/,,EUR
+Víctor Moreno,Tenerife,F,20,Spain,,,,2029-06-30,Active,,RW,2026-07-11,1,1,/player/victor-moreno-38625/,,EUR
+Pablo Santiago,Castellon,F,25,Spain,,,,2028-06-30,Active,,LW,2025-07-01,1,1,/player/pablo-santiago-36796/,,EUR
+Israel Suero,Castellon,F,32,Spain,,,,2027-06-30,Active,,AM,2025-02-13,1,1,/player/israel-suero-34436/,,EUR
+Lander Astiazaran,Real Sociedad B,F,20,Spain,,,,2027-06-30,Active,,RW,2025-07-01,1,1,/player/lander-astiazaran-38814/,,EUR
+Alex Marchal,Real Sociedad B,F,18,Spain,,,,2029-06-30,Active,,LW,2026-06-25,1,1,/player/alex-marchal-39342/,,EUR
+Arkaitz Mariezkurrena,Real Sociedad B,F,21,Spain,,,,2029-06-30,Active,,LW,2025-03-28,1,1,/player/arkaitz-mariezkurrena-38447/,,EUR
+Alberto Jiménez,Castellon,D,33,Spain,,,,2028-06-30,Active,,CB,2025-05-30,1,1,/player/alberto-jimenez-33923/,,EUR
+Trilli,Valladolid,D,23,Spain,,,,2027-06-30,Active,,RB,2025-07-18,1,1,/player/trilli-37760/,,EUR
+Iván Medina,Las Palmas,F,22,Spain,,,,2028-06-30,Active,,AM,2026-07-01,1,1,/player/ivan-medina-38049/,,EUR
+Aboubacar Bassinga,Las Palmas,M,21,Burkina Faso,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/aboubacar-bassinga-38546/,,EUR
+Juanma Herzog,Las Palmas,D,22,Spain,,,,2028-06-30,Active,,CB,2025-04-14,1,1,/player/juanma-herzog-38120/,,EUR
+Adri Suárez,Las Palmas,GK,21,Spain,,,,2029-06-30,Active,,GK,2025-07-01,1,1,/player/adri-suarez-38500/,,EUR
+Omar Sadik,Ceuta,F,22,Morocco,,,,2027-06-30,Loan,,CF,2026-07-08,1,1,/player/omar-sadik-38068/,,EUR
+Brais Martínez,Burgos,D,24,Spain,,,,2027-06-30,Active,,LB,2025-07-10,1,1,/player/brais-martinez-37238/,,EUR
+Gorka Gorosabel,Real Sociedad B,M,20,Spain,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/gorka-gorosabel-38850/,,EUR
+Franck Fomeyem,Cordoba,D,26,Cameroon,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/franck-fomeyem-36450/,,EUR
+Germain Milla,Celta Fortuna,F,20,Cameroon,,,,2029-06-30,Active,,RW,2025-07-01,1,1,/player/germain-milla-38861/,,EUR
+Javier Soroeta,Real Sociedad B,F,21,Spain,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/javier-soroeta-38399/,,EUR
+Iker Recio,Eldense,D,25,Spain,,,,2028-06-30,Active,,CB,2026-08-31,1,1,/player/iker-recio-37059/,,EUR
+Randy Schneider,Andorra,F,25,Philippines,,,,2028-06-30,Active,,AM,2026-07-13,1,1,/player/randy-schneider-37130/,,EUR
+Kenneth Mamah,Ceuta,F,28,Nigeria,,,,2028-06-30,Active,,RW,2026-07-26,1,1,/player/kenneth-mamah-35920/,,EUR
+Anxo Rodríguez,Celta Fortuna,D,19,Spain,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/anxo-rodriguez-39151/,,EUR
+Sydney Osazuwa,Real Sociedad B,F,19,Spain,,,,2028-06-30,Active,,CF,2024-07-10,1,1,/player/sydney-osazuwa-39193/,,EUR
+Enol Rodríguez,Cordoba,F,25,Spain,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/enol-rodriguez-37100/,,EUR
+Unax Agote,Real Sociedad B,D,23,Spain,,,,2027-06-30,Active,,LB,2023-07-01,1,1,/player/unax-agote-37708/,,EUR
+Alberto Dadie,Burgos,D,24,Spain,,,,2028-06-30,Active,,RB,2026-07-05,1,1,/player/alberto-dadie-37457/,,EUR
+Alexis Olmedo,Celta Fortuna,D,20,Spain,,,,2030-06-30,Active,,CB,2026-08-05,1,1,/player/alexis-olmedo-38719/,,EUR
+Luis López,Eibar,GK,25,Spain,,,,2029-06-30,Active,,GK,2026-07-07,1,1,/player/luis-lopez-37019/,,EUR
+Kevin Villodres,Cordoba,F,25,Spain,,,,2027-06-30,Active,,LW,2025-07-03,1,1,/player/kevin-villodres-36948/,,EUR
+Samuel Obeng,Albacete,F,29,Ghana,,,,2027-06-30,Active,,CF,2026-01-13,1,1,/player/samuel-obeng-35565/,,EUR
+Sergio González,Burgos,D,29,Spain,,,,2027-06-30,Active,,CB,2025-07-27,1,1,/player/sergio-gonzalez-35564/,,EUR
+Kévin Appin,Burgos,M,28,Martinique,,,,2027-06-30,Active,,CM,2025-03-28,1,1,/player/kevin-appin-35815/,,EUR
+Alex Camacho,Ceuta,F,28,Spain,,,,2028-06-30,Active,,RW,2026-07-01,1,1,/player/alex-camacho-35826/,,EUR
+Cristian Carracedo,Cordoba,F,30,Spain,,,,2028-06-30,Active,,RW,2024-12-16,1,1,/player/cristian-carracedo-35033/,,EUR
+Andoni López,Andorra,D,30,Spain,,,,2027-06-30,Active,,LB,2026-07-04,1,1,/player/andoni-lopez-35160/,,EUR
+Pepe Sánchez,Albacete,D,26,Spain,,,,2027-06-30,Active,,CB,2024-12-04,1,1,/player/pepe-sanchez-36587/,,EUR
+Rober González,Albacete,F,25,Spain,,,,2028-06-30,Active,,RW,2026-08-02,1,1,/player/rober-gonzalez-36897/,,EUR
+Agustín Albarracín,Albacete,F,21,Uruguay,,,,2027-06-30,Loan,,LW,2026-08-24,1,1,/player/agustin-albarracin-38593/,,EUR
+Kike Ribes,Celta Fortuna,D,22,Spain,,,,2029-06-30,Active,,CB,2025-08-21,1,1,/player/kike-ribes-38002/,,EUR
+Lucas Núñez,Eibar,M,20,Spain,,,,2027-06-30,Loan,,CM,2026-07-26,1,1,/player/lucas-nunez-38794/,,EUR
+Álvaro Aceves,Valladolid,GK,23,Spain,,,,2028-06-30,Active,,GK,2025-01-16,1,1,/player/alvaro-aceves-37828/,,EUR
+Jordi Cano,Andorra,F,31,Spain,,,,2028-06-30,Active,,LW,2026-07-14,1,1,/player/jordi-cano-34790/,,EUR
+Holmes Zamorano,Girona,D,17,Spain,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/holmes-zamorano-40033/,,EUR
+Elijah Gift,Eibar,F,20,Spain,,,,2027-06-30,Loan,,LW,2026-08-31,1,1,/player/elijah-gift-38879/,,EUR
+Juan Sebastián,Andorra,D,24,Spain,,,,2028-06-30,Active,,RB,2026-07-05,1,1,/player/juan-sebastian-37294/,,EUR
+Noel López,Tenerife,F,23,Spain,,,,2027-06-30,Active,,CF,2025-08-21,1,1,/player/noel-lopez-37697/,,EUR
+Lautaro de León,Andorra,F,25,Uruguay,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/lautaro-de-leon-36931/,,EUR
+Lautaro Spatz,Andorra,D,24,Argentina,,,,2028-06-30,Active,,CB,2026-08-03,1,1,/player/lautaro-spatz-37183/,,EUR
+Mariano Carmona,Eldense,F,25,Spain,,,,2027-06-30,Loan,,CF,2026-07-08,1,1,/player/mariano-carmona-37062/,,EUR
+Víctor Fernández,Valladolid,F,18,Spain,,,,2027-06-30,Loan,,AM,2026-07-08,1,1,/player/victor-fernandez-39395/,,EUR
+Théo Le Normand,Andorra,M,26,France,,,,2027-06-30,Active,,CM,2024-08-09,1,1,/player/theo-le-normand-36746/,,EUR
+David Rodríguez,Tenerife,D,26,Spain,,,,2028-06-30,Active,,RB,2025-07-18,1,1,/player/david-rodriguez-36703/,,EUR
+Thomas Carrique,Andorra,D,27,France,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/thomas-carrique-36217/,,EUR
+César Álvarez,Tenerife,D,23,Spain,,,,2028-06-30,Active,,RB,2025-07-01,1,1,/player/cesar-alvarez-37726/,,EUR
+Jastin Garcia,Girona,F,22,Portugal,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/jastin-garcia-38001/,,EUR
+Anuar,Ceuta,F,31,Morocco,,,,2027-06-30,Active,,RW,2025-07-01,1,1,/player/anuar-34714/,,EUR
+Eneko Aguilar,Sabadell,M,26,Spain,,,,2027-06-30,Active,,CM,2026-01-30,1,1,/player/eneko-aguilar-36637/,,EUR
+Beñat de Jesús,Cadiz,D,24,Spain,,,,2029-06-30,Active,,RB,2026-07-05,1,1,/player/benat-de-jesus-37278/,,EUR
+Efe Aghama,Cadiz,F,22,Nigeria,,,,2030-06-30,Active,,LW,2025-09-01,1,1,/player/efe-aghama-38149/,,EUR
+Gonzalo Petit,Cadiz,F,19,Uruguay,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/gonzalo-petit-38981/,,EUR
+Mauro Furtado,Girona,D,18,Portugal,,,,2031-06-30,Active,,CB,2026-08-22,1,1,/player/mauro-furtado-39659/,,EUR
+Bourama Dembélé,Granada,D,18,Spain,,,,2030-06-30,Active,,CB,2026-08-25,1,1,/player/bourama-dembele-39563/,,EUR
+Sergio Arribas,Cadiz,D,23,Spain,,,,2029-06-30,Active,,CB,2026-01-29,1,1,/player/sergio-arribas-37662/,,EUR
+Egoitz Arana,Sporting Gijon,GK,24,Spain,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/egoitz-arana-37306/,,EUR
+Marc Vidal,Sabadell,GK,26,Spain,,,,2027-06-30,Active,,GK,2026-09-01,1,1,/player/marc-vidal-36570/,,EUR
+Antonio Gala,Castellon,M,22,Italy,,,,2030-06-30,Active,,CM,2026-07-21,1,1,/player/antonio-gala-38145/,,EUR
+Tincho Conde,Castellon,D,23,Spain,,,,2029-06-30,Active,,LB,2025-08-12,1,1,/player/tincho-conde-37705/,,EUR
+Nikolay Obolskiy,Sabadell,F,29,Russia,,,,2028-06-30,Active,,CF,2026-08-06,1,1,/player/nikolay-obolskiy-35444/,,EUR
+Óscar Sanz,Sabadell,M,26,Spain,,,,2028-06-30,Active,,CM,2026-07-09,1,1,/player/oscar-sanz-36593/,,EUR
+Patrick Nuamah,Sabadell,F,20,Italy,,,,2027-06-30,Loan,,LW,2026-08-28,1,1,/player/patrick-nuamah-38717/,,EUR
+Sergi Torner,Castellon,GK,22,Spain,,,,2028-06-30,Active,,GK,2026-07-07,1,1,/player/sergi-torner-37994/,,EUR
+Quadri Liameed,Sabadell,M,24,Nigeria,,,,2027-06-30,Active,,CM,2025-07-12,1,1,/player/quadri-liameed-37354/,,EUR
+Hamza Bellari,Castellon,F,23,Morocco,,,,2029-06-30,Active,,RW,2026-07-08,1,1,/player/hamza-bellari-37691/,,EUR
+Salim El Jebari,Cordoba,F,22,Morocco,,,,2028-06-30,Active,,LW,2026-07-04,1,1,/player/salim-el-jebari-38022/,,EUR
+Ilias Kostis,Castellon,D,23,Greece,,,,2030-06-30,Active,,CB,2026-07-31,1,1,/player/ilias-kostis-37679/,,EUR
+Lucas Alcázar,Castellon,D,24,Spain,,,,2028-06-30,Active,,LB,2025-07-05,1,1,/player/lucas-alcazar-37448/,,EUR
+Nzanza,Castellon,F,22,Angola,,,,2030-06-30,Active,,CF,2026-07-23,1,1,/player/nzanza-37892/,,EUR
+Chinaza Onouha,Granada,F,21,Nigeria,,,,2030-06-30,Active,,CF,2026-07-01,1,1,/player/chinaza-onouha-38452/,,EUR
+Isma Ruiz,Cordoba,M,25,Spain,,,,2028-06-30,Active,,CM,2025-05-15,1,1,/player/isma-ruiz-36936/,,EUR
+Ibai Sanz,Cordoba,F,23,Spain,,,,2027-06-30,Loan,,CF,2026-07-07,1,1,/player/ibai-sanz-37846/,,EUR
+Egoitz Muñoz,Cordoba,D,22,Spain,,,,2027-06-30,Loan,,RB,2026-07-02,1,1,/player/egoitz-munoz-38091/,,EUR
+Ramón Vila,Eldense,GK,24,Spain,,,,2027-06-30,Active,,GK,2026-07-06,1,1,/player/ramon-vila-37305/,,EUR
+Guillermo Macho,Eldense,M,23,Spain,,,,2028-06-30,Active,,CM,2026-06-11,1,1,/player/guillermo-macho-37624/,,EUR
+Floris Smand,Eldense,D,23,Netherlands,,,,2028-06-30,Active,,CB,2025-07-11,1,1,/player/floris-smand-37641/,,EUR
+Adnane Ghailan,Cordoba,F,25,Morocco,,,,2028-06-30,Active,,RW,2026-07-01,1,1,/player/adnane-ghailan-36816/,,EUR
+Yann Bodiger,Ceuta,M,31,France,,,,2027-06-30,Active,,CM,2025-07-23,1,1,/player/yann-bodiger-34739/,,EUR
+Álex Serradell,Eldense,D,24,Spain,,,,2027-06-30,Active,,CB,2025-07-27,1,1,/player/alex-serradell-37482/,,EUR
+Alejandro Ibarrondo,Eldense,D,25,Spain,,,,2027-06-30,Active,,RB,2025-08-13,1,1,/player/alejandro-ibarrondo-37027/,,EUR
+Jesús Clemente,Eldense,D,25,Spain,,,,2027-06-30,Active,,RB,2025-07-21,1,1,/player/jesus-clemente-36777/,,EUR
+Mateo Acimovic,Las Palmas,F,18,Slovenia,,,,2030-06-30,Active,,AM,2026-07-01,1,1,/player/mateo-acimovic-39360/,,EUR
+Cedric Teguia,Ceuta,F,24,Spain,,,,2028-06-30,Active,,LW,2026-07-01,1,1,/player/cedric-teguia-37165/,,EUR
+Lucas Lavagnino,Valladolid,GK,22,Argentina,,,,2028-06-30,Active,,GK,2026-08-07,1,1,/player/lucas-lavagnino-38221/,,EUR
+Áron Yaakobishvili,Almeria,GK,20,Hungary,,,,2027-06-30,Loan,,GK,2026-08-20,1,1,/player/aron-yaakobishvili-38782/,,EUR
+Hugo Cuenca,Celta Fortuna,F,21,Paraguay,,,,2027-06-30,Loan,,AM,2026-08-04,1,1,/player/hugo-cuenca-38360/,,EUR
+Iker Calderón,Real Sociedad B,D,20,Spain,,,,2029-06-30,Active,,CB,2025-07-01,1,1,/player/iker-calderon-38803/,,EUR
+Marcos Bustillo,Eldense,F,25,Spain,,,,2027-06-30,Active,,AM,2025-07-02,1,1,/player/marcos-bustillo-36903/,,EUR
+Juan Palomares,Eldense,GK,26,Spain,,,,2027-06-30,Active,,GK,2026-07-07,1,1,/player/juan-palomares-36732/,,EUR
+Jorge Rastrojo,Eldense,F,26,Spain,,,,2027-06-30,Active,,LW,2026-07-02,1,1,/player/jorge-rastrojo-36617/,,EUR
+Unax del Cura,Leganes,F,21,Spain,,,,2030-06-30,Active,,CF,2026-08-14,1,1,/player/unax-del-cura-38391/,,EUR
+David Ruiz,Eldense,D,23,Spain,,,,2027-06-30,Active,,LB,2025-07-21,1,1,/player/david-ruiz-37728/,,EUR
+Borja Calvo,Eldense,M,24,Spain,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/borja-calvo-37285/,,EUR
+Markel Arana,Eibar,D,24,Spain,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/markel-arana-37224/,,EUR
+Eric Pérez,Eibar,F,25,Spain,,,,2027-06-30,Active,,LW,2024-07-01,1,1,/player/eric-perez-37029/,,EUR
+Aleix Garrido,Eibar,M,22,Spain,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/aleix-garrido-38039/,,EUR
+Diego Percan,Cordoba,F,24,Spain,,,,2027-06-30,Active,,CF,2026-01-02,1,1,/player/diego-percan-37208/,,EUR
+Daniel Budesca,Cordoba,D,20,Spain,,,,2027-06-30,Loan,,RB,2026-08-19,1,1,/player/daniel-budesca-38864/,,EUR
+Damián Cáceres,Cordoba,M,23,Spain,,,,2028-06-30,Active,,CM,2026-07-05,1,1,/player/damian-caceres-37772/,,EUR
+Carlos Albarrán,Cordoba,D,32,Spain,,,,2027-06-30,Active,,RB,2025-03-10,1,1,/player/carlos-albarran-34349/,,EUR
+Adilson,Cordoba,F,29,Portugal,,,,2027-06-30,Active,,LW,2025-06-13,1,1,/player/adilson-35510/,,EUR
+Pedro López,Ceuta,GK,31,Spain,,,,2028-06-30,Active,,GK,2023-07-01,1,1,/player/pedro-lopez-34720/,,EUR
+Kuki Zalazar,Ceuta,F,28,Spain,,,,2027-06-30,Active,,AM,2025-02-03,1,1,/player/kuki-zalazar-35920/,,EUR
+Joaquín González,Ceuta,M,25,Spain,,,,2027-06-30,Loan,,CM,2026-09-01,1,1,/player/joaquin-gonzalez-36813/,,EUR
+Diego Menéndez,Real Oviedo,M,21,Spain,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/diego-menendez-38469/,,EUR
+Miguel Narváez,Real Oviedo,GK,24,Spain,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/miguel-narvaez-37375/,,EUR
+Samu Rodríguez,Real Oviedo,D,21,Spain,,,,2029-06-30,Active,,LB,2026-07-02,1,1,/player/samu-rodriguez-38329/,,EUR
+Víctor Mingo,Real Oviedo,F,23,Spain,,,,2028-06-30,Active,,CF,2026-07-07,1,1,/player/victor-mingo-37827/,,EUR
+Jon Eceizabarrena,Real Sociedad B,M,21,Spain,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/jon-eceizabarrena-38434/,,EUR
+Albert Orriols,Sabadell,M,28,Spain,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/albert-orriols-35766/,,EUR
+Javi López,Sabadell,F,25,Spain,,,,2027-06-30,Active,,LW,2025-07-10,1,1,/player/javi-lopez-37016/,,EUR
+Joel Priego,Sabadell,F,27,Spain,,,,2027-06-30,Active,,LW,2025-07-03,1,1,/player/joel-priego-36251/,,EUR
+Ton Ripoll,Sabadell,F,28,Spain,,,,2027-06-30,Active,,RW,2024-07-01,1,1,/player/ton-ripoll-35942/,,EUR
+Grego Sierra,Burgos,D,33,Spain,,,,2028-06-30,Active,,CB,2026-02-13,1,1,/player/grego-sierra-34033/,,EUR
+Baba Diocou,Tenerife,F,21,Spain,,,,2028-06-30,Active,,RW,2025-08-27,1,1,/player/baba-diocou-38513/,,EUR
+Nico Ratti,Andorra,GK,32,Argentina,,,,2029-06-30,Active,,GK,2026-05-12,1,1,/player/nico-ratti-34230/,,EUR
+Neal Viereck,Tenerife,D,22,Netherlands,,,,2027-06-30,Loan,,CB,2026-07-17,1,1,/player/neal-viereck-38110/,,EUR
+Roko Jureskin,Tenerife,D,25,Croatia,,,,2027-06-30,Active,,LB,2026-08-04,1,1,/player/roko-jureskin-36798/,,EUR
+Hugo Solozábal,Andorra,M,23,Spain,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/hugo-solozabal-37659/,,EUR
+Dani Martín,Valladolid,GK,20,Spain,,,,2027-06-30,Loan,,GK,2026-09-01,1,1,/player/dani-martin-38621/,,EUR
+Gael Alonso,Andorra,D,24,Spain,,,,2028-06-30,Active,,CB,2025-07-10,1,1,/player/gael-alonso-37459/,,EUR
+Diego Díaz,Andorra,F,21,Spain,,,,2027-06-30,Loan,,AM,2026-09-01,1,1,/player/diego-diaz-38503/,,EUR
+Diego Alende,Andorra,D,29,Spain,,,,2027-06-30,Active,,CB,2022-07-14,1,1,/player/diego-alende-35667/,,EUR
+Andrés Campos,Leganes,F,24,Spain,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/andres-campos-37390/,,EUR
+Miki Codina,Sabadell,D,24,Spain,,,,2027-06-30,Active,,CB,2026-07-04,1,1,/player/miki-codina-37331/,,EUR
+Carlos Guirao,Leganes,M,23,Spain,,,,2029-06-30,Inactive,,DM,2022-07-01,1,1,/player/carlos-guirao-37738/,,EUR
+Genar Fornés,Sabadell,D,26,Spain,,,,2027-06-30,Active,,LB,2025-07-07,1,1,/player/genar-fornes-36542/,,EUR
+Unax Ayo,Real Sociedad B,D,19,Spain,,,,2029-06-30,Active,,CB,2025-07-01,1,1,/player/unax-ayo-39012/,,EUR
+Aldrine Kibet,Celta Fortuna,F,19,Kenya,,,,2029-06-30,Active,,AM,2026-01-01,1,1,/player/aldrine-kibet-39246/,,EUR
+Andrés Antañón,Celta Fortuna,M,19,Spain,,,,2027-06-30,Active,,CM,2024-08-06,1,1,/player/andres-antanon-39104/,,EUR
+Marino Illescas,Ceuta,F,25,Spain,,,,2027-06-30,Active,,AM,2026-01-21,1,1,/player/marino-illescas-36900/,,EUR
+Ángel Davila,Celta Fortuna,F,19,Spain,,,,2030-06-30,Active,,CF,2026-07-07,1,1,/player/angel-davila-39157/,,EUR
+Anthony Khayat,Celta Fortuna,D,19,United Arab Emirates,,,,2028-06-30,Active,,CB,2025-07-17,1,1,/player/anthony-khayat-39126/,,EUR
+Theo Folgado,Real Sociedad B,GK,21,France,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/theo-folgado-38379/,,EUR
+Bernard Somuah,Celta Fortuna,F,20,Ghana,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/bernard-somuah-38758/,,EUR
+Jon Garro,Real Sociedad B,D,21,Spain,,,,2028-06-30,Active,,RB,2025-07-01,1,1,/player/jon-garro-38513/,,EUR
+Caio Barone,Celta Fortuna,GK,20,Brazil,,,,2028-06-30,Active,,GK,2025-07-16,1,1,/player/caio-barone-38841/,,EUR
+Javi Villar,Albacete,M,23,Spain,,,,2027-06-30,Active,,CM,2024-07-08,1,1,/player/javi-villar-37695/,,EUR
+Martí Vilà,Andorra,D,27,Spain,,,,2027-06-30,Active,,LB,2020-08-03,1,1,/player/marti-vila-36306/,,EUR
+Joan Oleaga,Real Sociedad B,M,20,Spain,,,,2029-06-30,Active,,CM,2026-01-01,1,1,/player/joan-oleaga-38783/,,EUR
+Marc Bombardó,Andorra,D,20,Spain,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/marc-bombardo-38679/,,EUR
+Hugo Burcio,Celta Fortuna,M,19,Spain,,,,2028-06-30,Active,,CM,2024-07-01,1,1,/player/hugo-burcio-39021/,,EUR
+Jan Oliveras,Celta Fortuna,D,22,Spain,,,,2029-06-30,Active,,LB,2025-08-13,1,1,/player/jan-oliveras-38175/,,EUR
+Marcos González,Celta Fortuna,GK,20,Spain,,,,2030-06-30,Active,,GK,2025-07-01,1,1,/player/marcos-gonzalez-38727/,,EUR
+Pablo Gavián,Celta Fortuna,D,20,Spain,,,,2029-06-30,Active,,RB,2026-07-04,1,1,/player/pablo-gavian-38778/,,EUR
+Pablo Meixús,Celta Fortuna,D,23,Spain,,,,2029-06-30,Active,,CB,2026-07-03,1,1,/player/pablo-meixus-37762/,,EUR
+Seyni Mbaye Ndiaye,Celta Fortuna,D,21,Senegal,,,,2029-06-30,Active,,CB,2025-09-01,1,1,/player/seyni-mbaye-ndiaye-38357/,,EUR
+Vlad,Celta Fortuna,F,17,Portugal,,,,2027-06-30,Loan,,LW,2026-08-04,1,1,/player/vlad-39891/,,EUR
+Julien Yanda,Eldense,D,19,Germany,,,,2027-06-30,Loan,,LB,2026-07-17,1,1,/player/julien-yanda-39316/,,EUR
+Théo Zidane,Cordoba,M,24,France,,,,2027-06-30,Active,,CM,2024-07-11,1,1,/player/theo-zidane-37394/,,EUR
+Javier Olaizola,Eldense,D,19,Spain,,,,2027-06-30,Loan,,CB,2026-08-05,1,1,/player/javier-olaizola-39156/,,EUR
+Álex Calvo,Andorra,F,22,Spain,,,,2028-06-30,Active,,RW,2023-08-04,1,1,/player/alex-calvo-38037/,,EUR
+Carlos Hernández,Ceuta,D,35,Spain,,,,2027-06-30,Active,,CB,2024-07-12,1,1,/player/carlos-hernandez-33131/,,EUR
+Víctor San Bartolomé,Albacete,M,26,Spain,,,,2028-06-30,Active,,CM,2026-02-02,1,1,/player/victor-san-bartolome-36459/,,EUR
+Carlos Redru,Ceuta,D,29,Spain,,,,2027-06-30,Active,,LB,2023-07-01,1,1,/player/carlos-redru-35604/,,EUR
+Javi Moreno,Albacete,D,26,Spain,,,,2027-06-30,Active,,CB,2025-02-03,1,1,/player/javi-moreno-36662/,,EUR
+Guillermo Vallejo,Ceuta,GK,31,Spain,,,,2027-06-30,Active,,GK,2024-07-30,1,1,/player/guillermo-vallejo-34811/,,EUR
+Diego Mariño,Albacete,GK,36,Spain,,,,2027-06-30,Active,,GK,2025-07-07,1,1,/player/diego-marino-33002/,,EUR
+Lorenzo Aguado,Albacete,D,23,Spain,,,,2028-06-30,Active,,RB,2025-07-30,1,1,/player/lorenzo-aguado-37518/,,EUR
+José Ortega,Sabadell,GK,34,Spain,,,,2027-06-30,Active,,GK,2024-08-23,1,1,/player/jose-ortega-33567/,,EUR
+Yanis Rahmani,Sabadell,F,31,France,,,,2027-06-30,Active,,LW,2026-07-08,1,1,/player/yanis-rahmani-34832/,,EUR
+Kialy Abdoul Kone,Ceuta,F,29,Cote d'Ivoire,,,,2028-06-30,Active,,LW,2025-01-09,1,1,/player/kialy-abdoul-kone-35528/,,EUR
+Alassan Manjam,Tenerife,F,23,Guinea-Bissau,,,,2027-06-30,Active,,LW,2025-08-14,1,1,/player/alassan-manjam-37511/,,EUR
+Victor Sánchez,Cordoba,F,24,Spain,,,,2028-06-30,Active,,CF,2026-02-01,1,1,/player/victor-sanchez-37397/,,EUR
+Álex Rubio,Albacete,F,24,Spain,,,,2030-06-30,Active,,CF,2026-02-02,1,1,/player/alex-rubio-37462/,,EUR
+Xavi Moreno,Sabadell,F,21,Spain,,,,2029-06-30,Active,,RW,2026-07-29,1,1,/player/xavi-moreno-38296/,,EUR
+Albert Caparrós,Ceuta,D,27,Spain,,,,2027-06-30,Active,,CB,2026-06-25,1,1,/player/albert-caparros-36082/,,EUR
+Anes Krdzalic,Tenerife,M,22,Bosnia-Herzegovina,,,,2029-06-30,Active,,CM,2026-07-04,1,1,/player/anes-krdzalic-38227/,,EUR
+Marc Doménech,Andorra,M,23,Spain,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/marc-domenech-37561/,,EUR
+Álex Lizancos,Burgos,D,22,Spain,,,,2029-06-30,Active,,RB,2025-07-15,1,1,/player/alex-lizancos-37878/,,EUR
+Victor Valverde,Albacete,F,24,Spain,,,,2028-06-30,Active,,RW,2025-07-01,1,1,/player/victor-valverde-37251/,,EUR
+Arthur Bonaldo,Sabadell,D,30,Brazil,,,,2027-06-30,Active,,CB,2024-08-04,1,1,/player/arthur-bonaldo-35113/,,EUR
+Alain Ribeiro,Sabadell,F,29,Spain,,,,2028-06-30,Active,,AM,2026-07-01,1,1,/player/alain-ribeiro-35619/,,EUR
+Marcelo Expósito,Burgos,M,23,Spain,,,,2028-06-30,Active,,CM,2025-04-15,1,1,/player/marcelo-exposito-37667/,,EUR
+Kaiser,Sabadell,D,30,Spain,,,,2027-06-30,Active,,CB,2025-02-03,1,1,/player/kaiser-35159/,,EUR
+Hudson Davis,Sabadell,D,20,United States,,,,2027-06-30,Active,,CB,2026-01-12,1,1,/player/hudson-davis-38676/,,EUR
+Yussif Owusu,Sabadell,M,20,England,,,,2029-06-30,Active,,DM,2026-09-01,1,1,/player/yussif-owusu-38762/,,EUR
+Mario Cantero,Burgos,M,24,Spain,,,,2027-06-30,Active,,CM,2024-07-30,1,1,/player/mario-cantero-37328/,,EUR
+Dani Fernández,Tenerife,F,18,Spain,,,,2029-06-30,Active,,AM,2025-07-01,1,1,/player/dani-fernandez-39473/,,EUR
+Jacobo Martí,Cordoba,D,21,Spain,,,,2028-06-30,Active,,RB,2026-07-01,1,1,/player/jacobo-marti-38254/,,EUR
+José Luis Català,Sabadell,D,22,Spain,,,,2028-06-30,Active,,CB,2026-07-14,1,1,/player/jose-luis-catala-38215/,,EUR
+Fermín García,Burgos,F,22,Spain,,,,2029-06-30,Active,,RW,2026-03-12,1,1,/player/fermin-garcia-37894/,,EUR
+Bruno Iribarne,Burgos,GK,22,Spain,,,,2030-06-30,Active,,GK,2026-08-15,1,1,/player/bruno-iribarne-38217/,,EUR
+Umaru Konaré,Ceuta,F,22,Spain,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/umaru-konare-38209/,,EUR
+Dani Bernabéu,Albacete,D,19,Spain,,,,2029-06-30,Active,,LB,2025-07-01,1,1,/player/dani-bernabeu-39097/,,EUR
+Stefan Golubovic,Andorra,F,20,Serbia,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/stefan-golubovic-38915/,,EUR
+Gabriel De Vuyst,Tenerife,GK,22,Spain,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/gabriel-de-vuyst-38174/,,EUR
+Capi,Albacete,M,20,Spain,,,,2029-06-30,Active,,CM,2026-05-08,1,1,/player/capi-38952/,,EUR
+Antonio David,Albacete,M,20,Spain,,,,2028-06-30,Active,,CM,2025-08-06,1,1,/player/antonio-david-38636/,,EUR
+Quim Utgés,Sabadell,F,21,Spain,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/quim-utges-38499/,,EUR
+Saúl del Cerro,Burgos,M,22,Spain,,,,2027-06-30,Active,,CM,2026-03-12,1,1,/player/saul-del-cerro-38127/,,EUR

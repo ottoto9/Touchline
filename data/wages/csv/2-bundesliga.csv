@@ -1,0 +1,516 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Vinicius Souza,Wolfsburg,M,27,Brazil,,,,2030-06-30,Active,,DM,2025-07-05,1,1,/player/vinicius-souza-36328/,,EUR
+Maximilian Arnold,Wolfsburg,M,32,Germany,,,,2028-06-30,Active,,CM,2025-11-06,1,1,/player/maximilian-arnold-34481/,,EUR
+Joakim Maehle,Wolfsburg,D,29,Denmark,,,,2027-06-30,Active,,LB,2023-08-12,1,1,/player/joakim-maehle-35570/,,EUR
+Fabian Reese,Wolfsburg,F,28,Germany,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/fabian-reese-35763/,,EUR
+Robert Glatzel,Wolfsburg,F,32,Germany,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/robert-glatzel-34342/,,EUR
+Aster Vranckx,Wolfsburg,M,23,Belgium,,,,2029-06-30,Active,,CM,2021-07-01,1,1,/player/aster-vranckx-37533/,,EUR
+Yannick Gerhardt,Wolfsburg,M,32,Germany,,,,2027-06-30,Active,,CM,2024-03-27,1,1,/player/yannick-gerhardt-34406/,,EUR
+Christian Eriksen,Wolfsburg,F,34,Denmark,,,,2027-06-30,Active,,AM,2025-09-10,1,1,/player/christian-eriksen-33648/,,EUR
+Muhammed Damar,Wolfsburg,F,22,Germany,,,,2031-06-30,Active,,AM,2026-07-23,1,1,/player/muhammed-damar-38086/,,EUR
+Mattias Svanberg,Wolfsburg,M,27,Sweden,,,,2027-06-30,Active,,CM,2022-07-16,1,1,/player/mattias-svanberg-36165/,,EUR
+Alexander Bernhardsson,Wolfsburg,F,27,Sweden,,,,2029-06-30,Active,,RW,2026-08-18,1,1,/player/alexander-bernhardsson-36046/,,EUR
+Elvis Rexhbecaj,Wolfsburg,M,28,Kosovo,,,,2030-06-30,Active,,CM,2026-07-01,1,1,/player/elvis-rexhbecaj-35735/,,EUR
+Eric Smith,St Pauli,D,29,Sweden,,,,2027-06-30,Active,,CB,2024-10-21,1,1,/player/eric-smith-35438/,,EUR
+Andreas Skov Olsen,Wolfsburg,F,26,Denmark,,,,2029-06-30,Inactive,,RW,2025-01-17,1,1,/player/andreas-skov-olsen-36523/,,EUR
+Rogério,Wolfsburg,D,28,Brazil,,,,2027-06-30,Active,,LB,2023-08-05,1,1,/player/rogerio-35808/,,EUR
+Budu Zivzivadze,Heidenheim,F,32,Georgia,,,,2029-06-30,Active,,CF,2025-01-03,1,1,/player/budu-zivzivadze-34403/,,EUR
+Patrick Mainka,Heidenheim,D,31,Germany,,,,2029-06-30,Active,,CB,2025-08-23,1,1,/player/patrick-mainka-34644/,,EUR
+Moritz Jenz,Wolfsburg,D,27,Germany,,,,2027-06-30,Active,,CB,2023-07-01,1,1,/player/moritz-jenz-36280/,,EUR
+Hauke Wahl,Wolfsburg,D,32,Germany,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/hauke-wahl-34439/,,EUR
+Martijn Kaars,St Pauli,F,27,Netherlands,,,,2027-06-30,Active,,CF,2025-08-28,1,1,/player/martijn-kaars-36224/,,EUR
+Mathias Pereira Lage,St Pauli,F,29,Portugal,,,,2028-06-30,Active,,LW,2025-07-01,1,1,/player/mathias-pereira-lage-35399/,,EUR
+Marcel Hartel,Hannover,M,30,Germany,,,,2029-06-30,Active,,CM,2026-08-11,1,1,/player/marcel-hartel-35083/,,EUR
+Fraser Hornby,Wolfsburg,F,26,Scotland,,,,2030-06-30,Active,,CF,2026-07-01,1,1,/player/fraser-hornby-36416/,,EUR
+Mads Pedersen,Hertha Berlin,D,30,Denmark,,,,2027-06-30,Active,,LB,2026-08-24,1,1,/player/mads-pedersen-35309/,,EUR
+Jan Schöppner,Heidenheim,M,27,Germany,,,,2028-06-30,Active,,CM,2025-01-10,1,1,/player/jan-schoppner-36323/,,EUR
+Christian Rasmussen,Bochum,F,23,Denmark,,,,2030-06-30,Active,,RW,2026-07-08,1,1,/player/christian-rasmussen-37640/,,EUR
+Noah Katterbach,Braunschweiger,D,25,Germany,,,,2027-06-30,Loan,,LB,2026-07-01,1,1,/player/noah-katterbach-36994/,,EUR
+David Nemeth,St Pauli,D,25,Austria,,,,2027-06-30,Active,,CB,2025-05-21,1,1,/player/david-nemeth-36968/,,EUR
+Leart Paqarada,Heidenheim,D,31,Kosovo,,,,2027-06-30,Active,,LB,2025-08-28,1,1,/player/leart-paqarada-34615/,,EUR
+Mathias Honsak,Heidenheim,F,29,Austria,,,,2027-06-30,Active,,LW,2024-07-01,1,1,/player/mathias-honsak-35419/,,EUR
+Connor Metcalfe,St Pauli,M,26,Australia,,,,2027-06-30,Active,,CM,2024-08-22,1,1,/player/connor-metcalfe-36469/,,EUR
+Deyovaisio Zeefuik,Hertha Berlin,D,28,Suriname,,,,2027-06-30,Active,,RB,2025-05-17,1,1,/player/deyovaisio-zeefuik-35865/,,EUR
+Julian Justvan,Nurnberg,F,28,Germany,,,,2027-06-30,Active,,AM,2024-08-20,1,1,/player/julian-justvan-35887/,,EUR
+Josip Brekalo,Hertha Berlin,F,28,Croatia,,,,2028-06-30,Active,,LW,2026-07-23,1,1,/player/josip-brekalo-35969/,,EUR
+Jannik Dehm,Furth,D,30,Germany,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/jannik-dehm-35187/,,EUR
+Jordan Siebatcheu,Furth,F,30,United States,,,,2028-06-30,Active,,CF,2026-08-30,1,1,/player/jordan-siebatcheu-35181/,,EUR
+Kilian Fischer,Wolfsburg,D,25,Germany,,,,2027-06-30,Active,,RB,2022-07-01,1,1,/player/kilian-fischer-36811/,,EUR
+Gustaf Nilsson,Hertha Berlin,F,29,Sweden,,,,2027-06-30,Loan,,CF,2026-08-31,1,1,/player/gustaf-nilsson-35573/,,EUR
+Luca Itter,Furth,D,27,Germany,,,,2027-06-30,Active,,LB,2025-03-21,1,1,/player/luca-itter-36165/,,EUR
+Luca Schuler,Hertha Berlin,F,27,Germany,,,,2027-06-30,Active,,CF,2024-07-01,1,1,/player/luca-schuler-36241/,,EUR
+Sebastian Grönning,Hertha Berlin,F,29,Denmark,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/sebastian-gronning-35464/,,EUR
+William Bøving,Nurnberg,F,23,Denmark,,,,2027-06-30,Loan,,CF,2026-08-28,1,1,/player/william-boving-37681/,,EUR
+Jón Dagur Thorsteinsson,Hertha Berlin,F,27,Iceland,,,,2027-06-30,Active,,LW,2024-08-27,1,1,/player/jon-dagur-thorsteinsson-36125/,,EUR
+Márton Dárdai,Hertha Berlin,D,24,Hungary,,,,2028-06-30,Active,,CB,2024-09-20,1,1,/player/marton-dardai-37299/,,EUR
+Emir Sahiti,Hannover,F,27,Kosovo,,,,2028-06-30,Active,,RW,2026-09-01,1,1,/player/emir-sahiti-36128/,,EUR
+Benjamin Källman,Hannover,F,28,Finland,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/benjamin-kallman-35963/,,EUR
+Tim Siersleben,Heidenheim,D,26,Germany,,,,2028-06-30,Active,,CB,2025-09-13,1,1,/player/tim-siersleben-36594/,,EUR
+Jonas Adjetey,Wolfsburg,D,22,Ghana,,,,2030-06-30,Active,,CB,2026-02-02,1,1,/player/jonas-adjetey-37968/,,EUR
+Sean Klaiber,Bochum,D,32,Suriname,,,,2027-06-30,Active,,RB,2026-08-31,1,1,/player/sean-klaiber-34546/,,EUR
+Saël Kumbedi,Wolfsburg,D,21,France,,,,2029-06-30,Active,,RB,2026-01-01,1,1,/player/sael-kumbedi-38437/,,EUR
+Timo Horn,Bochum,GK,33,Germany,,,,2028-06-30,Active,,GK,2026-03-20,1,1,/player/timo-horn-34101/,,EUR
+Felix Klaus,Furth,M,33,Germany,,,,2027-06-30,Active,,RM,2025-01-13,1,1,/player/felix-klaus-33860/,,EUR
+Branimir Hrgota,St Pauli,F,33,Sweden,,,,2027-06-30,Active,,AM,2026-07-07,1,1,/player/branimir-hrgota-33981/,,EUR
+Cleiton,Wolfsburg,D,23,Brazil,,,,2030-06-30,Active,,CB,2026-01-01,1,1,/player/cleiton-37736/,,EUR
+Roko Simic,Magdeburg,F,22,Croatia,,,,2027-06-30,Loan,,CF,2026-08-19,1,1,/player/roko-simic-37874/,,EUR
+Mikayil Faye,Nurnberg,D,22,Senegal,,,,2027-06-30,Loan,,CB,2026-07-23,1,1,/player/mikayil-faye-38182/,,EUR
+Philipp Hofmann,Bochum,F,33,Germany,,,,2028-06-30,Active,,CF,2025-10-13,1,1,/player/philipp-hofmann-34058/,,EUR
+Karol Mets,Bochum,D,33,Estonia,,,,2028-06-30,Active,,CB,2026-07-17,1,1,/player/karol-mets-34105/,,EUR
+Gerrit Holtmann,Bochum,F,31,Philippines,,,,2027-06-30,Active,,LW,2025-07-02,1,1,/player/gerrit-holtmann-34783/,,EUR
+Aaron Zehnter,Wolfsburg,D,21,Germany,,,,2030-06-30,Active,,LB,2025-07-01,1,1,/player/aaron-zehnter-38291/,,EUR
+John Tolkin,Holstein Kiel,D,24,United States,,,,2028-06-30,Active,,LB,2025-01-16,1,1,/player/john-tolkin-37468/,,EUR
+Jonas Meffert,Holstein Kiel,M,31,Germany,,,,2028-06-30,Active,,DM,2026-01-03,1,1,/player/jonas-meffert-34581/,,EUR
+Mathias Rasmussen,St Pauli,M,28,Norway,,,,2029-06-30,Active,,CM,2026-01-24,1,1,/player/mathias-rasmussen-35759/,,EUR
+Ivan Prtajin,Kaiserslautern,F,30,Croatia,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/ivan-prtajin-35199/,,EUR
+Virgil Ghiță,Hannover,D,28,Romania,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/virgil-ghita-35950/,,EUR
+Jacob Rasmussen,Kaiserslautern,D,29,Denmark,,,,2027-06-30,Active,,CB,2026-01-30,1,1,/player/jacob-rasmussen-35578/,,EUR
+Jean Hugonet,Hannover,D,26,France,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/jean-hugonet-36488/,,EUR
+Maximilian Wittek,Bochum,D,31,Germany,,,,2028-06-30,Active,,LB,2026-01-28,1,1,/player/maximilian-wittek-34932/,,EUR
+Koji Miyoshi,Bochum,M,29,Japan,,,,2028-06-30,Active,,RM,2024-08-30,1,1,/player/koji-miyoshi-35515/,,EUR
+Kento Shiogai,Wolfsburg,F,21,Japan,,,,2030-06-30,Active,,CF,2026-01-20,1,1,/player/kento-shiogai-38437/,,EUR
+Hendry Blank,Furth,D,22,Germany,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/hendry-blank-38220/,,EUR
+Marcus Mathisen,St Pauli,D,30,Denmark,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/marcus-mathisen-35122/,,EUR
+Adrian Beck,Osnabruck,F,29,Germany,,,,2027-06-30,Loan,,AM,2026-08-23,1,1,/player/adrian-beck-35590/,,EUR
+Daniel-Kofi Kyereh,Osnabruck,F,30,Ghana,,,,2027-06-30,Active,,AM,2026-08-10,1,1,/player/daniel-kofi-kyereh-35132/,,EUR
+Emmanuel Iyoha,Magdeburg,F,28,Germany,,,,2027-06-30,Active,,RW,2026-07-16,1,1,/player/emmanuel-iyoha-35714/,,EUR
+Semih Sahin,Kaiserslautern,M,26,Germany,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/semih-sahin-36516/,,EUR
+Ben Voll,St Pauli,GK,25,Germany,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/ben-voll-36869/,,EUR
+Fabian Kunze,Kaiserslautern,M,28,Germany,,,,2027-06-30,Active,,DM,2025-07-01,1,1,/player/fabian-kunze-35960/,,EUR
+Florian Flick,Braunschweiger,M,26,Germany,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/florian-flick-36647/,,EUR
+Steven Skrzybski,Holstein Kiel,F,33,Germany,,,,2027-06-30,Active,,CF,2026-01-08,1,1,/player/steven-skrzybski-33926/,,EUR
+Sebastian Schonlau,Holstein Kiel,D,32,Germany,,,,2027-06-30,Active,,CB,2026-07-04,1,1,/player/sebastian-schonlau-34551/,,EUR
+Lino Tempelmann,Braunschweiger,M,27,Germany,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/lino-tempelmann-36193/,,EUR
+Giorgi Kvilitaia,Holstein Kiel,F,32,Georgia,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/giorgi-kvilitaia-34243/,,EUR
+Carlo Sickinger,Darmstadt,M,29,Germany,,,,2027-06-30,Active,,DM,2026-07-20,1,1,/player/carlo-sickinger-35640/,,EUR
+Adrián Kaprálik,Holstein Kiel,F,24,Slovakia,,,,2029-06-30,Active,,RW,2025-08-22,1,1,/player/adrian-kapralik-37417/,,EUR
+Paul Seguin,Hertha Berlin,M,31,Germany,,,,2028-06-30,Active,,CM,2026-11-25,1,1,/player/paul-seguin-34787/,,EUR
+Pascal Klemens,Hertha Berlin,D,21,Germany,,,,2028-06-30,Active,,CB,2026-03-20,1,1,/player/pascal-klemens-38406/,,EUR
+Ho-jae Lee,Darmstadt,F,25,South Korea,,,,2027-06-30,Active,,CF,2026-07-29,1,1,/player/ho-jae-lee-36813/,,EUR
+Joel Chima Fujita,St Pauli,M,24,Japan,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/joel-chima-fujita-37303/,,EUR
+Luca Marseiler,Darmstadt,F,29,Germany,,,,2027-06-30,Active,,LW,2024-07-01,1,1,/player/luca-marseiler-35479/,,EUR
+Marcel Schuhen,Darmstadt,GK,33,Germany,,,,2027-06-30,Active,,GK,2025-02-20,1,1,/player/marcel-schuhen-33982/,,EUR
+Linus Gechter,Hertha Berlin,D,22,Germany,,,,2027-06-30,Active,,CB,2024-08-05,1,1,/player/linus-gechter-38044/,,EUR
+Kevin Sessa,Hertha Berlin,M,26,Germany,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/kevin-sessa-36713/,,EUR
+Patric Pfeiffer,Darmstadt,D,27,Ghana,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/patric-pfeiffer-36392/,,EUR
+Sirlord Conteh,Heidenheim,F,30,Germany,,,,2027-06-30,Active,,RW,2024-07-01,1,1,/player/sirlord-conteh-35255/,,EUR
+Mikkel Kaufmann,Heidenheim,F,25,Denmark,,,,2028-06-30,Active,,CF,2024-07-01,1,1,/player/mikkel-kaufmann-36894/,,EUR
+Jannik Rochelt,Arminia Bielefeld,F,27,Germany,,,,2027-06-30,Active,,LW,2026-07-01,1,1,/player/jannik-rochelt-36065/,,EUR
+Pavao Pervan,Wolfsburg,GK,38,Austria,,,,2027-06-30,Active,,GK,2026-03-04,1,1,/player/pavao-pervan-32094/,,EUR
+Marnon Busch,Heidenheim,D,31,Germany,,,,2027-06-30,Active,,RB,2022-12-12,1,1,/player/marnon-busch-34676/,,EUR
+Nicolai Rapp,Dynamo Dresden,M,29,Germany,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/nicolai-rapp-35412/,,EUR
+Adrian Beck,Heidenheim,F,29,Germany,,,,2028-06-30,Inactive,,AM,2022-07-01,1,1,/player/adrian-beck-35590/,,EUR
+Timon Wellenreuther,Wolfsburg,GK,30,Germany,,,,2029-06-30,Active,,GK,2026-07-16,1,1,/player/timon-wellenreuther-35036/,,EUR
+Shinta Appelkamp,Furth,F,25,Germany,,,,2028-06-30,Active,,AM,2026-07-01,1,1,/player/shinta-appelkamp-36831/,,EUR
+Leon Jensen,Arminia Bielefeld,M,29,Germany,,,,2027-06-30,Active,,CM,2026-09-01,1,1,/player/leon-jensen-35569/,,EUR
+Ole Pohlmann,Furth,F,25,Germany,,,,2029-06-30,Active,,AM,2026-07-10,1,1,/player/ole-pohlmann-36986/,,EUR
+Paul Joly,Kaiserslautern,D,26,France,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/paul-joly-36684/,,EUR
+Dennis Srbeny,Furth,F,32,Germany,,,,2027-06-30,Active,,CF,2026-05-30,1,1,/player/dennis-srbeny-34459/,,EUR
+Matthias Bader,Darmstadt,D,29,Germany,,,,2027-06-30,Active,,RB,2025-02-28,1,1,/player/matthias-bader-35598/,,EUR
+Adriano Grimaldi,Nurnberg,F,35,Germany,,,,2027-06-30,Active,,CF,2025-09-01,1,1,/player/adriano-grimaldi-33333/,,EUR
+Benedikt Pichler,Hannover,F,29,Austria,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/benedikt-pichler-35631/,,EUR
+Finn Ole Becker,Nurnberg,M,26,Germany,,,,2027-06-30,Active,,CM,2025-08-27,1,1,/player/finn-ole-becker-36685/,,EUR
+Noah Weißhaupt,Darmstadt,F,24,Germany,,,,2030-06-30,Active,,RW,2026-07-01,1,1,/player/noah-weisshaupt-37154/,,EUR
+Maurice Neubauer,Hannover,M,30,Germany,,,,2028-06-30,Active,,RM,2025-07-01,1,1,/player/maurice-neubauer-35184/,,EUR
+Milan Smit,Darmstadt,F,23,Netherlands,,,,2027-06-30,Loan,,CF,2026-08-14,1,1,/player/milan-smit-37665/,,EUR
+Michael Steinwender,Bochum,D,26,Austria,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/michael-steinwender-36650/,,EUR
+Sacha Bansé,Furth,M,25,Burkina Faso,,,,2029-06-30,Active,,DM,2026-11-04,1,1,/player/sacha-banse-36966/,,EUR
+Bence Dárdai,Wolfsburg,F,20,Hungary,,,,2029-06-30,Active,,AM,2024-07-01,1,1,/player/bence-dardai-38741/,,EUR
+Christian Conteh,Heidenheim,F,27,Germany,,,,2029-06-30,Active,,RW,2026-01-12,1,1,/player/christian-conteh-36399/,,EUR
+Christopher Lannert,Darmstadt,D,28,Germany,,,,2029-06-30,Active,,RB,2026-07-16,1,1,/player/christopher-lannert-35954/,,EUR
+Boris Tomiak,Hannover,D,27,Germany,,,,2028-06-30,Active,,CB,2025-01-16,1,1,/player/boris-tomiak-36049/,,EUR
+Arkadiusz Pyrka,St Pauli,D,23,Poland,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/arkadiusz-pyrka-37519/,,EUR
+Paul Jaeckel,Magdeburg,D,28,Germany,,,,2027-06-30,Active,,CB,2026-07-07,1,1,/player/paul-jaeckel-35998/,,EUR
+Niklas Hauptmann,Dynamo Dresden,F,30,Germany,,,,2028-06-30,Active,,AM,2023-12-13,1,1,/player/niklas-hauptmann-35243/,,EUR
+Maximilian Bauer,Arminia Bielefeld,D,26,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/maximilian-bauer-36565/,,EUR
+Pascal Loretz,Hannover,GK,23,Switzerland,,,,2030-06-30,Active,,GK,2026-07-09,1,1,/player/pascal-loretz-37773/,,EUR
+Louis Oppie,St Pauli,D,24,Germany,,,,2027-06-30,Active,,LB,2025-07-11,1,1,/player/louis-oppie-37393/,,EUR
+Patrick Kammerbauer,Osnabruck,M,29,Germany,,,,2027-06-30,Active,,RM,2025-07-01,1,1,/player/patrick-kammerbauer-35472/,,EUR
+Raoul Petretta,Darmstadt,D,29,Italy,,,,2027-06-30,Active,,LB,2026-01-20,1,1,/player/raoul-petretta-35513/,,EUR
+Marcel Franke,Karlsruher,D,33,Germany,,,,2027-06-30,Active,,CB,2026-07-23,1,1,/player/marcel-franke-34064/,,EUR
+Jonas Föhrenbach,Heidenheim,D,30,Germany,,,,2027-06-30,Active,,LB,2022-12-12,1,1,/player/jonas-fohrenbach-35090/,,EUR
+Dimitar Mitov,St Pauli,GK,29,Bulgaria,,,,2027-06-30,Active,,GK,2026-08-13,1,1,/player/dimitar-mitov-35452/,,EUR
+Anselmo García MacNulty,Magdeburg,D,23,Ireland,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/anselmo-garcia-macnulty-37671/,,EUR
+Tomoya Ando,St Pauli,D,27,Japan,,,,2027-06-30,Active,,CB,2026-01-01,1,1,/player/tomoya-ando-36170/,,EUR
+Jan Elvedi,Kaiserslautern,D,29,Switzerland,,,,2028-06-30,Active,,CB,2024-11-27,1,1,/player/jan-elvedi-35338/,,EUR
+Mehmet Aydin,Braunschweiger,D,24,Turkey,,,,2027-06-30,Active,,RB,2025-07-02,1,1,/player/mehmet-aydin-37296/,,EUR
+Jovan Mijatovic,Braunschweiger,F,21,Serbia,,,,2026-12-31,Loan,,CF,2026-05-18,1,1,/player/jovan-mijatovic-38544/,,EUR
+Hyeok-kyu Kwon,Karlsruher,M,25,South Korea,,,,2027-06-30,Active,,DM,2026-02-02,1,1,/player/hyeok-kyu-kwon-36963/,,EUR
+Ron-Thorben Hoffmann,Braunschweiger,GK,27,Germany,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/ron-thorben-hoffmann-36254/,,EUR
+Leonardo Bittencourt,Energie Cottbus,M,32,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/leonardo-bittencourt-34322/,,EUR
+William Mikelbrencis,Darmstadt,D,22,France,,,,2027-06-30,Active,,RB,2026-08-29,1,1,/player/william-mikelbrencis-38042/,,EUR
+Alessio Besio,Wolfsburg,F,22,Switzerland,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/alessio-besio-38064/,,EUR
+Benjamin Uphoff,Braunschweiger,GK,33,Germany,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/benjamin-uphoff-34189/,,EUR
+Alexios Kalogeropoulos,Nurnberg,D,22,Greece,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/alexios-kalogeropoulos-38194/,,EUR
+Taichi Hara,St Pauli,F,27,Japan,,,,2027-06-30,Active,,CF,2026-01-31,1,1,/player/taichi-hara-36285/,,EUR
+Paul Will,Furth,M,27,Germany,,,,2029-06-30,Active,,DM,2026-07-03,1,1,/player/paul-will-36220/,,EUR
+Giannis Masouras,Nurnberg,D,30,Greece,,,,2027-06-30,Active,,RB,2026-07-01,1,1,/player/giannis-masouras-35301/,,EUR
+Daniel Hanslik,Bochum,F,29,Germany,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/daniel-hanslik-35344/,,EUR
+Rayan Ghrieb,Nurnberg,F,27,France,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/rayan-ghrieb-36271/,,EUR
+Alessandro Vogt,Heidenheim,F,21,Switzerland,,,,2027-06-30,Loan,,CF,2026-08-31,1,1,/player/alessandro-vogt-38386/,,EUR
+Krisztián Keresztes,Furth,D,26,Hungary,,,,2027-06-30,Loan,,CB,2026-07-25,1,1,/player/krisztian-keresztes-36529/,,EUR
+Mário Sauer,Kaiserslautern,M,22,Slovakia,,,,2027-06-30,Loan,,CM,2026-08-26,1,1,/player/mario-sauer-38122/,,EUR
+Naatan Skyttä,Kaiserslautern,F,24,Finland,,,,2028-06-30,Active,,AM,2025-08-04,1,1,/player/naatan-skytta-37383/,,EUR
+Thomas Keller,Dynamo Dresden,D,27,Germany,,,,2030-06-30,Active,,CB,2026-07-10,1,1,/player/thomas-keller-36377/,,EUR
+Mustapha Bundu,Hannover,F,29,Sierra Leone,,,,2028-06-30,Active,,RW,2025-07-01,1,1,/player/mustapha-bundu-35489/,,EUR
+Tobias Raschl,Dynamo Dresden,M,26,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/tobias-raschl-36577/,,EUR
+Simon Asta,Kaiserslautern,D,25,Germany,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/simon-asta-36916/,,EUR
+Ime Okon,Hannover,D,22,South Africa,,,,2029-06-30,Active,,CB,2025-07-01,1,1,/player/ime-okon-38037/,,EUR
+Hayate Matsuda,Hannover,M,22,Japan,,,,2028-06-30,Active,,RM,2025-07-01,1,1,/player/hayate-matsuda-37896/,,EUR
+Konrad Faber,Osnabruck,M,28,Germany,,,,2028-06-30,Active,,RM,2026-07-07,1,1,/player/konrad-faber-35738/,,EUR
+Guillermo Balzi,Holstein Kiel,F,25,Argentina,,,,2029-06-30,Active,,AM,2026-07-13,1,1,/player/guillermo-balzi-37095/,,EUR
+Jannik Müller,Osnabruck,D,32,Germany,,,,2028-06-30,Active,,CB,2025-01-02,1,1,/player/jannik-muller-34352/,,EUR
+Gyan de Regt,Holstein Kiel,F,23,Netherlands,,,,2030-06-30,Active,,LW,2026-08-19,1,1,/player/gyan-de-regt-37851/,,EUR
+Moritz-Broni Kwarteng,Magdeburg,F,28,Germany,,,,2028-06-30,Active,,AM,2026-07-07,1,1,/player/moritz-broni-kwarteng-35913/,,EUR
+Bjarke Jacobsen,Osnabruck,M,33,Denmark,,,,2027-06-30,Active,,DM,2026-02-02,1,1,/player/bjarke-jacobsen-34202/,,EUR
+Jonas Therkelsen,Holstein Kiel,F,23,Norway,,,,2029-06-30,Active,,AM,2025-07-01,1,1,/player/jonas-therkelsen-37746/,,EUR
+Charlie Patiño,Bochum,M,22,England,,,,2027-06-30,Loan,,CM,2026-08-31,1,1,/player/charlie-patino-37911/,,EUR
+Jannis Heuer,Furth,D,27,Germany,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/jannis-heuer-36370/,,EUR
+Kasper Davidsen,Holstein Kiel,M,21,Denmark,,,,2029-06-30,Active,,DM,2025-07-01,1,1,/player/kasper-davidsen-38377/,,EUR
+Oluwaseun Adewumi,Hertha Berlin,F,21,Austria,,,,2027-06-30,Loan,,AM,2026-07-24,1,1,/player/oluwaseun-adewumi-38406/,,EUR
+Kenneth Schmidt,Dynamo Dresden,D,24,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/kenneth-schmidt-37410/,,EUR
+Aaron Opoku,Braunschweiger,F,27,Germany,,,,2028-06-30,Active,,RW,2026-02-02,1,1,/player/aaron-opoku-36247/,,EUR
+Robin Heußer,Braunschweiger,M,28,Germany,,,,2027-06-30,Active,,CM,2025-07-21,1,1,/player/robin-heusser-35938/,,EUR
+Niklas Kolbe,Hertha Berlin,D,29,Germany,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/niklas-kolbe-35426/,,EUR
+Daniel Heber,Magdeburg,D,32,Germany,,,,2027-06-30,Active,,CB,2025-05-07,1,1,/player/daniel-heber-34519/,,EUR
+Merveille Papela,Darmstadt,M,25,Germany,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/merveille-papela-36909/,,EUR
+Aleksandar Vukotic,Darmstadt,D,31,Serbia,,,,2027-06-30,Active,,CB,2025-08-06,1,1,/player/aleksandar-vukotic-34902/,,EUR
+Kai Klefisch,Darmstadt,M,26,Germany,,,,2027-06-30,Active,,DM,2024-07-01,1,1,/player/kai-klefisch-36497/,,EUR
+Maxwell Gyamfi,Kaiserslautern,D,26,Germany,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/maxwell-gyamfi-36543/,,EUR
+Fabian Nürnberger,Darmstadt,D,27,Bulgaria,,,,2027-06-30,Active,,LB,2026-05-29,1,1,/player/fabian-nurnberger-36369/,,EUR
+Lars Gindorf,Hannover,F,25,Germany,,,,2029-06-30,Active,,AM,2026-08-16,1,1,/player/lars-gindorf-37116/,,EUR
+Kolja Oudenne,Hannover,M,24,Sweden,,,,2028-06-30,Active,,LM,2025-08-22,1,1,/player/kolja-oudenne-37206/,,EUR
+Stefán Teitur Thórdarson,Hannover,M,27,Iceland,,,,2029-06-30,Active,,CM,2026-01-12,1,1,/player/stefan-teitur-thordarson-36084/,,EUR
+Karl Steinmann,Hannover,M,20,Germany,,,,2027-06-30,Loan,,LM,2026-08-25,1,1,/player/karl-steinmann-38699/,,EUR
+Bastian Allgeier,Hannover,D,24,Germany,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/bastian-allgeier-37305/,,EUR
+Alex Murphy,Kaiserslautern,D,22,Ireland,,,,2027-06-30,Loan,,LB,2026-08-11,1,1,/player/alex-murphy-38163/,,EUR
+Erik Ahlstrand,St Pauli,M,24,Sweden,,,,2027-06-30,Active,,CM,2024-01-27,1,1,/player/erik-ahlstrand-37178/,,EUR
+Leo Weinkauf,Hannover,GK,30,Germany,,,,2028-06-30,Active,,GK,2026-06-18,1,1,/player/leo-weinkauf-35253/,,EUR
+Adam Markhiev,Nurnberg,M,24,Finland,,,,2030-06-30,Active,,DM,2025-09-01,1,1,/player/adam-markhiev-37332/,,EUR
+Tim Handwerker,Arminia Bielefeld,D,28,Germany,,,,2027-06-30,Active,,LB,2025-07-01,1,1,/player/tim-handwerker-35934/,,EUR
+Marvin Mehlem,Arminia Bielefeld,F,28,Germany,,,,2027-06-30,Active,,AM,2025-07-08,1,1,/player/marvin-mehlem-35684/,,EUR
+Jan Urbich,Braunschweiger,F,22,Germany,,,,2027-06-30,Loan,,CF,2026-07-02,1,1,/player/jan-urbich-38161/,,EUR
+Andrea Ceresoli,Nurnberg,D,23,Italy,,,,2029-06-30,Active,,LB,2026-08-04,1,1,/player/andrea-ceresoli-37705/,,EUR
+Lance Duijvestijn,Darmstadt,F,27,Netherlands,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/lance-duijvestijn-36175/,,EUR
+Junior Zé,Braunschweiger,F,20,Switzerland,,,,2029-06-30,Active,,LW,2026-07-03,1,1,/player/junior-ze-38798/,,EUR
+Noah Madsen,Holstein Kiel,D,24,Denmark,,,,2030-06-30,Active,,CB,2026-08-19,1,1,/player/noah-madsen-37151/,,EUR
+Jakub Zieliński,Wolfsburg,GK,18,Poland,,,,2028-06-30,Active,,GK,2025-07-01,1,1,/player/jakub-zielinski-39499/,,EUR
+Hiroki Akiyama,Darmstadt,M,25,Japan,,,,2027-06-30,Active,,DM,2026-07-01,1,1,/player/hiroki-akiyama-36869/,,EUR
+Maximilian Entrup,Braunschweiger,F,29,Austria,,,,2028-06-30,Active,,CF,2026-07-03,1,1,/player/maximilian-entrup-35636/,,EUR
+Berkan Taz,Bochum,F,27,Germany,,,,2028-06-30,Active,,AM,2026-07-01,1,1,/player/berkan-taz-36148/,,EUR
+Florian Kleinhansl,Darmstadt,D,26,Germany,,,,2027-06-30,Active,,LB,2026-07-15,1,1,/player/florian-kleinhansl-36749/,,EUR
+Noel Eichinger,Karlsruher,F,25,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/noel-eichinger-37105/,,EUR
+Moritz Broschinski,Karlsruher,F,25,Germany,,,,2027-06-30,Loan,,CF,2026-07-02,1,1,/player/moritz-broschinski-36792/,,EUR
+Marvin Wanitzek,Karlsruher,M,33,Germany,,,,2029-06-30,Active,,CM,2025-05-18,1,1,/player/marvin-wanitzek-34096/,,EUR
+Louey Ben Farhat,Karlsruher,F,20,Tunisia,,,,2027-06-30,Active,,SS,2026-09-01,1,1,/player/louey-ben-farhat-38917/,,EUR
+Lilian Egloff,Karlsruher,F,24,Germany,,,,2027-06-30,Active,,AM,2026-05-17,1,1,/player/lilian-egloff-37488/,,EUR
+Héliton,Karlsruher,D,30,Brazil,,,,2027-06-30,Active,,CB,2026-09-01,1,1,/player/heliton-35016/,,EUR
+Hans Christian Bernat,Karlsruher,GK,25,Denmark,,,,2027-06-30,Active,,GK,2025-07-02,1,1,/player/hans-christian-bernat-36843/,,EUR
+Luca Kerber,Heidenheim,M,24,Germany,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/luca-kerber-37325/,,EUR
+Deniz Ofli,Karlsruher,D,19,Turkey,,,,2027-06-30,Loan,,LB,2026-07-04,1,1,/player/deniz-ofli-39170/,,EUR
+Christoph Kobald,Karlsruher,D,29,Austria,,,,2027-06-30,Active,,CB,2025-06-06,1,1,/player/christoph-kobald-35660/,,EUR
+Fynn Otto,Nurnberg,D,24,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/fynn-otto-37323/,,EUR
+Enis Cokaj,Bochum,M,27,Albania,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/enis-cokaj-36214/,,EUR
+Michael Heule,Heidenheim,D,25,Switzerland,,,,2030-06-30,Active,,LB,2026-08-24,1,1,/player/michael-heule-37008/,,EUR
+Christoph Daferner,Dynamo Dresden,F,28,Germany,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/christoph-daferner-35807/,,EUR
+Abdoulie Ceesay,St Pauli,F,22,The Gambia,,,,2027-06-30,Active,,CF,2025-01-03,1,1,/player/abdoulie-ceesay-37991/,,EUR
+Paul Hennrich,Heidenheim,F,21,Germany,,,,2030-06-30,Active,,RW,2026-07-01,1,1,/player/paul-hennrich-38417/,,EUR
+Ben Bobzien,Dynamo Dresden,F,23,Germany,,,,2027-06-30,Active,,LW,2026-07-16,1,1,/player/ben-bobzien-37740/,,EUR
+Thomas Dähne,Heidenheim,GK,32,Germany,,,,2028-06-30,Active,,GK,2026-07-15,1,1,/player/thomas-dahne-34338/,,EUR
+Ahmet Muhamedbegovic,Dynamo Dresden,D,27,Austria,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/ahmet-muhamedbegovic-36098/,,EUR
+Adam Dzwigala,St Pauli,D,30,Poland,,,,2027-06-30,Active,,CB,2024-03-26,1,1,/player/adam-dzwigala-34967/,,EUR
+Christian Mathenia,Nurnberg,GK,34,Germany,,,,2028-06-30,Active,,GK,2026-01-14,1,1,/player/christian-mathenia-33694/,,EUR
+Tom Meyer,Bochum,M,18,Germany,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/tom-meyer-39438/,,EUR
+Youssoupha Niang,St Pauli,F,20,Germany,,,,2027-06-30,Loan,,RW,2026-08-27,1,1,/player/youssoupha-niang-38801/,,EUR
+Timon Weiner,Holstein Kiel,GK,27,Germany,,,,2027-06-30,Active,,GK,2023-12-16,1,1,/player/timon-weiner-36178/,,EUR
+Julian Eitschberger,Hertha Berlin,D,22,Germany,,,,2029-06-30,Active,,RB,2026-07-17,1,1,/player/julian-eitschberger-38051/,,EUR
+Meldin Dreskovic,Darmstadt,D,28,Montenegro,,,,2027-06-30,Active,,CB,2025-02-03,1,1,/player/meldin-dreskovic-35880/,,EUR
+Frederik Jäkel,Braunschweiger,D,25,Germany,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/frederik-jakel-36957/,,EUR
+Lars Ritzka,St Pauli,D,28,Germany,,,,2027-06-30,Active,,LB,2023-11-15,1,1,/player/lars-ritzka-35922/,,EUR
+Henri Koudossou,Arminia Bielefeld,D,27,Germany,,,,2027-06-30,Active,,RB,2026-07-01,1,1,/player/henri-koudossou-36406/,,EUR
+Javier Fernández,Nurnberg,M,19,Spain,,,,2027-06-30,Loan,,CM,2026-06-13,1,1,/player/javier-fernandez-39049/,,EUR
+Lukas Reich,Furth,D,19,Germany,,,,2028-06-30,Active,,RB,2025-07-01,1,1,/player/lukas-reich-39014/,,EUR
+Florian Hellstern,Furth,GK,18,Germany,,,,2027-06-30,Loan,,GK,2026-07-01,1,1,/player/florian-hellstern-39373/,,EUR
+Mateusz Zukowski,Magdeburg,F,24,Poland,,,,2029-06-30,Active,,CF,2026-07-22,1,1,/player/mateusz-zukowski-37218/,,EUR
+Mohamed Alì Zoma,Nurnberg,F,22,Italy,,,,2029-06-30,Active,,SS,2025-08-19,1,1,/player/mohamed-ali-zoma-37970/,,EUR
+Dominik Reimann,Magdeburg,GK,29,Germany,,,,2029-06-30,Active,,GK,2026-07-31,1,1,/player/dominik-reimann-35599/,,EUR
+Viktor Bergh,Karlsruher,D,27,Sweden,,,,2027-06-30,Active,,LB,2026-07-11,1,1,/player/viktor-bergh-36367/,,EUR
+Joel Felix,Arminia Bielefeld,D,28,Denmark,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/joel-felix-35808/,,EUR
+Patrice Covic,Dynamo Dresden,F,19,Croatia,,,,2027-06-30,Loan,,AM,2026-09-01,1,1,/player/patrice-covic-39258/,,EUR
+Shio Fukuda,Karlsruher,F,22,Japan,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/shio-fukuda-38085/,,EUR
+Waniss Taïbi,Hannover,M,24,France,,,,2029-06-30,Active,,CM,2025-07-01,1,1,/player/waniss-taibi-37322/,,EUR
+Aaron Keller,Furth,M,22,Switzerland,,,,2029-06-30,Active,,LM,2025-07-01,1,1,/player/aaron-keller-38122/,,EUR
+Julian Niehues,Heidenheim,M,25,Germany,,,,2027-06-30,Active,,DM,2024-07-01,1,1,/player/julian-niehues-36998/,,EUR
+Marlon Ritter,Kaiserslautern,F,31,Germany,,,,2027-06-30,Active,,AM,2023-01-03,1,1,/player/marlon-ritter-34622/,,EUR
+Richmond Tachie,Magdeburg,F,27,Germany,,,,2027-06-30,Active,,CF,2026-02-02,1,1,/player/richmond-tachie-36271/,,EUR
+Marius Gersbeck,Hertha Berlin,GK,31,Germany,,,,2027-06-30,Active,,GK,2023-07-01,1,1,/player/marius-gersbeck-34870/,,EUR
+David Min,Arminia Bielefeld,F,27,Netherlands,,,,2027-06-30,Loan,,CF,2026-08-30,1,1,/player/david-min-36334/,,EUR
+Mika Haas,Kaiserslautern,D,21,Germany,,,,2027-06-30,Active,,LB,2025-06-25,1,1,/player/mika-haas-38575/,,EUR
+Lubambo Musonda,Magdeburg,D,31,Zambia,,,,2027-06-30,Active,,LB,2024-07-01,1,1,/player/lubambo-musonda-34759/,,EUR
+Torben Müsel,Magdeburg,M,27,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/torben-musel-36366/,,EUR
+Alexander Brunst,Darmstadt,GK,31,Germany,,,,2027-06-30,Active,,GK,2024-04-19,1,1,/player/alexander-brunst-34887/,,EUR
+David Zec,Holstein Kiel,D,26,Slovenia,,,,2029-06-30,Active,,CB,2025-01-01,1,1,/player/david-zec-36530/,,EUR
+Ricky-Jade Jones,St Pauli,F,23,England,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/ricky-jade-jones-37568/,,EUR
+Vincent Vermeij,Dynamo Dresden,F,32,Netherlands,,,,2027-06-30,Active,,CF,2025-08-11,1,1,/player/vincent-vermeij-34555/,,EUR
+Tim Schreiber,Dynamo Dresden,GK,24,Germany,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/tim-schreiber-37370/,,EUR
+Herbert Bockhorn,Magdeburg,D,31,Uganda,,,,2027-06-30,Active,,RB,2026-06-02,1,1,/player/herbert-bockhorn-34730/,,EUR
+Rony Jansson,St Pauli,D,22,Finland,,,,2027-06-30,Active,,RB,2026-07-31,1,1,/player/rony-jansson-37996/,,EUR
+Gísli Thórdarson,St Pauli,M,21,Iceland,,,,2027-06-30,Loan,,DM,2026-08-07,1,1,/player/gisli-thordarson-38242/,,EUR
+Faride Alidou,Holstein Kiel,F,25,Germany,,,,2027-06-30,Active,,LW,2026-07-06,1,1,/player/faride-alidou-37090/,,EUR
+Selim Telib,Hertha Berlin,M,20,Egypt,,,,2027-06-30,Active,,DM,2026-07-01,1,1,/player/selim-telib-38790/,,EUR
+Leon Flach,Osnabruck,M,25,United States,,,,2027-06-30,Loan,,DM,2026-09-01,1,1,/player/leon-flach-36950/,,EUR
+Alexander Nollenberger,Magdeburg,D,29,Germany,,,,2027-06-30,Active,,LB,2025-02-28,1,1,/player/alexander-nollenberger-35585/,,EUR
+Lukas Kunze,Arminia Bielefeld,M,28,Germany,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/lukas-kunze-35960/,,EUR
+Thierry Tazemeta,Kaiserslautern,F,19,Austria,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/thierry-tazemeta-39290/,,EUR
+Milos Lukovic,Kaiserslautern,F,20,Serbia,,,,2027-06-30,Loan,,CF,2026-08-27,1,1,/player/milos-lukovic-38674/,,EUR
+Doni Arifi,Furth,M,24,Finland,,,,2027-06-30,Active,,DM,2026-01-03,1,1,/player/doni-arifi-37357/,,EUR
+Adam Kölle,Heidenheim,D,20,Germany,,,,2029-06-30,Active,,CB,2025-10-30,1,1,/player/adam-kolle-38835/,,EUR
+Joel Grodowski,Arminia Bielefeld,F,28,Germany,,,,2027-06-30,Active,,CF,2025-07-16,1,1,/player/joel-grodowski-35764/,,EUR
+Tobias Müller,Magdeburg,D,32,Germany,,,,2028-06-30,Active,,CB,2026-07-31,1,1,/player/tobias-muller-34523/,,EUR
+Dominik Pelivan,Energie Cottbus,M,30,Germany,,,,2027-06-30,Active,,DM,2025-01-24,1,1,/player/dominik-pelivan-35224/,,EUR
+Christian Ortag,Furth,GK,31,Germany,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/christian-ortag-34713/,,EUR
+Tolcay Cigerci,Energie Cottbus,F,31,Germany,,,,2027-06-30,Active,,AM,2026-05-22,1,1,/player/tolcay-cigerci-34723/,,EUR
+Maxim Dal,Furth,D,20,Germany,,,,2029-06-30,Active,,CB,2026-07-13,1,1,/player/maxim-dal-38743/,,EUR
+Omar Sillah,Furth,F,23,Germany,,,,2028-06-30,Active,,CF,2026-09-16,1,1,/player/omar-sillah-37827/,,EUR
+Lucas Copado,Energie Cottbus,F,22,Germany,,,,2027-06-30,Active,,CF,2026-07-02,1,1,/player/lucas-copado-37996/,,EUR
+Justin Butler,Energie Cottbus,F,25,Germany,,,,2027-06-30,Active,,LW,2026-05-29,1,1,/player/justin-butler-36973/,,EUR
+Franz Roggow,Hannover,M,24,Germany,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/franz-roggow-37451/,,EUR
+Henry Rorig,Energie Cottbus,D,26,Germany,,,,2027-06-30,Active,,RB,2026-06-17,1,1,/player/henry-rorig-36588/,,EUR
+Till Neininger,Dynamo Dresden,D,19,Germany,,,,2027-06-30,Loan,,CB,2026-07-14,1,1,/player/till-neininger-39175/,,EUR
+Simon Straudi,Dynamo Dresden,D,27,Italy,,,,2027-06-30,Active,,RB,2026-07-01,1,1,/player/simon-straudi-36187/,,EUR
+Jonas Sterner,Dynamo Dresden,D,24,Germany,,,,2027-06-30,Active,,RB,2026-07-01,1,1,/player/jonas-sterner-37389/,,EUR
+Brooklyn Ezeh,Dynamo Dresden,D,25,Germany,,,,2027-06-30,Active,,LB,2026-07-01,1,1,/player/brooklyn-ezeh-37065/,,EUR
+Yosuke Furukawa,Darmstadt,F,23,Japan,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/yosuke-furukawa-37818/,,EUR
+Konstantin Heide,Hertha Berlin,GK,20,Germany,,,,2028-06-30,Active,,GK,2025-08-22,1,1,/player/konstantin-heide-38744/,,EUR
+Lars Kehl,Darmstadt,F,24,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/lars-kehl-37354/,,EUR
+Ibrahim El Kadiri,Darmstadt,F,24,Morocco,,,,2027-06-30,Active,,LW,2026-07-01,1,1,/player/ibrahim-el-kadiri-37279/,,EUR
+Tim Goller,Hertha Berlin,GK,21,Germany,,,,2028-06-30,Active,,GK,2026-05-19,1,1,/player/tim-goller-38378/,,EUR
+Yann Sturm,Braunschweiger,F,21,Germany,,,,2029-06-30,Active,,LW,2026-07-01,1,1,/player/yann-sturm-38432/,,EUR
+Samuele Di Benedetto,Braunschweiger,M,21,Germany,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/samuele-di-benedetto-38549/,,EUR
+Lukas Frenkert,Braunschweiger,D,26,Germany,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/lukas-frenkert-36726/,,EUR
+Tino Casali,Bochum,GK,30,Austria,,,,2028-06-30,Active,,GK,2026-07-16,1,1,/player/tino-casali-35017/,,EUR
+Oliver Olsen,Bochum,D,26,Denmark,,,,2030-06-30,Active,,RB,2026-02-02,1,1,/player/oliver-olsen-36751/,,EUR
+Robin Meißner,Osnabruck,F,26,Germany,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/robin-meissner-36441/,,EUR
+Robin Fabinski,Osnabruck,D,23,Germany,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/robin-fabinski-37859/,,EUR
+Niklas Wiemann,Osnabruck,D,27,Germany,,,,2028-06-30,Active,,CB,2025-11-11,1,1,/player/niklas-wiemann-36214/,,EUR
+Danyal Zor,Karlsruher,M,19,Germany,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/danyal-zor-39238/,,EUR
+Luca Raimund,Osnabruck,F,21,Germany,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/luca-raimund-38451/,,EUR
+Jarne Steuckers,Bochum,F,24,Belgium,,,,2027-06-30,Loan,,RW,2026-09-01,1,1,/player/jarne-steuckers-37291/,,EUR
+Rafael Pinto Pedrosa,Karlsruher,D,18,Germany,,,,2027-06-30,Active,,RB,2025-04-26,1,1,/player/rafael-pinto-pedrosa-39355/,,EUR
+Sandro Trémoulet,Karlsruher,D,26,Madagascar,,,,2027-06-30,Active,,CB,2026-08-11,1,1,/player/sandro-tremoulet-36482/,,EUR
+Santeri Väänänen,Karlsruher,M,24,Finland,,,,2027-06-30,Active,,DM,2026-07-22,1,1,/player/santeri-vaananen-37257/,,EUR
+Tim Civeja,Karlsruher,M,24,Albania,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/tim-civeja-37260/,,EUR
+Do-young Yoon,Magdeburg,F,19,South Korea,,,,2027-06-30,Loan,,RW,2026-07-05,1,1,/player/do-young-yoon-39018/,,EUR
+Jonathan Gómez,Osnabruck,D,23,United States,,,,2027-06-30,Loan,,LB,2026-09-01,1,1,/player/jonathan-gomez-37865/,,EUR
+Jonas Krumrey,Osnabruck,GK,22,Germany,,,,2027-06-30,Loan,,GK,2026-07-01,1,1,/player/jonas-krumrey-37950/,,EUR
+Joel Abu Hanna,Osnabruck,D,28,Israel,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/joel-abu-hanna-35817/,,EUR
+Fridolin Wagner,Osnabruck,M,28,Germany,,,,2028-06-30,Active,,DM,2025-07-03,1,1,/player/fridolin-wagner-35696/,,EUR
+Bryan Henning,Osnabruck,M,31,Germany,,,,2027-06-30,Active,,CM,2025-01-03,1,1,/player/bryan-henning-34774/,,EUR
+Sigurd Haugen,Nurnberg,F,29,Norway,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/sigurd-haugen-35628/,,EUR
+Robin Himmelmann,Karlsruher,GK,37,Germany,,,,2027-06-30,Active,,GK,2026-02-11,1,1,/player/robin-himmelmann-32544/,,EUR
+Lennart Grill,Dynamo Dresden,GK,27,Germany,,,,2027-06-30,Active,,GK,2025-07-09,1,1,/player/lennart-grill-36185/,,EUR
+Nils Fröling,Dynamo Dresden,F,26,Sweden,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/nils-froling-36636/,,EUR
+Marius Wörl,Arminia Bielefeld,M,22,Germany,,,,2029-06-30,Active,,CM,2025-08-24,1,1,/player/marius-worl-38082/,,EUR
+Jonas Kersken,Arminia Bielefeld,GK,26,Germany,,,,2028-06-30,Active,,GK,2025-08-03,1,1,/player/jonas-kersken-36770/,,EUR
+Alexander Rossipal,Dynamo Dresden,D,30,Germany,,,,2027-06-30,Active,,LB,2025-07-01,1,1,/player/alexander-rossipal-35222/,,EUR
+Ivan Nekic,Holstein Kiel,D,25,Croatia,,,,2029-06-30,Active,,CB,2025-01-22,1,1,/player/ivan-nekic-36884/,,EUR
+Anderson Lucoqui,Energie Cottbus,D,29,Angola,,,,2027-06-30,Active,,LB,2025-09-01,1,1,/player/anderson-lucoqui-35617/,,EUR
+Erik Engelhardt,Energie Cottbus,F,28,Germany,,,,2028-06-30,Active,,CF,2026-07-08,1,1,/player/erik-engelhardt-35903/,,EUR
+Axel Borgmann,Energie Cottbus,D,32,Germany,,,,2028-06-30,Active,,LB,2026-05-17,1,1,/player/axel-borgmann-34523/,,EUR
+Moritz Hannemann,Energie Cottbus,F,28,Germany,,,,2027-06-30,Active,,RW,2025-07-01,1,1,/player/moritz-hannemann-35894/,,EUR
+Sidney Raebiger,Braunschweiger,M,21,Germany,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/sidney-raebiger-38459/,,EUR
+Erencan Yardımcı,Kaiserslautern,F,24,Turkey,,,,2027-06-30,Loan,,CF,2026-07-18,1,1,/player/erencan-yardimci-37291/,,EUR
+Sebastian Jung,Karlsruher,D,36,Germany,,,,2027-06-30,Active,,RB,2026-04-16,1,1,/player/sebastian-jung-33046/,,EUR
+Philipp Strompf,Bochum,D,28,Germany,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/philipp-strompf-35908/,,EUR
+Isaiah Young,Arminia Bielefeld,F,28,United States,,,,2027-06-30,Active,,RW,2025-04-18,1,1,/player/isaiah-young-35884/,,EUR
+Sidi Sané,Braunschweiger,F,23,Germany,,,,2027-06-30,Active,,LW,2025-06-25,1,1,/player/sidi-sane-37732/,,EUR
+Fabio Di Michele Sanchez,Braunschweiger,D,23,Germany,,,,2027-06-30,Active,,LB,2024-07-01,1,1,/player/fabio-di-michele-sanchez-37694/,,EUR
+Julian Krahl,Kaiserslautern,GK,26,Germany,,,,2027-06-30,Active,,GK,2025-06-27,1,1,/player/julian-krahl-36547/,,EUR
+Christian Kinsombi,Energie Cottbus,F,27,Germany,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/christian-kinsombi-36396/,,EUR
+Isidoros Koutsidis,Braunschweiger,D,21,Greece,,,,2029-06-30,Active,,CB,2026-09-01,1,1,/player/isidoros-koutsidis-38344/,,EUR
+Kian Todorovic,Hertha Berlin,M,19,Turkey,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/kian-todorovic-39190/,,EUR
+Nicolas Verkooijen,Darmstadt,F,19,Belgium,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/nicolas-verkooijen-39056/,,EUR
+Ben Jungfleisch,Kaiserslautern,F,18,Germany,,,,2029-06-30,Active,,RW,2026-07-01,1,1,/player/ben-jungfleisch-39613/,,EUR
+David Schramm,Kaiserslautern,M,20,Germany,,,,2027-06-30,Active,,DM,2026-07-09,1,1,/player/david-schramm-38896/,,EUR
+Ibrahim Kanaté,Kaiserslautern,F,19,Mali,,,,2027-06-30,Loan,,LW,2026-07-01,1,1,/player/ibrahim-kanate-39013/,,EUR
+Yiğit Karademir,Bochum,D,22,Turkey,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/yigit-karademir-38087/,,EUR
+Jelani Ndi,Hertha Berlin,F,19,Germany,,,,2027-06-30,Active,,RW,2024-08-09,1,1,/player/jelani-ndi-39298/,,EUR
+Tobias Heß,Nurnberg,D,20,Germany,,,,2027-06-30,Active,,LB,2026-07-01,1,1,/player/tobias-hess-38881/,,EUR
+Mathys Angély,Wolfsburg,D,19,France,,,,2029-06-30,Active,,CB,2024-08-13,1,1,/player/mathys-angely-39193/,,EUR
+Jonas Hofmann,Energie Cottbus,M,29,Germany,,,,2027-06-30,Active,,CM,2025-07-03,1,1,/player/jonas-hofmann-35468/,,EUR
+Lukas Michelbrink,Energie Cottbus,M,21,Lithuania,,,,2027-06-30,Loan,,DM,2026-05-28,1,1,/player/lukas-michelbrink-38457/,,EUR
+Pharell Hensel,Wolfsburg,M,19,Germany,,,,2029-06-30,Active,,CM,2026-01-15,1,1,/player/pharell-hensel-39241/,,EUR
+Yannick Onohiol,Kaiserslautern,GK,22,Germany,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/yannick-onohiol-38220/,,EUR
+Styopa Mkrtchyan,Nurnberg,D,23,Armenia,,,,2027-06-30,Active,,CB,2026-02-02,1,1,/player/styopa-mkrtchyan-37669/,,EUR
+Mats Pannewig,Bochum,M,21,Germany,,,,2028-06-30,Active,,CM,2025-05-28,1,1,/player/mats-pannewig-38288/,,EUR
+Kaan Inanoglu,Dynamo Dresden,F,21,Turkey,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/kaan-inanoglu-38580/,,EUR
+John Davis Meyer,Karlsruher,F,17,Germany,,,,2029-06-30,Active,,CF,2026-07-30,1,1,/player/john-davis-meyer-40023/,,EUR
+Kevin Wiethaup,Karlsruher,M,21,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/kevin-wiethaup-38570/,,EUR
+Lasse Isbruch,Bochum,M,18,Germany,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/lasse-isbruch-39614/,,EUR
+Omar Megeed,Furth,F,21,Egypt,,,,2028-06-30,Active,,AM,2026-08-05,1,1,/player/omar-megeed-38583/,,EUR
+Ryan Malone,Energie Cottbus,D,34,United States,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/ryan-malone-33827/,,EUR
+Rafael Lubach,Nurnberg,M,21,Germany,,,,2028-06-30,Active,,CM,2024-07-01,1,1,/player/rafael-lubach-38363/,,EUR
+Trevor Benedict,Wolfsburg,F,19,Germany,,,,2027-06-30,Active,,LW,2026-07-01,1,1,/player/trevor-benedict-39176/,,EUR
+Sam Klein,St Pauli,M,22,Australia,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/sam-klein-38061/,,EUR
+Mansour Ouro-Tagba,Bochum,F,21,Togo,,,,2030-06-30,Active,,CF,2026-08-10,1,1,/player/mansour-ouro-tagba-38338/,,EUR
+Noah Engelbreth,Hannover,M,21,Germany,,,,2029-06-30,Active,,DM,2025-09-15,1,1,/player/noah-engelbreth-38515/,,EUR
+Piet Scobel,Nurnberg,F,21,Germany,,,,2029-06-30,Active,,CF,2026-05-01,1,1,/player/piet-scobel-38464/,,EUR
+Felipe Chávez,Magdeburg,M,19,Peru,,,,2027-06-30,Loan,,CM,2026-08-26,1,1,/player/felipe-chavez-39182/,,EUR
+Bruno Katz,Wolfsburg,F,18,Finland,,,,2029-06-30,Active,,LW,2026-07-17,1,1,/player/bruno-katz-39582/,,EUR
+Jan Reichert,Nurnberg,GK,25,Germany,,,,2027-06-30,Active,,GK,2023-03-28,1,1,/player/jan-reichert-37070/,,EUR
+Tim Campulka,Energie Cottbus,D,27,Germany,,,,2027-06-30,Active,,CB,2026-05-22,1,1,/player/tim-campulka-36278/,,EUR
+Till Wegener,Arminia Bielefeld,M,17,Germany,,,,2028-06-30,Active,,CM,2026-07-29,1,1,/player/till-wegener-39845/,,EUR
+Alessandro Crimaldi,Bochum,F,18,Italy,,,,2029-06-30,Active,,LW,2026-07-01,1,1,/player/alessandro-crimaldi-39353/,,EUR
+Soufian Gouram,Hertha Berlin,M,20,Estonia,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/soufian-gouram-38838/,,EUR
+Babis Drakas,Bochum,F,23,Germany,,,,2029-06-30,Active,,RW,2026-07-01,1,1,/player/babis-drakas-37656/,,EUR
+Tristan Wagner,Braunschweiger,M,21,Germany,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/tristan-wagner-38539/,,EUR
+Felix Hagmann,Arminia Bielefeld,D,22,Germany,,,,2028-06-30,Active,,RB,2026-07-20,1,1,/player/felix-hagmann-38015/,,EUR
+Hiroki Sekine,Holstein Kiel,D,24,Japan,,,,2027-06-30,Loan,,RB,2026-07-01,1,1,/player/hiroki-sekine-37479/,,EUR
+Ikem Ugoh,Holstein Kiel,M,21,Germany,,,,2028-06-30,Active,,CM,2026-04-01,1,1,/player/ikem-ugoh-38544/,,EUR
+Sanoussy Ba,Braunschweiger,D,22,Germany,,,,2027-06-30,Active,,RB,2024-07-01,1,1,/player/sanoussy-ba-37991/,,EUR
+Bernd Riesselmann,Osnabruck,F,21,Germany,,,,2027-06-30,Active,,CF,2025-09-10,1,1,/player/bernd-riesselmann-38538/,,EUR
+Lio Rothenhagen,Holstein Kiel,GK,20,Germany,,,,2029-06-30,Active,,GK,2026-04-01,1,1,/player/lio-rothenhagen-38960/,,EUR
+Moritz Reimers,Holstein Kiel,F,19,Germany,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/moritz-reimers-39126/,,EUR
+Niklas Hildebrandt,Hertha Berlin,F,18,Germany,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/niklas-hildebrandt-39637/,,EUR
+Luka Hyryläinen,Magdeburg,M,22,Finland,,,,2028-06-30,Active,,DM,2025-08-19,1,1,/player/luka-hyrylainen-38224/,,EUR
+Baris Atik,Magdeburg,F,31,Germany,,,,2027-06-30,Active,,LW,2026-07-29,1,1,/player/baris-atik-34708/,,EUR
+Nick Bodon,Braunschweiger,GK,19,Germany,,,,2030-06-30,Active,,GK,2026-07-01,1,1,/player/nick-bodon-39233/,,EUR
+Damjan Kovacevic,Braunschweiger,D,22,Austria,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/damjan-kovacevic-38227/,,EUR
+Grayson Dettoni,Darmstadt,D,21,United States,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/grayson-dettoni-38532/,,EUR
+Arne Sicker,Arminia Bielefeld,D,29,Germany,,,,2028-06-30,Active,,LB,2026-06-09,1,1,/player/arne-sicker-35537/,,EUR
+Sam Schreck,Arminia Bielefeld,M,27,Germany,,,,2027-06-30,Active,,CM,2025-04-01,1,1,/player/sam-schreck-36189/,,EUR
+Leon Schneider,Arminia Bielefeld,D,26,Germany,,,,2027-06-30,Active,,CB,2025-10-28,1,1,/player/leon-schneider-36696/,,EUR
+Kevin Ehlers,Braunschweiger,D,25,Germany,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/kevin-ehlers-36914/,,EUR
+Kennedy Okpala,Dynamo Dresden,F,21,Germany,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/kennedy-okpala-38338/,,EUR
+Benjamin Boakye,Arminia Bielefeld,F,21,Germany,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/benjamin-boakye-38418/,,EUR
+Stefano Russo,Arminia Bielefeld,M,26,Germany,,,,2028-06-30,Active,,DM,2025-05-17,1,1,/player/stefano-russo-36706/,,EUR
+Lars Bünning,Dynamo Dresden,D,28,Germany,,,,2027-06-30,Active,,CB,2025-01-10,1,1,/player/lars-bunning-35853/,,EUR
+Luca Herrmann,Dynamo Dresden,M,27,Germany,,,,2027-06-30,Active,,CM,2025-07-24,1,1,/player/luca-herrmann-36211/,,EUR
+Lukas Boeder,Dynamo Dresden,D,29,Germany,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/lukas-boeder-35538/,,EUR
+Andi Hoti,Braunschweiger,D,23,Kosovo,,,,2028-06-30,Active,,CB,2026-02-02,1,1,/player/andi-hoti-37682/,,EUR
+Yannik Lührs,Darmstadt,D,22,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/yannik-luhrs-37873/,,EUR
+Maximilian Großer,Arminia Bielefeld,D,25,Germany,,,,2027-06-30,Active,,CB,2024-05-27,1,1,/player/maximilian-grosser-37095/,,EUR
+Tarek Chahed,Magdeburg,D,30,Germany,,,,2027-06-30,Active,,CB,2025-06-19,1,1,/player/tarek-chahed-35239/,,EUR
+Lasse Rosenboom,Holstein Kiel,D,24,Germany,,,,2027-06-30,Active,,RB,2025-03-12,1,1,/player/lasse-rosenboom-37275/,,EUR
+Tom Hobrecht,Hannover,F,19,Germany,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/tom-hobrecht-39048/,,EUR
+Simon Spari,St Pauli,GK,24,Austria,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/simon-spari-37423/,,EUR
+Jonas Schwanke,Hannover,GK,19,Germany,,,,2028-06-30,Active,,GK,2026-07-29,1,1,/player/jonas-schwanke-38984/,,EUR
+Yannik Wagner,Heidenheim,F,19,Germany,,,,2029-06-30,Active,,LW,2025-07-30,1,1,/player/yannik-wagner-39211/,,EUR
+Paul Tschernuth,Heidenheim,GK,24,Austria,,,,2027-06-30,Active,,GK,2025-04-17,1,1,/player/paul-tschernuth-37276/,,EUR
+Marko Zrilić,Heidenheim,M,18,Croatia,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/marko-zrilic-39379/,,EUR
+Oualid Mhamdi,Heidenheim,D,23,Morocco,,,,2030-06-30,Active,,RB,2026-07-01,1,1,/player/oualid-mhamdi-37761/,,EUR
+Falko Michel,Magdeburg,M,25,Germany,,,,2027-06-30,Active,,DM,2026-06-14,1,1,/player/falko-michel-36905/,,EUR
+Maximilian Breunig,Heidenheim,F,26,Germany,,,,2027-06-30,Active,,CF,2024-07-01,1,1,/player/maximilian-breunig-36752/,,EUR
+Monju Momuluh,Arminia Bielefeld,F,24,Germany,,,,2027-06-30,Active,,RW,2025-09-01,1,1,/player/monju-momuluh-37305/,,EUR
+Phil Harres,Holstein Kiel,F,24,Germany,,,,2027-06-30,Active,,CF,2024-07-01,1,1,/player/phil-harres-37340/,,EUR
+Leo Oppermann,Arminia Bielefeld,GK,25,Germany,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/leo-oppermann-37131/,,EUR
+Kelven Frees,Kaiserslautern,D,21,Germany,,,,2027-06-30,Loan,,CB,2026-07-07,1,1,/player/kelven-frees-38386/,,EUR
+Marwin Schmitz,St Pauli,M,19,Germany,,,,2027-06-30,Active,,DM,2025-01-16,1,1,/player/marwin-schmitz-39089/,,EUR
+Elias Bakatukanda,Osnabruck,D,22,Democratic Republic of the Congo,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/elias-bakatukanda-38090/,,EUR
+Frank Feller,Heidenheim,GK,22,Germany,,,,2029-06-30,Active,,GK,2024-09-12,1,1,/player/frank-feller-37993/,,EUR
+Jannik Robatsch,St Pauli,D,21,Austria,,,,2027-06-30,Inactive,,CB,2025-07-01,1,1,/player/jannik-robatsch-38349/,,EUR
+Leon Opitz,Osnabruck,M,21,Germany,,,,2027-06-30,Loan,,LM,2026-07-01,1,1,/player/leon-opitz-38453/,,EUR
+Marcel Costly,Heidenheim,F,30,Germany,,,,2029-06-30,Active,,RW,2026-07-01,1,1,/player/marcel-costly-35023/,,EUR
+Farid Alfa-Ruprecht,Hertha Berlin,F,20,Germany,,,,2027-06-30,Loan,,RW,2026-08-20,1,1,/player/farid-alfa-ruprecht-38804/,,EUR
+Hugo Rölleke,Bochum,GK,21,Germany,,,,2029-06-30,Active,,GK,2025-07-01,1,1,/player/hugo-rolleke-38478/,,EUR
+Leon Sawas,Bochum,D,19,Germany,,,,2028-06-30,Active,,LB,2026-07-01,1,1,/player/leon-sawas-39274/,,EUR
+Luis Pick,Bochum,F,18,Germany,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/luis-pick-39391/,,EUR
+Benedikt Börner,Darmstadt,GK,20,Germany,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/benedikt-borner-38817/,,EUR
+Fynn Lakenmacher,Darmstadt,F,26,Germany,,,,2027-06-30,Active,,CF,2024-07-01,1,1,/player/fynn-lakenmacher-36656/,,EUR
+Manolo Merx,Darmstadt,F,18,Germany,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/manolo-merx-39680/,,EUR
+Max Pfister,Darmstadt,D,19,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/max-pfister-39175/,,EUR
+Friedrich Müller,Dynamo Dresden,D,20,Germany,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/friedrich-muller-38762/,,EUR
+Robert Wagner,Dynamo Dresden,M,23,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/robert-wagner-37816/,,EUR
+King Manu,Energie Cottbus,D,22,Germany,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/king-manu-37948/,,EUR
+Luca Erlein,Energie Cottbus,D,19,Germany,,,,2027-06-30,Loan,,RB,2026-07-27,1,1,/player/luca-erlein-39268/,,EUR
+Marcel Lotka,Energie Cottbus,GK,25,Germany,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/marcel-lotka-37036/,,EUR
+Benjamin Zank,Furth,F,22,Germany,,,,2029-06-30,Active,,CF,2026-07-02,1,1,/player/benjamin-zank-38213/,,EUR
+Faton Ademi,Furth,M,20,Kosovo,,,,2029-06-30,Active,,CM,2026-09-01,1,1,/player/faton-ademi-38856/,,EUR
+Mehmet Avlayici,Furth,M,20,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/mehmet-avlayici-38884/,,EUR
+Mika Wallentowitz,Furth,M,18,Germany,,,,2027-06-30,Loan,,RM,2026-07-24,1,1,/player/mika-wallentowitz-39444/,,EUR
+Silas Prüfrock,Furth,GK,21,Germany,,,,2027-06-30,Active,,GK,2025-05-27,1,1,/player/silas-prufrock-38377/,,EUR
+Alexander Vogel,Hannover,F,20,Germany,,,,2029-06-30,Active,,AM,2026-07-01,1,1,/player/alexander-vogel-38730/,,EUR
+Taycan Etcibasi,Hannover,F,19,Germany,,,,2029-06-30,Active,,CF,2026-07-03,1,1,/player/taycan-etcibasi-39223/,,EUR
+Taycan Kurt,Hannover,F,18,Turkey,,,,2028-06-30,Active,,LW,2025-07-11,1,1,/player/taycan-kurt-39586/,,EUR
+William Kokolo,Hannover,M,26,France,,,,2028-06-30,Inactive,,LM,2025-09-01,1,1,/player/william-kokolo-36686/,,EUR
+Yunus Ünal,Hannover,F,18,Germany,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/yunus-unal-39580/,,EUR
+Boris Mamuzah Lum,Hertha Berlin,M,18,Germany,,,,2027-06-30,Active,,DM,2025-07-09,1,1,/player/boris-mamuzah-lum-39357/,,EUR
+Jerome Diallo,Hertha Berlin,D,17,Germany,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/jerome-diallo-39977/,,EUR
+Mayson Grothe,Hertha Berlin,D,17,Germany,,,,2027-06-30,Active,,LB,2026-07-01,1,1,/player/mayson-grothe-39834/,,EUR
+Andu Kelati,Holstein Kiel,F,24,Germany,,,,2028-06-30,Active,,LW,2024-07-01,1,1,/player/andu-kelati-37481/,,EUR
+Ben Schmit,Holstein Kiel,GK,18,Luxembourg,,,,2030-06-30,Active,,GK,2026-07-01,1,1,/player/ben-schmit-39489/,,EUR
+Frederik Roslyng,Holstein Kiel,D,20,Denmark,,,,2029-06-30,Active,,CB,2025-08-26,1,1,/player/frederik-roslyng-38711/,,EUR
+Hamza Muqaj,Holstein Kiel,M,20,Kosovo,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/hamza-muqaj-38628/,,EUR
+Leon Parduzi,Holstein Kiel,D,19,Kosovo,,,,2028-06-30,Active,,LB,2025-07-01,1,1,/player/leon-parduzi-39061/,,EUR
+Niko Takahashi,Holstein Kiel,D,21,Japan,,,,2027-06-30,Loan,,LB,2026-08-12,1,1,/player/niko-takahashi-38581/,,EUR
+Leon Robinson,Kaiserslautern,M,25,Germany,,,,2027-06-30,Active,,DM,2024-07-01,1,1,/player/leon-robinson-37083/,,EUR
+Owen Gibs,Kaiserslautern,F,19,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/owen-gibs-39042/,,EUR
+Eymen Laghrissi,Karlsruher,F,18,Germany,,,,2027-06-30,Active,,CF,2025-12-23,1,1,/player/eymen-laghrissi-39603/,,EUR
+Jason Ponente-Ramirez,Karlsruher,F,19,Italy,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/jason-ponente-ramirez-39115/,,EUR
+Paul Scholl,Karlsruher,D,20,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/paul-scholl-38921/,,EUR
+Kevin Manthey,Magdeburg,F,19,Germany,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/kevin-manthey-39231/,,EUR
+Tony Reitz,Magdeburg,M,22,Germany,,,,2027-06-30,Active,,DM,2026-07-01,1,1,/player/tony-reitz-38173/,,EUR
+Can Moustfa,Nurnberg,F,21,Syria,,,,2027-06-30,Active,,LW,2026-07-01,1,1,/player/can-moustfa-38310/,,EUR
+Marko Soldic,Nurnberg,M,16,Germany,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/marko-soldic-40184/,,EUR
+Ismail Badjie,Osnabruck,F,20,Germany,,,,2027-06-30,Active,,AM,2025-09-12,1,1,/player/ismail-badjie-38642/,,EUR
+Jonathan Wensing,Osnabruck,F,22,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/jonathan-wensing-38082/,,EUR
+Niklas Sauter,Osnabruck,GK,23,Germany,,,,2028-06-30,Active,,GK,2025-01-29,1,1,/player/niklas-sauter-37717/,,EUR
+Tony Lesueur,Osnabruck,M,26,France,,,,2027-06-30,Active,,LM,2026-05-14,1,1,/player/tony-lesueur-36757/,,EUR
+Nick Schmidt,St Pauli,M,18,Japan,,,,2027-06-30,Active,,CM,2025-09-12,1,1,/player/nick-schmidt-39337/,,EUR
+Scott Banks,St Pauli,F,24,Scotland,,,,2027-06-30,Active,,RW,2024-07-01,1,1,/player/scott-banks-37160/,,EUR
+Wissou Kaba,St Pauli,F,18,Germany,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/wissou-kaba-39599/,,EUR
+Leonhard Münst,Osnabruck,F,24,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/leonhard-munst-37278/,,EUR
+Tim Janisch,Nurnberg,D,21,Germany,,,,2027-06-30,Active,,RB,2025-08-12,1,1,/player/tim-janisch-38576/,,EUR
+Robin Lisewski,Nurnberg,GK,20,Poland,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/robin-lisewski-38761/,,EUR
+Nicolas Ortegel,Nurnberg,GK,22,Germany,,,,2027-06-30,Active,,GK,2023-07-01,1,1,/player/nicolas-ortegel-37993/,,EUR
+Marc Kornwachs Barjuan,Nurnberg,M,17,Germany,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/marc-kornwachs-barjuan-39865/,,EUR
+Kristian Mandic,Nurnberg,D,18,Croatia,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/kristian-mandic-39357/,,EUR
+Eric Porstner,Nurnberg,D,19,Germany,,,,2027-06-30,Active,,LB,2024-11-16,1,1,/player/eric-porstner-39211/,,EUR
+Ferdinand Gebert,Karlsruher,GK,20,Germany,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/ferdinand-gebert-38812/,,EUR
+Kian Scheer,Kaiserslautern,M,19,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/kian-scheer-39263/,,EUR
+Erik Müller,Kaiserslautern,F,20,Germany,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/erik-muller-38879/,,EUR
+Enis Kamga,Kaiserslautern,GK,19,Germany,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/enis-kamga-39271/,,EUR
+Dion Hofmeister,Kaiserslautern,M,17,Germany,,,,2027-06-30,Active,,CM,2025-12-10,1,1,/player/dion-hofmeister-40005/,,EUR
+Tayar Tasdelen,Holstein Kiel,F,20,Germany,,,,2029-06-30,Active,,AM,2026-01-03,1,1,/player/tayar-tasdelen-38786/,,EUR
+Taisei Abe,Holstein Kiel,M,22,Japan,,,,2027-06-30,Loan,,DM,2026-07-01,1,1,/player/taisei-abe-38145/,,EUR
+Marcel Engelhardt,Holstein Kiel,GK,33,Germany,,,,2027-06-30,Active,,GK,2024-10-14,1,1,/player/marcel-engelhardt-34064/,,EUR
+Caspar Medlin,Holstein Kiel,D,19,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/caspar-medlin-39154/,,EUR
+Felix Mark,Heidenheim,GK,18,Germany,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/felix-mark-39481/,,EUR
+Julian Guttau,Energie Cottbus,F,26,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/julian-guttau-36462/,,EUR
+Dmytro Bogdanov,Energie Cottbus,F,19,Ukraine,,,,2027-06-30,Loan,,CF,2026-08-19,1,1,/player/dmytro-bogdanov-39147/,,EUR
+Quentin Enold,Dynamo Dresden,F,18,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/quentin-enold-39500/,,EUR
+Jakob Lemmer,Dynamo Dresden,F,26,Germany,,,,2027-06-30,Active,,RW,2026-06-21,1,1,/player/jakob-lemmer-36642/,,EUR
+Elias Bethke,Dynamo Dresden,GK,23,Germany,,,,2028-06-30,Active,,GK,2026-01-13,1,1,/player/elias-bethke-37701/,,EUR
+Daniel Mesenhöler,Dynamo Dresden,GK,31,Germany,,,,2027-06-30,Active,,GK,2026-06-25,1,1,/player/daniel-mesenholer-34904/,,EUR
+Milian Herbst,Darmstadt,F,18,Germany,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/milian-herbst-39501/,,EUR
+Theo Janotta,Osnabruck,D,22,Germany,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/theo-janotta-37882/,,EUR
+Winners Osawe,Nurnberg,M,19,Germany,,,,2027-06-30,Active,,DM,2024-08-30,1,1,/player/winners-osawe-39050/,,EUR
+Leon Mergner,Magdeburg,M,20,Germany,,,,2029-06-30,Active,,CM,2026-08-27,1,1,/player/leon-mergner-38919/,,EUR
+Eldin Dzogovic,Magdeburg,D,23,Luxembourg,,,,2027-06-30,Active,,RB,2024-04-02,1,1,/player/eldin-dzogovic-37780/,,EUR
+Husseyn Chakroun,Hannover,F,21,Lebanon,,,,2027-06-30,Active,,LW,2025-06-27,1,1,/player/husseyn-chakroun-38301/,,EUR
+Mwisho Mhango,Hannover,M,18,Malawi,,,,2030-06-30,Active,,CM,2026-01-01,1,1,/player/mwisho-mhango-39340/,,EUR
+Kevin Kratzsch,Energie Cottbus,GK,24,Germany,,,,2027-06-30,Active,,GK,2026-07-20,1,1,/player/kevin-kratzsch-37446/,,EUR
+Pierre Nadjombe,Magdeburg,D,23,Togo,,,,2027-06-30,Active,,RB,2024-07-01,1,1,/player/pierre-nadjombe-37751/,,EUR
+Fousseny Doumbia,Energie Cottbus,D,21,Mali,,,,2027-06-30,Loan,,CB,2026-07-01,1,1,/player/fousseny-doumbia-38406/,,EUR
+Noah Kruth,Magdeburg,GK,23,Germany,,,,2027-06-30,Active,,GK,2024-06-28,1,1,/player/noah-kruth-37796/,,EUR
+Magnus Baars,Magdeburg,F,19,Germany,,,,2027-06-30,Active,,RW,2025-07-01,1,1,/player/magnus-baars-39002/,,EUR
+Joschua Siewert,Hannover,D,17,Germany,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/joschua-siewert-39957/,,EUR
+Jannis Boziaris,Energie Cottbus,F,23,Germany,,,,2027-06-30,Active,,AM,2025-07-01,1,1,/player/jannis-boziaris-37721/,,EUR
+Eyyüb Yasar,Arminia Bielefeld,M,18,Turkey,,,,2027-06-30,Active,,CM,2026-03-20,1,1,/player/eyyub-yasar-39468/,,EUR
+Luca Böggemann,Osnabruck,GK,22,Germany,,,,2027-06-30,Active,,GK,2025-06-14,1,1,/player/luca-boggemann-38057/,,EUR
+Daniel Richter,Arminia Bielefeld,F,18,Germany,,,,2028-06-30,Active,,LW,2025-07-12,1,1,/player/daniel-richter-39546/,,EUR
+Joey Taubeneck,Energie Cottbus,D,19,Germany,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/joey-taubeneck-39184/,,EUR
+Jannis Zaydan,Energie Cottbus,D,19,Germany,,,,2028-06-30,Active,,LB,2026-07-01,1,1,/player/jannis-zaydan-39209/,,EUR
+Aaron Reschke,Energie Cottbus,M,18,Germany,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/aaron-reschke-39667/,,EUR
+Philip Hildesheim,Arminia Bielefeld,GK,21,Germany,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/philip-hildesheim-38392/,,EUR
+Philipp Müller,Furth,M,22,Germany,,,,2027-06-30,Active,,DM,2024-05-15,1,1,/player/philipp-muller-38004/,,EUR
+Loris Giandomenico,Furth,D,20,Switzerland,,,,2027-06-30,Loan,,LB,2026-09-01,1,1,/player/loris-giandomenico-38623/,,EUR
+Elias Benkara,Furth,D,19,Algeria,,,,2027-06-30,Loan,,CB,2026-08-28,1,1,/player/elias-benkara-39201/,,EUR
+Max Böhnke,Energie Cottbus,GK,23,Germany,,,,2027-06-30,Active,,GK,2026-05-24,1,1,/player/max-bohnke-37849/,,EUR
+Malte Wilke,Energie Cottbus,GK,19,Germany,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/malte-wilke-39258/,,EUR
+Tjark Möbius,Magdeburg,GK,18,Germany,,,,2029-06-30,Active,,GK,2026-03-18,1,1,/player/tjark-mobius-39658/,,EUR
+Robert Kampa,Magdeburg,GK,21,Germany,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/robert-kampa-38396/,,EUR
+Mino Jäger,Arminia Bielefeld,GK,18,Germany,,,,2029-06-30,Active,,GK,2026-08-06,1,1,/player/mino-jager-39477/,,EUR
+Chung-hyun Lee,Magdeburg,F,18,South Korea,,,,2027-06-30,Loan,,LW,2026-07-14,1,1,/player/chung-hyun-lee-39337/,,EUR
+Max Marie,Braunschweiger,M,21,Germany,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/max-marie-38262/,,EUR
+Kamil Grabara,Wolfsburg,GK,27,Poland,,,,2028-06-30,Inactive,,GK,2024-07-01,1,1,/player/kamil-grabara-36168/,,EUR

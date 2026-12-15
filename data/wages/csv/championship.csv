@@ -1,0 +1,692 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Aaron Ramsdale,Southampton,GK,28,England,143609,7467658,9334573,2028-06-30,Active,1866915,GK,2024-08-30,1,0,/player/aaron-ramsdale-35929/,120000,GBP
+James Ward-Prowse,Southampton,M,31,England,119674,6223049,7778811,2028-06-30,Active,1555762,CM,2026-08-28,1,0,/player/james-ward-prowse-34639/,100000,GBP
+Raúl Jiménez,Wolverhampton,F,35,Mexico,95739,4978439,6223049,2028-06-30,Active,1244610,CF,2026-07-01,1,0,/player/raul-jimenez-33363/,80000,GBP
+Kieran Trippier,Wolverhampton,D,35,England,95739,4978439,6223049,2028-06-30,Active,1244610,RB,2026-07-01,1,0,/player/kieran-trippier-33135/,80000,GBP
+Jarrod Bowen,West Ham,F,29,England,89756,4667286,5834108,2030-06-30,Active,1166822,RW,2023-10-08,1,0,/player/jarrod-bowen-35419/,75000,GBP
+Manor Solomon,West Ham,F,27,Israel,89756,4667286,5834108,2029-06-30,Active,1166822,LW,2026-08-10,1,0,/player/manor-solomon-36365/,75000,GBP
+Kyle Walker,Burnley,D,36,England,71804,3733829,4667286,2027-06-30,Active,933457,RB,2025-07-05,1,0,/player/kyle-walker-33021/,60000,GBP
+Alphonse Areola,West Ham,GK,33,France,71804,3733829,4667286,2027-06-30,Active,933457,GK,2022-07-01,1,0,/player/alphonse-areola-34027/,60000,GBP
+Finn Azaz,Southampton,F,25,Ireland,59837,3111524,3889405,2029-06-30,Active,777881,AM,2025-08-29,1,0,/player/finn-azaz-36776/,50000,GBP
+Kalvin Phillips,Sheffield United,M,30,England,59837,3111524,3889405,2027-06-30,Loan,777881,DM,2026-08-11,1,0,/player/kalvin-phillips-35035/,50000,GBP
+Arne Engels,West Ham,M,22,Belgium,59837,3111524,3889405,2031-06-30,Active,777881,CM,2026-08-15,1,0,/player/arne-engels-37872/,50000,GBP
+Nathaniel Phillips,West Bromwich,D,29,England,59837,3111524,4200558,2028-06-30,Active,1089034,CB,2025-07-01,1,0,/player/nathaniel-phillips-35510/,50000,GBP
+Carlos Vicente,Birmingham,F,27,Spain,59837,3111524,4200558,2029-06-30,Active,1089034,RW,2026-01-27,1,0,/player/carlos-vicente-36273/,50000,GBP
+Max Kilman,West Ham,D,29,England,59837,3111524,3889405,2031-06-30,Active,777881,CB,2024-07-06,1,0,/player/max-kilman-35573/,50000,GBP
+Toti Gomes,Wolverhampton,D,27,Portugal,59837,3111524,3889405,2029-06-30,Active,777881,CB,2024-02-08,1,0,/player/toti-gomes-36176/,50000,GBP
+Edson Álvarez,West Ham,M,28,Mexico,59837,3111524,3889405,2028-06-30,Active,777881,DM,2023-08-10,1,0,/player/edson-alvarez-35727/,50000,GBP
+José Sá,Wolverhampton,GK,33,Portugal,53853,2800372,3500465,2028-06-30,Active,700093,GK,2026-09-04,1,0,/player/jose-sa-33986/,45000,GBP
+Jean-Ricner Bellegarde,Wolverhampton,M,28,Haiti,53853,2800372,3500465,2028-06-30,Active,700093,CM,2023-09-01,1,0,/player/jean-ricner-bellegarde-35973/,45000,GBP
+Tomáš Souček,West Ham,M,31,Czech Republic,53853,2800372,3500465,2028-06-30,Active,700093,DM,2026-10-13,1,0,/player/tomas-soucek-34757/,45000,GBP
+Calum Chambers,Cardiff,D,31,England,53853,2800372,3780502,2027-06-30,Active,980130,CB,2024-07-14,1,0,/player/calum-chambers-34719/,45000,GBP
+Keven Schlotterbeck,Southampton,D,29,Germany,53853,2800372,3500465,2029-06-30,Active,700093,CB,2026-08-27,1,0,/player/keven-schlotterbeck-35548/,45000,GBP
+Igor,Burnley,D,28,Brazil,47870,2489219,3111524,2029-06-30,Active,622305,CB,2026-09-01,1,0,/player/igor-35833/,40000,GBP
+Mads Roerslev Rasmussen,Southampton,D,27,Denmark,47870,2489219,3111524,2029-06-30,Active,622305,RB,2025-08-21,1,0,/player/mads-roerslev-rasmussen-36335/,40000,GBP
+Jack Stephens,Southampton,D,32,England,47870,2489219,3111524,2028-06-30,Active,622305,CB,2025-07-09,1,0,/player/jack-stephens-34361/,40000,GBP
+Cyle Larin,Southampton,F,31,Canada,47870,2489219,3111524,2028-06-30,Active,622305,CF,2026-07-01,1,0,/player/cyle-larin-34806/,40000,GBP
+Jackson Tchatchoua,Wolverhampton,D,24,Cameroon,47870,2489219,3111524,2030-06-30,Active,622305,RB,2025-08-19,1,0,/player/jackson-tchatchoua-37065/,40000,GBP
+Chris Mepham,West Bromwich,D,28,Wales,47870,2489219,3360446,2028-06-30,Active,871227,CB,2025-08-28,1,0,/player/chris-mepham-35739/,40000,GBP
+Adam Armstrong,Wolverhampton,F,29,England,47870,2489219,3111524,2029-06-30,Active,622305,CF,2026-02-02,1,0,/player/adam-armstrong-35471/,40000,GBP
+André Trindade,Wolverhampton,M,25,Brazil,47870,2489219,3111524,2030-06-30,Active,622305,DM,2026-05-22,1,0,/player/andre-trindade-37088/,40000,GBP
+Bashir Humphreys,Burnley,D,23,England,47870,2489219,3111524,2029-06-30,Active,622305,CB,2025-07-01,1,0,/player/bashir-humphreys-37695/,40000,GBP
+Lewis Dobbin,Southampton,F,23,England,47870,2489219,3111524,2030-06-30,Active,622305,LW,2026-07-15,1,0,/player/lewis-dobbin-37624/,40000,GBP
+Marshall Munetsi,Wolverhampton,M,30,Zimbabwe,47870,2489219,3111524,2028-06-30,Active,622305,CM,2025-02-03,1,0,/player/marshall-munetsi-35238/,40000,GBP
+Josh Cullen,Burnley,M,30,Ireland,47870,2489219,3111524,2027-06-30,Active,622305,CM,2024-09-09,1,0,/player/josh-cullen-35162/,40000,GBP
+Valentín Castellanos,West Ham,F,27,Argentina,44878,2333643,2917054,2030-06-30,Active,583411,CF,2026-01-05,1,0,/player/valentin-castellanos-36071/,37500,GBP
+Tolu Arokodare,Wolverhampton,F,25,Nigeria,44878,2333643,2917054,2029-06-30,Inactive,583411,CF,2025-09-01,1,0,/player/tolu-arokodare-36853/,37500,GBP
+Rafiki Saïd,Wolverhampton,F,26,Comoros,41886,2178067,2722584,2029-06-30,Active,544517,LW,2026-07-11,1,0,/player/rafiki-said-36600/,35000,GBP
+George Hirst,Stoke City,F,27,Scotland,41886,2178067,2722584,2029-06-30,Active,544517,CF,2026-08-20,1,0,/player/george-hirst-36206/,35000,GBP
+Largie Ramazani,Burnley,F,25,Belgium,41886,2178067,2722584,2027-05-31,Loan,544517,LW,2026-09-01,1,0,/player/largie-ramazani-36949/,35000,GBP
+Jacob Bruun Larsen,Burnley,F,27,Denmark,41886,2178067,2722584,2029-06-30,Active,544517,LW,2025-07-11,1,0,/player/jacob-bruun-larsen-36057/,35000,GBP
+Armando Broja,Burnley,F,24,Albania,41886,2178067,2722584,2030-06-30,Active,544517,CF,2025-08-08,1,0,/player/armando-broja-37144/,35000,GBP
+Anel Ahmedhodzic,Burnley,D,27,Bosnia-Herzegovina,41886,2178067,2722584,2030-06-30,Active,544517,CB,2026-08-20,1,0,/player/anel-ahmedhodzic-36245/,35000,GBP
+Ben Brereton,Sheffield United,F,27,Chile,41886,2178067,2722584,2027-06-30,Active,544517,CF,2026-08-28,1,0,/player/ben-brereton-36268/,35000,GBP
+Hamza Choudhury,Sheffield United,M,28,Bangladesh,41886,2178067,2722584,2027-06-30,Active,544517,DM,2026-08-31,1,0,/player/hamza-choudhury-35704/,35000,GBP
+Japhet Tanganga,Sheffield United,D,27,England,41886,2178067,2722584,2028-06-30,Active,544517,CB,2025-08-28,1,0,/player/japhet-tanganga-36250/,35000,GBP
+Matt Doherty,Sheffield United,D,34,Ireland,41886,2178067,2722584,2027-06-30,Active,544517,RB,2026-07-20,1,0,/player/matt-doherty-33619/,35000,GBP
+Andre Brooks,Norwich,M,23,Jamaica,41886,2178067,2722584,2031-06-30,Active,544517,CM,2026-07-01,1,0,/player/andre-brooks-37853/,35000,GBP
+Daniel Peretz,Southampton,GK,26,Israel,41886,2178067,2722584,2030-06-30,Active,544517,GK,2026-07-01,1,0,/player/daniel-peretz-36717/,35000,GBP
+João Virgínia,Wolverhampton,GK,26,Portugal,41886,2178067,2722584,2029-06-30,Active,544517,GK,2026-08-27,1,0,/player/joao-virginia-36443/,35000,GBP
+Hee-chan Hwang,Wolverhampton,F,30,South Korea,41886,2178067,2722584,2028-06-30,Inactive,544517,CF,2021-08-29,1,0,/player/hee-chan-hwang-35090/,35000,GBP
+Boubacar Traoré,Wolverhampton,M,25,Mali,41886,2178067,2722584,2027-06-30,Active,544517,DM,2023-07-01,1,0,/player/boubacar-traore-37123/,35000,GBP
+Jack Stacey,Norwich,D,30,England,41886,2178067,2722584,2027-06-30,Active,544517,RB,2025-07-02,1,0,/player/jack-stacey-35161/,35000,GBP
+Kenny McLean,Norwich,M,34,Scotland,41886,2178067,2722584,2028-06-30,Active,544517,CM,2026-05-27,1,0,/player/kenny-mclean-33611/,35000,GBP
+Mathias Kvistgaarden,Norwich,F,24,Denmark,41886,2178067,2722584,2029-06-30,Active,544517,CF,2025-07-08,1,0,/player/mathias-kvistgaarden-37361/,35000,GBP
+Callum Robinson,Cardiff,F,31,Ireland,41886,2178067,2940390,2027-06-30,Active,762323,CF,2025-01-31,1,0,/player/callum-robinson-34732/,35000,GBP
+Reo Hatate,Burnley,M,28,Japan,41886,2178067,2722584,2029-06-30,Active,544517,CM,2026-09-01,1,0,/player/reo-hatate-35755/,35000,GBP
+Maxwel Cornet,West Ham,F,29,Cote d'Ivoire,38894,2022491,2528113,2027-06-30,Active,505623,LW,2022-08-05,1,0,/player/maxwel-cornet-35335/,32500,GBP
+Joël Veltman,West Ham,D,34,Netherlands,38894,2022491,2528113,2027-06-30,Active,505623,RB,2026-08-06,1,0,/player/joel-veltman-33618/,32500,GBP
+Demarai Gray,Birmingham,F,30,Jamaica,35902,1866915,2520335,2028-06-30,Active,653420,LW,2025-07-03,1,0,/player/demarai-gray-35244/,30000,GBP
+Ladislav Krejci,Wolverhampton,D,27,Czech Republic,35902,1866915,2333643,2030-06-30,Active,466729,CB,2026-07-01,1,0,/player/ladislav-krejci-36270/,30000,GBP
+Oliver Skipp,Charlton,M,26,England,35902,1866915,2333643,2027-06-30,Loan,466729,DM,2026-09-01,1,0,/player/oliver-skipp-36785/,30000,GBP
+Glen Kamara,QPR,M,30,Finland,35902,1866915,2520335,2027-06-30,Loan,653420,CM,2026-08-03,1,0,/player/glen-kamara-35000/,30000,GBP
+Todd Cantwell,Blackburn,F,28,England,35902,1866915,2520335,2027-06-30,Active,653420,AM,2024-08-30,1,0,/player/todd-cantwell-35853/,30000,GBP
+Samy Morsy,Blackburn,M,34,Egypt,35902,1866915,2520335,2027-06-30,Active,653420,CM,2026-08-10,1,0,/player/samy-morsy-33491/,30000,GBP
+Flynn Downes,Southampton,M,27,England,35902,1866915,2333643,2028-06-30,Active,466729,DM,2024-07-16,1,0,/player/flynn-downes-36180/,30000,GBP
+Krystian Bielik,Cardiff,D,28,Poland,35902,1866915,2520335,2029-06-30,Active,653420,CB,2026-08-26,1,0,/player/krystian-bielik-35799/,30000,GBP
+Joe Worrall,Wrexham,D,29,England,35902,1866915,2333643,2028-06-30,Active,466729,CB,2026-09-01,1,0,/player/joe-worrall-35440/,30000,GBP
+Tariq Lamptey,QPR,D,25,Ghana,35902,1866915,2520335,2027-06-30,Active,653420,RB,2026-07-21,1,0,/player/tariq-lamptey-36799/,30000,GBP
+Patrick Bamford,Sheffield United,F,32,England,35902,1866915,2333643,2027-06-30,Active,466729,CF,2026-01-11,1,0,/player/patrick-bamford-34217/,30000,GBP
+Patrick Roberts,Birmingham,F,29,England,35902,1866915,2520335,2028-06-30,Active,653420,RW,2026-02-02,1,0,/player/patrick-roberts-35466/,30000,GBP
+Tom Fellows,Southampton,M,23,England,35902,1866915,2333643,2029-06-30,Active,466729,RM,2025-08-29,1,0,/player/tom-fellows-37827/,30000,GBP
+Harry Darling,Norwich,D,27,England,35902,1866915,2333643,2028-06-30,Active,466729,CB,2025-07-01,1,0,/player/harry-darling-36380/,30000,GBP
+Edoardo Bove,Watford,M,24,Italy,35902,1866915,2333643,2031-06-30,Active,466729,CM,2026-01-21,1,0,/player/edoardo-bove-37392/,30000,GBP
+Connor Roberts,Burnley,D,30,Wales,35902,1866915,2333643,2027-06-30,Active,466729,RB,2021-08-31,1,0,/player/connor-roberts-34965/,30000,GBP
+Kieffer Moore,Wrexham,F,34,Wales,35902,1866915,2333643,2028-06-30,Active,466729,CF,2025-08-05,1,0,/player/kieffer-moore-33824/,30000,GBP
+Zeki Amdouni,Burnley,F,25,Switzerland,35902,1866915,2333643,2028-06-30,Active,466729,CF,2023-07-19,1,0,/player/zeki-amdouni-36864/,30000,GBP
+Kyle Walker-Peters,West Ham,D,29,England,32910,1711338,2139173,2028-06-30,Active,427835,RB,2025-07-20,1,0,/player/kyle-walker-peters-35533/,27500,GBP
+Alfie Doughty,Millwall,M,26,England,32910,1711338,2139173,2027-06-30,Active,427835,LM,2025-07-28,1,0,/player/alfie-doughty-36515/,27500,GBP
+Anthony Musaba,Norwich,F,25,Netherlands,32312,1680223,2100279,2027-06-30,Loan,420056,LW,2026-08-19,1,0,/player/anthony-musaba-36866/,27000,GBP
+Conor Townsend,West Bromwich,D,33,England,29919,1555762,2100279,2027-06-30,Active,544517,LB,2026-07-24,1,0,/player/conor-townsend-34032/,25000,GBP
+Will Lankshear,Middlesbrough,F,21,England,29919,1555762,1944703,2031-06-30,Active,388941,CF,2026-07-22,1,0,/player/will-lankshear-38462/,25000,GBP
+Sammie Szmodics,Derby County,F,30,Ireland,29919,1555762,1944703,2027-06-30,Loan,388941,AM,2026-08-01,1,0,/player/sammie-szmodics-34966/,25000,GBP
+Jeremy Sarmiento,Middlesbrough,F,24,Ecuador,29919,1555762,1944703,2030-06-30,Active,388941,LW,2026-07-01,1,0,/player/jeremy-sarmiento-37423/,25000,GBP
+Callum Brittain,Middlesbrough,D,28,England,29919,1555762,1944703,2029-06-30,Active,388941,RB,2025-08-04,1,0,/player/callum-brittain-35866/,25000,GBP
+Alfie Jones,Middlesbrough,D,28,Canada,29919,1555762,1944703,2029-06-30,Active,388941,CB,2025-07-25,1,0,/player/alfie-jones-35710/,25000,GBP
+Christoph Klarer,Birmingham,D,26,Austria,29919,1555762,2100279,2029-06-30,Active,544517,CB,2025-11-19,1,0,/player/christoph-klarer-36691/,25000,GBP
+Soungoutou Magassa,West Ham,M,22,France,29919,1555762,1944703,2031-06-30,Active,388941,DM,2025-08-29,1,0,/player/soungoutou-magassa-37902/,25000,GBP
+Pablo,West Ham,F,22,Brazil,29919,1555762,1944703,2030-06-30,Active,388941,CF,2026-01-02,1,0,/player/pablo-37988/,25000,GBP
+Gavin Bazunu,Bolton,GK,24,Ireland,29919,1555762,1944703,2029-06-30,Active,388941,GK,2026-08-28,1,0,/player/gavin-bazunu-37307/,25000,GBP
+Konstantinos Mavropanos,West Ham,D,28,Greece,29919,1555762,1944703,2028-06-30,Active,388941,CB,2023-08-22,1,0,/player/konstantinos-mavropanos-35775/,25000,GBP
+Samuel Iling-Junior,Bolton,F,22,England,29919,1555762,1944703,2027-06-30,Loan,388941,LW,2026-08-14,1,0,/player/samuel-iling-junior-37898/,25000,GBP
+Jayson Molumby,West Bromwich,M,27,Ireland,29919,1555762,2100279,2028-06-30,Active,544517,CM,2025-01-04,1,0,/player/jayson-molumby-36378/,25000,GBP
+George Campbell,West Bromwich,D,25,United States,29919,1555762,2100279,2030-06-30,Active,544517,CB,2026-12-12,1,0,/player/george-campbell-37064/,25000,GBP
+Luke McNally,Bristol,D,26,Ireland,29919,1555762,1944703,2028-06-30,Active,388941,CB,2024-08-30,1,0,/player/luke-mcnally-36423/,25000,GBP
+Martín Payero,Watford,M,27,Argentina,29919,1555762,1944703,2028-06-30,Active,388941,CM,2026-07-31,1,0,/player/martin-payero-36049/,25000,GBP
+Marc Bola,Watford,D,28,England,29919,1555762,1944703,2030-06-30,Active,388941,LB,2026-08-11,1,0,/player/marc-bola-35773/,25000,GBP
+Federico Ravaglia,Watford,GK,26,Italy,29919,1555762,1944703,2032-06-30,Active,388941,GK,2026-07-31,1,0,/player/federico-ravaglia-36475/,25000,GBP
+Aaron Ramsey,Burnley,F,23,England,29919,1555762,1944703,2028-06-30,Active,388941,AM,2023-08-22,1,0,/player/aaron-ramsey-37642/,25000,GBP
+Kristoffer Lund,Birmingham,D,24,United States,29919,1555762,2100279,2030-06-30,Active,544517,LB,2026-07-30,1,0,/player/kristoffer-lund-37390/,25000,GBP
+Ashley Barnes,Burnley,F,36,England,29919,1555762,1944703,2027-06-30,Active,388941,CF,2026-07-30,1,0,/player/ashley-barnes-32811/,25000,GBP
+Cameron Burgess,Swansea,D,30,Australia,29919,1555762,1944703,2028-06-30,Active,388941,CB,2025-07-01,1,0,/player/cameron-burgess-34993/,25000,GBP
+Hjalmar Ekdal,Burnley,D,27,Sweden,29919,1555762,1944703,2027-06-30,Active,388941,CB,2023-01-21,1,0,/player/hjalmar-ekdal-36089/,25000,GBP
+Adam Idah,Swansea,F,25,Ireland,29919,1555762,1944703,2030-06-30,Active,388941,CF,2025-09-01,1,0,/player/adam-idah-36933/,25000,GBP
+Jordan Beyer,Burnley,D,26,Germany,29919,1555762,1944703,2027-06-30,Active,388941,CB,2023-07-01,1,0,/player/jordan-beyer-36665/,25000,GBP
+Viktor Johansson,Stoke City,GK,27,Sweden,29919,1555762,1944703,2030-06-30,Active,388941,GK,2026-05-01,1,0,/player/viktor-johansson-36052/,25000,GBP
+Sam Gallagher,Stoke City,F,30,England,29919,1555762,1944703,2027-06-30,Active,388941,CF,2024-07-31,1,0,/player/sam-gallagher-34957/,25000,GBP
+Marcus Edwards,Burnley,F,27,England,29919,1555762,1944703,2029-06-30,Active,388941,RW,2025-07-01,1,0,/player/marcus-edwards-36132/,25000,GBP
+Ethan Galbraith,Stoke City,M,25,Northern Ireland,29919,1555762,1944703,2030-06-30,Active,388941,CM,2026-07-01,1,0,/player/ethan-galbraith-37022/,25000,GBP
+Max Weiß,Burnley,GK,22,Germany,29919,1555762,1944703,2029-06-30,Active,388941,GK,2025-07-01,1,0,/player/max-weiss-38153/,25000,GBP
+Ben Wilmot,Stoke City,D,26,England,29919,1555762,1944703,2029-06-30,Active,388941,CB,2026-08-14,1,0,/player/ben-wilmot-36468/,25000,GBP
+Ugo Raghouber,Burnley,M,23,France,29919,1555762,1944703,2027-06-30,Active,388941,DM,2026-07-28,1,0,/player/ugo-raghouber-37815/,25000,GBP
+Ben Gibson,Stoke City,D,33,England,29919,1555762,1944703,2027-06-30,Active,388941,CB,2024-07-01,1,0,/player/ben-gibson-33984/,25000,GBP
+David Turnbull,Cardiff,M,27,Scotland,29919,1555762,2100279,2027-06-30,Active,544517,CM,2024-02-01,1,0,/player/david-turnbull-36351/,25000,GBP
+Gabriel Osho,Cardiff,D,28,Nigeria,29919,1555762,2100279,2029-06-30,Active,544517,CB,2025-08-29,1,0,/player/gabriel-osho-36021/,25000,GBP
+James Bree,Southampton,D,28,England,29919,1555762,1944703,2029-06-30,Active,388941,RB,2026-06-12,1,0,/player/james-bree-35775/,25000,GBP
+Nathan Trott,Cardiff,GK,27,England,29919,1555762,2100279,2029-06-30,Active,544517,GK,2026-07-01,1,0,/player/nathan-trott-36120/,25000,GBP
+Yousef Salech,Cardiff,F,24,Denmark,29919,1555762,2100279,2030-06-30,Active,544517,CF,2026-01-20,1,0,/player/yousef-salech-37273/,25000,GBP
+Tom Cannon,Sheffield United,F,23,Ireland,29919,1555762,1944703,2029-06-30,Active,388941,CF,2025-01-23,1,0,/player/tom-cannon-37618/,25000,GBP
+Tahith Chong,Sheffield United,F,26,Curacao,29919,1555762,1944703,2029-06-30,Active,388941,AM,2025-08-29,1,0,/player/tahith-chong-36498/,25000,GBP
+Rhys Norrington-Davies,Sheffield United,D,27,Wales,29919,1555762,1944703,2027-06-30,Active,388941,LB,2024-08-16,1,0,/player/rhys-norrington-davies-36272/,25000,GBP
+Luis Vázquez,Birmingham,F,25,Argentina,29919,1555762,2100279,2029-06-30,Active,544517,CF,2026-07-28,1,0,/player/luis-vazquez-37005/,25000,GBP
+Mark McGuinness,Sheffield United,D,25,Ireland,29919,1555762,1944703,2029-06-30,Active,388941,CB,2025-09-01,1,0,/player/mark-mcguinness-36896/,25000,GBP
+Karlan Grant,Charlton,F,28,England,29919,1555762,1944703,2028-06-30,Active,388941,CF,2026-07-19,1,0,/player/karlan-grant-35691/,25000,GBP
+Joe Rothwell,Sheffield United,M,31,England,29919,1555762,1944703,2027-06-30,Active,388941,CM,2026-02-02,1,0,/player/joe-rothwell-34710/,25000,GBP
+Jaïro Riedewald,Sheffield United,M,29,Netherlands,29919,1555762,1944703,2027-06-30,Active,388941,DM,2026-07-02,1,0,/player/jairo-riedewald-35317/,25000,GBP
+Vladan Kovacevic,Norwich,GK,28,Bosnia-Herzegovina,29919,1555762,1944703,2029-06-30,Active,388941,GK,2025-07-01,1,0,/player/vladan-kovacevic-35896/,25000,GBP
+Alex Mowatt,Derby County,M,31,England,29919,1555762,1944703,2028-06-30,Active,388941,CM,2026-08-14,1,0,/player/alex-mowatt-34743/,25000,GBP
+Marvin Ducksch,Birmingham,F,32,Germany,29919,1555762,2100279,2028-06-30,Active,544517,CF,2025-08-07,1,0,/player/marvin-ducksch-34400/,25000,GBP
+Carlton Morris,Derby County,F,30,England,29919,1555762,1944703,2028-06-30,Active,388941,CF,2025-07-01,1,0,/player/carlton-morris-35049/,25000,GBP
+Charlie Taylor,Derby County,D,32,England,29919,1555762,1944703,2027-06-30,Active,388941,LB,2026-07-14,1,0,/player/charlie-taylor-34230/,25000,GBP
+Mirko Topic,Norwich,M,25,Serbia,29919,1555762,1944703,2029-06-30,Active,388941,DM,2025-08-03,1,0,/player/mirko-topic-36927/,25000,GBP
+Darline Yongwa,Norwich,D,25,Cameroon,29919,1555762,1944703,2030-06-30,Active,388941,LB,2026-08-04,1,0,/player/darline-yongwa-36791/,25000,GBP
+Lyndon Dykes,Millwall,F,30,Scotland,29919,1555762,1944703,2027-06-30,Active,388941,CF,2026-08-06,1,0,/player/lyndon-dykes-34979/,25000,GBP
+Myron Boadu,Watford,F,25,Netherlands,26927,1400186,1750232,2027-06-30,Active,350046,CF,2026-09-01,1,0,/player/myron-boadu-36905/,22500,GBP
+Callum Styles,West Bromwich,D,26,Hungary,26927,1400186,1890251,2030-06-30,Active,490065,LB,2026-06-19,1,0,/player/callum-styles-36613/,22500,GBP
+Jed Wallace,Bristol,F,32,England,26927,1400186,1750232,2028-06-30,Active,350046,RW,2026-07-03,1,0,/player/jed-wallace-34419/,22500,GBP
+Mads Hermansen,West Ham,GK,26,Denmark,26927,1400186,1750232,2030-06-30,Active,350046,GK,2025-08-09,1,0,/player/mads-hermansen-36718/,22500,GBP
+Harry Clarke,Preston,D,25,England,23935,1244610,1555762,2029-06-30,Active,311152,RB,2026-08-14,1,0,/player/harry-clarke-36952/,20000,GBP
+Mike Tresor,Burnley,F,27,Belgium,23935,1244610,1555762,2028-06-30,Active,311152,AM,2024-07-01,1,0,/player/mike-tresor-36308/,20000,GBP
+Ben Johnson,Stoke City,D,26,England,23935,1244610,1555762,2027-05-31,Loan,311152,RB,2026-08-21,1,0,/player/ben-johnson-36549/,20000,GBP
+Anis Ben Slimane,Norwich,F,25,Tunisia,23935,1244610,1555762,2028-06-30,Active,311152,AM,2025-01-13,1,0,/player/anis-ben-slimane-36966/,20000,GBP
+Dael Fry,Birmingham,D,29,England,23935,1244610,1680223,2029-06-30,Active,435613,CB,2026-07-03,1,0,/player/dael-fry-35672/,20000,GBP
+Bright Osayi-Samuel,Birmingham,D,28,Nigeria,23935,1244610,1680223,2028-06-30,Active,435613,RB,2025-07-04,1,0,/player/bright-osayi-samuel-35795/,20000,GBP
+Caspar Jander,Southampton,M,23,Germany,23935,1244610,1555762,2028-06-30,Active,311152,CM,2025-08-29,1,0,/player/caspar-jander-37703/,20000,GBP
+Cameron Archer,Southampton,F,24,England,23935,1244610,1555762,2028-06-30,Inactive,311152,CF,2024-08-16,1,0,/player/cameron-archer-37234/,20000,GBP
+Yerson Mosquera,Wolverhampton,D,25,Colombia,23935,1244610,1555762,2030-06-30,Active,311152,CB,2025-03-31,1,0,/player/yerson-mosquera-37013/,20000,GBP
+Matt Clarke,Derby County,D,29,England,23935,1244610,1555762,2028-06-30,Active,311152,CB,2025-05-15,1,0,/player/matt-clarke-35330/,20000,GBP
+Neto Borges,Middlesbrough,D,29,Brazil,23935,1244610,1555762,2027-06-30,Active,311152,LB,2024-08-27,1,0,/player/neto-borges-35321/,20000,GBP
+Derry Murkin,Derby County,D,27,England,23935,1244610,1555762,2029-06-30,Active,311152,LB,2026-02-02,1,0,/player/derry-murkin-36368/,20000,GBP
+Radek Vítek,Middlesbrough,GK,22,Czech Republic,23935,1244610,1555762,2027-06-30,Active,311152,GK,2026-08-08,1,0,/player/radek-vitek-37918/,20000,GBP
+Ryan Allsop,Birmingham,GK,34,England,23935,1244610,1680223,2028-06-30,Active,435613,GK,2025-11-18,1,0,/player/ryan-allsop-33772/,20000,GBP
+Sebastian Berhalter,Middlesbrough,M,25,United States,23935,1244610,1555762,2030-06-30,Active,311152,CM,2026-07-28,1,0,/player/sebastian-berhalter-37021/,20000,GBP
+Liam Kitching,Sheffield United,D,26,England,23935,1244610,1555762,2027-05-31,Loan,311152,CB,2026-09-01,1,0,/player/liam-kitching-36434/,20000,GBP
+Adilson Malanda,Middlesbrough,D,24,France,23935,1244610,1555762,2027-06-30,Active,311152,CB,2025-08-20,1,0,/player/adilson-malanda-37193/,20000,GBP
+Sol Brynn,Middlesbrough,GK,25,England,23935,1244610,1555762,2030-06-30,Active,311152,GK,2025-12-22,1,0,/player/sol-brynn-36829/,20000,GBP
+Ashley Phillips,Middlesbrough,D,21,England,23935,1244610,1555762,2031-06-30,Active,311152,CB,2026-08-15,1,0,/player/ashley-phillips-38529/,20000,GBP
+Zan Vipotnik,Swansea,F,24,Slovenia,23935,1244610,1555762,2030-06-30,Active,311152,CF,2026-03-20,1,0,/player/zan-vipotnik-37333/,20000,GBP
+Stephen Welsh,Swansea,D,26,Scotland,23935,1244610,1555762,2028-06-30,Active,311152,CB,2026-07-01,1,0,/player/stephen-welsh-36544/,20000,GBP
+Stephen Eustaquio,Swansea,M,29,Canada,23935,1244610,1555762,2028-06-30,Active,311152,CM,2026-08-27,1,0,/player/stephen-eustaquio-35420/,20000,GBP
+Ryan Hedges,Derby County,F,31,Wales,23935,1244610,1555762,2027-06-30,Active,311152,RW,2026-08-20,1,0,/player/ryan-hedges-34888/,20000,GBP
+David Strelec,Middlesbrough,F,25,Slovakia,23935,1244610,1555762,2030-06-30,Active,311152,CF,2025-09-01,1,0,/player/david-strelec-36985/,20000,GBP
+Max Bird,Birmingham,M,25,England,23935,1244610,1680223,2029-06-30,Active,435613,CM,2026-08-14,1,0,/player/max-bird-36787/,20000,GBP
+Ross Stewart,Swansea,F,30,Scotland,23935,1244610,1555762,2029-06-30,Active,311152,CF,2026-08-06,1,0,/player/ross-stewart-35257/,20000,GBP
+Aune Heggebø,West Bromwich,F,25,Norway,23935,1244610,1680223,2030-06-30,Active,435613,CF,2025-07-07,1,0,/player/aune-heggebo-37101/,20000,GBP
+Kyle Joseph,Middlesbrough,F,24,Scotland,23935,1244610,1555762,2030-06-30,Active,311152,CF,2026-07-10,1,0,/player/kyle-joseph-37144/,20000,GBP
+Ben Whiteman,Wrexham,M,30,England,23935,1244610,1555762,2029-06-30,Active,311152,CM,2026-08-05,1,0,/player/ben-whiteman-35233/,20000,GBP
+Hannibal,Burnley,F,23,Tunisia,23935,1244610,1555762,2028-06-30,Active,311152,AM,2024-08-28,1,0,/player/hannibal-37642/,20000,GBP
+Luke Ayling,Middlesbrough,D,35,England,23935,1244610,1555762,2027-06-30,Active,311152,CB,2026-03-30,1,0,/player/luke-ayling-33475/,20000,GBP
+Koki Saito,QPR,F,25,Japan,23935,1244610,1680223,2027-06-30,Active,435613,LW,2025-08-25,1,0,/player/koki-saito-37113/,20000,GBP
+Josh Laurent,Burnley,M,31,England,23935,1244610,1555762,2027-06-30,Active,311152,CM,2026-06-10,1,0,/player/josh-laurent-34825/,20000,GBP
+Ilias Chair,QPR,F,28,Morocco,23935,1244610,1680223,2027-06-30,Active,435613,AM,2025-01-25,1,0,/player/ilias-chair-35733/,20000,GBP
+Max Arfsten,Middlesbrough,F,25,United States,23935,1244610,1555762,2027-06-30,Active,311152,LW,2026-08-04,1,0,/player/max-arfsten-37000/,20000,GBP
+Lucas Pires,Burnley,D,25,Brazil,23935,1244610,1555762,2028-06-30,Active,311152,LB,2024-07-16,1,0,/player/lucas-pires-36974/,20000,GBP
+Dennis Cirkin,QPR,D,24,Latvia,23935,1244610,1680223,2031-06-30,Active,435613,LB,2026-08-12,1,0,/player/dennis-cirkin-37352/,20000,GBP
+Delano Burgzorg,Preston,F,27,Suriname,23935,1244610,1555762,2027-06-30,Loan,311152,LW,2026-08-07,1,0,/player/delano-burgzorg-36106/,20000,GBP
+Ousmane Diakité,West Bromwich,M,26,Mali,23935,1244610,1680223,2029-06-30,Active,435613,DM,2026-06-24,1,0,/player/ousmane-diakite-36732/,20000,GBP
+Callum O'Hare,Wrexham,F,28,England,23935,1244610,1555762,2029-06-30,Active,311152,AM,2026-09-01,1,0,/player/callum-o-hare-35916/,20000,GBP
+Aaron Cresswell,Stoke City,D,36,England,23935,1244610,1555762,2027-06-30,Active,311152,LB,2026-06-25,1,0,/player/aaron-cresswell-32857/,20000,GBP
+Jean-Clair Todibo,West Ham,D,26,France,23935,1244610,1555762,2029-06-30,Inactive,311152,CB,2024-08-10,1,0,/player/jean-clair-todibo-36524/,20000,GBP
+Rhian Brewster,Derby County,F,26,England,23935,1244610,1555762,2027-06-30,Active,311152,CF,2025-08-01,1,0,/player/rhian-brewster-36617/,20000,GBP
+Joël Piroe,West Ham,F,27,Suriname,23935,1244610,1555762,2027-06-30,Loan,311152,CF,2026-08-19,1,0,/player/joel-piroe-36374/,20000,GBP
+Léo Scienza,Southampton,F,27,Brazil,23935,1244610,1555762,2029-06-30,Active,311152,AM,2025-09-01,1,0,/player/leo-scienza-36051/,20000,GBP
+Jack Moylan,Cardiff,F,25,Ireland,23935,1244610,1680223,2030-06-30,Active,435613,AM,2026-08-05,1,0,/player/jack-moylan-37135/,20000,GBP
+Lewis Travis,Derby County,M,28,England,23935,1244610,1555762,2029-06-30,Active,311152,DM,2025-08-27,1,0,/player/lewis-travis-35719/,20000,GBP
+Ollie Tanner,Cardiff,F,24,England,23935,1244610,1680223,2029-06-30,Active,435613,RW,2025-08-05,1,0,/player/ollie-tanner-37389/,20000,GBP
+Perry Ng,Cardiff,D,30,England,23935,1244610,1680223,2028-06-30,Active,435613,RB,2026-05-18,1,0,/player/perry-ng-35182/,20000,GBP
+Issa Kabore,Wrexham,D,25,Burkina Faso,23935,1244610,1555762,2029-06-30,Active,311152,RB,2026-08-27,1,0,/player/issa-kabore-37023/,20000,GBP
+Oscar Fraulo,Derby County,M,22,Denmark,22140,1151264,1439080,2029-06-30,Active,287816,CM,2026-01-02,1,0,/player/oscar-fraulo-37961/,18500,GBP
+Felix Horn Myhre,West Bromwich,M,27,Norway,21541,1120149,1512201,2029-06-30,Active,392052,CM,2026-08-05,1,0,/player/felix-horn-myhre-36223/,18000,GBP
+Sam Field,Norwich,M,28,England,21541,1120149,1400186,2029-06-30,Active,280037,DM,2026-07-01,1,0,/player/sam-field-35923/,18000,GBP
+Chris Willock,Cardiff,F,28,England,21541,1120149,1512201,2027-06-30,Active,392052,LW,2024-07-12,1,0,/player/chris-willock-35826/,18000,GBP
+Nolan Galves,West Bromwich,D,23,France,21541,1120149,1512201,2030-06-30,Active,392052,RB,2026-07-28,1,0,/player/nolan-galves-37825/,18000,GBP
+Max O'Leary,West Bromwich,GK,29,Ireland,21541,1120149,1512201,2029-06-30,Active,392052,GK,2026-06-02,1,0,/player/max-o-leary-35348/,18000,GBP
+Mark Sykes,Millwall,M,29,Ireland,21541,1120149,1400186,2028-06-30,Active,280037,RM,2026-07-09,1,0,/player/mark-sykes-35646/,18000,GBP
+Rubin Colwill,Cardiff,F,24,Wales,21541,1120149,1512201,2030-06-30,Active,392052,AM,2026-03-16,1,0,/player/rubin-colwill-37373/,18000,GBP
+Papa Amadou Diallo,Norwich,F,22,Senegal,21541,1120149,1400186,2029-06-30,Active,280037,LW,2025-07-24,1,0,/player/papa-amadou-diallo-38163/,18000,GBP
+Ali Ahmed,Norwich,M,25,Canada,20943,1089034,1361292,2029-06-30,Active,272258,LM,2026-01-04,1,0,/player/ali-ahmed-36809/,17500,GBP
+Anthony Patterson,Wrexham,GK,26,England,20943,1089034,1361292,2030-06-30,Active,272258,GK,2026-08-11,1,0,/player/anthony-patterson-36656/,17500,GBP
+Sam Greenwood,Bristol,F,24,England,20943,1089034,1361292,2030-06-30,Active,272258,AM,2026-07-01,1,0,/player/sam-greenwood-37282/,17500,GBP
+Michael Cooper,Sheffield United,GK,26,England,20943,1089034,1361292,2027-06-30,Active,272258,GK,2024-08-15,1,0,/player/michael-cooper-36441/,17500,GBP
+Edvin Austbø,West Ham,F,21,Norway,20943,1089034,1361292,2030-06-30,Active,272258,LW,2026-08-31,1,0,/player/edvin-austbo-38473/,17500,GBP
+Phil Neumann,Birmingham,D,29,Germany,20943,1089034,1470195,2028-06-30,Active,381162,CB,2025-07-01,1,0,/player/phil-neumann-35619/,17500,GBP
+Joe Williams,Bristol,M,29,England,20943,1089034,1361292,2027-06-30,Active,272258,CM,2024-05-29,1,0,/player/joe-williams-35407/,17500,GBP
+Scott Twine,Bristol,F,27,England,20943,1089034,1361292,2028-06-30,Active,272258,AM,2024-08-16,1,0,/player/scott-twine-36355/,17500,GBP
+Tyrese Campbell,Sheffield United,F,26,England,20943,1089034,1361292,2028-06-30,Active,272258,CF,2026-08-14,1,0,/player/tyrese-campbell-36522/,17500,GBP
+Morato,West Ham,D,25,Brazil,20943,1089034,1361292,2027-06-30,Loan,272258,CB,2026-09-01,1,0,/player/morato-37072/,17500,GBP
+Cameron Pring,Bristol,D,28,England,20943,1089034,1361292,2028-06-30,Active,272258,LB,2025-05-22,1,0,/player/cameron-pring-35817/,17500,GBP
+George Long,Southampton,GK,32,England,20943,1089034,1361292,2028-06-30,Active,272258,GK,2026-07-01,1,0,/player/george-long-34278/,17500,GBP
+Jimmy-Jay Morgan,West Bromwich,F,20,England,20943,1089034,1470195,2030-06-30,Active,381162,CF,2026-07-01,1,0,/player/jimmy-jay-morgan-38738/,17500,GBP
+Jason Knight,Bristol,M,25,Ireland,20943,1089034,1361292,2027-06-30,Active,272258,CM,2023-07-11,1,0,/player/jason-knight-36935/,17500,GBP
+Jake Cooper,Millwall,D,31,England,20943,1089034,1361292,2027-06-30,Active,272258,CB,2026-01-02,1,0,/player/jake-cooper-34733/,17500,GBP
+Rob Atkinson,Bristol,D,28,England,20943,1089034,1361292,2028-06-30,Active,272258,CB,2025-06-23,1,0,/player/rob-atkinson-35989/,17500,GBP
+Luca Kjerrumgaard,Watford,F,23,Denmark,20943,1089034,1361292,2030-06-30,Active,272258,CF,2026-07-24,1,0,/player/luca-kjerrumgaard-37661/,17500,GBP
+Lewis O'Brien,Wrexham,M,27,England,20943,1089034,1361292,2028-06-30,Active,272258,CM,2025-07-24,1,0,/player/lewis-o-brien-36082/,17500,GBP
+Kanya Fujimoto,Birmingham,F,27,Japan,20943,1089034,1470195,2028-06-30,Active,381162,AM,2025-07-06,1,0,/player/kanya-fujimoto-36342/,17500,GBP
+Atsuki Ito,Bolton,M,28,Japan,20345,1057918,1322398,2027-06-30,Active,264480,CM,2026-08-28,1,0,/player/atsuki-ito-36018/,17000,GBP
+Akin Famewo,Bolton,D,27,England,20345,1057918,1322398,2029-06-30,Active,264480,CB,2026-07-01,1,0,/player/akin-famewo-36108/,17000,GBP
+Ben Davies,Bolton,D,31,England,20345,1057918,1322398,2028-06-30,Active,264480,CB,2026-07-01,1,0,/player/ben-davies-34922/,17000,GBP
+Omar Traoré,Watford,D,28,Germany,19746,1026803,1283504,2029-06-30,Active,256701,RB,2026-07-16,1,0,/player/omar-traore-35830/,16500,GBP
+Soumaïla Coulibaly,Watford,D,22,France,19746,1026803,1283504,2027-06-30,Loan,256701,CB,2026-09-01,1,0,/player/soumaila-coulibaly-37908/,16500,GBP
+Alfie Devine,Preston,F,22,England,19148,995688,1244610,2031-06-30,Active,248922,AM,2026-07-07,1,0,/player/alfie-devine-38200/,16000,GBP
+Róbert Boženík,Stoke City,F,26,Slovakia,17951,933457,1166822,2028-06-30,Active,233364,CF,2025-07-24,1,0,/player/robert-bozenik-36482/,15000,GBP
+Jhon Solís,Birmingham,M,21,Colombia,17951,933457,1260167,2030-06-30,Active,326710,CM,2026-07-01,1,0,/player/jhon-solis-38263/,15000,GBP
+Liam Millar,Birmingham,F,26,Canada,17951,933457,1260167,2027-06-30,Loan,326710,LW,2026-09-01,1,0,/player/liam-millar-36430/,15000,GBP
+Seung-ho Paik,Birmingham,M,29,South Korea,17951,933457,1260167,2028-06-30,Active,326710,CM,2024-10-07,1,0,/player/seung-ho-paik-35506/,15000,GBP
+Andri Gudjohnsen,Blackburn,F,24,Iceland,17951,933457,1260167,2028-06-30,Active,326710,CF,2026-05-13,1,0,/player/andri-gudjohnsen-37285/,15000,GBP
+Augustus Kargbo,Blackburn,F,27,Sierra Leone,17951,933457,1260167,2027-06-30,Active,326710,SS,2025-01-31,1,0,/player/augustus-kargbo-36396/,15000,GBP
+Harry Pickering,Blackburn,D,27,England,17951,933457,1260167,2027-06-30,Active,326710,LB,2023-12-07,1,0,/player/harry-pickering-36158/,15000,GBP
+Oladapo Afolayan,Blackburn,F,28,England,17951,933457,1260167,2027-06-30,Active,326710,RW,2026-02-01,1,0,/player/oladapo-afolayan-35684/,15000,GBP
+Sean McLoughlin,Blackburn,D,30,Ireland,17951,933457,1260167,2027-06-30,Active,326710,CB,2026-11-12,1,0,/player/sean-mcloughlin-35382/,15000,GBP
+Yuki Ohashi,Blackburn,F,30,Japan,17951,933457,1260167,2027-06-30,Active,326710,CF,2024-07-31,1,0,/player/yuki-ohashi-35273/,15000,GBP
+Lewis Brunt,Bolton,D,25,England,17951,933457,1166822,2030-06-30,Active,233364,CB,2026-08-12,1,0,/player/lewis-brunt-36836/,15000,GBP
+Brian De Keersmaecker,Bristol,M,26,Belgium,17951,933457,1166822,2027-05-31,Loan,233364,DM,2026-09-01,1,0,/player/brian-de-keersmaecker-36652/,15000,GBP
+Elijah Adebayo,Bristol,F,28,England,17951,933457,1166822,2028-06-30,Active,233364,CF,2026-08-25,1,0,/player/elijah-adebayo-35802/,15000,GBP
+Andréas Hountondji,Burnley,F,24,Benin,17951,933457,1166822,2028-06-30,Active,233364,CF,2024-07-17,1,0,/player/andreas-hountondji-37448/,15000,GBP
+Grégoire Coudert,Burnley,GK,27,France,17951,933457,1166822,2030-06-30,Active,233364,GK,2026-08-19,1,0,/player/gregoire-coudert-36253/,15000,GBP
+Michael Obafemi,Burnley,F,26,Ireland,17951,933457,1166822,2027-06-30,Active,233364,CF,2023-07-01,1,0,/player/michael-obafemi-36713/,15000,GBP
+Danny McNamara,Charlton,D,27,Ireland,17951,933457,1166822,2028-06-30,Active,233364,RB,2026-07-23,1,0,/player/danny-mcnamara-36156/,15000,GBP
+Nathaniel Chalobah,Charlton,M,31,England,17951,933457,1166822,2027-06-30,Active,233364,DM,2026-08-07,1,0,/player/nathaniel-chalobah-34680/,15000,GBP
+Bobby Clark,Derby County,M,21,England,17951,933457,1166822,2027-06-30,Active,233364,CM,2026-07-01,1,0,/player/bobby-clark-38390/,15000,GBP
+Chiedozie Ogbene,Lincoln,F,29,Ireland,17951,933457,1166822,2027-01-01,Loan,233364,RW,2026-09-01,1,0,/player/chiedozie-ogbene-35551/,15000,GBP
+Amario Cozier-Duberry,Middlesbrough,F,21,England,17951,933457,1166822,2027-05-31,Loan,233364,RW,2026-09-01,1,0,/player/amario-cozier-duberry-38501/,15000,GBP
+Riley McGree,Middlesbrough,M,27,Australia,17951,933457,1166822,2028-06-30,Active,233364,CM,2024-07-17,1,0,/player/riley-mcgree-36101/,15000,GBP
+Rokas Pukstas,Middlesbrough,F,22,United States,17951,933457,1166822,2031-06-30,Active,233364,AM,2026-08-31,1,0,/player/rokas-pukstas-38224/,15000,GBP
+Sam Byram,Middlesbrough,D,32,England,17951,933457,1166822,2027-06-30,Active,233364,RB,2026-08-24,1,0,/player/sam-byram-34228/,15000,GBP
+Tommy Conway,Middlesbrough,F,24,Scotland,17951,933457,1166822,2028-06-30,Active,233364,CF,2024-08-16,1,0,/player/tommy-conway-37474/,15000,GBP
+Casper De Norre,Millwall,M,29,Belgium,17951,933457,1166822,2027-06-30,Active,233364,DM,2026-04-16,1,0,/player/casper-de-norre-35468/,15000,GBP
+Danny Batth,Millwall,D,35,England,17951,933457,1166822,2027-06-30,Active,233364,CB,2026-08-02,1,0,/player/danny-batth-33137/,15000,GBP
+Luke Cundle,Millwall,M,24,England,17951,933457,1166822,2027-06-30,Active,233364,CM,2025-01-31,1,0,/player/luke-cundle-37372/,15000,GBP
+Massimo Luongo,Millwall,M,33,Australia,17951,933457,1166822,2027-06-30,Active,233364,CM,2026-08-04,1,0,/player/massimo-luongo-33872/,15000,GBP
+Ante Crnac,Norwich,F,22,Croatia,17951,933457,1166822,2028-06-30,Active,233364,CF,2024-08-22,1,0,/player/ante-crnac-37972/,15000,GBP
+Bruno Alves,Norwich,D,21,Brazil,17951,933457,1166822,2027-06-30,Loan,233364,CB,2026-07-01,1,0,/player/bruno-alves-38568/,15000,GBP
+José Córdoba,Norwich,D,25,Panama,17951,933457,1166822,2028-06-30,Active,233364,CB,2024-07-01,1,0,/player/jose-cordoba-37045/,15000,GBP
+Pelle Mattsson,Norwich,M,25,Denmark,17951,933457,1166822,2028-06-30,Active,233364,CM,2025-08-29,1,0,/player/pelle-mattsson-37107/,15000,GBP
+John Swift,Portsmouth,F,31,England,17951,933457,1166822,2027-06-30,Active,233364,AM,2025-07-15,1,0,/player/john-swift-34873/,15000,GBP
+Ali McCann,Preston,M,26,Northern Ireland,17951,933457,1166822,2029-06-30,Active,233364,CM,2025-10-16,1,0,/player/ali-mccann-36498/,15000,GBP
+Andrew Moran,Preston,F,22,Ireland,17951,933457,1166822,2029-06-30,Active,233364,AM,2026-02-02,1,0,/player/andrew-moran-37909/,15000,GBP
+Daniel Iversen,Preston,GK,29,Denmark,17951,933457,1166822,2029-06-30,Active,233364,GK,2025-07-01,1,0,/player/daniel-iversen-35630/,15000,GBP
+Léo Leroy,Preston,M,26,France,17951,933457,1166822,2029-06-30,Active,233364,CM,2026-08-14,1,0,/player/leo-leroy-36570/,15000,GBP
+Liam Lindsay,Preston,D,30,Scotland,17951,933457,1166822,2027-06-30,Active,233364,CB,2025-01-20,1,0,/player/liam-lindsay-34984/,15000,GBP
+Thierry Small,Preston,D,22,England,17951,933457,1166822,2029-06-30,Active,233364,LB,2025-07-01,1,0,/player/thierry-small-38200/,15000,GBP
+Kwame Poku,QPR,F,25,Ghana,17951,933457,1260167,2027-06-30,Active,326710,RW,2025-07-01,1,0,/player/kwame-poku-37114/,15000,GBP
+Nicolas Madsen,QPR,M,26,Denmark,17951,933457,1260167,2029-06-30,Active,326710,CM,2026-07-22,1,0,/player/nicolas-madsen-36602/,15000,GBP
+Ronnie Edwards,QPR,D,23,England,17951,933457,1260167,2027-06-30,Active,326710,CB,2026-01-09,1,0,/player/ronnie-edwards-37708/,15000,GBP
+Adam Davies,Sheffield United,GK,34,Wales,17951,933457,1166822,2027-06-30,Active,233364,GK,2026-05-18,1,0,/player/adam-davies-33802/,15000,GBP
+Sam McCallum,Sheffield United,D,26,England,17951,933457,1166822,2028-06-30,Active,233364,LB,2024-07-11,1,0,/player/sam-mccallum-36771/,15000,GBP
+Divin Mubama,Southampton,F,21,England,17951,933457,1166822,2027-06-30,Loan,233364,CF,2026-08-11,1,0,/player/divin-mubama-38285/,15000,GBP
+Kuryu Matsuki,Southampton,F,23,Japan,17951,933457,1166822,2028-06-30,Active,233364,AM,2024-07-29,1,0,/player/kuryu-matsuki-37741/,15000,GBP
+Nathan Wood,Southampton,D,24,England,17951,933457,1166822,2028-06-30,Active,233364,CB,2024-07-05,1,0,/player/nathan-wood-37407/,15000,GBP
+Ryan Manning,Southampton,D,30,Ireland,17951,933457,1166822,2027-06-30,Active,233364,LB,2023-07-11,1,0,/player/ryan-manning-35230/,15000,GBP
+Samuel Edozie,Southampton,F,23,England,17951,933457,1166822,2027-06-30,Active,233364,LW,2022-09-01,1,0,/player/samuel-edozie-37649/,15000,GBP
+Welington,Southampton,D,25,Brazil,17951,933457,1166822,2029-06-30,Active,233364,LB,2025-01-01,1,0,/player/welington-36941/,15000,GBP
+Ben Pearson,Stoke City,M,31,England,17951,933457,1166822,2027-06-30,Active,233364,DM,2023-07-08,1,0,/player/ben-pearson-34703/,15000,GBP
+Eric-Junior Bocat,Stoke City,D,27,France,17951,933457,1166822,2028-06-30,Active,233364,LB,2024-07-01,1,0,/player/eric-junior-bocat-36357/,15000,GBP
+Maksym Taloverov,Stoke City,D,26,Ukraine,17951,933457,1166822,2028-06-30,Active,233364,CB,2025-07-05,1,0,/player/maksym-taloverov-36705/,15000,GBP
+Elijah Just,Swansea,F,26,New Zealand,17951,933457,1166822,2029-06-30,Active,233364,AM,2026-07-22,1,0,/player/elijah-just-36647/,15000,GBP
+Jenson Seelt,Swansea,D,23,Netherlands,17951,933457,1166822,2027-05-31,Loan,233364,CB,2026-08-27,1,0,/player/jenson-seelt-37764/,15000,GBP
+Josh Tymon,Swansea,D,27,England,17951,933457,1166822,2029-06-30,Active,233364,LB,2025-10-03,1,0,/player/josh-tymon-36302/,15000,GBP
+Lawrence Vigouroux,Swansea,GK,32,Chile,17951,933457,1166822,2028-06-30,Active,233364,GK,2025-10-03,1,0,/player/lawrence-vigouroux-34292/,15000,GBP
+Edo Kayembe,Watford,M,28,Democratic Republic of the Congo,17951,933457,1166822,2027-06-30,Active,233364,CM,2026-05-22,1,0,/player/edo-kayembe-35949/,15000,GBP
+Isaac Price,West Bromwich,M,22,Northern Ireland,17951,933457,1260167,2029-06-30,Active,326710,CM,2025-01-22,1,0,/player/isaac-price-37890/,15000,GBP
+Kareem Tunde,West Bromwich,F,21,Spain,17951,933457,1260167,2030-06-30,Active,326710,RW,2026-08-27,1,0,/player/kareem-tunde-38583/,15000,GBP
+Matt Ingram,West Bromwich,GK,32,England,17951,933457,1260167,2028-06-30,Active,326710,GK,2026-07-01,1,0,/player/matt-ingram-34321/,15000,GBP
+Mikey Johnston,West Bromwich,F,27,Ireland,17951,933457,1260167,2028-06-30,Active,326710,LW,2024-08-30,1,0,/player/mikey-johnston-36269/,15000,GBP
+Rabby Nzingoula,West Bromwich,M,20,France,17951,933457,1260167,2029-06-30,Active,326710,DM,2026-08-11,1,0,/player/rabby-nzingoula-38681/,15000,GBP
+Toby Collyer,West Bromwich,M,22,England,17951,933457,1260167,2030-06-30,Active,326710,DM,2026-08-30,1,0,/player/toby-collyer-37989/,15000,GBP
+Niclas Füllkrug,West Ham,F,33,Germany,17951,933457,1166822,2028-06-30,Inactive,233364,CF,2024-08-05,1,0,/player/niclas-fullkrug-34009/,15000,GBP
+Oliver Scarles,West Ham,D,20,England,17951,933457,1166822,2028-06-30,Active,233364,LB,2025-01-01,1,0,/player/oliver-scarles-38698/,15000,GBP
+Fer López,Wolverhampton,F,22,Spain,17951,933457,1166822,2030-06-30,Active,233364,AM,2025-07-01,1,0,/player/fer-lopez-38131/,15000,GBP
+Hugo Bueno,Wolverhampton,D,23,Spain,17951,933457,1166822,2028-06-30,Active,233364,LB,2023-11-20,1,0,/player/hugo-bueno-37517/,15000,GBP
+John Ruddy,Wolverhampton,GK,39,England,17951,933457,1166822,2027-06-30,Active,233364,GK,2026-08-27,1,0,/player/john-ruddy-31709/,15000,GBP
+Rodrigo Gomes,Wolverhampton,F,23,Portugal,17951,933457,1166822,2029-06-30,Active,233364,RW,2024-07-01,1,0,/player/rodrigo-gomes-37809/,15000,GBP
+Ben Sheaf,Wrexham,M,28,England,17951,933457,1166822,2028-06-30,Active,233364,DM,2025-09-01,1,0,/player/ben-sheaf-35831/,15000,GBP
+Callum Doyle,Wrexham,D,22,England,17951,933457,1166822,2029-06-30,Active,233364,CB,2025-08-21,1,0,/player/callum-doyle-37897/,15000,GBP
+Danny Ward,Wrexham,GK,33,Wales,17951,933457,1166822,2028-06-30,Active,233364,GK,2026-11-25,1,0,/player/danny-ward-34142/,15000,GBP
+Jacques Ekomié,Wrexham,D,23,Gabon,17951,933457,1166822,2030-06-30,Active,233364,LB,2026-08-27,1,0,/player/jacques-ekomie-37852/,15000,GBP
+Josh Windass,Wrexham,F,32,England,17951,933457,1166822,2028-06-30,Active,233364,AM,2025-07-23,1,0,/player/josh-windass-34343/,15000,GBP
+Matty James,Wrexham,M,35,England,17951,933457,1166822,2027-06-30,Active,233364,CM,2026-01-19,1,0,/player/matty-james-33441/,15000,GBP
+Oliver Rathbone,Wrexham,M,29,England,17951,933457,1166822,2028-06-30,Active,233364,CM,2026-02-23,1,0,/player/oliver-rathbone-35348/,15000,GBP
+Sam Smith,Wrexham,F,28,England,17951,933457,1166822,2029-06-30,Active,233364,CF,2026-08-02,1,0,/player/sam-smith-35862/,15000,GBP
+Henrik Meister,Derby County,F,22,Denmark,16156,840112,1050139,2027-06-30,Loan,210028,CF,2026-08-30,1,0,/player/henrik-meister-37938/,13500,GBP
+Ethan Laird,Birmingham,D,25,England,16156,840112,1134149,2028-06-30,Active,294039,RB,2024-10-11,1,0,/player/ethan-laird-37108/,13500,GBP
+Tomi Horvat,Bristol,M,27,Slovenia,15558,808996,1011245,2030-06-30,Active,202249,RM,2026-02-02,1,0,/player/tomi-horvat-36243/,13000,GBP
+Ryoya Morishita,Blackburn,F,29,Japan,14959,777881,1050139,2028-06-30,Active,272258,AM,2025-08-25,1,0,/player/ryoya-morishita-35531/,12500,GBP
+Jack McGlynn,Stoke City,M,23,United States,14959,777881,972351,2029-06-30,Active,194470,CM,2026-09-01,1,0,/player/jack-mcglynn-37809/,12500,GBP
+Harrison Burrows,Sheffield United,D,24,England,14959,777881,972351,2028-06-30,Active,194470,LB,2024-07-27,1,0,/player/harrison-burrows-37268/,12500,GBP
+Jay Stansfield,Birmingham,F,23,England,14959,777881,1050139,2031-06-30,Active,272258,CF,2024-08-30,1,0,/player/jay-stansfield-37584/,12500,GBP
+Mohamed Touré,Norwich,F,22,Australia,14959,777881,972351,2030-06-30,Active,194470,CF,2026-02-01,1,0,/player/mohamed-toure-38072/,12500,GBP
+Yuri Ribeiro,Blackburn,D,29,Portugal,14959,777881,1050139,2027-06-30,Active,272258,LB,2025-04-03,1,0,/player/yuri-ribeiro-35454/,12500,GBP
+Marko Stamenić,Swansea,M,24,New Zealand,14959,777881,972351,2029-06-30,Active,194470,CM,2025-08-20,1,0,/player/marko-stamenic-37306/,12500,GBP
+Ethan Erhahon,Bolton,M,25,Scotland,14959,777881,972351,2029-06-30,Active,194470,CM,2025-07-25,1,0,/player/ethan-erhahon-37020/,12500,GBP
+Gaizka Larrazabal,Bolton,D,28,Spain,14959,777881,972351,2028-06-30,Active,194470,RB,2026-07-23,1,0,/player/gaizka-larrazabal-35781/,12500,GBP
+Harry Whitwell,West Bromwich,M,21,England,14959,777881,1050139,2029-06-30,Active,272258,CM,2026-09-18,1,0,/player/harry-whitwell-38672/,12500,GBP
+Svante Ingelsson,Stoke City,M,28,Sweden,14959,777881,972351,2029-06-30,Active,194470,CM,2026-07-01,1,0,/player/svante-ingelsson-35960/,12500,GBP
+Jordi Osei-Tutu,Millwall,D,27,England,14959,777881,972351,2027-06-30,Active,194470,RB,2026-08-21,1,0,/player/jordi-osei-tutu-36070/,12500,GBP
+George Dobson,Wrexham,M,28,England,14959,777881,972351,2028-06-30,Active,194470,DM,2026-02-23,1,0,/player/george-dobson-35749/,12500,GBP
+Joseph Opoku,Swansea,F,21,Ghana,14959,777881,972351,2030-06-30,Active,194470,LW,2026-07-23,1,0,/player/joseph-opoku-38572/,12500,GBP
+Lorent Tolaj,Bristol,F,24,Switzerland,14959,777881,972351,2030-06-30,Active,194470,CF,2026-07-20,1,0,/player/lorent-tolaj-37187/,12500,GBP
+Damion Downs,Southampton,F,22,United States,14959,777881,972351,2029-06-30,Active,194470,CF,2025-07-09,1,0,/player/damion-downs-38174/,12500,GBP
+Pierce Charles,QPR,GK,21,Northern Ireland,14959,777881,1050139,2027-05-31,Loan,272258,GK,2026-07-11,1,0,/player/pierce-charles-38554/,12500,GBP
+Ebou Adams,Portsmouth,M,30,The Gambia,14959,777881,972351,2028-06-30,Active,194470,CM,2026-01-16,1,0,/player/ebou-adams-35079/,12500,GBP
+Boy Kemper,QPR,D,27,Netherlands,14959,777881,1050139,2027-06-30,Active,272258,LB,2026-07-01,1,0,/player/boy-kemper-36332/,12500,GBP
+Danny Imray,Wrexham,D,23,England,14959,777881,972351,2030-06-30,Active,194470,RB,2026-07-29,1,0,/player/danny-imray-37829/,12500,GBP
+Jakov Medic,Norwich,D,27,Croatia,14959,777881,972351,2028-06-30,Inactive,194470,CB,2025-07-01,1,0,/player/jakov-medic-36045/,12500,GBP
+Taïryk Arconte,Millwall,F,22,Guadeloupe,14959,777881,972351,2027-06-30,Active,194470,CF,2026-07-01,1,0,/player/tairyk-arconte-37937/,12500,GBP
+Harvey Vale,QPR,M,22,Ireland,14959,777881,1050139,2028-06-30,Active,272258,RM,2025-02-03,1,0,/player/harvey-vale-37875/,12500,GBP
+Hector Kyprianou,Watford,M,25,Cyprus,14959,777881,972351,2030-06-30,Active,194470,DM,2025-07-01,1,0,/player/hector-kyprianou-37038/,12500,GBP
+Liberato Cacace,Wrexham,D,25,New Zealand,14959,777881,972351,2028-06-30,Active,194470,LB,2025-07-18,1,0,/player/liberato-cacace-36796/,12500,GBP
+Matt Godden,Charlton,F,35,England,14959,777881,972351,2027-06-30,Active,194470,CF,2026-06-22,1,0,/player/matt-godden-33448/,12500,GBP
+Dominic Hyam,Wrexham,D,30,Scotland,14959,777881,972351,2027-06-30,Active,194470,CB,2025-09-01,1,0,/player/dominic-hyam-35053/,12500,GBP
+Kellen Fisher,Norwich,D,22,England,14959,777881,972351,2028-06-30,Active,194470,RB,2024-09-26,1,0,/player/kellen-fisher-38112/,12500,GBP
+Dion De Neve,Blackburn,M,25,Belgium,14959,777881,1050139,2028-06-30,Active,272258,LM,2025-07-01,1,0,/player/dion-de-neve-37054/,12500,GBP
+Reece Burke,Charlton,D,30,England,14959,777881,972351,2027-06-30,Active,194470,CB,2025-07-09,1,0,/player/reece-burke-35310/,12500,GBP
+Ben Cabango,Swansea,D,26,Wales,14959,777881,972351,2028-06-30,Active,194470,CB,2024-12-24,1,0,/player/ben-cabango-36676/,12500,GBP
+Zach Abbott,Southampton,D,20,England,14959,777881,972351,2027-06-30,Loan,194470,CB,2026-09-01,1,0,/player/zach-abbott-38850/,12500,GBP
+Zeidane Inoussa,Swansea,F,24,Sweden,14959,777881,972351,2030-06-30,Active,194470,LW,2025-07-01,1,0,/player/zeidane-inoussa-37389/,12500,GBP
+Tomoki Iwata,Birmingham,M,29,Japan,14959,777881,1050139,2027-06-30,Active,272258,DM,2024-08-30,1,0,/player/tomoki-iwata-35527/,12500,GBP
+Jayden Fevrier,Blackburn,F,23,England,14959,777881,1050139,2027-06-30,Active,272258,RW,2026-07-28,1,0,/player/jayden-fevrier-37725/,12500,GBP
+Daniel Bachmann,Watford,GK,32,Austria,14959,777881,972351,2028-06-30,Active,194470,GK,2023-07-28,1,0,/player/daniel-bachmann-34524/,12500,GBP
+Jordan Storey,Preston,D,29,England,14959,777881,972351,2028-06-30,Active,194470,CB,2024-12-31,1,0,/player/jordan-storey-35675/,12500,GBP
+Lloyd Jones,Charlton,D,30,England,14959,777881,972351,2028-06-30,Active,194470,CB,2026-08-14,1,0,/player/lloyd-jones-34979/,12500,GBP
+Lee Nicholls,Preston,GK,33,England,14959,777881,972351,2028-06-30,Active,194470,GK,2026-07-01,1,0,/player/lee-nicholls-33882/,12500,GBP
+Aidan Morris,Middlesbrough,M,24,United States,14959,777881,972351,2028-06-30,Active,194470,CM,2024-07-01,1,0,/player/aidan-morris-37211/,12500,GBP
+Lewis Gibson,Preston,D,26,England,14959,777881,972351,2028-06-30,Active,194470,CB,2025-01-03,1,0,/player/lewis-gibson-36726/,12500,GBP
+Million Manhoef,Stoke City,F,24,Netherlands,14959,777881,972351,2027-06-30,Active,194470,RW,2024-02-01,1,0,/player/million-manhoef-37259/,12500,GBP
+Nathan Broadhead,Wrexham,F,28,Wales,14959,777881,972351,2029-06-30,Active,194470,LW,2025-08-14,1,0,/player/nathan-broadhead-35890/,12500,GBP
+Zak Vyner,Wrexham,D,29,Kenya,14959,777881,972351,2029-06-30,Active,194470,CB,2026-02-01,1,0,/player/zak-vyner-35564/,12500,GBP
+Jeremy Ngakia,Watford,D,25,Democratic Republic of the Congo,14361,746766,933457,2027-06-30,Active,186691,RB,2024-05-23,1,0,/player/jeremy-ngakia-36776/,12000,GBP
+Mattie Pollock,Watford,D,24,England,14361,746766,933457,2029-06-30,Active,186691,CB,2024-11-08,1,0,/player/mattie-pollock-37162/,12000,GBP
+Branimir Mlacic,Watford,D,19,Croatia,14361,746766,933457,2027-06-30,Loan,186691,CB,2026-09-01,1,0,/player/branimir-mlacic-39153/,12000,GBP
+Brad Potts,Preston,D,32,England,14361,746766,933457,2027-06-30,Active,186691,RB,2023-09-18,1,0,/player/brad-potts-34518/,12000,GBP
+Daniel Grimshaw,Norwich,GK,28,England,14361,746766,933457,2028-06-30,Active,186691,GK,2025-07-01,1,0,/player/daniel-grimshaw-35811/,12000,GBP
+Alex Robertson,Cardiff,M,23,Australia,14361,746766,1008134,2028-06-30,Active,261368,CM,2024-08-07,1,0,/player/alex-robertson-37728/,12000,GBP
+Johnny Kenny,Preston,F,23,Ireland,14361,746766,933457,2030-06-30,Active,186691,CF,2026-09-01,1,0,/player/johnny-kenny-37778/,12000,GBP
+Jordan Zemura,Watford,D,26,Zimbabwe,14361,746766,933457,2027-06-30,Loan,186691,LB,2026-08-02,1,0,/player/jordan-zemura-36478/,12000,GBP
+Noah Eile,Bristol,D,24,Sweden,13763,715651,894563,2029-06-30,Active,178913,CB,2026-02-02,1,0,/player/noah-eile-37456/,11500,GBP
+Xavier Simons,Bolton,M,23,England,13763,715651,894563,2029-06-30,Active,178913,DM,2025-07-01,1,0,/player/xavier-simons-37672/,11500,GBP
+Rob Dickie,Bristol,D,30,England,13763,715651,894563,2028-06-30,Active,178913,CB,2025-10-15,1,0,/player/rob-dickie-35127/,11500,GBP
+Adam Randell,Bristol,M,25,England,13763,715651,894563,2029-06-30,Active,178913,DM,2025-07-01,1,0,/player/adam-randell-36800/,11500,GBP
+Jordan Thompson,Preston,M,29,Northern Ireland,13164,684535,855669,2027-06-30,Active,171134,CM,2025-07-01,1,0,/player/jordan-thompson-35433/,11000,GBP
+Jordan James,Wolverhampton,M,22,Wales,12566,653420,816775,2027-06-30,Loan,163355,CM,2026-08-19,1,0,/player/jordan-james-38170/,10500,GBP
+George Tanner,Bristol,D,26,England,12566,653420,816775,2028-06-30,Active,163355,RB,2025-05-23,1,0,/player/george-tanner-36480/,10500,GBP
+Kwadwo Baah,Watford,F,23,Germany,12566,653420,816775,2029-06-30,Active,163355,RW,2024-10-18,1,0,/player/kwadwo-baah-37648/,10500,GBP
+Rúben Rodrigues,Bolton,F,30,Portugal,11967,622305,777881,2028-06-30,Active,155576,AM,2026-08-20,1,0,/player/ruben-rodrigues-35279/,10000,GBP
+Ryan Hardie,Bolton,F,29,Scotland,11967,622305,777881,2027-06-30,Loan,155576,CF,2026-08-11,1,0,/player/ryan-hardie-35506/,10000,GBP
+Jake Clarke-Salter,QPR,D,28,England,11967,622305,840112,2027-06-30,Active,217807,CB,2022-07-01,1,0,/player/jake-clarke-salter-35695/,10000,GBP
+George Thomason,Wrexham,M,25,England,11967,622305,777881,2028-06-30,Active,155576,CM,2025-07-21,1,0,/player/george-thomason-37268/,10000,GBP
+Iker Bravo,Watford,F,21,Spain,11967,622305,777881,2027-06-30,Active,155576,CF,2026-07-24,1,0,/player/iker-bravo-38365/,10000,GBP
+Romelle Donovan,Sheffield United,F,19,England,11967,622305,777881,2027-05-31,Loan,155576,RW,2026-07-08,1,0,/player/romelle-donovan-39051/,10000,GBP
+Amari'i Bell,Charlton,D,32,Jamaica,11967,622305,777881,2027-06-30,Active,155576,CB,2025-07-04,1,0,/player/amari-i-bell-34459/,10000,GBP
+Filip Marschall,Millwall,GK,23,England,11967,622305,777881,2027-06-30,Active,155576,GK,2026-09-01,1,0,/player/filip-marschall-37735/,10000,GBP
+Max Johnston,Derby County,D,22,Scotland,11967,622305,777881,2029-06-30,Active,155576,RB,2025-08-27,1,0,/player/max-johnston-37981/,10000,GBP
+Jay Fulton,Swansea,M,32,Scotland,11967,622305,777881,2028-06-30,Active,155576,CM,2026-02-12,1,0,/player/jay-fulton-34428/,10000,GBP
+Max Cleworth,Wrexham,D,24,England,11967,622305,777881,2029-06-30,Active,155576,CB,2026-01-16,1,0,/player/max-cleworth-37477/,10000,GBP
+Ryan Leonard,Millwall,D,34,England,11967,622305,777881,2027-06-30,Active,155576,RB,2026-05-15,1,0,/player/ryan-leonard-33748/,10000,GBP
+Lewis Miller,Blackburn,D,26,Australia,11967,622305,840112,2028-06-30,Active,217807,RB,2025-08-04,1,0,/player/lewis-miller-36762/,10000,GBP
+Lamine Cissé,Stoke City,F,23,France,11967,622305,777881,2029-06-30,Active,155576,RW,2025-08-14,1,0,/player/lamine-cisse-37667/,10000,GBP
+Mathias Jørgensen,Blackburn,F,25,Denmark,11967,622305,840112,2029-06-30,Active,217807,RW,2026-01-15,1,0,/player/mathias-jorgensen-36789/,10000,GBP
+Ben Chrisene,Norwich,D,22,England,11967,622305,777881,2028-06-30,Active,155576,LB,2024-07-30,1,0,/player/ben-chrisene-37998/,10000,GBP
+Sondre Langås,Derby County,D,25,Norway,11967,622305,777881,2029-06-30,Active,155576,CB,2025-02-03,1,0,/player/sondre-langas-36924/,10000,GBP
+Junior Tchamadeu,Stoke City,D,22,Cameroon,11967,622305,777881,2028-06-30,Active,155576,RB,2026-05-14,1,0,/player/junior-tchamadeu-37977/,10000,GBP
+Eiran Cashin,Derby County,D,24,Ireland,11967,622305,777881,2027-05-31,Loan,155576,CB,2026-09-01,1,0,/player/eiran-cashin-37204/,10000,GBP
+Enso González,Wolverhampton,F,21,Paraguay,11967,622305,777881,2029-06-30,Active,155576,LW,2023-08-31,1,0,/player/enso-gonzalez-38372/,10000,GBP
+Dion Sanderson,Derby County,D,26,England,11967,622305,777881,2028-06-30,Active,155576,CB,2026-01-01,1,0,/player/dion-sanderson-36509/,10000,GBP
+Moussa Baradji,Blackburn,M,25,France,11967,622305,840112,2029-06-30,Active,217807,CM,2026-07-01,1,0,/player/moussa-baradji-36850/,10000,GBP
+Myles Peart-Harris,Middlesbrough,F,23,Jamaica,11967,622305,777881,2030-06-30,Active,155576,AM,2026-07-01,1,0,/player/myles-peart-harris-37517/,10000,GBP
+Micah Hamilton,Middlesbrough,F,22,England,11967,622305,777881,2028-06-30,Active,155576,LW,2024-08-09,1,0,/player/micah-hamilton-37938/,10000,GBP
+Paris Maghoma,Norwich,M,25,England,11967,622305,777881,2029-06-30,Active,155576,CM,2026-01-26,1,0,/player/paris-maghoma-37019/,10000,GBP
+Hayden Carter,Blackburn,D,26,England,11967,622305,840112,2027-06-30,Active,217807,CB,2023-03-30,1,0,/player/hayden-carter-36511/,10000,GBP
+Leo Castledine,Middlesbrough,F,21,England,11967,622305,777881,2030-06-30,Active,155576,AM,2026-01-09,1,0,/player/leo-castledine-38584/,10000,GBP
+Jaydon Banel,Burnley,F,21,Netherlands,11967,622305,777881,2029-06-30,Active,155576,LW,2026-07-01,1,0,/player/jaydon-banel-38279/,10000,GBP
+Jon McLaughlin,Middlesbrough,GK,38,Scotland,11967,622305,777881,2027-06-30,Active,155576,GK,2026-07-27,1,0,/player/jon-mclaughlin-32029/,10000,GBP
+George Edmundson,Middlesbrough,D,29,England,11967,622305,777881,2027-06-30,Active,155576,CB,2025-01-25,1,0,/player/george-edmundson-35657/,10000,GBP
+Abu Kamara,Portsmouth,F,23,England,11967,622305,777881,2029-06-30,Active,155576,RW,2026-08-10,1,0,/player/abu-kamara-37823/,10000,GBP
+Connor Barron,Middlesbrough,M,24,Scotland,11967,622305,777881,2027-05-31,Loan,155576,DM,2026-09-01,1,0,/player/connor-barron-/,10000,GBP
+Andy Fisher,Swansea,GK,28,England,11967,622305,777881,2028-06-30,Active,155576,GK,2026-02-12,1,0,/player/andy-fisher-35838/,10000,GBP
+Colby Bishop,Portsmouth,F,29,England,11967,622305,777881,2028-06-30,Active,155576,CF,2025-02-24,1,0,/player/colby-bishop-35373/,10000,GBP
+Melker Widell,Swansea,M,24,Sweden,11967,622305,777881,2029-06-30,Active,155576,CM,2025-01-31,1,0,/player/melker-widell-37365/,10000,GBP
+Daniel Bielica,Portsmouth,GK,27,Poland,11967,622305,777881,2029-06-30,Active,155576,GK,2026-07-24,1,0,/player/daniel-bielica-36280/,10000,GBP
+Yunus Emre Konak,Lincoln,M,20,Turkey,11967,622305,777881,2027-06-30,Loan,155576,DM,2026-08-18,1,0,/player/yunus-emre-konak-38727/,10000,GBP
+Sonny Bradley,Lincoln,D,34,England,11967,622305,777881,2027-06-30,Active,155576,CB,2025-07-01,1,0,/player/sonny-bradley-33494/,10000,GBP
+Mason Melia,Lincoln,F,18,Ireland,11967,622305,777881,2027-05-31,Loan,155576,CF,2026-08-05,1,0,/player/mason-melia-39347/,10000,GBP
+Moussa Yeo,Swansea,F,22,Mali,11967,622305,777881,2030-06-30,Active,155576,RW,2026-07-01,1,0,/player/moussa-yeo-38139/,10000,GBP
+Oliver Sonne,Burnley,D,25,Peru,11967,622305,777881,2029-06-30,Active,155576,RB,2025-01-01,1,0,/player/oliver-sonne-36840/,10000,GBP
+Jayden Meghoma,Portsmouth,D,20,England,11967,622305,777881,2027-06-30,Loan,155576,LB,2026-09-01,1,0,/player/jayden-meghoma-38896/,10000,GBP
+Josh Murphy,Portsmouth,F,31,England,11967,622305,777881,2028-06-30,Active,155576,LW,2025-10-02,1,0,/player/josh-murphy-34754/,10000,GBP
+Keshi Anderson,Portsmouth,F,31,England,11967,622305,777881,2027-06-30,Active,155576,LW,2026-01-19,1,0,/player/keshi-anderson-34795/,10000,GBP
+Lukas Jensen,Millwall,GK,27,Denmark,11967,622305,777881,2027-06-30,Active,155576,GK,2024-07-11,1,0,/player/lukas-jensen-36237/,10000,GBP
+Scott Wharton,Blackburn,D,28,England,11967,622305,840112,2028-06-30,Active,217807,CB,2023-03-29,1,0,/player/scott-wharton-35706/,10000,GBP
+Sidnei Tavares,Blackburn,M,24,Cape Verde,11967,622305,840112,2028-06-30,Inactive,217807,DM,2025-07-01,1,0,/player/sidnei-tavares-37163/,10000,GBP
+Ben Amos,Burnley,GK,36,England,11967,622305,777881,2027-06-30,Active,155576,GK,2026-08-05,1,0,/player/ben-amos-32973/,10000,GBP
+Nicolas Schmid,Portsmouth,GK,29,Austria,11967,622305,777881,2029-06-30,Active,155576,GK,2025-12-19,1,0,/player/nicolas-schmid-35483/,10000,GBP
+Tomas Rigo,Stoke City,M,24,Slovakia,11967,622305,777881,2029-06-30,Active,155576,CM,2025-08-30,1,0,/player/tomas-rigo-37440/,10000,GBP
+Keiber Lamadrid,West Ham,F,22,Venezuela,11967,622305,777881,2027-06-30,Active,155576,LW,2026-07-01,1,0,/player/keiber-lamadrid-37943/,10000,GBP
+Balázs Tóth,Blackburn,GK,28,Hungary,11967,622305,840112,2027-06-30,Active,217807,GK,2024-08-30,1,0,/player/balazs-toth-35677/,10000,GBP
+Andrew Hughes,Preston,D,34,Wales,11967,622305,777881,2027-06-30,Active,155576,CB,2025-01-13,1,0,/player/andrew-hughes-33760/,10000,GBP
+Mateus Mané,Wolverhampton,F,18,Portugal,11967,622305,777881,2029-06-30,Active,155576,AM,2025-09-01,1,0,/player/mateus-mane-39341/,10000,GBP
+Caleb Wiley,Preston,D,21,United States,11967,622305,777881,2027-06-30,Loan,155576,LB,2026-08-28,1,0,/player/caleb-wiley-38343/,10000,GBP
+Callum Lang,Preston,F,27,England,11967,622305,777881,2029-06-30,Active,155576,RW,2026-02-02,1,0,/player/callum-lang-36046/,10000,GBP
+Nasser Djiga,Wolverhampton,D,23,Burkina Faso,11967,622305,777881,2030-06-30,Active,155576,CB,2025-02-03,1,0,/player/nasser-djiga-37575/,10000,GBP
+Dastan Satpaev,Burnley,F,18,Kazakhstan,11967,622305,777881,2027-06-30,Loan,155576,CF,2026-08-14,1,0,/player/dastan-satpaev-39672/,10000,GBP
+John McAtee,Bolton,F,27,England,11967,622305,777881,2027-06-30,Active,155576,SS,2024-08-09,1,0,/player/john-mcatee-36364/,10000,GBP
+Josh Sheehan,Bolton,M,31,Wales,11967,622305,777881,2028-06-30,Active,155576,CM,2026-02-20,1,0,/player/josh-sheehan-34788/,10000,GBP
+Nathan Fraser,Wolverhampton,F,21,Ireland,11967,622305,777881,2028-06-30,Active,155576,CF,2024-07-05,1,0,/player/nathan-fraser-38405/,10000,GBP
+Scott Wright,Birmingham,F,29,Scotland,11967,622305,840112,2027-06-30,Active,217807,RW,2024-08-30,1,0,/player/scott-wright-35650/,10000,GBP
+Taylor Gardner-Hickman,Birmingham,M,24,England,11967,622305,840112,2027-06-30,Active,217807,DM,2025-07-01,1,0,/player/taylor-gardner-hickman-37255/,10000,GBP
+Pol Valentín,Preston,D,29,Spain,11967,622305,777881,2028-06-30,Active,155576,RB,2025-07-01,1,0,/player/pol-valentin-35482/,10000,GBP
+Stanley Mills,Preston,F,22,England,11967,622305,777881,2029-06-30,Active,155576,RW,2026-08-27,1,0,/player/stanley-mills-37919/,10000,GBP
+Tommy Doyle,Wolverhampton,M,24,England,11967,622305,777881,2028-06-30,Active,155576,CM,2024-07-01,1,0,/player/tommy-doyle-37181/,10000,GBP
+Amadou Salif Mbengue,QPR,D,24,Senegal,11967,622305,840112,2027-06-30,Active,217807,CB,2025-07-01,1,0,/player/amadou-salif-mbengue-37261/,10000,GBP
+Joel Bagan,Cardiff,D,24,Ireland,11967,622305,840112,2030-06-30,Active,217807,LB,2026-06-20,1,0,/player/joel-bagan-37137/,10000,GBP
+Adam Forshaw,Blackburn,M,34,England,11967,622305,840112,2027-06-30,Active,217807,CM,2026-04-30,1,0,/player/adam-forshaw-33519/,10000,GBP
+Sam Johnstone,Wolverhampton,GK,33,England,11967,622305,777881,2028-06-30,Inactive,155576,GK,2024-08-30,1,0,/player/sam-johnstone-34053/,10000,GBP
+Millenic Alli,Charlton,F,26,Ireland,11967,622305,777881,2030-06-30,Active,155576,LW,2026-07-26,1,0,/player/millenic-alli-36562/,10000,GBP
+Santiago Bueno,Wolverhampton,D,27,Uruguay,11967,622305,777881,2028-06-30,Inactive,155576,CB,2023-08-31,1,0,/player/santiago-bueno-36108/,10000,GBP
+Femi Seriki,Sheffield United,D,24,England,11967,622305,777881,2027-06-30,Active,155576,RB,2024-02-01,1,0,/player/femi-seriki-37374/,10000,GBP
+Joe Rankin-Costello,Charlton,D,27,England,11967,622305,777881,2029-06-30,Active,155576,RB,2025-07-11,1,0,/player/joe-rankin-costello-36367/,10000,GBP
+Brayann Pereira,West Bromwich,D,23,France,11967,622305,840112,2030-06-30,Active,217807,CB,2026-09-01,1,0,/player/brayann-pereira-37762/,10000,GBP
+Josh Coburn,Millwall,F,23,England,11967,622305,777881,2027-06-30,Active,155576,CF,2025-07-01,1,0,/player/josh-coburn-37596/,10000,GBP
+Greg Docherty,Charlton,M,29,Scotland,11967,622305,777881,2027-06-30,Active,155576,CM,2024-07-05,1,0,/player/greg-docherty-35318/,10000,GBP
+Stephy Mavididi,Watford,F,28,England,11967,622305,777881,2027-05-31,Loan,155576,LW,2026-09-01,1,0,/player/stephy-mavididi-35946/,10000,GBP
+Barney Stewart,West Bromwich,F,22,Scotland,10771,560074,756100,2030-06-30,Active,196026,CF,2026-07-01,1,0,/player/barney-stewart-38084/,9000,GBP
+Jovon Makama,Norwich,F,22,England,10771,560074,700093,2028-06-30,Active,140019,CF,2025-08-04,1,0,/player/jovon-makama-38019/,9000,GBP
+Karamoko Dembélé,QPR,F,23,England,10771,560074,756100,2027-06-30,Active,196026,AM,2025-07-01,1,0,/player/karamoko-dembele-37674/,9000,GBP
+Josh Vickers,Derby County,GK,30,England,10172,528959,661199,2029-06-30,Active,132240,GK,2026-01-27,1,0,/player/josh-vickers-35034/,8500,GBP
+Ryan Alebiosu,Blackburn,D,24,Nigeria,10172,528959,714095,2028-06-30,Active,185136,RB,2025-07-10,1,0,/player/ryan-alebiosu-37242/,8500,GBP
+David Ozoh,Derby County,M,21,England,10172,528959,661199,2031-06-30,Active,132240,DM,2026-09-01,1,0,/player/david-ozoh-38478/,8500,GBP
+Filip Bilbija,Derby County,F,26,Germany,10172,528959,661199,2029-06-30,Active,132240,LW,2026-07-22,1,0,/player/filip-bilbija-36640/,8500,GBP
+Will Fish,Cardiff,D,23,England,10172,528959,714095,2028-06-30,Active,185136,CB,2024-08-23,1,0,/player/will-fish-37669/,8500,GBP
+Gonçalo Franco,Swansea,M,25,Portugal,10172,528959,661199,2028-06-30,Active,132240,CM,2024-07-12,1,0,/player/goncalo-franco-36847/,8500,GBP
+Mohammed Fuseini,Derby County,F,24,Ghana,10172,528959,661199,2027-06-30,Loan,132240,CF,2026-09-01,1,0,/player/mohammed-fuseini-37392/,8500,GBP
+Jacob Widell Zetterström,Derby County,GK,28,Sweden,10172,528959,661199,2027-06-30,Active,132240,GK,2024-08-16,1,0,/player/jacob-widell-zetterstrom-35987/,8500,GBP
+Jimmy Dunne,QPR,D,28,Ireland,10172,528959,714095,2027-06-30,Active,185136,CB,2025-06-18,1,0,/player/jimmy-dunne-35722/,8500,GBP
+Thierry Gale,Bolton,F,24,Barbados,10172,528959,661199,2029-06-30,Active,132240,LW,2025-07-04,1,0,/player/thierry-gale-37377/,8500,GBP
+Kion Etete,Cardiff,F,24,England,10172,528959,714095,2027-05-31,Active,185136,CF,2025-01-31,1,0,/player/kion-etete-37223/,8500,GBP
+Tammer Bany,West Bromwich,F,22,Jordan,10172,528959,714095,2028-06-30,Active,185136,CF,2025-02-03,1,0,/player/tammer-bany-37913/,8500,GBP
+Sam Bell,Bristol,F,24,England,10172,528959,661199,2029-06-30,Active,132240,LW,2026-06-19,1,0,/player/sam-bell-37399/,8500,GBP
+Jusef Erabi,Preston,F,23,Sweden,10172,528959,661199,2027-06-30,Loan,132240,CF,2026-07-13,1,0,/player/jusef-erabi-37780/,8500,GBP
+Tyreece Campbell,Charlton,F,22,Jamaica,10172,528959,661199,2030-06-30,Active,132240,LW,2026-08-25,1,0,/player/tyreece-campbell-37878/,8500,GBP
+Jayden Nelson,Bolton,F,23,Canada,10172,528959,661199,2030-06-30,Active,132240,LW,2026-08-26,1,0,/player/jayden-nelson-37525/,8500,GBP
+Joe Ward,Derby County,M,31,England,10172,528959,661199,2027-06-30,Active,132240,RM,2026-03-13,1,0,/player/joe-ward-34933/,8500,GBP
+Conor Coventry,Charlton,M,26,Ireland,10172,528959,661199,2027-06-30,Active,132240,DM,2024-01-12,1,0,/player/conor-coventry-36610/,8500,GBP
+Jack Bonham,Bolton,GK,32,Ireland,10172,528959,661199,2028-06-30,Active,132240,GK,2026-09-18,1,0,/player/jack-bonham-34226/,8500,GBP
+Terry Devlin,Portsmouth,D,23,Northern Ireland,9574,497844,622305,2030-06-30,Active,124461,RB,2026-11-16,1,0,/player/terry-devlin-37931/,8000,GBP
+Ryan Nyambe,Derby County,D,28,Namibia,9574,497844,622305,2027-06-30,Active,124461,RB,2024-07-04,1,0,/player/ryan-nyambe-35768/,8000,GBP
+Callum Elder,Lincoln,D,31,Australia,9574,497844,622305,2028-06-30,Active,124461,LB,2026-07-01,1,0,/player/callum-elder-34726/,8000,GBP
+Alex Bangura,Middlesbrough,D,27,Sierra Leone,9574,497844,622305,2027-06-30,Active,124461,LB,2023-09-01,1,0,/player/alex-bangura-36354/,8000,GBP
+Isaac Olaofe,Lincoln,F,26,England,9574,497844,622305,2027-05-31,Loan,124461,CF,2026-08-07,1,0,/player/isaac-olaofe-36485/,8000,GBP
+Tyler Bindon,Charlton,D,21,New Zealand,9574,497844,622305,2027-06-30,Loan,124461,CB,2026-08-30,1,0,/player/tyler-bindon-38379/,8000,GBP
+Jesper Daland,Cardiff,D,26,Norway,9574,497844,672089,2028-06-30,Inactive,174245,CB,2024-08-20,1,0,/player/jesper-daland-36531/,8000,GBP
+Jamie Jones,Southampton,GK,37,England,9574,497844,622305,2027-06-30,Active,124461,GK,2026-09-01,1,0,/player/jamie-jones-32557/,8000,GBP
+Joachim Kayi Sanda,Southampton,D,19,France,9574,497844,622305,2029-06-30,Active,124461,CB,2025-01-09,1,0,/player/joachim-kayi-sanda-39050/,8000,GBP
+Isaak Davies,Cardiff,F,24,Wales,9574,497844,672089,2029-06-30,Active,174245,LW,2025-09-22,1,0,/player/isaak-davies-37159/,8000,GBP
+Dylan Lawlor,Cardiff,D,20,Wales,9574,497844,672089,2028-06-30,Active,174245,CB,2025-08-27,1,0,/player/dylan-lawlor-38718/,8000,GBP
+Dom Ballard,Bristol,F,21,England,8976,466729,583411,2030-06-30,Active,116682,CF,2026-08-04,1,0,/player/dom-ballard-38443/,7500,GBP
+Jamal Baptiste,Sheffield United,D,22,England,8976,466729,583411,2027-06-30,Active,116682,CB,2026-07-01,1,0,/player/jamal-baptiste-37936/,7500,GBP
+Davis Keillor-Dunn,Wrexham,F,28,England,8976,466729,583411,2029-06-30,Active,116682,CF,2026-02-02,1,0,/player/davis-keillor-dunn-35736/,7500,GBP
+Richard Kone,QPR,F,23,Cote d'Ivoire,8976,466729,630084,2030-06-30,Active,163355,CF,2025-08-13,1,0,/player/richard-kone-37817/,7500,GBP
+Paul Smyth,QPR,F,28,Northern Ireland,8976,466729,630084,2027-06-30,Active,163355,RW,2025-12-31,1,0,/player/paul-smyth-35683/,7500,GBP
+Theo Bair,Bolton,F,27,Canada,8976,466729,583411,2027-06-30,Loan,116682,CF,2026-09-01,1,0,/player/theo-bair-36399/,7500,GBP
+Sam Dalby,Bolton,F,26,England,8976,466729,583411,2029-06-30,Active,116682,CF,2025-07-01,1,0,/player/sam-dalby-36501/,7500,GBP
+Rob Apter,Charlton,F,23,Scotland,8976,466729,583411,2029-06-30,Active,116682,RW,2025-07-17,1,0,/player/rob-apter-37734/,7500,GBP
+Calum Ward,QPR,GK,25,England,8976,466729,630084,2027-06-30,Active,163355,GK,2026-07-09,1,0,/player/calum-ward-36816/,7500,GBP
+Tristan Crama,Millwall,D,24,France,8976,466729,583411,2028-06-30,Active,116682,CB,2025-01-17,1,0,/player/tristan-crama-37203/,7500,GBP
+Billy Koumetio,Charlton,D,23,France,8976,466729,583411,2030-06-30,Active,116682,CB,2026-07-01,1,0,/player/billy-koumetio-37574/,7500,GBP
+Kyrell Lisbie,Millwall,F,22,England,8976,466729,583411,2027-06-30,Active,116682,LW,2026-07-26,1,0,/player/kyrell-lisbie-37956/,7500,GBP
+Sydie Peck,Sheffield United,M,22,England,8976,466729,583411,2028-06-30,Active,116682,CM,2024-08-17,1,0,/player/sydie-peck-38243/,7500,GBP
+Cameron Bragg,Southampton,M,21,Scotland,8976,466729,583411,2027-06-30,Active,116682,CM,2026-01-01,1,0,/player/cameron-bragg-38288/,7500,GBP
+Jamie Shackleton,Sheffield United,D,26,England,8976,466729,583411,2027-06-30,Active,116682,RB,2024-07-04,1,0,/player/jamie-shackleton-36441/,7500,GBP
+Mathis Servais,Millwall,F,21,Belgium,8976,466729,583411,2031-06-30,Active,116682,AM,2026-07-06,1,0,/player/mathis-servais-38314/,7500,GBP
+Aynsley Pears,Blackburn,GK,28,England,8976,466729,630084,2027-06-30,Active,163355,GK,2023-05-12,1,0,/player/aynsley-pears-35908/,7500,GBP
+Adama Boiro,West Ham,D,24,Spain,8976,466729,583411,2027-06-30,Loan,116682,LB,2026-09-01,1,0,/player/adama-boiro-37429/,7500,GBP
+Lars-Jørgen Salvesen,Derby County,F,30,Norway,8976,466729,583411,2027-06-30,Active,116682,CF,2025-01-15,1,0,/player/lars-jorgen-salvesen-35114/,7500,GBP
+Odeluga Offiah,Preston,D,23,England,8976,466729,583411,2029-06-30,Active,116682,CB,2025-07-05,1,0,/player/odeluga-offiah-37555/,7500,GBP
+Max Conway,Bolton,D,22,England,8976,466729,583411,2029-06-30,Active,116682,LB,2025-10-20,1,0,/player/max-conway-37869/,7500,GBP
+Sam Tickle,Bristol,GK,24,England,8976,466729,583411,2030-06-30,Active,116682,GK,2026-07-01,1,0,/player/sam-tickle-37346/,7500,GBP
+Joel Randall,Bolton,F,26,England,8976,466729,583411,2028-06-30,Active,116682,AM,2025-01-09,1,0,/player/joel-randall-36462/,7500,GBP
+Andrija Vukcevic,Preston,D,29,Montenegro,8976,466729,583411,2028-06-30,Active,116682,LB,2025-07-25,1,0,/player/andrija-vukcevic-35349/,7500,GBP
+Zak Swanson,Portsmouth,D,25,England,8976,466729,583411,2028-06-30,Active,116682,RB,2026-06-24,1,0,/player/zak-swanson-36797/,7500,GBP
+Tyrese Shade,Portsmouth,F,26,St Kitts & Nevis,8976,466729,583411,2029-06-30,Active,116682,RW,2026-09-01,1,0,/player/tyrese-shade-36686/,7500,GBP
+Rocco Shein,Portsmouth,M,23,Estonia,8976,466729,583411,2029-06-30,Active,116682,CM,2026-07-13,1,0,/player/rocco-shein-37816/,7500,GBP
+Ato Ampah,Stoke City,F,20,England,8976,466729,583411,2029-06-30,Active,116682,RW,2026-02-02,1,0,/player/ato-ampah-38829/,7500,GBP
+Chris Forino,Bolton,D,26,St Lucia,8976,466729,583411,2027-06-30,Active,116682,CB,2024-07-01,1,0,/player/chris-forino-36642/,7500,GBP
+Marko Milovanović,Portsmouth,F,23,Serbia,8976,466729,583411,2030-06-30,Active,116682,CF,2026-07-23,1,0,/player/marko-milovanovic-37837/,7500,GBP
+Luke Le Roux,Portsmouth,M,26,South Africa,8976,466729,583411,2028-06-30,Active,116682,CM,2025-07-25,1,0,/player/luke-le-roux-36595/,7500,GBP
+Ivan Varfolomeev,Lincoln,M,22,Ukraine,8976,466729,583411,2030-06-30,Active,116682,DM,2026-09-23,1,0,/player/ivan-varfolomeev-38070/,7500,GBP
+Djibril Soumaré,Stoke City,M,23,Senegal,8976,466729,583411,2029-06-30,Active,116682,DM,2026-07-01,1,0,/player/djibril-soumare-37628/,7500,GBP
+Ethan Wheatley,Lincoln,F,20,England,8976,466729,583411,2027-05-31,Loan,116682,CF,2026-08-24,1,0,/player/ethan-wheatley-38737/,7500,GBP
+Max Alleyne,Burnley,D,21,England,8976,466729,583411,2027-05-31,Loan,116682,CB,2026-08-14,1,0,/player/max-alleyne-38554/,7500,GBP
+Connor Ogilvie,Portsmouth,D,30,England,8976,466729,583411,2028-06-30,Active,116682,LB,2026-06-17,1,0,/player/connor-ogilvie-35109/,7500,GBP
+Oscar Schwartau,Norwich,F,20,Denmark,8976,466729,583411,2028-06-30,Active,116682,AM,2024-08-24,1,0,/player/oscar-schwartau-38854/,7500,GBP
+Adam Reach,Lincoln,D,33,England,8976,466729,583411,2028-06-30,Active,116682,LB,2026-10-22,1,0,/player/adam-reach-34003/,7500,GBP
+Josh Griffiths,Stoke City,GK,24,England,8976,466729,583411,2028-06-30,Active,116682,GK,2026-07-01,1,0,/player/josh-griffiths-37139/,7500,GBP
+Jacob Wright,Norwich,M,20,England,8976,466729,583411,2029-06-30,Active,116682,DM,2025-07-01,1,0,/player/jacob-wright-38616/,7500,GBP
+Ryan Longman,Wrexham,M,25,England,8976,466729,583411,2027-06-30,Active,116682,RM,2025-01-24,1,0,/player/ryan-longman-36836/,7500,GBP
+Patrick Agyemang,Derby County,F,25,United States,8976,466729,583411,2029-06-30,Active,116682,CF,2025-07-15,1,0,/player/patrick-agyemang-36837/,7500,GBP
+Camiel Neghli,Millwall,F,24,Algeria,8976,466729,583411,2027-06-30,Active,116682,RW,2025-01-31,1,0,/player/camiel-neghli-37201/,7500,GBP
+Elkan Baggott,Millwall,D,23,Indonesia,8377,435613,544517,2027-06-30,Active,108903,CB,2026-07-15,1,0,/player/elkan-baggott-37552/,7000,GBP
+Femi Azeez,Millwall,M,25,Nigeria,8377,435613,544517,2028-06-30,Active,108903,RM,2024-08-21,1,0,/player/femi-azeez-37047/,7000,GBP
+Josh Key,Swansea,D,26,England,8377,435613,544517,2027-06-30,Active,108903,RB,2025-08-13,1,0,/player/josh-key-36483/,7000,GBP
+Ezra Mayers,West Ham,D,19,England,8377,435613,544517,2028-06-30,Active,108903,CB,2025-10-21,1,0,/player/ezra-mayers-39098/,7000,GBP
+Iyad Mohamed,Portsmouth,M,25,Comoros,8377,435613,544517,2029-06-30,Active,108903,DM,2026-08-27,1,0,/player/iyad-mohamed-36955/,7000,GBP
+Marc Leonard,Birmingham,M,24,Scotland,7779,404498,546071,2028-06-30,Active,141574,CM,2024-07-25,1,0,/player/marc-leonard-37244/,6500,GBP
+Kayne Ramsay,Charlton,D,25,England,7779,404498,505623,2030-06-30,Active,101125,RB,2026-08-27,1,0,/player/kayne-ramsay-36809/,6500,GBP
+Harvey Knibbs,Charlton,F,27,England,7779,404498,505623,2029-06-30,Active,101125,AM,2025-08-01,1,0,/player/harvey-knibbs-36276/,6500,GBP
+Nils Zätterström,Sheffield United,D,21,Sweden,7779,404498,505623,2029-06-30,Inactive,101125,CB,2025-08-22,1,0,/player/nils-zatterstrom-38440/,6500,GBP
+Charlie Kelman,Charlton,F,24,United States,7779,404498,505623,2029-06-30,Active,101125,CF,2025-07-27,1,0,/player/charlie-kelman-37197/,6500,GBP
+Bailey Cadamarteri,Wrexham,F,21,Jamaica,7779,404498,505623,2029-06-30,Active,101125,CF,2026-02-02,1,0,/player/bailey-cadamarteri-38481/,6500,GBP
+Ryley Towler,Lincoln,D,24,England,7779,404498,505623,2030-06-30,Active,101125,CB,2026-07-22,1,0,/player/ryley-towler-37382/,6500,GBP
+Tendayi Darikwa,Lincoln,D,34,Zimbabwe,7779,404498,505623,2028-06-30,Active,101125,RB,2026-10-08,1,0,/player/tendayi-darikwa-33585/,6500,GBP
+Corey Blackett-Taylor,Derby County,F,28,England,7180,373383,466729,2027-06-30,Active,93346,LW,2024-07-01,1,0,/player/corey-blackett-taylor-35696/,6000,GBP
+David Watson,Bolton,M,21,Scotland,7180,373383,466729,2029-06-30,Active,93346,CM,2026-07-01,1,0,/player/david-watson-38395/,6000,GBP
+George Wickens,Lincoln,GK,24,England,7180,373383,466729,2029-06-30,Active,93346,GK,2026-07-22,1,0,/player/george-wickens-37203/,6000,GBP
+Luca Bombino,Stoke City,D,20,United States,7180,373383,466729,2030-06-30,Active,93346,LB,2026-09-01,1,0,/player/luca-bombino-38908/,6000,GBP
+Luca Stephenson,Bolton,D,22,England,7180,373383,466729,2030-06-30,Active,93346,RB,2026-07-02,1,0,/player/luca-stephenson-37881/,6000,GBP
+Lee Buchanan,Birmingham,D,25,England,7180,373383,504067,2028-06-30,Active,130684,LB,2023-07-26,1,0,/player/lee-buchanan-36957/,6000,GBP
+Liam Gibbs,Preston,M,23,England,7180,373383,466729,2027-05-31,Loan,93346,CM,2026-09-01,1,0,/player/liam-gibbs-37606/,6000,GBP
+Reeco Hackett,Lincoln,F,28,St Lucia,7180,373383,466729,2029-06-30,Active,93346,RW,2026-08-05,1,0,/player/reeco-hackett-35804/,6000,GBP
+Kévin Keben,Watford,D,22,Cameroon,7180,373383,466729,2028-06-30,Active,93346,CB,2024-08-29,1,0,/player/kevin-keben-38012/,6000,GBP
+Conor McGrandles,Lincoln,M,30,Scotland,7180,373383,466729,2028-06-30,Active,93346,CM,2026-07-22,1,0,/player/conor-mcgrandles-34966/,6000,GBP
+Ronald,Swansea,F,25,Brazil,7180,373383,466729,2027-06-30,Active,93346,RW,2024-01-29,1,0,/player/ronald-37056/,6000,GBP
+Luke Graham,Stoke City,D,22,Scotland,7180,373383,466729,2030-06-30,Active,93346,CB,2026-07-02,1,0,/player/luke-graham-38028/,6000,GBP
+Shurandy Sambo,Burnley,D,25,Curacao,7180,373383,466729,2028-06-30,Active,93346,RB,2024-07-01,1,0,/player/shurandy-sambo-37122/,6000,GBP
+Nikoloz Chikovani,Watford,F,19,Georgia,7180,373383,466729,2030-06-30,Active,93346,LW,2026-07-01,1,0,/player/nikoloz-chikovani-39254/,6000,GBP
+Yu Hirakawa,Bristol,F,25,Japan,7180,373383,466729,2028-06-30,Active,93346,RW,2025-07-01,1,0,/player/yu-hirakawa-36894/,6000,GBP
+Cian Ashford,Cardiff,F,21,Wales,6582,342268,462061,2030-06-30,Active,119794,RW,2026-03-02,1,0,/player/cian-ashford-38254/,5500,GBP
+Callum Burton,Wrexham,GK,30,England,5984,311152,388941,2028-06-30,Active,77788,GK,2026-11-25,1,0,/player/callum-burton-35292/,5000,GBP
+August Priske,Birmingham,F,22,Denmark,5984,311152,420056,2031-06-30,Active,108903,CF,2026-01-20,1,0,/player/august-priske-38069/,5000,GBP
+Joel Colwill,Cardiff,F,21,Wales,5984,311152,420056,2028-06-30,Active,108903,AM,2025-07-01,1,0,/player/joel-colwill-38287/,5000,GBP
+Lluc Castell,Burnley,F,19,Spain,5984,311152,388941,2029-06-30,Active,77788,LW,2026-07-12,1,0,/player/lluc-castell-38979/,5000,GBP
+James Clarridge,Watford,D,22,England,5984,311152,388941,2027-06-30,Active,77788,CB,2026-07-01,1,0,/player/james-clarridge-38115/,5000,GBP
+Roko Simic,Cardiff,F,22,Croatia,5984,311152,420056,2028-06-30,Inactive,108903,CF,2024-08-30,1,0,/player/roko-simic-37874/,5000,GBP
+Adam Jackson,Lincoln,D,32,England,5984,311152,388941,2027-06-30,Active,77788,CB,2025-07-30,1,0,/player/adam-jackson-34472/,5000,GBP
+Craig Forsyth,Derby County,D,37,Scotland,5984,311152,388941,2027-06-30,Active,77788,LB,2025-06-23,1,0,/player/craig-forsyth-32563/,5000,GBP
+Rio Cardines,Bristol,D,20,Trinidad and Tobago,5984,311152,388941,2027-05-31,Loan,77788,LB,2026-08-11,1,0,/player/rio-cardines-38899/,5000,GBP
+Tawanda Chirewa,Wolverhampton,F,22,Zimbabwe,5984,311152,388941,2027-06-30,Active,77788,AM,2024-08-26,1,0,/player/tawanda-chirewa-37906/,5000,GBP
+Marlon Pack,Portsmouth,M,35,England,5984,311152,388941,2027-06-30,Active,77788,CM,2026-05-08,1,0,/player/marlon-pack-33322/,5000,GBP
+Eoin Toal,Bolton,D,27,Northern Ireland,5984,311152,388941,2027-06-30,Active,77788,CB,2024-03-04,1,0,/player/eoin-toal-36206/,5000,GBP
+Regan Poole,Portsmouth,D,28,Wales,5984,311152,388941,2027-06-30,Active,77788,CB,2025-03-11,1,0,/player/regan-poole-35964/,5000,GBP
+Lewis Orford,West Ham,M,20,England,5984,311152,388941,2029-06-30,Active,77788,CM,2026-07-01,1,0,/player/lewis-orford-38766/,5000,GBP
+Odin Bailey,Portsmouth,F,26,England,5984,311152,388941,2029-06-30,Active,77788,AM,2026-07-01,1,0,/player/odin-bailey-36502/,5000,GBP
+Jun-ho Bae,Stoke City,F,23,South Korea,5984,311152,388941,2027-06-30,Active,77788,AM,2023-08-31,1,0,/player/jun-ho-bae-37854/,5000,GBP
+Max Crocombe,Millwall,GK,33,New Zealand,5984,311152,388941,2027-06-30,Active,77788,GK,2025-07-01,1,0,/player/max-crocombe-34193/,5000,GBP
+Derek Mazou-Sacko,Millwall,M,21,France,5984,311152,388941,2027-06-30,Active,77788,CM,2025-08-31,1,0,/player/derek-mazou-sacko-38266/,5000,GBP
+Paul Farman,Swansea,GK,36,England,5984,311152,388941,2027-06-30,Active,77788,GK,2026-05-08,1,0,/player/paul-farman-32814/,5000,GBP
+Zak Sturge,Millwall,D,22,England,5984,311152,388941,2027-06-30,Active,77788,LB,2025-07-14,1,0,/player/zak-sturge-38153/,5000,GBP
+Tiago Parente,Swansea,D,20,Portugal,5984,311152,388941,2027-06-30,Loan,77788,LB,2026-08-03,1,0,/player/tiago-parente-38880/,5000,GBP
+Caleb Taylor,Millwall,D,23,England,5984,311152,388941,2027-06-30,Active,77788,CB,2025-08-29,1,0,/player/caleb-taylor-37635/,5000,GBP
+Jenson Metcalfe,Millwall,M,21,England,5984,311152,388941,2027-06-30,Active,77788,CM,2026-07-01,1,0,/player/jenson-metcalfe-38236/,5000,GBP
+Amin Nabizada,Watford,F,19,Afghanistan,5984,311152,388941,2030-06-30,Active,77788,LW,2025-12-10,1,0,/player/amin-nabizada-39254/,5000,GBP
+Richard O'Donnell,Derby County,GK,37,England,5984,311152,388941,2027-06-30,Active,77788,GK,2026-03-19,1,0,/player/richard-o-donnell-32398/,5000,GBP
+Romeo Akachukwu,Southampton,F,20,Ireland,5984,311152,388941,2027-06-30,Active,77788,AM,2026-07-01,1,0,/player/romeo-akachukwu-38926/,5000,GBP
+Tom Hamer,Lincoln,D,26,England,5984,311152,388941,2029-06-30,Active,77788,CB,2026-03-06,1,0,/player/tom-hamer-36480/,5000,GBP
+Tom Bayliss,Lincoln,M,27,England,5984,311152,388941,2028-06-30,Active,77788,CM,2025-07-31,1,0,/player/tom-bayliss-36256/,5000,GBP
+Sonny Carey,Charlton,F,25,England,5984,311152,388941,2028-06-30,Active,77788,AM,2025-07-01,1,0,/player/sonny-carey-36911/,5000,GBP
+Joel Coleman,Millwall,GK,30,England,5984,311152,388941,2027-06-30,Active,77788,GK,2026-07-08,1,0,/player/joel-coleman-34968/,5000,GBP
+Alex Cochrane,Birmingham,D,26,England,5984,311152,420056,2028-06-30,Active,108903,LB,2024-07-16,1,0,/player/alex-cochrane-36637/,5000,GBP
+Kristi Montgomery,Blackburn,M,22,Scotland,5984,311152,420056,2027-06-30,Active,108903,CM,2026-07-06,1,0,/player/kristi-montgomery-38138/,5000,GBP
+Robert Street,Lincoln,F,24,England,5984,311152,388941,2030-06-30,Active,77788,CF,2026-05-13,1,0,/player/robert-street-37160/,5000,GBP
+Airidas Golambeckis,West Ham,D,18,England,5984,311152,388941,2029-06-30,Active,77788,CB,2026-07-01,1,0,/player/airidas-golambeckis-39390/,5000,GBP
+Ji-sung Eom,Swansea,F,24,South Korea,5984,311152,388941,2028-06-30,Active,77788,LW,2024-07-15,1,0,/player/ji-sung-eom-37385/,5000,GBP
+Joe Gauci,Lincoln,GK,26,Australia,5984,311152,388941,2027-06-30,Loan,77788,GK,2026-07-28,1,0,/player/joe-gauci-36711/,5000,GBP
+Josh Knight,Portsmouth,D,28,England,5984,311152,388941,2028-06-30,Inactive,77788,CB,2025-08-21,1,0,/player/josh-knight-35680/,5000,GBP
+Kyliane Dong,Bolton,F,21,France,5984,311152,388941,2027-06-30,Loan,77788,LW,2026-07-07,1,0,/player/kyliane-dong-38257/,5000,GBP
+Finlay Herrick,West Ham,GK,20,England,5984,311152,388941,2028-06-30,Active,77788,GK,2024-10-23,1,0,/player/finlay-herrick-38735/,5000,GBP
+Freddie Draper,Lincoln,F,22,England,5984,311152,388941,2030-06-30,Active,77788,CF,2026-08-05,1,0,/player/freddie-draper-38196/,5000,GBP
+Tom Atcheson,Blackburn,D,19,Northern Ireland,5984,311152,420056,2027-06-30,Active,108903,CB,2025-07-01,1,0,/player/tom-atcheson-38982/,5000,GBP
+Othmane Maamma,Watford,F,20,Morocco,5984,311152,388941,2029-06-30,Active,77788,RW,2025-07-11,1,0,/player/othmane-maamma-38631/,5000,GBP
+Rocco Vata,Watford,F,21,Ireland,5984,311152,388941,2028-06-30,Active,77788,LW,2024-07-05,1,0,/player/rocco-vata-38460/,5000,GBP
+Sam Walker,Watford,GK,34,England,5984,311152,388941,2027-06-30,Active,77788,GK,2026-08-12,1,0,/player/sam-walker-33513/,5000,GBP
+Ruairi McConville,Norwich,D,21,Northern Ireland,5984,311152,388941,2030-06-30,Active,77788,CB,2025-02-03,1,0,/player/ruairi-mcconville-38473/,5000,GBP
+Gibson Yah,Bristol,M,22,Netherlands,5984,311152,388941,2030-06-30,Active,77788,DM,2026-07-01,1,0,/player/gibson-yah-37891/,5000,GBP
+Will Mannion,Charlton,GK,28,England,5984,311152,388941,2027-06-30,Active,77788,GK,2024-07-01,1,0,/player/will-mannion-35920/,5000,GBP
+Ivan Mesik,Charlton,D,25,Slovakia,5984,311152,388941,2030-06-30,Active,77788,CB,2026-07-01,1,0,/player/ivan-mesik-37043/,5000,GBP
+Daniel Oyegoke,Lincoln,D,23,England,5984,311152,388941,2030-06-30,Active,77788,RB,2026-09-01,1,0,/player/daniel-oyegoke-37624/,5000,GBP
+Brad Collins,Bristol,GK,29,England,5984,311152,388941,2028-06-30,Active,77788,GK,2026-07-11,1,0,/player/brad-collins-35479/,5000,GBP
+Dom Jefferies,Lincoln,M,24,Wales,5984,311152,388941,2028-06-30,Active,77788,RM,2026-08-05,1,0,/player/dom-jefferies-37398/,5000,GBP
+Rumarn Burrell,QPR,F,25,Jamaica,5984,311152,420056,2030-06-30,Active,108903,CF,2025-07-26,1,0,/player/rumarn-burrell-36876/,5000,GBP
+Conor Shaughnessy,Portsmouth,D,30,Ireland,5984,311152,388941,2027-06-30,Active,77788,CB,2024-07-04,1,0,/player/conor-shaughnessy-35246/,5000,GBP
+Liam Morrison,QPR,D,23,Scotland,5984,311152,420056,2028-06-30,Active,108903,CB,2025-09-02,1,0,/player/liam-morrison-37718/,5000,GBP
+Louie Moulden,Norwich,GK,24,England,5385,280037,350046,2027-06-30,Inactive,70009,GK,2025-07-01,1,0,/player/louie-moulden-37262/,4500,GBP
+Frank Fielding,Stoke City,GK,38,England,5385,280037,350046,2027-06-30,Active,70009,GK,2026-05-14,1,0,/player/frank-fielding-32237/,4500,GBP
+Ben Killip,Portsmouth,GK,30,England,5385,280037,350046,2028-06-30,Active,70009,GK,2026-08-10,1,0,/player/ben-killip-35027/,4500,GBP
+Errol Mundle-Smith,Norwich,F,20,England,4787,248922,311152,2027-06-30,Active,62230,CF,2026-01-01,1,0,/player/errol-mundle-smith-38795/,4000,GBP
+Franco Umeh,Portsmouth,F,21,Ireland,4787,248922,311152,2029-06-30,Active,62230,RW,2025-09-01,1,0,/player/franco-umeh-38378/,4000,GBP
+Law McCabe,Middlesbrough,M,20,England,4787,248922,311152,2028-06-30,Active,62230,CM,2025-07-01,1,0,/player/law-mccabe-38733/,4000,GBP
+Tom Iorpenda,Swansea,M,21,England,4787,248922,311152,2029-06-30,Active,62230,CM,2026-08-31,1,0,/player/tom-iorpenda-38448/,4000,GBP
+Benicio Baker,Millwall,F,22,England,4787,248922,311152,2027-06-30,Active,62230,RW,2025-02-03,1,0,/player/benicio-baker-37995/,4000,GBP
+Justin Obikwu,QPR,F,22,Trinidad and Tobago,4787,248922,336045,2027-06-30,Active,87123,CF,2026-01-19,1,0,/player/justin-obikwu-38113/,4000,GBP
+Jonathan Varane,QPR,M,24,Martinique,4787,248922,336045,2030-06-30,Active,87123,DM,2025-05-08,1,0,/player/jonathan-varane-37143/,4000,GBP
+Junior Nkeng,Charlton,F,19,Spain,4787,248922,311152,2027-06-30,Active,62230,LW,2026-09-01,1,0,/player/junior-nkeng-39298/,4000,GBP
+Collins Sichenje,Charlton,D,22,Kenya,4787,248922,311152,2029-06-30,Active,62230,CB,2026-02-02,1,0,/player/collins-sichenje-37883/,4000,GBP
+Benjamin Arthur,Portsmouth,D,20,England,4787,248922,311152,2027-06-30,Loan,62230,CB,2026-08-12,1,0,/player/benjamin-arthur-38634/,4000,GBP
+Ben House,Lincoln,F,27,Scotland,4787,248922,311152,2028-06-30,Active,62230,LW,2025-10-15,1,0,/player/ben-house-36346/,4000,GBP
+Gabe Forsyth,Norwich,M,20,Scotland,4787,248922,311152,2028-06-30,Active,62230,CM,2024-12-20,1,0,/player/gabe-forsyth-38933/,4000,GBP
+Lucien Mahovo,Norwich,D,21,England,4189,217807,272258,2028-06-30,Active,54452,LB,2025-01-13,1,0,/player/lucien-mahovo-38510/,3500,GBP
+Dakarai Mafico,Cardiff,M,19,Wales,4189,217807,294038,2027-06-30,Active,76232,DM,2025-07-01,1,0,/player/dakarai-mafico-39058/,3500,GBP
+Matthew Turner,Cardiff,GK,24,Wales,4189,217807,294038,2028-06-30,Active,76232,GK,2025-11-07,1,0,/player/matthew-turner-37342/,3500,GBP
+Alfie Lloyd,QPR,F,23,England,4189,217807,294038,2027-06-30,Active,76232,CF,2025-01-16,1,0,/player/alfie-lloyd-37741/,3500,GBP
+Nathan Broome,Bolton,GK,24,England,4189,217807,272258,2028-06-30,Active,54452,GK,2025-07-22,1,0,/player/nathan-broome-37259/,3500,GBP
+Ryan Kavuma-McQueen,Portsmouth,F,17,England,4189,217807,272258,2027-05-31,Loan,54452,RW,2026-08-14,1,0,/player/ryan-kavuma-mcqueen-39814/,3500,GBP
+Jacob Farrell,Portsmouth,D,23,Australia,4189,217807,272258,2028-06-30,Active,54452,LB,2024-07-26,1,0,/player/jacob-farrell-37579/,3500,GBP
+Vicente Reyes,Norwich,GK,22,Chile,4189,217807,272258,2027-06-30,Active,54452,GK,2024-07-01,1,0,/player/vicente-reyes-37944/,3500,GBP
+Elliot Myles,Norwich,F,19,Wales,4189,217807,272258,2028-06-30,Active,54452,AM,2025-04-16,1,0,/player/elliot-myles-39102/,3500,GBP
+James Beadle,Birmingham,GK,22,England,3590,186691,252033,2027-05-31,Loan,65342,GK,2026-07-17,1,0,/player/james-beadle-38184/,3000,GBP
+Sebastian Revan,Wrexham,D,23,England,3590,186691,233364,2027-06-30,Active,46673,LB,2024-07-15,1,0,/player/sebastian-revan-37816/,3000,GBP
+Harvey Blair,Portsmouth,F,22,England,3590,186691,233364,2027-06-30,Active,46673,RW,2024-08-23,1,0,/player/harvey-blair-37878/,3000,GBP
+Jack Grieves,Watford,M,21,England,3590,186691,233364,2027-06-30,Active,46673,CM,2026-05-22,1,0,/player/jack-grieves-38326/,3000,GBP
+Mohamadou Kanté,West Ham,M,20,France,3590,186691,233364,2031-06-30,Active,46673,DM,2025-10-27,1,0,/player/mohamadou-kante-38615/,3000,GBP
+Joshua Ajala,West Ham,F,19,England,3590,186691,233364,2028-06-30,Active,46673,CF,2026-07-01,1,0,/player/joshua-ajala-39034/,3000,GBP
+Jake Garrett,Blackburn,M,23,England,3590,186691,252033,2027-06-30,Active,65342,DM,2023-03-21,1,0,/player/jake-garrett-37690/,3000,GBP
+Madiodio Dia,Portsmouth,D,22,Senegal,3590,186691,233364,2028-06-30,Active,46673,CB,2026-02-02,1,0,/player/madiodio-dia-38001/,3000,GBP
+Arthur Okonkwo,Charlton,GK,24,Nigeria,3590,186691,233364,2027-06-30,Loan,46673,GK,2026-08-20,1,0,/player/arthur-okonkwo-37143/,3000,GBP
+Lisav Naif Eissat,Bristol,D,21,Romania,3590,186691,233364,2030-06-30,Active,46673,CB,2026-07-10,1,0,/player/lisav-naif-eissat-38365/,3000,GBP
+Adrian Segečić,Portsmouth,F,22,Croatia,3590,186691,233364,2028-06-30,Active,46673,RW,2025-07-01,1,0,/player/adrian-segecic-38139/,3000,GBP
+Calum Scanlon,Cardiff,D,21,England,3590,186691,252033,2027-05-31,Loan,65342,LB,2026-08-15,1,0,/player/calum-scanlon-38397/,3000,GBP
+Miles Leaburn,Charlton,F,22,England,3590,186691,233364,2028-06-30,Active,46673,CF,2025-07-08,1,0,/player/miles-leaburn-37953/,3000,GBP
+Ronan Kpakio,Cardiff,D,19,Wales,2992,155576,210028,2029-06-30,Active,54452,RB,2025-09-22,1,0,/player/ronan-kpakio-39227/,2500,GBP
+Timothy Ouma,Charlton,M,22,Kenya,2992,155576,194470,2027-06-30,Loan,38894,DM,2026-08-10,1,0,/player/timothy-ouma-38148/,2500,GBP
+Divine Mukasa,West Ham,F,19,England,2992,155576,194470,2027-05-31,Loan,38894,AM,2026-08-21,1,0,/player/divine-mukasa-39316/,2500,GBP
+Mikkel Ladefoged,Lincoln,F,23,Denmark,2992,155576,194470,2027-06-30,Active,38894,CF,2026-08-30,1,0,/player/mikkel-ladefoged-37781/,2500,GBP
+Isak Alemayehu Mulugeta,QPR,F,19,Sweden,2992,155576,210028,2027-06-30,Active,54452,AM,2026-07-01,1,0,/player/isak-alemayehu-mulugeta-39001/,2500,GBP
+Elijah Morrison,Bristol,D,20,England,2992,155576,194470,2028-06-30,Active,38894,LB,2026-09-28,1,0,/player/elijah-morrison-38794/,2500,GBP
+Sam Curtis,Sheffield United,D,20,Ireland,2992,155576,194470,2027-06-30,Inactive,38894,RB,2025-07-01,1,0,/player/sam-curtis-38687/,2500,GBP
+Harry Tyrer,Cardiff,GK,24,England,2992,155576,210028,2029-06-30,Active,54452,GK,2026-01-16,1,0,/player/harry-tyrer-37231/,2500,GBP
+Seb Naylor,Bristol,D,20,England,2992,155576,194470,2029-06-30,Active,38894,LB,2026-01-29,1,0,/player/seb-naylor-38605/,2500,GBP
+Bosun Lawal,Stoke City,D,23,Ireland,2992,155576,194470,2028-05-31,Active,38894,CB,2024-08-12,1,0,/player/bosun-lawal-37771/,2500,GBP
+Deji Elerewe,Lincoln,D,22,England,2393,124461,155576,2029-06-30,Active,31115,CB,2026-01-25,1,0,/player/deji-elerewe-37878/,2000,GBP
+Matteo Salamon,QPR,GK,22,England,2393,124461,168022,2027-06-30,Active,43561,GK,2026-07-01,1,0,/player/matteo-salamon-38035/,2000,GBP
+Josh Edwards,Charlton,D,26,Scotland,2393,124461,155576,2028-06-30,Active,31115,LB,2024-07-01,1,0,/player/josh-edwards-36673/,2000,GBP
+Oliver Arblaster,Sheffield United,M,22,England,2393,124461,155576,2028-06-30,Active,31115,CM,2024-02-20,1,0,/player/oliver-arblaster-37994/,2000,GBP
+Lewis Thomas,Bristol,GK,28,Wales,2393,124461,155576,2027-06-30,Active,31115,GK,2026-05-22,1,0,/player/lewis-thomas-35693/,2000,GBP
+Kacper Pasiek,Preston,D,20,Poland,2393,124461,155576,2027-06-30,Active,31115,LB,2024-07-01,1,0,/player/kacper-pasiek-38633/,2000,GBP
+Mihailo Ivanović,Millwall,F,21,Serbia,2393,124461,155576,2027-06-30,Active,31115,CF,2025-09-30,1,0,/player/mihailo-ivanovic-38320/,2000,GBP
+Alan Mwamba,Charlton,F,19,England,2393,124461,155576,2027-06-30,Active,31115,AM,2026-07-01,1,0,/player/alan-mwamba-38975/,2000,GBP
+Márk Kosznovszky,Portsmouth,M,24,Hungary,2393,124461,155576,2028-06-30,Active,31115,CM,2025-07-25,1,0,/player/mark-kosznovszky-37363/,2000,GBP
+Josh Honohan,Lincoln,D,25,Ireland,2393,124461,155576,2027-06-30,Active,31115,LB,2026-01-01,1,0,/player/josh-honohan-36978/,2000,GBP
+Jamie Pardington,Lincoln,GK,26,England,2393,124461,155576,2028-06-30,Active,31115,GK,2026-06-17,1,0,/player/jamie-pardington-36727/,2000,GBP
+David Harrington,Bolton,GK,26,Wales,2154,112015,140019,2028-06-30,Active,28004,GK,2026-01-15,1,0,/player/david-harrington-36708/,1800,GBP
+Eoin Kenny,Portsmouth,F,20,Northern Ireland,1795,93346,116682,2029-06-30,Active,23336,CF,2026-07-06,1,0,/player/eoin-kenny-38716/,1500,GBP
+Zak Lovelace,Millwall,F,20,England,1795,93346,116682,2027-06-30,Active,23336,LW,2025-02-03,1,0,/player/zak-lovelace-38740/,1500,GBP
+Albert Eames,Watford,D,20,England,1795,93346,116682,2027-06-30,Active,23336,RB,2026-07-01,1,0,/player/albert-eames-38706/,1500,GBP
+Ben Lloyd,Swansea,F,21,Wales,1795,93346,116682,2027-06-30,Active,23336,AM,2025-07-28,1,0,/player/ben-lloyd-38425/,1500,GBP
+Zach Mitchell,Charlton,D,21,England,1795,93346,116682,2027-06-30,Active,23336,CB,2024-10-18,1,0,/player/zach-mitchell-38361/,1500,GBP
+Aaron James,Wrexham,D,21,England,1795,93346,116682,2028-06-30,Active,23336,RB,2026-11-25,1,0,/player/aaron-james-38533/,1500,GBP
+Luke Brooke-Smith,Portsmouth,F,18,New Zealand,1795,93346,116682,2030-06-30,Active,23336,LW,2026-07-28,1,0,/player/luke-brooke-smith-39605/,1500,GBP
+Daniel Kelly,Millwall,M,20,Scotland,1795,93346,116682,2027-06-30,Active,23336,CM,2024-08-23,1,0,/player/daniel-kelly-38628/,1500,GBP
+Mamadou Doumbia,Watford,F,20,Mali,1795,93346,116682,2029-06-30,Active,23336,CF,2024-07-01,1,0,/player/mamadou-doumbia-38766/,1500,GBP
+Andrei Coubiș,Lincoln,D,22,Romania,1795,93346,116682,2031-06-30,Active,23336,CB,2026-07-25,1,0,/player/andrei-coubis-37893/,1500,GBP
+Tiernan Brooks,Charlton,GK,24,Ireland,1436,74677,93346,2028-06-30,Active,18669,GK,2026-01-28,1,0,/player/tiernan-brooks-37424/,1200,GBP
+Kealey Adamson,QPR,D,23,Australia,1436,74677,100813,2028-06-30,Active,26137,RB,2025-07-01,1,0,/player/kealey-adamson-37669/,1200,GBP
+Filip Lissah,Swansea,D,21,Czech Republic,1197,62230,77788,2027-06-30,Active,15558,RB,2025-07-01,1,0,/player/filip-lissah-38329/,1000,GBP
+Chinedu Agu,Portsmouth,D,18,England,1197,62230,77788,2027-06-30,Active,15558,RB,2026-07-01,1,0,/player/chinedu-agu-39388/,1000,GBP
+Theo Carroll,Preston,F,19,England,1197,62230,77788,2028-06-30,Active,15558,AM,2025-07-01,1,0,/player/theo-carroll-39254/,1000,GBP
+Nathaniel Chioma,Portsmouth,F,18,England,1197,62230,77788,2027-06-30,Active,15558,CF,2026-07-01,1,0,/player/nathaniel-chioma-39385/,1000,GBP
+Kaedyn Kamara,Preston,M,20,England,1197,62230,77788,2027-06-30,Active,15558,CM,2025-07-01,1,0,/player/kaedyn-kamara-38685/,1000,GBP
+Michael Ani,Portsmouth,D,18,England,1197,62230,77788,2027-06-30,Active,15558,RB,2026-07-01,1,0,/player/michael-ani-39589/,1000,GBP
+Bradley Mayo,Birmingham,GK,21,England,1197,62230,84011,2028-06-30,Active,21781,GK,2026-06-05,1,0,/player/bradley-mayo-38245/,1000,GBP
+Thomas Waddingham,Portsmouth,F,21,Australia,1197,62230,77788,2028-06-30,Active,15558,CF,2025-01-22,1,0,/player/thomas-waddingham-38447/,1000,GBP
+Ryan Oné,Sheffield United,F,20,Scotland,1197,62230,77788,2029-06-30,Active,15558,CF,2024-07-01,1,0,/player/ryan-one-38894/,1000,GBP
+Charlie Parks,Lincoln,D,19,England,898,46673,58341,2027-06-30,Active,11668,CB,2025-07-01,1,0,/player/charlie-parks-39191/,750,GBP
+Joe Rees,Wrexham,M,18,Wales,898,46673,58341,2027-06-30,Active,11668,DM,2026-07-01,1,0,/player/joe-rees-39456/,750,GBP
+Micah Mbick,Charlton,F,19,England,718,37338,46673,2028-06-30,Active,9335,CF,2025-07-01,1,0,/player/micah-mbick-39029/,600,GBP
+Rayan Kolli,QPR,F,21,Algeria,598,31115,42006,2027-06-30,Active,10890,CF,2025-01-17,1,0,/player/rayan-kolli-38393/,500,GBP
+Oisín Gallagher,Lincoln,D,21,Ireland,,,,2029-06-30,Inactive,,CB,2026-07-21,1,1,/player/oisin-gallagher-38323/,,GBP
+Zane Okoro,Lincoln,F,19,United States,,,,2029-06-30,Inactive,,RW,2026-07-21,1,1,/player/zane-okoro-39209/,,GBP
+Aaron Wan-Bissaka,West Ham,D,28,Democratic Republic of the Congo,,,,2031-06-30,Inactive,,RB,2024-08-13,1,1,/player/aaron-wan-bissaka-35760/,,GBP
+Pedro Lima,Wolverhampton,D,20,Brazil,,,,2029-06-30,Inactive,,RB,2024-07-01,1,1,/player/pedro-lima-38899/,,GBP
+Lyle Foster,Burnley,F,25,South Africa,,,,2028-06-30,Inactive,,CF,2023-10-26,1,1,/player/lyle-foster-36772/,,GBP
+Lesley Ugochukwu,Burnley,M,22,France,,,,2030-06-30,Inactive,,DM,2025-08-06,1,1,/player/lesley-ugochukwu-38072/,,GBP
+Kenzo Goudmijn,Derby County,M,24,Netherlands,,,,2028-06-30,Inactive,,CM,2024-07-10,1,1,/player/kenzo-goudmijn-37243/,,GBP
+Toby Steward,Portsmouth,GK,21,England,,,,2027-06-30,Inactive,,GK,2026-07-07,1,1,/player/toby-steward-38395/,,GBP

@@ -1,0 +1,549 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+João Palhinha,Benfica,M,31,Portugal,92500,4810000,6730000,2030-06-30,Active,1920000,DM,2026-08-26,1,0,/player/joao-palhinha-34889/,92500,EUR
+Diogo Costa,Porto,GK,26,Portugal,92500,4810000,5770000,2030-06-30,Active,960000,GK,2025-12-23,1,0,/player/diogo-costa-36422/,92500,EUR
+Jhon Durán,Benfica,F,22,Colombia,92500,4810000,6730000,2027-06-30,Loan,1920000,CF,2026-07-20,1,0,/player/jhon-duran-37968/,92500,EUR
+Seko Fofana,Porto,M,31,Cote d'Ivoire,92500,4810000,6730000,2027-06-30,Loan,1920000,CM,2026-08-26,1,0,/player/seko-fofana-34826/,92500,EUR
+Santiago Gimenez,Porto,F,25,Mexico,92500,4810000,6730000,2027-06-30,Loan,1920000,CF,2026-08-31,1,0,/player/santiago-gimenez-36999/,92500,EUR
+Jakub Kiwior,Porto,D,26,Poland,81346,4230000,5920000,2030-06-30,Active,1690000,CB,2026-07-01,1,0,/player/jakub-kiwior-36571/,81346,EUR
+Rafa Silva,Benfica,F,33,Portugal,81346,4230000,5920000,2028-06-30,Active,1690000,RW,2026-01-22,1,0,/player/rafa-silva-34106/,81346,EUR
+Clément Lenglet,Benfica,D,31,France,74038,3850000,5390000,2027-06-30,Loan,1540000,CB,2026-07-01,1,0,/player/clement-lenglet-34867/,74038,EUR
+Anatolii Trubin,Benfica,GK,25,Ukraine,74038,3850000,5390000,2028-06-30,Active,1540000,GK,2023-08-10,1,0,/player/anatolii-trubin-37104/,74038,EUR
+Chris Smalling,Porto,D,36,England,74038,3850000,5390000,2027-06-30,Active,1540000,CB,2026-09-30,1,0,/player/chris-smalling-32834/,74038,EUR
+Luis Suárez,Sporting Lisbon,F,28,Colombia,66538,3460000,4840000,2030-06-30,Active,1380000,CF,2025-07-28,1,0,/player/luis-suarez-35766/,66538,EUR
+Sergi Altimira,Sporting Lisbon,M,25,Spain,66538,3460000,4840000,2031-06-30,Active,1380000,DM,2026-07-01,1,0,/player/sergi-altimira-37128/,66538,EUR
+Rodrigo Zalazar,Sporting Lisbon,F,27,Uruguay,62885,3270000,4580000,2031-06-30,Active,1310000,AM,2026-07-01,1,0,/player/rodrigo-zalazar-36384/,62885,EUR
+Maximiliano Araújo,Sporting Lisbon,D,26,Uruguay,59231,3080000,4310000,2030-06-30,Active,1230000,LB,2026-08-03,1,0,/player/maximiliano-araujo-36571/,59231,EUR
+Tomás Araújo,Benfica,D,24,Portugal,55385,2880000,4030000,2031-06-30,Active,1150000,CB,2026-09-02,1,0,/player/tomas-araujo-37392/,55385,EUR
+In-beom Hwang,Porto,M,29,South Korea,55385,2880000,4030000,2029-06-30,Active,1150000,CM,2026-07-20,1,0,/player/in-beom-hwang-35328/,55385,EUR
+Gonçalo Inácio,Sporting Lisbon,D,25,Portugal,55385,2880000,4030000,2030-06-30,Active,1150000,CB,2025-12-11,1,0,/player/goncalo-inacio-37128/,55385,EUR
+Fredrik Aursnes,Benfica,M,30,Norway,55385,2880000,4030000,2029-06-30,Active,1150000,CM,2024-12-12,1,0,/player/fredrik-aursnes-35043/,55385,EUR
+Dodi Lukébakio,Benfica,F,28,Belgium,55385,2880000,4030000,2030-06-30,Active,1150000,RW,2025-09-01,1,0,/player/dodi-lukebakio-35697/,55385,EUR
+Vangelis Pavlidis,Benfica,F,27,Greece,55385,2880000,4030000,2029-06-30,Active,1150000,CF,2024-07-01,1,0,/player/vangelis-pavlidis-36120/,55385,EUR
+André Silva,Porto,F,30,Portugal,55385,2880000,4030000,2027-06-30,Active,1150000,CF,2026-07-01,1,0,/player/andre-silva-35009/,55385,EUR
+Pepê,Porto,F,29,Brazil,48077,2500000,3500000,2028-06-30,Active,1000000,RW,2025-08-29,1,0,/player/pepe-35485/,48077,EUR
+Luís Guilherme,Sporting Lisbon,F,20,Brazil,48077,2500000,3500000,2030-06-30,Active,1000000,RW,2026-01-04,1,0,/player/luis-guilherme-38757/,48077,EUR
+Leandro Barreiro Martins,Benfica,M,26,Luxembourg,48077,2500000,3500000,2029-06-30,Active,1000000,CM,2024-07-02,1,0,/player/leandro-barreiro-martins-36528/,48077,EUR
+Jan Bednarek,Porto,D,30,Poland,48077,2500000,3500000,2029-06-30,Active,1000000,CB,2025-07-28,1,0,/player/jan-bednarek-35167/,48077,EUR
+William Gomes,Porto,F,20,Brazil,44423,2310000,3230000,2031-06-30,Active,920000,RW,2026-10-08,1,0,/player/william-gomes-38791/,44423,EUR
+Samuel Dahl,Benfica,D,23,Sweden,40769,2120000,2970000,2029-06-30,Active,850000,LB,2025-07-01,1,0,/player/samuel-dahl-37684/,40769,EUR
+Enzo Barrenechea,Benfica,M,25,Argentina,40769,2120000,2970000,2030-06-30,Active,850000,DM,2026-07-01,1,0,/player/enzo-barrenechea-37033/,40769,EUR
+Gabri Veiga,Porto,F,24,Spain,38462,2000000,2800000,2030-06-30,Active,800000,AM,2025-06-05,1,0,/player/gabri-veiga-37403/,38462,EUR
+Eduardo Quaresma,Sporting Lisbon,D,24,Portugal,38462,2000000,2800000,2031-06-30,Active,800000,CB,2026-07-29,1,0,/player/eduardo-quaresma-37317/,38462,EUR
+Georgiy Sudakov,Benfica,F,24,Ukraine,36923,1920000,2690000,2029-06-30,Active,770000,AM,2026-07-01,1,0,/player/georgiy-sudakov-37500/,36923,EUR
+Fotis Ioannidis,Sporting Lisbon,F,26,Greece,36923,1920000,2690000,2030-06-30,Active,770000,CF,2025-09-01,1,0,/player/fotis-ioannidis-36535/,36923,EUR
+Alberto Costa,Porto,D,22,Portugal,36923,1920000,2690000,2030-06-30,Active,770000,RB,2025-07-24,1,0,/player/alberto-costa-37893/,36923,EUR
+Issa Doumbia,Sporting Lisbon,M,22,Italy,36923,1920000,2690000,2031-06-30,Active,770000,CM,2026-07-01,1,0,/player/issa-doumbia-37910/,36923,EUR
+Ibrahima Ba,Sporting Lisbon,D,21,Senegal,36923,1920000,2690000,2031-06-30,Active,770000,CB,2026-07-22,1,0,/player/ibrahima-ba-38498/,36923,EUR
+Nestory Irankunda,Sporting Lisbon,F,20,Australia,36923,1920000,2690000,2031-06-30,Active,770000,LW,2026-08-15,1,0,/player/nestory-irankunda-38757/,36923,EUR
+Jakub Kamiński,Benfica,F,24,Poland,36923,1920000,2690000,2031-06-30,Active,770000,LW,2026-07-07,1,0,/player/jakub-kaminski-37412/,36923,EUR
+Iván Fresneda,Sporting Lisbon,D,21,Spain,36923,1920000,2690000,2028-06-30,Active,770000,RB,2023-08-30,1,0,/player/ivan-fresneda-38258/,36923,EUR
+Rui Silva,Sporting Lisbon,GK,32,Portugal,36923,1920000,2690000,2028-06-30,Active,770000,GK,2025-07-01,1,0,/player/rui-silva-34372/,36923,EUR
+Zeno Debast,Sporting Lisbon,D,22,Belgium,33269,1730000,2420000,2029-06-30,Active,690000,CB,2024-07-04,1,0,/player/zeno-debast-37918/,33269,EUR
+Samu Aghehowa,Porto,F,22,Spain,31346,1630000,2280000,2029-06-30,Active,650000,CF,2024-08-23,1,0,/player/samu-aghehowa-38112/,31346,EUR
+Alexander Bah,Benfica,D,28,Denmark,31346,1630000,2280000,2029-06-30,Active,650000,RB,2024-12-17,1,0,/player/alexander-bah-35773/,31346,EUR
+Bruma,Benfica,F,31,Portugal,29615,1540000,2160000,2028-06-30,Active,620000,LW,2025-02-03,1,0,/player/bruma-34631/,29615,EUR
+Alessandro Circati,Benfica,D,22,Australia,29615,1540000,2160000,2031-06-30,Active,620000,CB,2026-08-19,1,0,/player/alessandro-circati-37904/,29615,EUR
+Souza,Porto,D,20,Brazil,28846,1500000,2100000,2027-06-30,Loan,600000,LB,2026-08-31,1,0,/player/souza-38884/,28846,EUR
+Manu,Benfica,M,25,Portugal,27885,1450000,2030000,2030-06-30,Active,580000,DM,2025-01-20,1,0,/player/manu-37054/,27885,EUR
+Nehuén Pérez,Porto,D,26,Argentina,27692,1440000,2020000,2029-06-30,Active,580000,CB,2025-07-01,1,0,/player/nehuen-perez-36701/,27692,EUR
+Geny Catamo,Sporting Lisbon,F,25,Mozambique,25962,1350000,1890000,2028-06-30,Active,540000,RW,2023-12-22,1,0,/player/geny-catamo-36917/,25962,EUR
+Gianluca Prestianni,Benfica,F,20,Argentina,24038,1250000,1750000,2029-06-30,Active,500000,RW,2024-01-31,1,0,/player/gianluca-prestianni-38748/,24038,EUR
+Georgios Vagiannidis,Sporting Lisbon,D,24,Greece,24038,1250000,1750000,2030-06-30,Active,500000,RB,2025-08-06,1,0,/player/georgios-vagiannidis-37146/,24038,EUR
+Alan Varela,Porto,M,25,Argentina,24038,1250000,1750000,2030-06-30,Active,500000,DM,2025-05-29,1,0,/player/alan-varela-37076/,24038,EUR
+Silas Andersen,Sporting Lisbon,M,22,Denmark,24038,1250000,1750000,2031-06-30,Active,500000,DM,2026-07-01,1,0,/player/silas-andersen-38151/,24038,EUR
+Jonas Wind,Braga,F,27,Denmark,22115,1150000,1610000,2029-06-30,Active,460000,CF,2026-07-01,1,0,/player/jonas-wind-36198/,22115,EUR
+Andreas Schjelderup,Benfica,F,22,Norway,22115,1150000,1610000,2028-06-30,Active,460000,LW,2023-01-12,1,0,/player/andreas-schjelderup-38139/,22115,EUR
+Borja Sainz,Porto,F,25,Spain,22115,1150000,1610000,2030-06-30,Active,460000,LW,2025-07-13,1,0,/player/borja-sainz-36923/,22115,EUR
+Fran Navarro,Braga,F,28,Spain,22115,1150000,1610000,2029-06-30,Active,460000,CF,2025-07-01,1,0,/player/fran-navarro-35829/,22115,EUR
+Pablo Rosario,Porto,M,29,Dominican Republic,22115,1150000,1610000,2029-06-30,Active,460000,DM,2025-08-28,1,0,/player/pablo-rosario-35437/,22115,EUR
+Ricardo Horta,Braga,F,31,Portugal,19231,1000000,1400000,2028-06-30,Active,400000,LW,2023-04-05,1,0,/player/ricardo-horta-34592/,19231,EUR
+Nuno Santos,Sporting Lisbon,D,31,Portugal,19231,1000000,1400000,2027-06-30,Active,400000,LB,2023-08-16,1,0,/player/nuno-santos-34743/,19231,EUR
+Kaique Pereira,Sporting Lisbon,GK,23,Brazil,18462,960000,1340000,2031-06-30,Active,380000,GK,2026-08-29,1,0,/player/kaique-pereira-37727/,18462,EUR
+Jovan Milosevic,Braga,F,21,Serbia,18462,960000,1340000,2031-06-30,Active,380000,CF,2026-08-19,1,0,/player/jovan-milosevic-38564/,18462,EUR
+Pau Víctor,Braga,F,24,Spain,18462,960000,1340000,2030-06-30,Active,380000,CF,2025-07-25,1,0,/player/pau-victor-37221/,18462,EUR
+Denis Huseinbasic,Braga,M,25,Bosnia-Herzegovina,18462,960000,1340000,2031-06-30,Active,380000,CM,2026-07-01,1,0,/player/denis-huseinbasic-37075/,18462,EUR
+Víctor Gómez,Braga,D,26,Spain,18462,960000,1340000,2028-06-30,Active,380000,RB,2023-07-01,1,0,/player/victor-gomez-36617/,18462,EUR
+Sotiris Alexandropoulos,Sporting Lisbon,M,24,Greece,18462,960000,1340000,2027-06-30,Active,380000,CM,2022-08-29,1,0,/player/sotiris-alexandropoulos-37221/,18462,EUR
+Pedro Lima,Sporting Lisbon,M,23,Brazil,18462,960000,1340000,2031-06-30,Active,380000,CM,2026-07-01,1,0,/player/pedro-lima-37707/,18462,EUR
+Victor Froholdt,Porto,M,20,Denmark,18462,960000,1340000,2030-06-30,Active,380000,CM,2025-07-23,1,0,/player/victor-froholdt-38773/,18462,EUR
+Bright Arrey-Mbi,Braga,D,23,Germany,18462,960000,1340000,2029-06-30,Active,380000,CB,2024-07-17,1,0,/player/bright-arrey-mbi-37706/,18462,EUR
+João Simões,Sporting Lisbon,M,19,Portugal,18462,960000,1340000,2030-06-30,Active,380000,CM,2024-11-01,1,0,/player/joao-simoes-39088/,18462,EUR
+Souffian El Karouani,Benfica,D,25,Morocco,18462,960000,1340000,2027-06-30,Loan,380000,LB,2026-09-01,1,0,/player/souffian-el-karouani-36818/,18462,EUR
+Gabriel Mec,Porto,F,18,Brazil,18462,960000,1340000,2031-06-30,Active,380000,RW,2026-09-02,1,0,/player/gabriel-mec-39549/,18462,EUR
+Pedro Gonçalves,Sporting Lisbon,F,28,Portugal,18462,960000,1340000,2030-06-30,Inactive,380000,LW,2025-10-06,1,0,/player/pedro-goncalves-35974/,18462,EUR
+Adrian Bajrami,Braga,D,24,Switzerland,18462,960000,1340000,2031-06-30,Active,380000,CB,2026-07-01,1,0,/player/adrian-bajrami-37351/,18462,EUR
+Claudio Echeverri,Benfica,F,20,Argentina,17308,900000,1260000,2027-06-30,Loan,360000,AM,2026-09-02,1,0,/player/claudio-echeverri-38719/,17308,EUR
+Gustaf Lagerbielke,Braga,D,26,Sweden,16538,860000,1200000,2030-06-30,Active,340000,CB,2025-07-08,1,0,/player/gustaf-lagerbielke-36626/,16538,EUR
+Zaidu Sanusi,Porto,D,29,Nigeria,15000,780000,1090000,2027-06-30,Active,310000,LB,2022-10-07,1,0,/player/zaidu-sanusi-35594/,15000,EUR
+Georgios Koutsias,Famalicao,F,22,Greece,14808,770000,1040000,2031-06-30,Active,270000,CF,2026-07-24,1,0,/player/georgios-koutsias-38025/,14808,EUR
+Tommy Marqués,Braga,M,19,Spain,14808,770000,1080000,2031-06-30,Active,310000,DM,2026-08-21,1,0,/player/tommy-marques-39020/,14808,EUR
+Flávio Gonçalves,Sporting Lisbon,F,19,Portugal,14808,770000,1080000,2030-06-30,Active,310000,LW,2025-07-15,1,0,/player/flavio-goncalves-39232/,14808,EUR
+João Moutinho,Braga,M,39,Portugal,14808,770000,1080000,2027-06-30,Active,310000,CM,2026-05-20,1,0,/player/joao-moutinho-31663/,14808,EUR
+Adrian Leon Barisic,Braga,D,25,Bosnia-Herzegovina,14808,770000,1080000,2030-06-30,Active,310000,CB,2026-07-01,1,0,/player/adrian-leon-barisic-37091/,14808,EUR
+Salvador Blopa,Sporting Lisbon,D,19,Portugal,14808,770000,1080000,2030-06-30,Active,310000,RB,2025-12-14,1,0,/player/salvador-blopa-39246/,14808,EUR
+Sikou Niakaté,Braga,D,27,Mali,14808,770000,1080000,2028-06-30,Active,310000,CB,2023-07-01,1,0,/player/sikou-niakate-36351/,14808,EUR
+Rafael Nel,Sporting Lisbon,F,21,Portugal,14808,770000,1080000,2029-06-30,Active,310000,CF,2022-11-22,1,0,/player/rafael-nel-38445/,14808,EUR
+Toni Borevković,Vitoria SC,D,29,Croatia,14808,770000,1040000,2027-06-30,Loan,270000,CB,2026-09-04,1,0,/player/toni-borevkovic-35599/,14808,EUR
+Diego Callai,Sporting Lisbon,GK,22,Brazil,14808,770000,1080000,2030-06-30,Active,310000,GK,2026-07-01,1,0,/player/diego-callai-38186/,14808,EUR
+Oskar Pietuszewski,Porto,F,18,Poland,14808,770000,1080000,2031-06-30,Active,310000,LW,2026-05-28,1,0,/player/oskar-pietuszewski-39588/,14808,EUR
+Rodrigo Dias,Sporting Lisbon,D,21,Portugal,14808,770000,1080000,2028-06-30,Active,310000,LB,2025-07-09,1,0,/player/rodrigo-dias-38545/,14808,EUR
+Gil Dias,Famalicao,F,29,Portugal,13077,680000,920000,2027-06-30,Active,240000,RW,2024-07-02,1,0,/player/gil-dias-35336/,13077,EUR
+Iván Jaime,Porto,F,26,Spain,12885,670000,940000,2028-06-30,Inactive,270000,AM,2023-08-31,1,0,/player/ivan-jaime-36795/,12885,EUR
+Moncef Zekri,Sporting Lisbon,D,17,Morocco,12885,670000,940000,2031-06-30,Active,270000,LB,2026-09-20,1,0,/player/moncef-zekri-39711/,12885,EUR
+Ege Tiknaz,Braga,M,22,Turkey,12885,670000,960000,2031-06-30,Active,290000,DM,2026-01-21,1,0,/player/ege-tiknaz-38216/,12885,EUR
+Jesse Derry,Sporting Lisbon,F,19,England,12885,670000,940000,2027-06-30,Loan,270000,LW,2026-07-11,1,0,/player/jesse-derry-39263/,12885,EUR
+Matheus França,Alverca,F,22,Brazil,11923,620000,840000,2027-06-30,Loan,220000,SS,2026-09-04,1,0,/player/matheus-franca-38078/,11923,EUR
+Pedro Ferreira,Santa Clara,M,28,Portugal,11154,580000,780000,2028-06-30,Active,200000,DM,2025-03-07,1,0,/player/pedro-ferreira-35800/,11154,EUR
+Vinícius Lopes,Santa Clara,F,27,Brazil,11154,580000,780000,2028-06-30,Active,200000,RW,2024-07-02,1,0,/player/vinicius-lopes-36287/,11154,EUR
+Samu,Vitoria SC,F,30,Portugal,11154,580000,780000,2027-06-30,Active,200000,AM,2024-07-01,1,0,/player/samu-35176/,11154,EUR
+Henrique Araújo,Casa Pia,F,24,Portugal,11154,580000,730000,2029-06-30,Active,150000,CF,2026-07-28,1,0,/player/henrique-araujo-37275/,11154,EUR
+Alioune Ndoye,Vitoria SC,F,24,Senegal,11154,580000,780000,2029-06-30,Active,200000,CF,2025-08-04,1,0,/player/alioune-ndoye-37169/,11154,EUR
+Gonçalo Paciência,Santa Clara,F,32,Portugal,11154,580000,780000,2028-06-30,Active,200000,CF,2026-05-14,1,0,/player/goncalo-paciencia-34547/,11154,EUR
+Pedro Amaral,Rio Ave,D,29,Portugal,11154,580000,780000,2028-06-30,Active,200000,LB,2026-08-25,1,0,/player/pedro-amaral-35667/,11154,EUR
+Jakub Brabec,Rio Ave,D,34,Czech Republic,11154,580000,780000,2027-06-30,Active,200000,CB,2025-09-08,1,0,/player/jakub-brabec-33822/,11154,EUR
+Cláudio Ramos,Porto,GK,34,Portugal,11154,580000,810000,2027-06-30,Active,230000,GK,2024-06-11,1,0,/player/claudio-ramos-33558/,11154,EUR
+João Costa,Porto,GK,30,Portugal,11154,580000,810000,2030-06-30,Active,230000,GK,2025-07-09,1,0,/player/joao-costa-35097/,11154,EUR
+Lohann Doucet,Vitoria SC,M,23,Burkina Faso,11154,580000,780000,2029-06-30,Active,200000,DM,2026-07-14,1,0,/player/lohann-doucet-37513/,11154,EUR
+Sorriso,Famalicao,F,25,Brazil,11154,580000,780000,2029-06-30,Active,200000,LW,2025-07-01,1,0,/player/sorriso-36945/,11154,EUR
+Gustavo Silva,Vitoria SC,F,27,Brazil,11154,580000,780000,2028-06-30,Active,200000,RW,2024-08-07,1,0,/player/gustavo-silva-36312/,11154,EUR
+Tamás Szűcs,Famalicao,M,21,Hungary,11154,580000,780000,2031-06-30,Active,200000,CM,2026-07-01,1,0,/player/tamas-szucs-38368/,11154,EUR
+Vasco Sousa,Porto,M,23,Portugal,11154,580000,810000,2030-06-30,Active,230000,CM,2025-09-01,1,0,/player/vasco-sousa-37714/,11154,EUR
+Rafael Fernandes,Marítimo,D,24,Portugal,11154,580000,730000,2027-06-30,Loan,150000,CB,2026-07-02,1,0,/player/rafael-fernandes-37435/,11154,EUR
+Diogo Travassos,Braga,D,22,Portugal,11154,580000,810000,2031-06-30,Active,230000,RB,2026-07-01,1,0,/player/diogo-travassos-38077/,11154,EUR
+Gabriel Silva,Braga,M,24,Brazil,11154,580000,810000,2031-06-30,Active,230000,LM,2026-07-01,1,0,/player/gabriel-silva-37337/,11154,EUR
+Vítor Carvalho,Braga,D,29,Brazil,10962,570000,800000,2028-06-30,Active,230000,CB,2023-07-01,1,0,/player/vitor-carvalho-35577/,10962,EUR
+Tom van de Looi,Famalicao,M,27,Netherlands,10000,520000,700000,2027-06-30,Active,180000,DM,2024-07-01,1,0,/player/tom-van-de-looi-36343/,10000,EUR
+Gabri Martínez,Braga,M,23,Spain,9231,480000,670000,2029-06-30,Active,190000,LM,2024-07-01,1,0,/player/gabri-martinez-37643/,9231,EUR
+João Mendes,Vitoria SC,D,26,Portugal,9231,480000,650000,2028-06-30,Active,170000,LB,2024-07-01,1,0,/player/joao-mendes-36629/,9231,EUR
+Anísio Cabral,Benfica,F,18,Portugal,9231,480000,670000,2031-06-30,Active,190000,CF,2026-02-16,1,0,/player/anisio-cabral-39493/,9231,EUR
+Finn van Breemen,Famalicao,D,23,Netherlands,9231,480000,650000,2030-06-30,Active,170000,CB,2026-07-01,1,0,/player/finn-van-breemen-37677/,9231,EUR
+Samuel Soares,Benfica,GK,24,Portugal,9231,480000,670000,2027-06-30,Active,190000,GK,2022-10-06,1,0,/player/samuel-soares-37422/,9231,EUR
+Alanzinho,Vitoria SC,F,26,Brazil,9231,480000,650000,2028-06-30,Active,170000,AM,2026-09-04,1,0,/player/alanzinho-36593/,9231,EUR
+André Clóvis,Academico Viseu,F,28,Brazil,9231,480000,650000,2028-06-30,Active,170000,CF,2023-07-01,1,0,/player/andre-clovis-35755/,9231,EUR
+Maga,Vitoria SC,D,23,Portugal,9231,480000,650000,2027-06-30,Active,170000,RB,2023-03-23,1,0,/player/maga-37576/,9231,EUR
+Diego Rodrigues,Braga,M,21,Portugal,9231,480000,670000,2030-06-30,Active,190000,CM,2025-12-29,1,0,/player/diego-rodrigues-38496/,9231,EUR
+Beni,Vitoria SC,M,24,Angola,9231,480000,650000,2029-06-30,Active,170000,CM,2025-02-03,1,0,/player/beni-37397/,9231,EUR
+Gorby,Braga,M,24,France,9231,480000,670000,2028-06-30,Active,190000,CM,2024-12-10,1,0,/player/gorby-37462/,9231,EUR
+Roland Galcik,Rio Ave,F,25,Slovakia,9231,480000,650000,2030-06-30,Active,170000,RW,2026-07-16,1,0,/player/roland-galcik-37102/,9231,EUR
+Sergio Barcia,Braga,D,25,Spain,9231,480000,670000,2030-06-30,Active,190000,CB,2026-07-01,1,0,/player/sergio-barcia-36891/,9231,EUR
+Lucas França,Santa Clara,GK,30,Brazil,9231,480000,650000,2028-06-30,Active,170000,GK,2026-07-22,1,0,/player/lucas-franca-35083/,9231,EUR
+Bernardo,Braga,GK,24,Brazil,9231,480000,670000,2030-06-30,Active,190000,GK,2026-07-01,1,0,/player/bernardo-37460/,9231,EUR
+Mario Dorgeles,Braga,M,22,Cote d'Ivoire,9231,480000,670000,2030-06-30,Active,190000,RM,2025-07-04,1,0,/player/mario-dorgeles-38206/,9231,EUR
+Diogo Nascimento,Rio Ave,M,23,Portugal,9231,480000,650000,2027-06-30,Loan,170000,CM,2026-07-15,1,0,/player/diogo-nascimento-37562/,9231,EUR
+Daniel Banjaqui,Benfica,D,18,Portugal,9231,480000,670000,2031-06-30,Active,190000,RB,2026-04-02,1,0,/player/daniel-banjaqui-39531/,9231,EUR
+Lucas Soares,Santa Clara,D,28,Brazil,9231,480000,650000,2029-06-30,Active,170000,RB,2023-07-06,1,0,/player/lucas-soares-35919/,9231,EUR
+Brandon Aguilera,Rio Ave,M,23,Costa Rica,8654,450000,610000,2027-06-30,Active,160000,CM,2024-07-02,1,0,/player/brandon-aguilera-37800/,8654,EUR
+Vivaldo Semedo,Alverca,F,21,Portugal,8654,450000,610000,2027-06-30,Loan,160000,CF,2026-07-16,1,0,/player/vivaldo-semedo-38380/,8654,EUR
+Nelson Abbey,Rio Ave,D,23,England,7692,400000,540000,2028-06-30,Active,140000,CB,2025-07-01,1,0,/player/nelson-abbey-37861/,7692,EUR
+Gustavo Mancha,Rio Ave,D,22,Brazil,7692,400000,540000,2027-06-30,Loan,140000,CB,2026-02-02,1,0,/player/gustavo-mancha-38193/,7692,EUR
+Pedro Bondo,Famalicao,D,21,Angola,7308,380000,510000,2029-06-30,Active,130000,LB,2025-01-21,1,0,/player/pedro-bondo-38307/,7308,EUR
+Juan Castillo,Vitoria SC,GK,23,Colombia,7308,380000,510000,2029-06-30,Active,130000,GK,2025-07-01,1,0,/player/juan-castillo-37634/,7308,EUR
+Martim Fernandes,Porto,D,20,Portugal,7308,380000,530000,2030-06-30,Active,150000,RB,2025-08-25,1,0,/player/martim-fernandes-38735/,7308,EUR
+Juan Soriano,Academico Viseu,GK,29,Spain,7308,380000,510000,2028-06-30,Active,130000,GK,2026-08-19,1,0,/player/juan-soriano-35665/,7308,EUR
+Yellu Santiago,Marítimo,M,22,Spain,7308,380000,480000,2027-06-30,Loan,100000,CM,2026-07-31,1,0,/player/yellu-santiago-38132/,7308,EUR
+Duarte Cunha,Porto,F,18,Portugal,7308,380000,530000,2031-06-30,Active,150000,RW,2026-05-08,1,0,/player/duarte-cunha-39472/,7308,EUR
+Dominik Prpić,Porto,D,22,Croatia,7308,380000,530000,2030-06-30,Active,150000,CB,2025-07-10,1,0,/player/dominik-prpic-38126/,7308,EUR
+Samy Jr Merheg,Alverca,F,19,Lebanon,7308,380000,510000,2029-06-30,Active,130000,CF,2026-07-18,1,0,/player/samy-jr-merheg-39057/,7308,EUR
+Arnel Jakupovic,Vitoria SC,F,28,Austria,7308,380000,510000,2029-06-30,Active,130000,CF,2026-09-02,1,0,/player/arnel-jakupovic-35944/,7308,EUR
+Ahmed Sidibé,Vitoria SC,D,24,France,7308,380000,510000,2027-06-30,Loan,130000,CB,2026-08-06,1,0,/player/ahmed-sidibe-37297/,7308,EUR
+Zé Rafael,Alverca,M,33,Brazil,7308,380000,510000,2027-06-30,Active,130000,CM,2026-08-24,1,0,/player/ze-rafael-34136/,7308,EUR
+Fally Mayulu,Arouca,F,24,France,7308,380000,480000,2029-06-30,Active,100000,CF,2026-02-02,1,0,/player/fally-mayulu-37452/,7308,EUR
+Nikolaos Michelis,Academico Viseu,D,25,Greece,7308,380000,510000,2028-06-30,Active,130000,CB,2024-08-15,1,0,/player/nikolaos-michelis-36973/,7308,EUR
+Pedro Barcelos,Academico Viseu,D,30,Brazil,7308,380000,510000,2027-06-30,Active,130000,CB,2025-07-08,1,0,/player/pedro-barcelos-35083/,7308,EUR
+Gabriel Índio,Benfica,D,18,Brazil,7308,380000,530000,2031-06-30,Active,150000,CB,2026-07-28,1,0,/player/gabriel-indio-39655/,7308,EUR
+João Rego,Benfica,F,21,Portugal,7308,380000,510000,2030-06-30,Inactive,130000,AM,2026-02-27,1,0,/player/joao-rego-38523/,7308,EUR
+Robinho,Academico Viseu,D,29,Portugal,7308,380000,510000,2027-06-30,Active,130000,RB,2025-07-09,1,0,/player/robinho-35642/,7308,EUR
+José Neto,Benfica,D,18,Portugal,7308,380000,530000,2031-06-30,Active,150000,LB,2026-04-24,1,0,/player/jose-neto-39557/,7308,EUR
+Leonardo Lelo,Braga,D,26,Portugal,7308,380000,530000,2029-06-30,Inactive,150000,LB,2025-07-01,1,0,/player/leonardo-lelo-36615/,7308,EUR
+Abdu Conté,Casa Pia,D,28,Portugal,7308,380000,480000,2028-06-30,Active,100000,LB,2025-08-29,1,0,/player/abdu-conte-35878/,7308,EUR
+Soufiane Messeguem,Academico Viseu,M,25,Germany,7308,380000,510000,2028-06-30,Active,130000,CM,2025-05-30,1,0,/player/soufiane-messeguem-36927/,7308,EUR
+Jérémy Livolant,Casa Pia,F,28,France,7308,380000,480000,2027-06-30,Active,100000,RW,2024-09-17,1,0,/player/jeremy-livolant-35804/,7308,EUR
+Rochinha,Casa Pia,F,31,Portugal,7308,380000,480000,2027-06-30,Active,100000,LW,2026-07-16,1,0,/player/rochinha-34822/,7308,EUR
+André Vidigal,Alverca,F,28,Angola,7308,380000,510000,2029-06-30,Active,130000,LW,2026-08-21,1,0,/player/andre-vidigal-36024/,7308,EUR
+Ferro,Estoril,D,29,Portugal,7308,380000,480000,2027-06-30,Active,100000,CB,2025-07-31,1,0,/player/ferro-35515/,7308,EUR
+Vasconcelos,Santa Clara,F,21,Portugal,7308,380000,510000,2029-06-30,Active,130000,AM,2026-07-24,1,0,/player/vasconcelos-38409/,7308,EUR
+João Carvalho,Estoril,F,29,Portugal,7308,380000,480000,2027-06-30,Active,100000,AM,2024-08-16,1,0,/player/joao-carvalho-35498/,7308,EUR
+Joel Robles,Estoril,GK,36,Spain,7308,380000,480000,2028-06-30,Active,100000,GK,2025-03-17,1,0,/player/joel-robles-33041/,7308,EUR
+Tiago Ribeiro,Santa Clara,M,24,Portugal,7308,380000,510000,2029-06-30,Active,130000,CM,2026-07-03,1,0,/player/tiago-ribeiro-37329/,7308,EUR
+MT,Santa Clara,D,25,Brazil,7308,380000,510000,2028-06-30,Active,130000,CB,2024-07-01,1,0,/player/mt-36951/,7308,EUR
+Rafik Guitane,Estoril,F,27,Algeria,7308,380000,480000,2027-06-30,Active,100000,RW,2023-07-23,1,0,/player/rafik-guitane-36306/,7308,EUR
+Ricard Sánchez,Estoril,D,26,Spain,7308,380000,480000,2027-06-30,Active,100000,RB,2025-08-12,1,0,/player/ricard-sanchez-36578/,7308,EUR
+Stelios Andreou,Estoril,D,24,Cyprus,7308,380000,480000,2027-06-30,Loan,100000,CB,2026-08-06,1,0,/player/stelios-andreou-37461/,7308,EUR
+Chiquinho,Alverca,F,26,Portugal,7308,380000,510000,2028-06-30,Active,130000,LW,2025-07-09,1,0,/player/chiquinho-36561/,7308,EUR
+Xeka,Estoril,M,31,Portugal,7308,380000,480000,2028-06-30,Active,100000,CM,2025-05-20,1,0,/player/xeka-34648/,7308,EUR
+Yanis Begraoui,Estoril,F,25,Morocco,7308,380000,480000,2028-06-30,Active,100000,CF,2024-07-01,1,0,/player/yanis-begraoui-37076/,7308,EUR
+Emanuel Moreira,Santa Clara,D,23,Portugal,7308,380000,510000,2029-06-30,Active,130000,CB,2026-07-01,1,0,/player/emanuel-moreira-37703/,7308,EUR
+Djé,Santa Clara,M,23,Cape Verde,7308,380000,510000,2030-06-30,Active,130000,CM,2025-07-01,1,0,/player/dje-37774/,7308,EUR
+Dani Borges,Santa Clara,M,23,Brazil,7308,380000,510000,2030-06-30,Active,130000,DM,2024-01-31,1,0,/player/dani-borges-37717/,7308,EUR
+Brenner,Santa Clara,F,24,Brazil,7308,380000,510000,2028-06-30,Active,130000,RW,2025-07-01,1,0,/player/brenner-37258/,7308,EUR
+Tamble,Rio Ave,F,25,Guinea-Bissau,7308,380000,510000,2030-06-30,Active,130000,CF,2026-02-02,1,0,/player/tamble-36845/,7308,EUR
+Joan Jordán,Estrela Amadora,M,32,Spain,7308,380000,480000,2028-06-30,Active,100000,CM,2026-08-10,1,0,/player/joan-jordan-34521/,7308,EUR
+Tamás Nikitscher,Rio Ave,M,26,Hungary,7308,380000,510000,2029-06-30,Active,130000,DM,2025-09-01,1,0,/player/tamas-nikitscher-36467/,7308,EUR
+Óscar Rivas,Vitoria SC,D,26,Spain,7308,380000,510000,2028-06-30,Active,130000,CB,2024-07-02,1,0,/player/oscar-rivas-36612/,7308,EUR
+Malik Sellouki,Rio Ave,F,26,France,7308,380000,510000,2029-06-30,Active,130000,AM,2026-08-26,1,0,/player/malik-sellouki-36606/,7308,EUR
+Gustavo Garcia,Famalicao,D,24,Brazil,7308,380000,510000,2029-06-30,Active,130000,RB,2025-07-06,1,0,/player/gustavo-garcia-37260/,7308,EUR
+Lazar Carević,Famalicao,GK,27,Montenegro,7308,380000,510000,2028-06-30,Active,130000,GK,2024-08-21,1,0,/player/lazar-carevic-36235/,7308,EUR
+Jalen Blesa,Rio Ave,F,25,Spain,7308,380000,510000,2030-06-30,Active,130000,CF,2026-02-02,1,0,/player/jalen-blesa-36927/,7308,EUR
+Mathias de Amorim,Famalicao,M,21,Portugal,7308,380000,510000,2028-06-30,Active,130000,CM,2024-08-08,1,0,/player/mathias-de-amorim-38331/,7308,EUR
+Paulo Moreira,Famalicao,M,26,Portugal,7308,380000,510000,2029-06-30,Active,130000,CM,2026-07-01,1,0,/player/paulo-moreira-36573/,7308,EUR
+Dario Špikić,Rio Ave,F,27,Croatia,7308,380000,510000,2028-06-30,Active,130000,RW,2025-08-15,1,0,/player/dario-spikic-36241/,7308,EUR
+Oliwier Zych,Vitoria SC,GK,22,Poland,7308,380000,510000,2027-06-30,Loan,130000,GK,2026-07-15,1,0,/player/oliwier-zych-38166/,7308,EUR
+Cezary Miszta,Rio Ave,GK,24,Poland,7308,380000,510000,2027-06-30,Active,130000,GK,2024-07-01,1,0,/player/cezary-miszta-37194/,7308,EUR
+Anthony Correia,Academico Viseu,D,27,France,7308,380000,510000,2027-06-30,Active,130000,CB,2025-07-01,1,0,/player/anthony-correia-36409/,7308,EUR
+Matija Mitrović,Vitoria SC,M,21,Serbia,7308,380000,510000,2029-06-30,Active,130000,CM,2025-07-01,1,0,/player/matija-mitrovic-38333/,7308,EUR
+Héctor Hernández,Gil Vicente,F,30,Spain,7308,380000,480000,2027-06-30,Active,100000,CF,2026-01-27,1,0,/player/hector-hernandez-34956/,7308,EUR
+Ricardo Esgaio,Gil Vicente,D,33,Portugal,7308,380000,480000,2028-06-30,Active,100000,RB,2026-07-01,1,0,/player/ricardo-esgaio-34105/,7308,EUR
+Adrián Butzke,Marítimo,F,27,Spain,6731,350000,440000,2027-06-30,Active,90000,CF,2025-09-01,1,0,/player/adrian-butzke-36249/,6731,EUR
+Simón García,Rio Ave,D,21,Colombia,6731,350000,470000,2031-06-30,Active,120000,CB,2026-09-04,1,0,/player/simon-garcia-38363/,6731,EUR
+Andreas Ntoi,Rio Ave,D,23,Greece,6731,350000,470000,2028-06-30,Active,120000,CB,2025-07-01,1,0,/player/andreas-ntoi-37654/,6731,EUR
+Vítor Hugo,Rio Ave,GK,25,Brazil,6731,350000,470000,2030-06-30,Active,120000,GK,2026-09-04,1,0,/player/vitor-hugo-37099/,6731,EUR
+Raphael Guzzo,Marítimo,M,31,Portugal,6731,350000,440000,2027-06-30,Active,90000,CM,2025-08-13,1,0,/player/raphael-guzzo-34705/,6731,EUR
+Romain Correia,Marítimo,D,27,Portugal,6731,350000,440000,2027-06-30,Active,90000,CB,2025-05-26,1,0,/player/romain-correia-36409/,6731,EUR
+Simo Bouzaidi,Marítimo,F,26,Morocco,6731,350000,440000,2028-06-30,Active,90000,LW,2025-08-14,1,0,/player/simo-bouzaidi-36480/,6731,EUR
+Tony Strata,Vitoria SC,D,22,Romania,6731,350000,470000,2029-06-30,Active,120000,RB,2025-08-27,1,0,/player/tony-strata-38237/,6731,EUR
+Diogo Bezerra,Rio Ave,F,24,Brazil,6731,350000,470000,2030-06-30,Active,120000,RW,2026-01-13,1,0,/player/diogo-bezerra-37453/,6731,EUR
+Valery Fernández,Academico Viseu,F,26,Spain,6731,350000,470000,2027-06-30,Active,120000,RW,2026-09-01,1,0,/player/valery-fernandez-36487/,6731,EUR
+Mohamed Bouldini,Academico Viseu,F,30,Morocco,6731,350000,470000,2027-06-30,Active,120000,CF,2026-08-05,1,0,/player/mohamed-bouldini-35030/,6731,EUR
+Vladan Danilović,Marítimo,M,27,Bosnia-Herzegovina,6731,350000,440000,2027-06-30,Active,90000,DM,2024-08-27,1,0,/player/vladan-danilovic-36368/,6731,EUR
+Gábor Szalai,Marítimo,D,26,Hungary,6731,350000,440000,2027-06-30,Loan,90000,CB,2026-07-24,1,0,/player/gabor-szalai-36686/,6731,EUR
+Luís Silva,Academico Viseu,M,33,Portugal,6731,350000,470000,2027-06-30,Active,120000,CM,2025-06-25,1,0,/player/luis-silva-33876/,6731,EUR
+Igor Julião,Marítimo,D,32,Brazil,6731,350000,440000,2027-06-30,Active,90000,RB,2024-09-18,1,0,/player/igor-juliao-34569/,6731,EUR
+Kevin Chamorro,Rio Ave,GK,26,Costa Rica,6731,350000,470000,2029-06-30,Active,120000,GK,2025-07-21,1,0,/player/kevin-chamorro-36624/,6731,EUR
+Maxime Dominguez,Marítimo,F,30,Switzerland,6154,320000,400000,2027-06-30,Active,80000,AM,2026-07-01,1,0,/player/maxime-dominguez-35096/,6154,EUR
+Paulo Henrique,Marítimo,D,29,Portugal,6154,320000,400000,2027-06-30,Active,80000,LB,2025-07-01,1,0,/player/paulo-henrique-35361/,6154,EUR
+Alfonso Pastor,Marítimo,GK,25,Spain,6154,320000,400000,2027-06-30,Active,80000,GK,2026-02-02,1,0,/player/alfonso-pastor-36803/,6154,EUR
+Miguel Nogueira,Vitoria SC,F,21,Portugal,5769,300000,410000,2029-06-30,Active,110000,RW,2026-06-03,1,0,/player/miguel-nogueira-38410/,5769,EUR
+Pedro Pacheco,Santa Clara,D,29,Portugal,5769,300000,410000,2028-06-30,Active,110000,CB,2024-10-07,1,0,/player/pedro-pacheco-35457/,5769,EUR
+Georgios Liavas,Rio Ave,M,25,Greece,5769,300000,410000,2029-06-30,Active,110000,DM,2025-08-12,1,0,/player/georgios-liavas-36934/,5769,EUR
+Tiago Sá,Braga,GK,31,Portugal,5769,300000,420000,2027-06-30,Active,120000,GK,2023-06-29,1,0,/player/tiago-sa-34710/,5769,EUR
+Pedro Santos,Famalicao,F,23,Portugal,5769,300000,410000,2028-06-30,Active,110000,RW,2025-07-11,1,0,/player/pedro-santos-37662/,5769,EUR
+Rodrigo Pinheiro,Famalicao,D,24,Portugal,5769,300000,410000,2028-06-30,Active,110000,RB,2024-07-01,1,0,/player/rodrigo-pinheiro-37496/,5769,EUR
+Miguel Ángel Brau,Academico Viseu,D,24,Spain,5769,300000,410000,2027-06-30,Loan,110000,LB,2026-08-28,1,0,/player/miguel-angel-brau-37252/,5769,EUR
+Mons Bassouamina,Marítimo,F,28,Congo,5577,290000,360000,2027-06-30,Active,70000,CF,2026-09-03,1,0,/player/mons-bassouamina-35943/,5577,EUR
+Martín Tejón,Marítimo,F,22,Spain,5577,290000,360000,2027-06-30,Active,70000,LW,2025-07-15,1,0,/player/martin-tejon-38089/,5577,EUR
+Nathanael Ogbeta,Marítimo,D,25,England,5577,290000,360000,2028-06-30,Active,70000,LB,2026-07-13,1,0,/player/nathanael-ogbeta-37009/,5577,EUR
+Léo Linck,Estrela Amadora,GK,25,Brazil,5577,290000,360000,2027-06-30,Loan,70000,GK,2026-07-21,1,0,/player/leo-linck-36953/,5577,EUR
+Lovro Zvonarek,Estrela Amadora,F,21,Croatia,5577,290000,360000,2029-06-30,Active,70000,AM,2026-07-16,1,0,/player/lovro-zvonarek-38480/,5577,EUR
+Luan Patrick,Estrela Amadora,D,24,Brazil,5577,290000,360000,2028-06-30,Active,70000,CB,2025-07-10,1,0,/player/luan-patrick-37276/,5577,EUR
+Rafa Soares,Estrela Amadora,D,31,Portugal,5577,290000,360000,2028-06-30,Active,70000,LB,2026-07-23,1,0,/player/rafa-soares-34828/,5577,EUR
+Dawda Camara,Alverca,F,23,Mauritania,5577,290000,390000,2030-06-30,Active,100000,CF,2026-09-01,1,0,/player/dawda-camara-37564/,5577,EUR
+Stefan Lekovic,Estrela Amadora,D,22,Serbia,5577,290000,360000,2029-06-30,Active,70000,CB,2026-07-01,1,0,/player/stefan-lekovic-37995/,5577,EUR
+João Guilherme,Academico Viseu,F,25,Brazil,5577,290000,390000,2029-06-30,Active,100000,RW,2026-07-10,1,0,/player/joao-guilherme-36829/,5577,EUR
+Fran Vieites,Marítimo,GK,27,Spain,5577,290000,360000,2028-06-30,Active,70000,GK,2026-08-09,1,0,/player/fran-vieites-36287/,5577,EUR
+João Carvalho,Braga,GK,22,Portugal,5577,290000,410000,2028-06-30,Active,120000,GK,2025-01-01,1,0,/player/joao-carvalho-38086/,5577,EUR
+Cristian Ferreira,Academico Viseu,M,26,Argentina,5577,290000,390000,2027-06-30,Active,100000,CM,2026-07-07,1,0,/player/cristian-ferreira-36415/,5577,EUR
+Tomás Domingos,Academico Viseu,D,27,Portugal,5577,290000,390000,2027-06-30,Active,100000,RB,2025-07-01,1,0,/player/tomas-domingos-36281/,5577,EUR
+Nils Mortimer,Academico Viseu,F,25,Spain,5577,290000,390000,2028-06-30,Active,100000,RW,2025-05-30,1,0,/player/nils-mortimer-37053/,5577,EUR
+Hugo Gambor,Academico Viseu,D,23,Central African Republic,5577,290000,390000,2027-06-30,Active,100000,CB,2026-09-04,1,0,/player/hugo-gambor-37620/,5577,EUR
+Jordan Holsgrove,Estoril,M,26,Scotland,5577,290000,360000,2028-06-30,Active,70000,DM,2024-08-13,1,0,/player/jordan-holsgrove-36413/,5577,EUR
+Cihan Kahraman,Academico Viseu,F,27,Turkey,5577,290000,390000,2027-06-30,Active,100000,AM,2023-09-01,1,0,/player/cihan-kahraman-36076/,5577,EUR
+André Lacximicant,Estoril,F,25,Portugal,5577,290000,360000,2028-06-30,Active,70000,LW,2024-07-25,1,0,/player/andre-lacximicant-37030/,5577,EUR
+Antef Tsoungui,Estoril,M,23,Belgium,5577,290000,360000,2029-06-30,Active,70000,DM,2025-09-01,1,0,/player/antef-tsoungui-37620/,5577,EUR
+Milan Robin,Estoril,M,26,France,5577,290000,360000,2029-06-30,Active,70000,CM,2026-09-04,1,0,/player/milan-robin-36488/,5577,EUR
+Fernando Medrano,Estoril,D,26,Spain,5577,290000,360000,2028-06-30,Active,70000,LB,2026-07-01,1,0,/player/fernando-medrano-36611/,5577,EUR
+Bernardo Schappo,Estrela Amadora,D,27,Brazil,5577,290000,360000,2028-06-30,Active,70000,CB,2025-07-09,1,0,/player/bernardo-schappo-36241/,5577,EUR
+Leonardo Vonić,Porto,F,23,Croatia,5385,280000,390000,2028-06-30,Inactive,110000,CF,2025-01-21,1,0,/player/leonardo-vonic-37812/,5385,EUR
+Maracás,Moreirense,D,32,Brazil,5385,280000,350000,2029-06-30,Active,70000,CB,2023-07-01,1,0,/player/maracas-34451/,5385,EUR
+Kiko Bondoso,Moreirense,F,30,Portugal,5385,280000,350000,2027-06-30,Active,70000,LW,2025-07-01,1,0,/player/kiko-bondoso-35020/,5385,EUR
+Kaique Rocha,Casa Pia,D,25,Brazil,5385,280000,350000,2028-06-30,Active,70000,CB,2025-07-28,1,0,/player/kaique-rocha-36950/,5385,EUR
+Joelson Fernandes,Gil Vicente,F,23,Portugal,5385,280000,350000,2029-06-30,Active,70000,LW,2025-08-30,1,0,/player/joelson-fernandes-37680/,5385,EUR
+Thiago Balieiro,Vitoria SC,D,23,Brazil,5385,280000,380000,2029-06-30,Active,100000,CB,2025-07-01,1,0,/player/thiago-balieiro-37675/,5385,EUR
+Hyun-ju Lee,Arouca,F,23,South Korea,5385,280000,350000,2028-06-30,Active,70000,AM,2025-07-23,1,0,/player/hyun-ju-lee-37659/,5385,EUR
+Jonathan Buatu,Gil Vicente,D,32,Angola,5385,280000,350000,2028-06-30,Active,70000,CB,2025-07-24,1,0,/player/jonathan-buatu-34239/,5385,EUR
+Sebastian Clemmensen,Rio Ave,F,23,Denmark,5385,280000,380000,2030-06-30,Active,100000,RW,2026-09-03,1,0,/player/sebastian-clemmensen-37865/,5385,EUR
+Espen van Ee,Arouca,M,23,Netherlands,5385,280000,350000,2029-06-30,Active,70000,CM,2025-08-31,1,0,/player/espen-van-ee-37807/,5385,EUR
+Weverson,Gil Vicente,D,26,Brazil,5385,280000,350000,2028-06-30,Active,70000,LB,2026-01-29,1,0,/player/weverson-36712/,5385,EUR
+Ryan Guilherme,Rio Ave,M,23,Brazil,5385,280000,380000,2030-06-30,Active,100000,CM,2026-02-01,1,0,/player/ryan-guilherme-37597/,5385,EUR
+Rodri Alonso,Moreirense,M,23,Spain,5385,280000,350000,2028-06-30,Active,70000,CM,2025-07-01,1,0,/player/rodri-alonso-37625/,5385,EUR
+Radek Siler,Rio Ave,F,21,Czech Republic,5385,280000,380000,2031-06-30,Active,100000,CF,2026-09-04,1,0,/player/radek-siler-38240/,5385,EUR
+Leandro Santos,Moreirense,D,20,Portugal,5385,280000,350000,2030-06-30,Active,70000,RB,2026-01-23,1,0,/player/leandro-santos-38623/,5385,EUR
+Víctor Rofino,Famalicao,D,24,Guinea-Bissau,5385,280000,380000,2031-06-30,Active,100000,CB,2026-08-31,1,0,/player/victor-rofino-37465/,5385,EUR
+Miguel Baeza,Nacional,F,26,Spain,5385,280000,350000,2027-06-30,Active,70000,AM,2024-07-16,1,0,/player/miguel-baeza-36612/,5385,EUR
+Alfonso Trezza,Arouca,F,27,Uruguay,5385,280000,350000,2027-06-30,Active,70000,RW,2023-08-16,1,0,/player/alfonso-trezza-36333/,5385,EUR
+Santi García,Gil Vicente,F,25,Spain,5385,280000,350000,2028-06-30,Active,70000,AM,2025-11-10,1,0,/player/santi-garcia-37132/,5385,EUR
+Marvin Elimbi,Gil Vicente,D,23,France,5385,280000,350000,2029-06-30,Active,70000,CB,2026-09-22,1,0,/player/marvin-elimbi-37672/,5385,EUR
+Leonardo Realpe,Famalicao,D,25,Ecuador,5385,280000,380000,2029-06-30,Active,100000,CB,2025-07-01,1,0,/player/leonardo-realpe-36948/,5385,EUR
+Marcos Peña,Famalicao,M,21,Spain,5385,280000,380000,2029-06-30,Active,100000,CM,2025-08-01,1,0,/player/marcos-pena-38374/,5385,EUR
+Fabio Blanco,Vitoria SC,F,22,Spain,5385,280000,380000,2029-06-30,Active,100000,LW,2025-07-01,1,0,/player/fabio-blanco-38035/,5385,EUR
+André Ferreira,Moreirense,GK,30,Portugal,5385,280000,350000,2028-06-30,Active,70000,GK,2025-07-21,1,0,/player/andre-ferreira-35214/,5385,EUR
+Ythallo,Santa Clara,D,22,Brazil,5385,280000,380000,2029-06-30,Active,100000,CB,2026-09-02,1,0,/player/ythallo-38190/,5385,EUR
+Samuel,Gil Vicente,GK,32,Brazil,5385,280000,350000,2028-06-30,Active,70000,GK,2026-08-11,1,0,/player/samuel-34422/,5385,EUR
+André Gomes,Casa Pia,GK,21,Portugal,5385,280000,350000,2030-06-30,Active,70000,GK,2026-07-20,1,0,/player/andre-gomes-38280/,5385,EUR
+Welinton Torrão,Santa Clara,F,27,Brazil,5385,280000,380000,2028-06-30,Active,100000,RW,2026-01-01,1,0,/player/welinton-torrao-36341/,5385,EUR
+Telmo Arcanjo,Vitoria SC,F,25,Cape Verde,5385,280000,380000,2027-06-30,Active,100000,RW,2023-07-01,1,0,/player/telmo-arcanjo-37063/,5385,EUR
+Cassiano,Casa Pia,F,37,Brazil,5385,280000,350000,2028-06-30,Active,70000,CF,2026-06-24,1,0,/player/cassiano-32675/,5385,EUR
+Guilherme Romão,Santa Clara,D,28,Brazil,5385,280000,380000,2027-06-30,Loan,100000,LB,2026-01-31,1,0,/player/guilherme-romao-35710/,5385,EUR
+Sergi Gómez,Alverca,D,34,Spain,5385,280000,380000,2027-06-30,Active,100000,CB,2025-08-07,1,0,/player/sergi-gomez-33691/,5385,EUR
+Pablo Gozálbez,Arouca,F,25,Spain,5385,280000,350000,2029-06-30,Active,70000,AM,2026-06-16,1,0,/player/pablo-gozalbez-37011/,5385,EUR
+Sergio Bermejo,Gil Vicente,F,29,Spain,5385,280000,350000,2027-06-30,Active,70000,RW,2025-01-24,1,0,/player/sergio-bermejo-35659/,5385,EUR
+Naïs Djouahra,Arouca,F,26,France,5385,280000,350000,2027-06-30,Active,70000,LW,2025-07-02,1,0,/player/nais-djouahra-36487/,5385,EUR
+Vitinho,Santa Clara,M,22,Brazil,5385,280000,380000,2029-06-30,Active,100000,CM,2026-07-13,1,0,/player/vitinho-38035/,5385,EUR
+Barbero,Arouca,F,28,Spain,5385,280000,350000,2028-06-30,Active,70000,CF,2026-10-02,1,0,/player/barbero-36024/,5385,EUR
+José Fontán,Arouca,D,26,Spain,5385,280000,350000,2027-06-30,Active,70000,CB,2025-06-17,1,0,/player/jose-fontan-36567/,5385,EUR
+Javi Sánchez,Arouca,D,29,Spain,5385,280000,350000,2027-06-30,Active,70000,CB,2026-01-05,1,0,/player/javi-sanchez-35503/,5385,EUR
+Oumar Camara,Vitoria SC,F,19,France,5385,280000,380000,2029-06-30,Active,100000,LW,2025-07-01,1,0,/player/oumar-camara-39213/,5385,EUR
+Patrick Ouotro,Vitoria SC,F,20,Cote d'Ivoire,4808,250000,340000,2030-06-30,Active,90000,CF,2026-07-28,1,0,/player/patrick-ouotro-38608/,4808,EUR
+Henrique Silva,Santa Clara,D,20,Brazil,4615,240000,320000,2027-06-30,Active,80000,CB,2025-11-01,1,0,/player/henrique-silva-38642/,4615,EUR
+Afonso Duarte,Santa Clara,F,21,Portugal,4615,240000,320000,2028-06-30,Active,80000,LW,2026-07-16,1,0,/player/afonso-duarte-38600/,4615,EUR
+Léo Jacó,Santa Clara,F,21,Brazil,4615,240000,320000,2030-06-30,Active,80000,CF,2026-08-11,1,0,/player/leo-jaco-38448/,4615,EUR
+Kiko,Moreirense,D,24,Portugal,4423,230000,290000,2029-06-30,Active,60000,LB,2025-07-02,1,0,/player/kiko-37362/,4423,EUR
+Gonçalo Costa,Estoril,D,26,Portugal,4423,230000,290000,2028-06-30,Active,60000,LB,2024-07-31,1,0,/player/goncalo-costa-36574/,4423,EUR
+Abraham Marcus,Estrela Amadora,F,26,Nigeria,4423,230000,290000,2028-06-30,Active,60000,RW,2025-07-08,1,0,/player/abraham-marcus-36527/,4423,EUR
+Liziero,Nacional,M,28,Brazil,4423,230000,290000,2028-06-30,Active,60000,CM,2025-07-25,1,0,/player/liziero-35833/,4423,EUR
+Gonçalo Nogueira,Vitoria SC,M,22,Portugal,4423,230000,310000,2028-06-30,Active,80000,CM,2024-07-29,1,0,/player/goncalo-nogueira-37983/,4423,EUR
+Lawrence Ofori,Casa Pia,M,28,Ghana,4423,230000,290000,2027-06-30,Active,60000,CM,2026-01-18,1,0,/player/lawrence-ofori-35974/,4423,EUR
+Ismael Sierra,Estoril,D,23,Spain,4423,230000,290000,2027-06-30,Active,60000,CB,2024-08-17,1,0,/player/ismael-sierra-37697/,4423,EUR
+Martin Turk,Estoril,GK,23,Slovenia,4423,230000,290000,2028-06-30,Active,60000,GK,2025-07-24,1,0,/player/martin-turk-37854/,4423,EUR
+Vojin Serafimovic,Famalicao,D,20,Serbia,3846,200000,270000,2031-06-30,Active,70000,CB,2026-07-01,1,0,/player/vojin-serafimovic-38639/,3846,EUR
+Julien Lomboto,Rio Ave,D,24,France,3846,200000,270000,2029-06-30,Active,70000,CB,2026-03-06,1,0,/player/julien-lomboto-37389/,3846,EUR
+Boris Popović,Arouca,D,26,Serbia,3654,190000,240000,2028-06-30,Active,50000,CB,2025-07-01,1,0,/player/boris-popovic-36582/,3654,EUR
+Álvaro Zamora,Academico Viseu,F,24,Costa Rica,3654,190000,260000,2027-06-30,Loan,70000,LW,2026-07-09,1,0,/player/alvaro-zamora-37324/,3654,EUR
+André Ceitil,Academico Viseu,M,31,Portugal,3654,190000,260000,2027-06-30,Active,70000,DM,2026-01-26,1,0,/player/andre-ceitil-34769/,3654,EUR
+Ewerton,Academico Viseu,GK,28,Brazil,3654,190000,260000,2027-06-30,Loan,70000,GK,2026-07-23,1,0,/player/ewerton-35922/,3654,EUR
+Gu Costa,Academico Viseu,D,20,Portugal,3654,190000,260000,2029-06-30,Active,70000,LB,2025-07-01,1,0,/player/gu-costa-38610/,3654,EUR
+Igor Milioransa,Academico Viseu,D,29,Brazil,3654,190000,260000,2027-06-30,Active,70000,LB,2024-03-27,1,0,/player/igor-milioransa-35320/,3654,EUR
+Marcos Lavín,Academico Viseu,GK,30,Spain,3654,190000,260000,2027-06-30,Active,70000,GK,2026-07-08,1,0,/player/marcos-lavin-35310/,3654,EUR
+Paulinho,Academico Viseu,F,26,Portugal,3654,190000,260000,2027-06-30,Loan,70000,CF,2026-08-21,1,0,/player/paulinho-36424/,3654,EUR
+Rúben Pereira,Academico Viseu,D,28,Portugal,3654,190000,260000,2027-06-30,Active,70000,CB,2025-07-01,1,0,/player/ruben-pereira-35904/,3654,EUR
+Bastien Meupiyou,Alverca,D,20,France,3654,190000,260000,2028-06-30,Active,70000,CB,2025-07-21,1,0,/player/bastien-meupiyou-38795/,3654,EUR
+Figueiredo,Alverca,F,25,Brazil,3654,190000,260000,2028-06-30,Active,70000,LW,2025-09-01,1,0,/player/figueiredo-37117/,3654,EUR
+Ian Luccas,Alverca,M,23,Brazil,3654,190000,260000,2030-06-30,Active,70000,DM,2026-08-05,1,0,/player/ian-luccas-37663/,3654,EUR
+Jhonatan,Alverca,GK,35,Brazil,3654,190000,260000,2027-06-30,Active,70000,GK,2026-07-23,1,0,/player/jhonatan-33366/,3654,EUR
+Matheus Mendes,Alverca,GK,27,Brazil,3654,190000,260000,2028-06-30,Active,70000,GK,2025-08-20,1,0,/player/matheus-mendes-36229/,3654,EUR
+Noah Raveyre,Alverca,GK,21,France,3654,190000,260000,2030-06-30,Active,70000,GK,2026-07-03,1,0,/player/noah-raveyre-38525/,3654,EUR
+Steven Baseya,Alverca,D,21,France,3654,190000,260000,2028-06-30,Active,70000,CB,2025-07-05,1,0,/player/steven-baseya-38366/,3654,EUR
+Dylan Nandín,Arouca,F,24,Uruguay,3654,190000,240000,2028-06-30,Active,50000,CF,2025-07-01,1,0,/player/dylan-nandin-37315/,3654,EUR
+Ignacio de Arruabarrena,Arouca,GK,29,Uruguay,3654,190000,240000,2028-06-30,Active,50000,GK,2026-05-13,1,0,/player/ignacio-de-arruabarrena-35446/,3654,EUR
+Mario Climent,Arouca,D,24,Spain,3654,190000,240000,2028-06-30,Active,50000,LB,2026-08-03,1,0,/player/mario-climent-37286/,3654,EUR
+Mateo Flores,Arouca,M,22,Spain,3654,190000,240000,2029-06-30,Active,50000,CM,2026-07-01,1,0,/player/mateo-flores-38084/,3654,EUR
+Miguel Puche,Arouca,F,25,Spain,3654,190000,240000,2028-06-30,Active,50000,LW,2025-05-02,1,0,/player/miguel-puche-37011/,3654,EUR
+Orest Lebedenko,Arouca,D,27,Ukraine,3654,190000,240000,2028-06-30,Active,50000,LB,2026-08-07,1,0,/player/orest-lebedenko-36061/,3654,EUR
+Taichi Fukui,Arouca,M,22,Japan,3654,190000,240000,2028-06-30,Active,50000,CM,2025-02-03,1,0,/player/taichi-fukui-38183/,3654,EUR
+Tiago Esgaio,Arouca,D,31,Portugal,3654,190000,240000,2027-06-30,Active,50000,RB,2024-07-01,1,0,/player/tiago-esgaio-34912/,3654,EUR
+Diogo Prioste,Benfica,M,22,Portugal,3654,190000,270000,2029-06-30,Inactive,80000,CM,2018-07-01,1,0,/player/diogo-prioste-38072/,3654,EUR
+João Veloso,Benfica,M,21,Portugal,3654,190000,260000,2030-06-30,Inactive,70000,CM,2020-07-01,1,0,/player/joao-veloso-38529/,3654,EUR
+Ismaël Gharbi,Braga,F,22,Tunisia,3654,190000,270000,2029-06-30,Inactive,80000,LW,2024-08-31,1,0,/player/ismael-gharbi-38087/,3654,EUR
+David Sousa,Casa Pia,D,25,Brazil,3654,190000,240000,2028-06-30,Active,50000,CB,2025-08-07,1,0,/player/david-sousa-37076/,3654,EUR
+Evans Maurin,Casa Pia,F,25,France,3654,190000,240000,2029-06-30,Active,50000,CF,2026-08-29,1,0,/player/evans-maurin-36980/,3654,EUR
+João Rego,Casa Pia,F,21,Portugal,3654,190000,240000,2027-06-30,Loan,50000,AM,2026-08-22,1,0,/player/joao-rego-38523/,3654,EUR
+Patrick Sequeira,Casa Pia,GK,27,Costa Rica,3654,190000,240000,2027-06-30,Active,50000,GK,2024-07-25,1,0,/player/patrick-sequeira-36220/,3654,EUR
+Axel Camblan,Estoril,F,23,France,3654,190000,240000,2029-06-30,Active,50000,RW,2026-09-03,1,0,/player/axel-camblan-37863/,3654,EUR
+Nail Omerovic,Estoril,F,23,Bosnia-Herzegovina,3654,190000,240000,2029-06-30,Active,50000,LW,2026-09-04,1,0,/player/nail-omerovic-37549/,3654,EUR
+Roko Jurisic,Estoril,D,24,Croatia,3654,190000,240000,2029-06-30,Active,50000,LB,2026-09-04,1,0,/player/roko-jurisic-37162/,3654,EUR
+Xavi Sintes,Estoril,D,25,Spain,3654,190000,240000,2027-06-30,Active,50000,CB,2026-08-26,1,0,/player/xavi-sintes-37108/,3654,EUR
+Jeremy Arévalo,Estrela Amadora,F,21,Ecuador,3654,190000,240000,2027-06-30,Loan,50000,CF,2026-09-04,1,0,/player/jeremy-arevalo-38430/,3654,EUR
+Lucas Mincarelli,Estrela Amadora,D,22,France,3654,190000,240000,2029-06-30,Active,50000,LB,2026-07-31,1,0,/player/lucas-mincarelli-37991/,3654,EUR
+René Mitongo,Estrela Amadora,F,18,Belgium,3654,190000,240000,2027-06-30,Loan,50000,CF,2026-09-04,1,0,/player/rene-mitongo-39465/,3654,EUR
+Agustín Moreira,Gil Vicente,F,25,Uruguay,3654,190000,240000,2029-06-30,Active,50000,RW,2026-07-01,1,0,/player/agustin-moreira-37039/,3654,EUR
+Andreas Lausen,Gil Vicente,M,23,Denmark,3654,190000,240000,2030-06-30,Active,50000,CM,2026-07-02,1,0,/player/andreas-lausen-37544/,3654,EUR
+Antonio Espigares,Gil Vicente,D,22,Spain,3654,190000,240000,2029-06-30,Active,50000,CB,2025-07-01,1,0,/player/antonio-espigares-38235/,3654,EUR
+David Moreira,Gil Vicente,D,22,Cape Verde,3654,190000,240000,2029-06-30,Active,50000,CB,2026-07-07,1,0,/player/david-moreira-38095/,3654,EUR
+Diogo Prioste,Gil Vicente,M,22,Portugal,3654,190000,240000,2027-06-30,Loan,50000,CM,2026-07-03,1,0,/player/diogo-prioste-38072/,3654,EUR
+Lucão,Gil Vicente,GK,25,Brazil,3654,190000,240000,2028-06-30,Active,50000,GK,2026-01-16,1,0,/player/lucao-36948/,3654,EUR
+Murilo de Souza,Gil Vicente,F,31,Brazil,3654,190000,240000,2028-06-30,Active,50000,RW,2026-03-11,1,0,/player/murilo-de-souza-34638/,3654,EUR
+Walace França,Gil Vicente,F,21,Brazil,3654,190000,240000,2027-06-30,Loan,50000,CF,2026-07-06,1,0,/player/walace-franca-38588/,3654,EUR
+Bryan Limbombe,Marítimo,F,25,Belgium,3654,190000,240000,2028-06-30,Active,50000,RW,2026-08-06,1,0,/player/bryan-limbombe-37025/,3654,EUR
+Enrique Peña Zauner,Marítimo,F,26,Venezuela,3654,190000,240000,2027-06-30,Active,50000,LW,2025-01-23,1,0,/player/enrique-pena-zauner-36589/,3654,EUR
+Ibrahim Alani,Marítimo,M,20,Nigeria,3654,190000,240000,2029-06-30,Active,50000,CM,2026-08-12,1,0,/player/ibrahim-alani-38927/,3654,EUR
+Nilton Varela,Marítimo,D,25,Portugal,3654,190000,240000,2028-06-30,Active,50000,LB,2026-08-26,1,0,/player/nilton-varela-37036/,3654,EUR
+Samuel Bamba,Marítimo,F,22,Germany,3654,190000,240000,2029-06-30,Active,50000,RW,2026-07-30,1,0,/player/samuel-bamba-38030/,3654,EUR
+Tomás Tavares,Marítimo,D,25,Portugal,3654,190000,240000,2029-06-30,Active,50000,RB,2026-07-25,1,0,/player/tomas-tavares-36957/,3654,EUR
+Alexandre Parsemain,Moreirense,F,23,Martinique,3654,190000,240000,2030-06-30,Active,50000,CF,2026-07-02,1,0,/player/alexandre-parsemain-37768/,3654,EUR
+Dinis Pinto,Moreirense,D,26,Portugal,3654,190000,240000,2027-06-30,Active,50000,RB,2025-08-02,1,0,/player/dinis-pinto-36762/,3654,EUR
+Gilberto Batista,Moreirense,D,22,Guinea-Bissau,3654,190000,240000,2029-06-30,Active,50000,CB,2026-09-04,1,0,/player/gilberto-batista-37984/,3654,EUR
+Guilherme Liberato,Moreirense,M,25,Brazil,3654,190000,240000,2028-06-30,Active,50000,DM,2024-07-01,1,0,/player/guilherme-liberato-37058/,3654,EUR
+Manuel Mendonça,Moreirense,F,21,Portugal,3654,190000,240000,2030-06-30,Active,50000,AM,2026-08-21,1,0,/player/manuel-mendonca-38435/,3654,EUR
+Mateja Stjepanović,Moreirense,M,22,Serbia,3654,190000,240000,2029-06-30,Active,50000,DM,2025-07-08,1,0,/player/mateja-stjepanovic-38037/,3654,EUR
+Allen Obando,Nacional,F,20,Ecuador,3654,190000,240000,2027-06-30,Loan,50000,CF,2026-08-13,1,0,/player/allen-obando-38881/,3654,EUR
+Léo Santos,Nacional,D,27,Brazil,3654,190000,240000,2027-06-30,Active,50000,CB,2024-08-27,1,0,/player/leo-santos-36138/,3654,EUR
+Matheus Dias,Nacional,M,24,Brazil,3654,190000,240000,2030-06-30,Active,50000,DM,2025-07-11,1,0,/player/matheus-dias-37385/,3654,EUR
+William Kokolo,Nacional,M,26,France,3654,190000,240000,2027-06-30,Loan,50000,LM,2026-08-20,1,0,/player/william-kokolo-36686/,3654,EUR
+Francisco Dias,Vitoria SC,D,23,Portugal,3654,190000,260000,2029-06-30,Active,70000,LB,2025-01-09,1,0,/player/francisco-dias-37552/,3654,EUR
+Marco Cruz,Vitoria SC,M,22,Portugal,3654,190000,260000,2028-06-30,Active,70000,CM,2024-07-01,1,0,/player/marco-cruz-38040/,3654,EUR
+Rica Rocha,Vitoria SC,M,23,Portugal,3654,190000,260000,2028-06-30,Active,70000,DM,2024-07-01,1,0,/player/rica-rocha-37871/,3654,EUR
+Victor Gonçalves Andersson,Vitoria SC,F,21,Sweden,3654,190000,260000,2030-06-30,Active,70000,LW,2026-08-21,1,0,/player/victor-goncalves-andersson-38282/,3654,EUR
+Yeimar Mosquera,Vitoria SC,D,21,Colombia,3654,190000,260000,2030-06-30,Active,70000,CB,2026-07-16,1,0,/player/yeimar-mosquera-38389/,3654,EUR
+Óscar Aranda,Famalicao,F,24,Spain,3462,180000,240000,2028-06-30,Active,60000,LW,2023-08-08,1,0,/player/oscar-aranda-37375/,3462,EUR
+Sorriso,Santa Clara,F,20,Brazil,3462,180000,240000,2029-06-30,Active,60000,LW,2026-07-10,1,0,/player/sorriso-38822/,3462,EUR
+Vitinho,Santa Clara,F,23,Brazil,3462,180000,240000,2029-06-30,Active,60000,RW,2026-02-02,1,0,/player/vitinho-37705/,3462,EUR
+Pedro Jesus,Santa Clara,F,23,Portugal,3462,180000,240000,2027-06-30,Active,60000,AM,2024-07-14,1,0,/player/pedro-jesus-37737/,3462,EUR
+Alassana Jatta,Casa Pia,F,27,The Gambia,2885,150000,190000,2030-06-30,Active,40000,CF,2026-07-29,1,0,/player/alassana-jatta-36172/,2885,EUR
+Leny Meyer,Famalicao,D,22,Switzerland,2885,150000,200000,2030-06-30,Active,50000,LB,2026-07-01,1,0,/player/leny-meyer-38169/,2885,EUR
+André Geraldes,Casa Pia,D,35,Portugal,2885,150000,190000,2027-06-30,Active,40000,RB,2025-02-08,1,0,/player/andre-geraldes-33360/,2885,EUR
+Roméo Beney,Famalicao,F,21,Switzerland,2885,150000,200000,2030-06-30,Active,50000,LW,2025-07-25,1,0,/player/romeo-beney-38371/,2885,EUR
+Tidjany Touré,Gil Vicente,F,24,France,2885,150000,190000,2027-06-30,Active,40000,LW,2024-07-01,1,0,/player/tidjany-toure-37452/,2885,EUR
+Stéphane Diarra,Alverca,F,27,Cote d'Ivoire,2885,150000,200000,2028-06-30,Active,50000,RW,2025-07-16,1,0,/player/stephane-diarra-36138/,2885,EUR
+Filipe Soares,Nacional,F,27,Portugal,2885,150000,190000,2027-06-30,Active,40000,AM,2025-07-22,1,0,/player/filipe-soares-36300/,2885,EUR
+Matchoi Djaló,Nacional,F,23,Portugal,2885,150000,190000,2027-06-30,Active,40000,AM,2026-08-13,1,0,/player/matchoi-djalo-37721/,2885,EUR
+Ivan Zlobin,Famalicao,GK,29,Russia,2885,150000,200000,2027-06-30,Active,50000,GK,2025-06-17,1,0,/player/ivan-zlobin-35496/,2885,EUR
+Chissumba,Alverca,D,21,Portugal,2885,150000,200000,2027-06-30,Loan,50000,LB,2025-08-13,1,0,/player/chissumba-38501/,2885,EUR
+Sabit Abdulai,Alverca,M,27,Ghana,2885,150000,200000,2028-06-30,Active,50000,DM,2025-08-02,1,0,/player/sabit-abdulai-36291/,2885,EUR
+Gabriel Cabral,Famalicao,GK,23,Brazil,2885,150000,200000,2029-06-30,Active,50000,GK,2026-07-01,1,0,/player/gabriel-cabral-37730/,2885,EUR
+Gil Martins,Gil Vicente,F,20,Portugal,2885,150000,190000,2028-06-30,Active,40000,AM,2026-02-02,1,0,/player/gil-martins-38849/,2885,EUR
+Isaac James,Alverca,D,22,Nigeria,2885,150000,200000,2027-06-30,Active,50000,LB,2025-07-02,1,0,/player/isaac-james-38227/,2885,EUR
+Brian Mansilla,Arouca,F,24,Uruguay,2885,150000,190000,2028-06-30,Active,40000,LW,2025-07-01,1,0,/player/brian-mansilla-37390/,2885,EUR
+Davy Gui,Alverca,M,20,Cote d'Ivoire,2885,150000,200000,2030-06-30,Active,50000,CM,2026-09-19,1,0,/player/davy-gui-38883/,2885,EUR
+Diogo Spencer,Alverca,D,22,Portugal,2885,150000,200000,2028-06-30,Active,50000,RB,2026-01-30,1,0,/player/diogo-spencer-38094/,2885,EUR
+Pato,Famalicao,F,22,Mexico,2885,150000,200000,2027-06-30,Loan,50000,CF,2026-09-02,1,0,/player/pato-38034/,2885,EUR
+Nabil Touaizi,Alverca,M,25,Morocco,2885,150000,200000,2028-06-30,Active,50000,RM,2025-08-05,1,0,/player/nabil-touaizi-36923/,2885,EUR
+Alejandro Mestanza,Academico Viseu,F,21,Spain,2308,120000,160000,2029-06-30,Active,40000,AM,2026-07-22,1,0,/player/alejandro-mestanza-38328/,2308,EUR
+Tiago Parente,Estoril,D,22,Portugal,2308,120000,150000,2029-06-30,Active,30000,LB,2025-07-01,1,0,/player/tiago-parente-38000/,2308,EUR
+Atanas Chernev,Estrela Amadora,D,24,Bulgaria,2308,120000,150000,2028-06-30,Active,30000,CB,2025-07-02,1,0,/player/atanas-chernev-37340/,2308,EUR
+Rodri Andrade,Marítimo,M,24,Portugal,2308,120000,150000,2027-06-30,Active,30000,DM,2024-07-01,1,0,/player/rodri-andrade-37219/,2308,EUR
+Pedro Santos,Arouca,M,25,Portugal,2308,120000,150000,2028-06-30,Active,30000,CM,2024-10-07,1,0,/player/pedro-santos-36811/,2308,EUR
+João Aragão,Braga,F,18,Portugal,2308,120000,170000,2027-06-30,Active,50000,RW,2025-07-01,1,0,/player/joao-aragao-39531/,2308,EUR
+Jonatás Noro,Braga,D,21,Portugal,2308,120000,170000,2027-06-30,Active,50000,CB,2026-07-01,1,0,/player/jonatas-noro-38542/,2308,EUR
+José Melro,Marítimo,F,22,Portugal,2308,120000,150000,2027-06-30,Active,30000,CF,2026-02-02,1,0,/player/jose-melro-38133/,2308,EUR
+Gonçalo Tabuaço,Marítimo,GK,25,Portugal,2308,120000,150000,2027-06-30,Active,30000,GK,2024-07-05,1,0,/player/goncalo-tabuaco-36961/,2308,EUR
+Zé Carlos,Gil Vicente,M,24,Portugal,2308,120000,150000,2028-06-30,Active,30000,CM,2025-07-23,1,0,/player/ze-carlos-37194/,2308,EUR
+Benjamin Pauwels,Casa Pia,F,21,Belgium,2308,120000,150000,2027-06-30,Loan,30000,LW,2026-08-28,1,0,/player/benjamin-pauwels-38289/,2308,EUR
+Felipe Silva,Casa Pia,D,24,Brazil,2308,120000,150000,2027-06-30,Loan,30000,CB,2026-09-04,1,0,/player/felipe-silva-37306/,2308,EUR
+José Silva,Gil Vicente,D,21,Portugal,2308,120000,150000,2029-06-30,Active,30000,RB,2026-07-07,1,0,/player/jose-silva-38584/,2308,EUR
+João Goulart,Casa Pia,D,26,Portugal,2308,120000,150000,2027-06-30,Active,30000,CB,2024-07-05,1,0,/player/joao-goulart-36552/,2308,EUR
+JP,Casa Pia,M,21,Brazil,2308,120000,150000,2030-06-30,Active,30000,CM,2026-08-19,1,0,/player/jp-38461/,2308,EUR
+Santi Verdi,Vitoria SC,M,18,Portugal,2308,120000,160000,2031-06-30,Active,40000,CM,2026-07-27,1,0,/player/santi-verdi-39573/,2308,EUR
+Sebastián Pérez,Casa Pia,M,33,Colombia,2308,120000,150000,2027-06-30,Active,30000,DM,2025-07-30,1,0,/player/sebastian-perez-34057/,2308,EUR
+Lorougnon Gohi,Academico Viseu,F,22,Cote d'Ivoire,2308,120000,160000,2030-06-30,Active,40000,LW,2026-07-03,1,0,/player/lorougnon-gohi-38209/,2308,EUR
+Kamika,Santa Clara,M,22,Portugal,2308,120000,160000,2028-06-30,Active,40000,LM,2026-07-06,1,0,/player/kamika-38142/,2308,EUR
+Caike,Rio Ave,D,21,Brazil,2308,120000,160000,2027-06-30,Active,40000,CB,2026-07-01,1,0,/player/caike-38486/,2308,EUR
+Lucas Furtado,Vitoria SC,GK,21,Brazil,2308,120000,160000,2028-06-30,Active,40000,GK,2026-07-01,1,0,/player/lucas-furtado-38420/,2308,EUR
+Daniel Jr,Nacional,F,24,Brazil,2308,120000,150000,2030-06-30,Active,30000,AM,2025-08-28,1,0,/player/daniel-jr-37385/,2308,EUR
+Nile John,Moreirense,M,23,England,2308,120000,150000,2029-06-30,Active,30000,CM,2026-01-29,1,0,/player/nile-john-37686/,2308,EUR
+Ennio van der Gouw,Rio Ave,GK,26,Netherlands,2308,120000,160000,2029-06-30,Active,40000,GK,2026-07-01,1,0,/player/ennio-van-der-gouw-36570/,2308,EUR
+Stavros Gavriel,Nacional,F,24,Cyprus,2308,120000,150000,2029-06-30,Active,30000,RW,2026-07-02,1,0,/player/stavros-gavriel-37285/,2308,EUR
+Mathis Jangéal,Famalicao,F,18,France,2308,120000,160000,2031-06-30,Active,40000,AM,2026-07-01,1,0,/player/mathis-jangeal-39623/,2308,EUR
+Ulisses,Nacional,D,26,Brazil,2308,120000,150000,2028-06-30,Active,30000,CB,2024-07-16,1,0,/player/ulisses-36431/,2308,EUR
+João Tomé,Rio Ave,D,23,Portugal,2308,120000,160000,2027-06-30,Active,40000,RB,2024-07-01,1,0,/player/joao-tome-37664/,2308,EUR
+Marios Vrousai,Rio Ave,D,28,Greece,2308,120000,160000,2027-06-30,Active,40000,RB,2024-07-06,1,0,/player/marios-vrousai-35978/,2308,EUR
+Rayan Lucas,Alverca,M,21,Brazil,2308,120000,160000,2030-06-30,Active,40000,DM,2026-08-05,1,0,/player/rayan-lucas-38355/,2308,EUR
+Tom Moustier,Estrela Amadora,M,24,France,2308,120000,150000,2028-06-30,Active,30000,CM,2026-01-20,1,0,/player/tom-moustier-37378/,2308,EUR
+Fabrício Garcia,Estoril,F,25,Cape Verde,2308,120000,150000,2028-06-30,Active,30000,RW,2024-04-05,1,0,/player/fabricio-garcia-37015/,2308,EUR
+Wesley,Nacional,D,26,Brazil,2308,120000,150000,2027-06-30,Active,30000,RB,2026-07-22,1,0,/player/wesley-36598/,2308,EUR
+Robinho,Estrela Amadora,M,24,Brazil,2308,120000,150000,2028-06-30,Active,30000,CM,2025-07-14,1,0,/player/robinho-37475/,2308,EUR
+Zé Vítor,Nacional,D,25,Brazil,2308,120000,150000,2027-06-30,Active,30000,CB,2024-07-04,1,0,/player/ze-vitor-36931/,2308,EUR
+Kevin Höög Jansson,Estrela Amadora,M,25,Sweden,2308,120000,150000,2028-06-30,Active,30000,DM,2026-01-01,1,0,/player/kevin-hoog-jansson-36798/,2308,EUR
+José Gomes,Nacional,D,30,Portugal,2308,120000,150000,2027-06-30,Active,30000,LB,2024-07-05,1,0,/player/jose-gomes-35266/,2308,EUR
+Ianis Stoica,Estrela Amadora,F,23,Romania,2308,120000,150000,2028-06-30,Active,30000,LW,2025-07-28,1,0,/player/ianis-stoica-37598/,2308,EUR
+Pedro Carvalho,Estoril,D,23,Portugal,2308,120000,150000,2028-06-30,Active,30000,RB,2024-07-24,1,0,/player/pedro-carvalho-37666/,2308,EUR
+Toni Tamarit,Alverca,D,20,Spain,2308,120000,160000,2030-06-30,Active,40000,RB,2026-07-04,1,0,/player/toni-tamarit-38678/,2308,EUR
+Vasco Moreira,Alverca,M,25,Portugal,2308,120000,160000,2028-06-30,Active,40000,DM,2026-01-13,1,0,/player/vasco-moreira-37018/,2308,EUR
+Yaya Bojang,Alverca,D,21,The Gambia,2308,120000,160000,2030-06-30,Active,40000,CB,2026-07-21,1,0,/player/yaya-bojang-38240/,2308,EUR
+Diogo Pinto,Estrela Amadora,GK,22,Portugal,2308,120000,150000,2028-06-30,Active,30000,GK,2025-07-01,1,0,/player/diogo-pinto-38156/,2308,EUR
+Fredy,Santa Clara,F,20,Portugal,1731,90000,120000,2029-06-30,Active,30000,AM,2026-07-05,1,0,/player/fredy-38862/,1731,EUR
+Cédric Nuozzi,Alverca,F,20,Belgium,1731,90000,120000,2028-06-30,Active,30000,LW,2025-07-02,1,0,/player/cedric-nuozzi-38747/,1731,EUR
+Ivanildo Fernandes,Nacional,D,30,Cape Verde,1731,90000,110000,2027-06-30,Active,20000,CB,2025-01-22,1,0,/player/ivanildo-fernandes-35150/,1731,EUR
+João Gonçalves,Nacional,GK,25,Portugal,1731,90000,110000,2028-06-30,Active,20000,GK,2026-07-06,1,0,/player/joao-goncalves-36835/,1731,EUR
+Joel Silva,Nacional,M,23,Portugal,1731,90000,110000,2029-06-30,Active,20000,CM,2025-07-30,1,0,/player/joel-silva-37663/,1731,EUR
+Danel Dongmo,Nacional,M,25,Cameroon,1731,90000,110000,2029-06-30,Active,20000,CM,2026-07-07,1,0,/player/danel-dongmo-36922/,1731,EUR
+Markus Jensen,Nacional,F,21,Denmark,1731,90000,110000,2030-06-30,Active,20000,LW,2026-07-19,1,0,/player/markus-jensen-38548/,1731,EUR
+Julián Martínez,Alverca,D,22,Honduras,1731,90000,120000,2029-06-30,Active,30000,CB,2025-08-13,1,0,/player/julian-martinez-37956/,1731,EUR
+Mateus,Alverca,GK,24,Brazil,1731,90000,120000,2028-06-30,Active,30000,GK,2025-07-17,1,0,/player/mateus-37378/,1731,EUR
+Renato Marin,Nacional,GK,20,Italy,1731,90000,110000,2027-06-30,Loan,20000,GK,2026-07-06,1,0,/player/renato-marin-38908/,1731,EUR
+João Veloso,Moreirense,M,21,Portugal,1731,90000,110000,2027-06-30,Loan,20000,CM,2026-07-13,1,0,/player/joao-veloso-38529/,1731,EUR
+Zakaria Kassary,Alverca,M,20,Morocco,1731,90000,120000,2027-06-30,Loan,30000,CM,2026-01-16,1,0,/player/zakaria-kassary-38742/,1731,EUR
+Gabriel Rukavina,Arouca,F,22,Croatia,1731,90000,110000,2029-06-30,Active,20000,LW,2026-09-04,1,0,/player/gabriel-rukavina-38002/,1731,EUR
+Xiko Gomes,Marítimo,F,22,Portugal,1731,90000,110000,2027-06-30,Active,20000,RW,2023-04-17,1,0,/player/xiko-gomes-38091/,1731,EUR
+Maurice Boakye,Marítimo,F,22,Germany,1731,90000,110000,2029-06-30,Active,20000,CF,2026-07-07,1,0,/player/maurice-boakye-38231/,1731,EUR
+Mohamed Kaba,Gil Vicente,F,24,Mali,1731,90000,110000,2028-06-30,Active,20000,CF,2026-07-01,1,0,/player/mohamed-kaba-37506/,1731,EUR
+Daniel Azevedo,Casa Pia,GK,28,Portugal,1731,90000,110000,2027-06-30,Active,20000,GK,2025-06-26,1,0,/player/daniel-azevedo-35838/,1731,EUR
+Kaly,Casa Pia,D,22,Angola,1731,90000,110000,2027-06-30,Active,20000,CB,2025-01-31,1,0,/player/kaly-37952/,1731,EUR
+Amine Rehmi,Rio Ave,F,24,Netherlands,1731,90000,120000,2028-06-30,Active,30000,RW,2024-07-01,1,0,/player/amine-rehmi-37347/,1731,EUR
+Antoine Wenck,Rio Ave,M,20,Senegal,1731,90000,120000,2027-06-30,Active,30000,CM,2026-07-01,1,0,/player/antoine-wenck-38898/,1731,EUR
+Antzelo Sina,Rio Ave,GK,22,Albania,1731,90000,120000,2027-06-30,Active,30000,GK,2025-07-01,1,0,/player/antzelo-sina-37993/,1731,EUR
+Selvi Clua,Casa Pia,M,21,Spain,1731,90000,110000,2027-06-30,Loan,20000,DM,2026-07-25,1,0,/player/selvi-clua-38381/,1731,EUR
+Diogo Dias,Estoril,GK,23,Portugal,1731,90000,110000,2027-06-30,Active,20000,GK,2026-07-02,1,0,/player/diogo-dias-37789/,1731,EUR
+Dai Baldé,Rio Ave,M,19,Guinea-Bissau,1731,90000,120000,2027-06-30,Active,30000,DM,2026-07-01,1,0,/player/dai-balde-39008/,1731,EUR
+Umar Abubakar,Famalicao,F,20,Nigeria,1731,90000,120000,2030-06-30,Active,30000,CF,2025-07-14,1,0,/player/umar-abubakar-38763/,1731,EUR
+Francisco Petrasso,Rio Ave,D,24,Argentina,1731,90000,120000,2028-06-30,Active,30000,CB,2024-08-26,1,0,/player/francisco-petrasso-37284/,1731,EUR
+Matheus Mattara,Famalicao,D,20,Brazil,1731,90000,120000,2031-06-30,Active,30000,CB,2025-07-01,1,0,/player/matheus-mattara-38961/,1731,EUR
+Miguel Patricío,Rio Ave,F,19,Portugal,1731,90000,120000,2027-06-30,Active,30000,AM,2026-07-01,1,0,/player/miguel-patricio-39109/,1731,EUR
+Israel Salazar,Estoril,F,23,Spain,1731,90000,110000,2028-06-30,Active,20000,CF,2024-08-15,1,0,/player/israel-salazar-37751/,1731,EUR
+Samuel Alves,Rio Ave,F,18,Brazil,1731,90000,120000,2030-06-30,Active,30000,CF,2026-07-03,1,0,/player/samuel-alves-39537/,1731,EUR
+Max Scholze,Estrela Amadora,D,21,Germany,1731,90000,110000,2028-06-30,Active,20000,RB,2026-01-28,1,0,/player/max-scholze-38472/,1731,EUR
+Luís Gomes,Estoril,F,22,Portugal,1731,90000,110000,2028-06-30,Active,20000,AM,2026-07-01,1,0,/player/luis-gomes-38101/,1731,EUR
+Leonardo Vonić,Moreirense,F,23,Croatia,1731,90000,110000,2027-06-30,Loan,20000,CF,2026-09-01,1,0,/player/leonardo-vonic-37812/,1731,EUR
+Neneca,Santa Clara,GK,23,Brazil,1731,90000,120000,2030-06-30,Active,30000,GK,2026-07-01,1,0,/player/neneca-37860/,1731,EUR
+Cristian,Santa Clara,GK,24,Brazil,1731,90000,120000,2027-06-30,Active,30000,GK,2025-09-01,1,0,/player/cristian-37312/,1731,EUR
+Peixinho,Estoril,F,22,Portugal,1731,90000,110000,2028-06-30,Active,20000,RW,2026-01-01,1,0,/player/peixinho-38130/,1731,EUR
+Tiago Brito,Estoril,M,22,Portugal,1731,90000,110000,2029-06-30,Active,20000,DM,2025-07-01,1,0,/player/tiago-brito-38093/,1731,EUR
+Fernando,Santa Clara,F,21,Brazil,1731,90000,120000,2029-06-30,Active,30000,CF,2026-02-02,1,0,/player/fernando-38454/,1731,EUR
+Matheus Sampaio,Academico Viseu,GK,22,Brazil,1538,80000,110000,2027-06-30,Active,30000,GK,2024-07-01,1,0,/player/matheus-sampaio-38231/,1538,EUR
+Tomás Silva,Academico Viseu,M,22,Portugal,1538,80000,110000,2027-06-30,Active,30000,CM,2022-07-01,1,0,/player/tomas-silva-37919/,1538,EUR
+Tobías Medina,Rio Ave,F,22,Argentina,1538,80000,110000,2028-06-30,Active,30000,LW,2024-08-12,1,0,/player/tobias-medina-38049/,1538,EUR
+Andro Babic,Academico Viseu,M,21,Croatia,1538,80000,110000,2030-06-30,Active,30000,DM,2026-08-03,1,0,/player/andro-babic-38238/,1538,EUR
+Si-hoo Park,Arouca,F,19,South Korea,1346,70000,90000,2031-06-30,Active,20000,LW,2026-07-04,1,0,/player/si-hoo-park-39312/,1346,EUR
+Leandro Antonetti,Estrela Amadora,F,23,Puerto Rico,1346,70000,90000,2028-06-30,Active,20000,CF,2025-09-01,1,0,/player/leandro-antonetti-37634/,1346,EUR
+Martim Duarte,Arouca,GK,23,Portugal,1346,70000,90000,2028-06-30,Active,20000,GK,2026-07-01,1,0,/player/martim-duarte-37638/,1346,EUR
+Leo Shahar,Arouca,D,19,England,1346,70000,90000,2027-06-30,Loan,20000,RB,2026-09-04,1,0,/player/leo-shahar-39159/,1346,EUR
+Jakub Vinarčík,Arouca,GK,21,Slovakia,1346,70000,90000,2028-06-30,Active,20000,GK,2025-07-01,1,0,/player/jakub-vinarcik-38544/,1346,EUR
+Eddy Doué,Estrela Amadora,M,20,Cote d'Ivoire,1346,70000,90000,2028-06-30,Active,20000,DM,2026-01-23,1,0,/player/eddy-doue-38697/,1346,EUR
+Diogo Monteiro,Arouca,D,21,Portugal,1346,70000,90000,2028-06-30,Active,20000,CB,2025-08-11,1,0,/player/diogo-monteiro-38380/,1346,EUR
+Costinha,Arouca,F,18,Portugal,1346,70000,90000,2027-06-30,Active,20000,RW,2025-07-01,1,0,/player/costinha-39664/,1346,EUR
+Yan Maranhão,Moreirense,F,23,Brazil,1346,70000,90000,2029-06-30,Active,20000,CF,2025-02-02,1,0,/player/yan-maranhao-37512/,1346,EUR
+Álvaro Martínez,Moreirense,D,24,Spain,1346,70000,90000,2028-06-30,Active,20000,LB,2025-07-01,1,0,/player/alvaro-martinez-37380/,1346,EUR
+Tiago Andrade,Moreirense,F,20,Portugal,1346,70000,90000,2030-06-30,Active,20000,LW,2026-08-26,1,0,/player/tiago-andrade-38646/,1346,EUR
+Chipyoka Songa,Moreirense,F,21,Zambia,1346,70000,90000,2031-06-30,Active,20000,AM,2026-09-04,1,0,/player/chipyoka-songa-38254/,1346,EUR
+Ikker Julian,Alverca,M,21,Belgium,1346,70000,90000,2028-06-30,Active,20000,LM,2026-07-01,1,0,/player/ikker-julian-38540/,1346,EUR
+Koby Mottoh,Moreirense,D,20,England,1346,70000,90000,2029-06-30,Active,20000,RB,2026-07-01,1,0,/player/koby-mottoh-38960/,1346,EUR
+Tiago Octávio,Alverca,M,22,Portugal,1346,70000,90000,2027-06-30,Active,20000,CM,2026-07-14,1,0,/player/tiago-octavio-38176/,1346,EUR
+André Picornell,Gil Vicente,GK,22,Sweden,1346,70000,90000,2029-06-30,Active,20000,GK,2026-07-01,1,0,/player/andre-picornell-38080/,1346,EUR
+Raphael Nunes,Academico Viseu,GK,20,Brazil,1346,70000,90000,2027-06-30,Active,20000,GK,2026-07-01,1,0,/player/raphael-nunes-38779/,1346,EUR
+Rodrigo Catraio,Alverca,F,21,Portugal,1346,70000,90000,2028-06-30,Active,20000,RW,2024-07-01,1,0,/player/rodrigo-catraio-38507/,1346,EUR
+Gabi,Casa Pia,M,26,Portugal,1346,70000,90000,2029-06-30,Active,20000,CM,2026-07-10,1,0,/player/gabi-36634/,1346,EUR
+Watts,Nacional,F,21,Portugal,1346,70000,90000,2028-06-30,Active,20000,RW,2025-07-01,1,0,/player/watts-38547/,1346,EUR
+Pablo Ruan,Nacional,F,23,Brazil,1346,70000,90000,2030-06-30,Active,20000,RW,2025-07-02,1,0,/player/pablo-ruan-37653/,1346,EUR
+Mofe Jemide,Alverca,D,19,England,1346,70000,90000,2030-06-30,Active,20000,CB,2026-08-20,1,0,/player/mofe-jemide-39029/,1346,EUR
+Martín Fernández,Gil Vicente,F,23,Uruguay,1346,70000,90000,2029-06-30,Active,20000,AM,2026-07-01,1,0,/player/martin-fernandez-37795/,1346,EUR
+Lucca Giuntini,Alverca,F,20,Italy,1346,70000,90000,2029-06-30,Active,20000,AM,2026-07-01,1,0,/player/lucca-giuntini-38693/,1346,EUR
+Min-kyu Song,Nacional,F,26,South Korea,1346,70000,90000,2027-06-30,Active,20000,LW,2026-08-30,1,0,/player/min-kyu-song-36415/,1346,EUR
+Mohamed Bamba,Gil Vicente,M,21,Cote d'Ivoire,1346,70000,90000,2027-06-30,Active,20000,DM,2025-02-03,1,0,/player/mohamed-bamba-38268/,1346,EUR
+Jordan Arnolin,Estoril,D,18,Portugal,1346,70000,90000,2029-06-30,Active,20000,CB,2025-07-01,1,0,/player/jordan-arnolin-39567/,1346,EUR
+Aymen Zouin,Casa Pia,F,19,Morocco,1346,70000,90000,2027-06-30,Loan,20000,LW,2026-08-21,1,0,/player/aymen-zouin-39080/,1346,EUR
+Bassco Soyer,Gil Vicente,F,19,Peru,1346,70000,90000,2028-06-30,Active,20000,AM,2026-07-01,1,0,/player/bassco-soyer-39007/,1346,EUR
+Pedro Rosas,Casa Pia,D,25,Portugal,1346,70000,90000,2029-06-30,Active,20000,LB,2026-02-02,1,0,/player/pedro-rosas-36858/,1346,EUR
+Mohamed Salah,Casa Pia,F,22,Belgium,1346,70000,90000,2030-06-30,Active,20000,RW,2026-09-04,1,0,/player/mohamed-salah-38134/,1346,EUR
+Kevin Prieto,Casa Pia,M,23,Uruguay,1346,70000,90000,2029-06-30,Active,20000,RM,2025-08-08,1,0,/player/kevin-prieto-37799/,1346,EUR
+Sam Amissah,Estoril,D,19,England,1346,70000,90000,2027-06-30,Loan,20000,CB,2026-08-30,1,0,/player/sam-amissah-39148/,1346,EUR
+Chico Gonçalves,Nacional,D,22,Portugal,1346,70000,90000,2029-06-30,Active,20000,CB,2025-02-27,1,0,/player/chico-goncalves-38051/,1346,EUR
+Alisson Souza,Estrela Amadora,F,21,Brazil,1154,60000,80000,2028-06-30,Active,20000,LW,2026-01-01,1,0,/player/alisson-souza-38453/,1154,EUR
+David Grilo,Estrela Amadora,GK,30,Portugal,1154,60000,80000,2028-06-30,Active,20000,GK,2025-07-02,1,0,/player/david-grilo-35290/,1154,EUR
+Emerson Vanga,Estrela Amadora,F,20,France,1154,60000,80000,2027-06-30,Active,20000,AM,2026-07-01,1,0,/player/emerson-vanga-38759/,1154,EUR
+Henrique Poniewas,Estrela Amadora,F,19,Brazil,1154,60000,80000,2027-06-30,Active,20000,CF,2025-07-01,1,0,/player/henrique-poniewas-38985/,1154,EUR
+Jefferson Encada,Estrela Amadora,D,28,Guinea-Bissau,1154,60000,80000,2028-06-30,Active,20000,RB,2025-07-04,1,0,/player/jefferson-encada-35902/,1154,EUR
+Rodrigo Dudok,Estrela Amadora,F,19,Uruguay,1154,60000,80000,2027-06-30,Loan,20000,LW,2026-09-02,1,0,/player/rodrigo-dudok-39286/,1154,EUR
+Santiago Serra,Estrela Amadora,M,19,Portugal,1154,60000,80000,2027-06-30,Active,20000,DM,2026-08-02,1,0,/player/santiago-serra-39105/,1154,EUR
+Si-woo Yang,Estrela Amadora,F,19,South Korea,1154,60000,80000,2027-06-30,Active,20000,RW,2026-09-04,1,0,/player/si-woo-yang-38978/,1154,EUR
+Vuk Pavicevic,Estrela Amadora,M,18,Montenegro,1154,60000,80000,2029-06-30,Active,20000,DM,2026-09-04,1,0,/player/vuk-pavicevic-39500/,1154,EUR
+Arthur Tchaptchet,Gil Vicente,D,20,France,1154,60000,80000,2027-06-30,Active,20000,CB,2025-07-13,1,0,/player/arthur-tchaptchet-38847/,1154,EUR
+Carlos Eduardo,Gil Vicente,F,24,Brazil,1154,60000,80000,2028-06-30,Active,20000,CF,2025-01-24,1,0,/player/carlos-eduardo-37478/,1154,EUR
+Gonçalo Maia,Gil Vicente,M,20,Portugal,1154,60000,80000,2028-06-30,Active,20000,CM,2026-06-22,1,0,/player/goncalo-maia-38686/,1154,EUR
+Guilherme Gomes,Gil Vicente,F,20,Brazil,1154,60000,80000,2030-06-30,Active,20000,AM,2026-09-04,1,0,/player/guilherme-gomes-38750/,1154,EUR
+Ivan Mandić,Casa Pia,GK,23,Croatia,1154,60000,80000,2029-06-30,Active,20000,GK,2025-07-20,1,0,/player/ivan-mandic-37690/,1154,EUR
+Tiago Ferreira,Gil Vicente,GK,17,Portugal,1154,60000,80000,2027-06-30,Active,20000,GK,2026-07-01,1,0,/player/tiago-ferreira-39825/,1154,EUR
+Francisco Silva,Marítimo,M,19,Portugal,1154,60000,80000,2027-06-30,Active,20000,DM,2025-07-01,1,0,/player/francisco-silva-39121/,1154,EUR
+Israel Isaac Ayuma,Marítimo,M,21,Nigeria,1154,60000,80000,2027-06-30,Loan,20000,CM,2026-08-02,1,0,/player/israel-isaac-ayuma-38572/,1154,EUR
+Abdu Dafe,Casa Pia,M,18,Portugal,1154,60000,80000,2027-06-30,Active,20000,CM,2026-09-01,1,0,/player/abdu-dafe-39609/,1154,EUR
+Kimiss Zavala,Marítimo,GK,22,Mozambique,1154,60000,80000,2027-06-30,Active,20000,GK,2026-01-01,1,0,/player/kimiss-zavala-38115/,1154,EUR
+Nélio Batista,Marítimo,M,17,Portugal,1154,60000,80000,2028-06-30,Active,20000,CM,2025-07-01,1,0,/player/nelio-batista-39827/,1154,EUR
+Pedro Teixeira,Marítimo,GK,24,Portugal,1154,60000,80000,2027-06-30,Active,20000,GK,2025-07-01,1,0,/player/pedro-teixeira-37215/,1154,EUR
+Afonso Assis,Moreirense,M,20,Portugal,1154,60000,80000,2030-06-30,Active,20000,DM,2026-03-05,1,0,/player/afonso-assis-38913/,1154,EUR
+Kevyn,Moreirense,D,20,Brazil,1154,60000,80000,2030-06-30,Active,20000,CB,2026-07-01,1,0,/player/kevyn-38608/,1154,EUR
+Chiheb Labidi,Nacional,M,25,Tunisia,1154,60000,80000,2027-06-30,Active,20000,CM,2024-09-02,1,0,/player/chiheb-labidi-37043/,1154,EUR
+Njoya Abdel,Nacional,F,22,Cameroon,1154,60000,80000,2031-06-30,Active,20000,CF,2026-09-04,1,0,/player/njoya-abdel-37899/,1154,EUR
+Mateus Iseppe,Nacional,F,20,Brazil,1154,60000,80000,2027-06-30,Loan,20000,AM,2026-07-01,1,0,/player/mateus-iseppe-38839/,1154,EUR
+Landerson,Moreirense,F,19,Brazil,1154,60000,80000,2030-06-30,Active,20000,LW,2025-08-14,1,0,/player/landerson-39063/,1154,EUR
+Kevyn,Nacional,GK,21,Brazil,1154,60000,80000,2030-06-30,Active,20000,GK,2025-07-02,1,0,/player/kevyn-38534/,1154,EUR
+Josué Souza,Nacional,M,21,Brazil,1154,60000,80000,2027-06-30,Active,20000,CM,2025-07-10,1,0,/player/josue-souza-38467/,1154,EUR
+Fernando Nava,Nacional,F,22,Bolivia,1154,60000,80000,2027-06-30,Active,20000,LW,2026-08-11,1,0,/player/fernando-nava-38146/,1154,EUR
+Deivison,Nacional,M,20,Brazil,1154,60000,80000,2030-06-30,Active,20000,CM,2025-07-03,1,0,/player/deivison-38841/,1154,EUR
+Daniel de la Cruz,Nacional,D,22,Ecuador,1154,60000,80000,2027-06-30,Loan,20000,RB,2026-07-08,1,0,/player/daniel-de-la-cruz-38052/,1154,EUR
+Bénito,Estrela Amadora,F,23,France,1154,60000,80000,2029-06-30,Active,20000,LW,2026-07-01,1,0,/player/benito-37854/,1154,EUR
+Aranha,Moreirense,GK,21,Brazil,962,50000,60000,2027-06-30,Loan,10000,GK,2026-07-01,1,0,/player/aranha-38390/,962,EUR
+Jimi Gower,Moreirense,M,21,England,962,50000,60000,2028-06-30,Active,10000,CM,2025-08-06,1,0,/player/jimi-gower-38261/,962,EUR
+Matias Silva,Nacional,D,17,Portugal,962,50000,60000,2027-06-30,Active,10000,LB,2025-07-01,1,0,/player/matias-silva-39773/,962,EUR
+Miguel Silva,Moreirense,M,18,Portugal,962,50000,60000,2030-06-30,Active,10000,DM,2026-07-01,1,0,/player/miguel-silva-39433/,962,EUR
+Janderson,Moreirense,D,21,Brazil,962,50000,60000,2031-06-30,Active,10000,CB,2026-07-02,1,0,/player/janderson-38595/,962,EUR
+Afonso Vieira,Moreirense,F,19,Portugal,962,50000,60000,2027-06-30,Active,10000,LW,2026-07-01,1,0,/player/afonso-vieira-39094/,962,EUR
+Pedro Jesus,Moreirense,D,18,Brazil,962,50000,60000,2029-06-30,Active,10000,CB,2026-07-01,1,0,/player/pedro-jesus-39441/,962,EUR
+Michael Dacosta,Moreirense,F,21,Spain,962,50000,60000,2029-06-30,Active,10000,RW,2026-07-01,1,0,/player/michael-dacosta-38416/,962,EUR
+Richard Ríos,Benfica,M,26,Colombia,,,,2030-06-30,Inactive,,DM,2025-07-22,1,1,/player/richard-rios-36679/,,EUR

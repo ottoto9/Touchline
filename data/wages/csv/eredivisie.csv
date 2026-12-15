@@ -1,0 +1,487 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Reiss Nelson,Feyenoord,F,26,England,75385,3920000,4900000,2027-06-30,Active,980000,LW,2026-09-02,1,0,/player/reiss-nelson-36504/,75385,EUR
+Julian Brandt,Ajax,F,30,Germany,75385,3920000,5490000,2029-06-30,Active,1570000,AM,2026-07-31,1,0,/player/julian-brandt-35187/,75385,EUR
+Sofyan Amrabat,Ajax,M,30,Morocco,75385,3920000,5490000,2028-06-30,Active,1570000,DM,2026-08-30,1,0,/player/sofyan-amrabat-35298/,75385,EUR
+Sergiño Dest,PSV,D,25,United States,75385,3920000,5490000,2028-06-30,Active,1570000,RB,2024-07-01,1,0,/player/sergino-dest-36833/,75385,EUR
+Lutsharel Geertruida,PSV,D,26,Netherlands,75385,3920000,5490000,2027-06-30,Loan,1570000,CB,2026-08-21,1,0,/player/lutsharel-geertruida-36725/,75385,EUR
+Kasper Dolberg,Ajax,F,28,Denmark,67885,3530000,4940000,2029-06-30,Active,1410000,CF,2025-09-02,1,0,/player/kasper-dolberg-35709/,67885,EUR
+Viktor Tsyhankov,Ajax,F,28,Ukraine,56731,2950000,4130000,2029-06-30,Active,1180000,RW,2026-08-27,1,0,/player/viktor-tsyhankov-35749/,56731,EUR
+Marcos Leonardo,Ajax,F,23,Brazil,56731,2950000,3930000,2031-06-30,Active,980000,CF,2026-07-17,1,0,/player/marcos-leonardo-37743/,56731,EUR
+Steven Berghuis,Ajax,F,34,Netherlands,56731,2950000,4130000,2027-06-30,Active,1180000,RW,2025-02-14,1,0,/player/steven-berghuis-33591/,56731,EUR
+Thilo Kehrer,Ajax,D,29,Germany,56731,2950000,4130000,2027-06-30,Loan,1180000,CB,2026-09-02,1,0,/player/thilo-kehrer-35329/,56731,EUR
+Dennis Man,PSV,F,28,Romania,56731,2950000,4130000,2029-06-30,Active,1180000,RW,2025-08-12,1,0,/player/dennis-man-36033/,56731,EUR
+Caio Henrique,Ajax,D,29,Brazil,56731,2950000,4910000,2030-06-30,Active,1960000,LB,2026-07-01,1,0,/player/caio-henrique-35642/,56731,EUR
+Alassane Pléa,PSV,F,33,France,56731,2950000,4130000,2028-06-30,Active,1180000,CF,2025-07-17,1,0,/player/alassane-plea-34038/,56731,EUR
+Charles Vanhoutte,Feyenoord,M,27,Belgium,56538,2940000,3920000,2030-06-30,Active,980000,DM,2026-07-01,1,0,/player/charles-vanhoutte-36054/,56538,EUR
+Jeremiah St. Juste,Feyenoord,D,29,Netherlands,56538,2940000,3920000,2027-06-30,Active,980000,CB,2026-01-22,1,0,/player/jeremiah-st-juste-35357/,56538,EUR
+Jerdy Schouten,PSV,M,29,Netherlands,45192,2350000,3290000,2030-06-30,Active,940000,DM,2025-08-06,1,0,/player/jerdy-schouten-35442/,45192,EUR
+Ricardo Pepi,PSV,F,23,United States,45192,2350000,3290000,2030-06-30,Active,940000,CF,2025-02-02,1,0,/player/ricardo-pepi-37630/,45192,EUR
+Guus Til,PSV,F,28,Netherlands,45192,2350000,3290000,2028-06-30,Active,940000,AM,2025-06-25,1,0,/player/guus-til-35786/,45192,EUR
+Filip Kostic,PSV,D,33,Serbia,45192,2350000,3290000,2028-06-30,Active,940000,LB,2026-08-06,1,0,/player/filip-kostic-33909/,45192,EUR
+Paul Wanner,PSV,F,20,Austria,45192,2350000,3290000,2030-06-30,Active,940000,AM,2025-08-22,1,0,/player/paul-wanner-38709/,45192,EUR
+Tolu Arokodare,Ajax,F,25,Nigeria,44231,2300000,3220000,2027-06-30,Loan,920000,CF,2026-07-29,1,0,/player/tolu-arokodare-36853/,44231,EUR
+Simon Adingra,Ajax,F,24,Cote d'Ivoire,41346,2150000,3010000,2027-06-30,Loan,860000,LW,2026-09-02,1,0,/player/simon-adingra-37257/,41346,EUR
+Calvin Stengs,AZ Alkmaar,F,27,Netherlands,37692,1960000,2740000,2027-06-30,Active,780000,RW,2026-07-28,1,0,/player/calvin-stengs-36147/,37692,EUR
+Luciano Valente,Feyenoord,F,22,Netherlands,37692,1960000,2940000,2030-06-30,Active,980000,AM,2026-01-23,1,0,/player/luciano-valente-37898/,37692,EUR
+Tsuyoshi Watanabe,Feyenoord,D,29,Japan,37692,1960000,2940000,2029-06-30,Active,980000,CB,2025-07-23,1,0,/player/tsuyoshi-watanabe-35466/,37692,EUR
+Mika Mármol,Feyenoord,D,25,Spain,37692,1960000,2940000,2030-06-30,Active,980000,CB,2026-07-01,1,0,/player/mika-marmol-37073/,37692,EUR
+Marc-André ter Stegen,Ajax,GK,34,Germany,37692,1960000,2740000,2027-06-30,Loan,780000,GK,2026-08-04,1,0,/player/marc-andre-ter-stegen-33724/,37692,EUR
+Daley Blind,Ajax,D,36,Netherlands,37692,1960000,2740000,2027-06-30,Active,780000,CB,2026-07-08,1,0,/player/daley-blind-32941/,37692,EUR
+Sem Steijn,Feyenoord,F,24,Netherlands,35769,1860000,2600000,2029-06-30,Active,740000,AM,2025-07-01,1,0,/player/sem-steijn-37212/,35769,EUR
+Givairo Read,Feyenoord,D,20,Netherlands,30192,1570000,2200000,2029-06-30,Active,630000,RB,2025-04-17,1,0,/player/givairo-read-38870/,30192,EUR
+Oussama Targhalline,Feyenoord,M,24,Morocco,30192,1570000,2200000,2028-06-30,Active,630000,DM,2025-02-04,1,0,/player/oussama-targhalline-37396/,30192,EUR
+Wesley Hoedt,AZ Alkmaar,D,32,Netherlands,30192,1570000,2200000,2027-06-30,Active,630000,CB,2026-08-31,1,0,/player/wesley-hoedt-34399/,30192,EUR
+Jakub Moder,Feyenoord,M,27,Poland,30192,1570000,2200000,2028-06-30,Active,630000,CM,2025-01-20,1,0,/player/jakub-moder-36257/,30192,EUR
+Sven Mijnans,PSV,F,26,Netherlands,30000,1560000,2180000,2031-06-30,Active,620000,AM,2026-07-06,1,0,/player/sven-mijnans-36594/,30000,EUR
+Sam Lammers,PSV,F,29,Netherlands,30000,1560000,2180000,2028-06-30,Active,620000,CF,2026-09-02,1,0,/player/sam-lammers-35550/,30000,EUR
+Oscar Gloukh,Ajax,F,22,Israel,30000,1560000,2180000,2030-06-30,Active,620000,AM,2025-08-01,1,0,/player/oscar-gloukh-38078/,30000,EUR
+Yarek Gasiorowski,PSV,D,21,Spain,30000,1560000,2180000,2030-06-30,Active,620000,CB,2025-07-10,1,0,/player/yarek-gasiorowski-38364/,30000,EUR
+Nacho Ferri,Feyenoord,F,21,Spain,28462,1480000,2070000,2030-06-30,Active,590000,CF,2026-07-01,1,0,/player/nacho-ferri-38265/,28462,EUR
+Tjark Ernst,Feyenoord,GK,23,Germany,28462,1480000,2070000,2030-06-30,Active,590000,GK,2026-07-16,1,0,/player/tjark-ernst-37695/,28462,EUR
+Ramiz Zerrouki,Twente,M,28,Algeria,28269,1470000,2060000,2030-06-30,Active,590000,DM,2026-07-20,1,0,/player/ramiz-zerrouki-35941/,28269,EUR
+Wout Weghorst,Twente,F,34,Netherlands,28269,1470000,2450000,2028-06-30,Active,980000,CF,2026-07-01,1,0,/player/wout-weghorst-33823/,28269,EUR
+Owen Wijndal,Ajax,D,26,Netherlands,27692,1440000,2020000,2027-06-30,Active,580000,LB,2022-07-12,1,0,/player/owen-wijndal-36492/,27692,EUR
+Gijs Smal,Feyenoord,D,29,Netherlands,24423,1270000,1780000,2028-06-30,Active,510000,LB,2024-07-01,1,0,/player/gijs-smal-35673/,24423,EUR
+Javi López,Feyenoord,D,24,Spain,24423,1270000,1780000,2027-06-30,Loan,510000,LB,2026-08-17,1,0,/player/javi-lopez-37340/,24423,EUR
+Kevin Paredes,Utrecht,M,23,United States,22692,1180000,1590000,2027-06-30,Active,410000,LM,2026-07-01,1,0,/player/kevin-paredes-37748/,22692,EUR
+Matej Kovar,PSV,GK,26,Czech Republic,22692,1180000,1650000,2030-06-30,Active,470000,GK,2026-07-01,1,0,/player/matej-kovar-36663/,22692,EUR
+Jordan Bos,Feyenoord,D,23,Australia,22692,1180000,1650000,2029-06-30,Active,470000,LB,2025-07-25,1,0,/player/jordan-bos-37558/,22692,EUR
+Ryan Flamingo,PSV,D,23,Netherlands,22692,1180000,1650000,2029-06-30,Active,470000,CB,2024-07-08,1,0,/player/ryan-flamingo-37621/,22692,EUR
+Davy Klaassen,Ajax,M,33,Netherlands,19615,1020000,1430000,2027-06-30,Active,410000,CM,2025-06-30,1,0,/player/davy-klaassen-34021/,19615,EUR
+Ahmetcan Kaplan,NEC Nijmegen,D,23,Turkey,18846,980000,1370000,2030-06-30,Active,390000,CB,2026-08-20,1,0,/player/ahmetcan-kaplan-37637/,18846,EUR
+Marius Broholm,Utrecht,F,21,Norway,18846,980000,1320000,2027-06-30,Loan,340000,RW,2026-08-20,1,0,/player/marius-broholm-38347/,18846,EUR
+Nordin Amrabat,Utrecht,F,39,Morocco,18846,980000,1320000,2027-06-30,Active,340000,RW,2026-09-01,1,0,/player/nordin-amrabat-31867/,18846,EUR
+Anis Hadj Moussa,Feyenoord,F,24,Algeria,18846,980000,1370000,2030-06-30,Active,390000,RW,2025-07-31,1,0,/player/anis-hadj-moussa-37298/,18846,EUR
+Ivan Perisic,PSV,F,37,Croatia,18846,980000,1370000,2027-06-30,Active,390000,RW,2025-06-27,1,0,/player/ivan-perisic-32541/,18846,EUR
+Florian Kastenmeier,Feyenoord,GK,29,Germany,18846,980000,1370000,2027-06-30,Active,390000,GK,2026-09-01,1,0,/player/florian-kastenmeier-35609/,18846,EUR
+Thomas Beelen,Feyenoord,D,25,Netherlands,18846,980000,1370000,2028-06-30,Active,390000,CB,2024-07-24,1,0,/player/thomas-beelen-37053/,18846,EUR
+Dusan Tadic,NEC Nijmegen,F,37,Serbia,18846,980000,1370000,2028-06-30,Active,390000,AM,2026-07-27,1,0,/player/dusan-tadic-32467/,18846,EUR
+Kiliann Sildillia,PSV,D,24,France,18846,980000,1370000,2030-06-30,Active,390000,RB,2025-07-16,1,0,/player/kiliann-sildillia-37392/,18846,EUR
+Gaoussou Diarra,Feyenoord,F,23,Mali,18846,980000,1370000,2029-06-30,Active,390000,LW,2025-07-04,1,0,/player/gaoussou-diarra-37581/,18846,EUR
+Gonçalo Borges,Feyenoord,F,25,Portugal,18846,980000,1370000,2029-06-30,Active,390000,RW,2025-07-20,1,0,/player/goncalo-borges-36979/,18846,EUR
+Gjivai Zechiël,Feyenoord,M,22,Netherlands,18846,980000,1370000,2029-06-30,Active,390000,CM,2026-09-17,1,0,/player/gjivai-zechiel-38139/,18846,EUR
+Marko Pjaca,Twente,F,31,Croatia,16923,880000,1230000,2027-06-30,Active,350000,LW,2025-09-02,1,0,/player/marko-pjaca-34825/,16923,EUR
+Denso Kasius,AZ Alkmaar,D,23,Netherlands,16923,880000,1230000,2029-06-30,Active,350000,RB,2025-12-09,1,0,/player/denso-kasius-37535/,16923,EUR
+Jeroen Zoet,AZ Alkmaar,GK,35,Netherlands,16923,880000,1230000,2027-06-30,Active,350000,GK,2024-07-15,1,0,/player/jeroen-zoet-33244/,16923,EUR
+Perr Schuurs,NEC Nijmegen,D,26,Netherlands,16923,880000,1460000,2029-06-30,Active,580000,CB,2026-07-01,1,0,/player/perr-schuurs-36490/,16923,EUR
+Dennis Geiger,NEC Nijmegen,M,28,Germany,16923,880000,1230000,2028-06-30,Active,350000,CM,2026-08-28,1,0,/player/dennis-geiger-35956/,16923,EUR
+Rayane Bounida,Ajax,F,20,Morocco,15192,790000,1110000,2028-06-30,Active,320000,AM,2025-02-15,1,0,/player/rayane-bounida-38779/,15192,EUR
+Sami Ouaissa,PSV,F,21,Netherlands,15000,780000,1090000,2031-06-30,Active,310000,RW,2026-09-01,1,0,/player/sami-ouaissa-38262/,15000,EUR
+Jakov Medic,Utrecht,D,27,Croatia,15000,780000,1050000,2027-06-30,Loan,270000,CB,2026-09-01,1,0,/player/jakov-medic-36045/,15000,EUR
+Jorthy Mokio,Ajax,M,18,Democratic Republic of the Congo,15000,780000,1090000,2031-06-30,Active,310000,DM,2026-04-09,1,0,/player/jorthy-mokio-39507/,15000,EUR
+Ruben van Bommel,PSV,F,22,Netherlands,15000,780000,1090000,2030-06-30,Active,310000,LW,2025-07-11,1,0,/player/ruben-van-bommel-38202/,15000,EUR
+Mats Deijl,Feyenoord,D,29,Netherlands,15000,780000,1090000,2028-06-30,Active,310000,RB,2026-01-24,1,0,/player/mats-deijl-35626/,15000,EUR
+Emre Mor,NEC Nijmegen,F,29,Turkey,15000,780000,1090000,2028-06-30,Active,310000,RW,2026-07-20,1,0,/player/emre-mor-35635/,15000,EUR
+Daryl van Mieghem,ADO Den Haag,F,36,Netherlands,15000,780000,1050000,2027-06-30,Active,270000,RW,2026-05-23,1,0,/player/daryl-van-mieghem-32847/,15000,EUR
+Noah Fernandez,PSV,M,18,Belgium,15000,780000,1090000,2030-06-30,Active,310000,CM,2026-02-26,1,0,/player/noah-fernandez-39456/,15000,EUR
+Seiya Maikuma,AZ Alkmaar,D,28,Japan,15000,780000,1090000,2028-06-30,Active,310000,RB,2024-07-01,1,0,/player/seiya-maikuma-35719/,15000,EUR
+Sondre Ørjasæter,Twente,F,22,Norway,15000,780000,1090000,2030-06-30,Active,310000,LW,2026-08-24,1,0,/player/sondre-orjasaeter-37953/,15000,EUR
+Noah Ohio,Utrecht,F,23,Netherlands,15000,780000,1050000,2027-06-30,Active,270000,CF,2024-07-08,1,0,/player/noah-ohio-37637/,15000,EUR
+Mauro Júnior,PSV,D,27,Brazil,15000,780000,1090000,2029-06-30,Active,310000,LB,2025-04-22,1,0,/player/mauro-junior-36286/,15000,EUR
+Bart Nieuwkoop,Feyenoord,D,30,Netherlands,15000,780000,1090000,2027-06-30,Active,310000,RB,2023-08-10,1,0,/player/bart-nieuwkoop-35131/,15000,EUR
+Kodai Sano,PSV,M,22,Japan,15000,780000,1090000,2031-06-30,Active,310000,DM,2026-08-08,1,0,/player/kodai-sano-37889/,15000,EUR
+Adamo Nagalo,PSV,D,23,Burkina Faso,15000,780000,1090000,2029-06-30,Active,310000,CB,2024-09-02,1,0,/player/adamo-nagalo-37521/,15000,EUR
+Jizz Hornkamp,AZ Alkmaar,F,28,Netherlands,15000,780000,1090000,2030-06-30,Active,310000,CF,2026-01-02,1,0,/player/jizz-hornkamp-35861/,15000,EUR
+Tonny Vilhena,Willem II,M,31,Netherlands,13269,690000,930000,2027-06-30,Active,240000,CM,2026-08-26,1,0,/player/tonny-vilhena-34702/,13269,EUR
+Dani de Wit,Utrecht,F,28,Netherlands,13269,690000,930000,2028-06-30,Active,240000,AM,2025-07-01,1,0,/player/dani-de-wit-35823/,13269,EUR
+Yoann Cathline,Utrecht,F,24,France,13269,690000,930000,2029-06-30,Active,240000,LW,2026-01-20,1,0,/player/yoann-cathline-37459/,13269,EUR
+Dies Janse,Ajax,D,20,Netherlands,13269,690000,970000,2030-06-30,Active,280000,CB,2026-09-16,1,0,/player/dies-janse-38734/,13269,EUR
+Jordy Clasie,AZ Alkmaar,M,35,Netherlands,13269,690000,970000,2028-06-30,Active,280000,DM,2025-01-17,1,0,/player/jordy-clasie-33416/,13269,EUR
+Mateo Chávez,AZ Alkmaar,D,22,Mexico,13269,690000,970000,2030-06-30,Active,280000,LB,2025-07-01,1,0,/player/mateo-chavez-38119/,13269,EUR
+Peer Koopmeiners,AZ Alkmaar,M,26,Netherlands,13269,690000,970000,2029-06-30,Active,280000,DM,2026-08-11,1,0,/player/peer-koopmeiners-36650/,13269,EUR
+Nick Olij,PSV,GK,31,Netherlands,13269,690000,970000,2029-06-30,Active,280000,GK,2025-07-01,1,0,/player/nick-olij-34912/,13269,EUR
+Joris van Overeem,Utrecht,M,32,Netherlands,13269,690000,930000,2028-06-30,Active,240000,DM,2026-07-20,1,0,/player/joris-van-overeem-34486/,13269,EUR
+Weslley Patati,AZ Alkmaar,F,22,Brazil,13269,690000,970000,2030-06-30,Active,280000,RW,2025-08-28,1,0,/player/weslley-patati-37895/,13269,EUR
+Wouter Goes,AZ Alkmaar,D,22,Netherlands,13269,690000,970000,2030-06-30,Active,280000,CB,2026-08-04,1,0,/player/wouter-goes-38148/,13269,EUR
+Matej Sin,ADO Den Haag,F,22,Czech Republic,13269,690000,930000,2027-06-30,Loan,240000,AM,2026-08-31,1,0,/player/matej-sin-38140/,13269,EUR
+Shunsuke Mito,Sparta Rotterdam,F,23,Japan,13269,690000,930000,2028-06-30,Active,240000,AM,2024-01-01,1,0,/player/shunsuke-mito-37527/,13269,EUR
+Bruno Martins Indi,Sparta Rotterdam,D,34,Netherlands,13269,690000,930000,2027-06-30,Active,240000,CB,2025-07-15,1,0,/player/bruno-martins-indi-33642/,13269,EUR
+Youri Baas,Ajax,D,23,Netherlands,13077,680000,950000,2028-06-30,Active,270000,CB,2024-12-20,1,0,/player/youri-baas-37697/,13077,EUR
+Edouard Michut,Fortuna Sittard,M,23,France,13077,680000,920000,2027-06-30,Active,240000,CM,2024-11-05,1,0,/player/edouard-michut-37684/,13077,EUR
+Matteo Waem,ADO Den Haag,D,26,Belgium,12500,650000,880000,2028-06-30,Active,230000,CB,2026-03-06,1,0,/player/matteo-waem-36698/,12500,EUR
+Rion Ichihara,AZ Alkmaar,D,21,Japan,12500,650000,910000,2031-06-30,Active,260000,CB,2026-01-31,1,0,/player/rion-ichihara-38540/,12500,EUR
+Adrian Blake,Utrecht,F,21,England,12115,630000,850000,2027-06-30,Active,220000,LW,2024-07-01,1,0,/player/adrian-blake-38548/,12115,EUR
+Dylan Vente,Heerenveen,F,27,Suriname,11346,590000,800000,2029-06-30,Active,210000,CF,2025-07-01,1,0,/player/dylan-vente-36289/,11346,EUR
+Robin Pröpper,Twente,D,32,Netherlands,11346,590000,830000,2029-06-30,Active,240000,CB,2025-07-26,1,0,/player/robin-propper-34235/,11346,EUR
+Ayoni Santos,PSV,F,21,Cape Verde,11346,590000,830000,2031-06-30,Active,240000,LW,2026-09-02,1,0,/player/ayoni-santos-38551/,11346,EUR
+Mathieu Maertens,Cambuur Leeuwarden,F,31,Belgium,11346,590000,800000,2027-06-30,Active,210000,AM,2026-08-21,1,0,/player/mathieu-maertens-34785/,11346,EUR
+Armando Obispo,PSV,D,27,Curacao,11346,590000,830000,2027-06-30,Active,240000,CB,2024-12-20,1,0,/player/armando-obispo-36224/,11346,EUR
+Jari De Busser,AZ Alkmaar,GK,26,Belgium,11346,590000,830000,2031-06-30,Active,240000,GK,2026-07-01,1,0,/player/jari-de-busser-36454/,11346,EUR
+Bart van Rooij,Twente,D,25,Netherlands,11346,590000,830000,2028-06-30,Active,240000,RB,2024-08-23,1,0,/player/bart-van-rooij-37037/,11346,EUR
+Jaden Slory,Feyenoord,F,21,Netherlands,11346,590000,800000,2029-06-30,Inactive,210000,LW,2025-12-22,1,0,/player/jaden-slory-38481/,11346,EUR
+Casper Terho,Sparta Rotterdam,F,23,Finland,11346,590000,800000,2030-06-30,Active,210000,RW,2026-07-01,1,0,/player/casper-terho-37796/,11346,EUR
+Pelle Clement,Groningen,M,30,Netherlands,11346,590000,800000,2028-06-30,Active,210000,CM,2026-07-01,1,0,/player/pelle-clement-35204/,11346,EUR
+Jivayno Zinhagel,Feyenoord,F,17,Netherlands,11346,590000,830000,2028-06-30,Active,240000,LW,2025-04-08,1,0,/player/jivayno-zinhagel-39921/,11346,EUR
+Mitchell van Bergen,Sparta Rotterdam,F,27,Netherlands,11346,590000,800000,2029-06-30,Active,210000,RW,2025-08-18,1,0,/player/mitchell-van-bergen-36399/,11346,EUR
+Mohamed Ihattaren,Fortuna Sittard,F,24,Morocco,11346,590000,800000,2027-06-30,Active,210000,AM,2026-03-31,1,0,/player/mohamed-ihattaren-37299/,11346,EUR
+Siebe Horemans,Utrecht,D,28,Belgium,11346,590000,800000,2028-06-30,Active,210000,RB,2025-09-08,1,0,/player/siebe-horemans-35948/,11346,EUR
+Anton Gaaei,Ajax,D,23,Denmark,11154,580000,810000,2028-06-30,Active,230000,RB,2023-08-17,1,0,/player/anton-gaaei-37579/,11154,EUR
+Oliver Valaker Edvardsen,Ajax,F,27,Norway,11154,580000,810000,2028-06-30,Active,230000,LW,2025-01-31,1,0,/player/oliver-valaker-edvardsen-36238/,11154,EUR
+Maarten Paes,Ajax,GK,28,Indonesia,11154,580000,810000,2029-06-30,Active,230000,GK,2026-02-02,1,0,/player/maarten-paes-35929/,11154,EUR
+Jacob Trenskow,Heerenveen,F,25,Denmark,9423,490000,660000,2028-06-30,Active,170000,RW,2024-08-09,1,0,/player/jacob-trenskow-36856/,9423,EUR
+Dirk Proper,Heerenveen,M,24,Netherlands,9423,490000,660000,2030-06-30,Active,170000,DM,2026-07-28,1,0,/player/dirk-proper-37311/,9423,EUR
+Bernt Klaverboer,Heerenveen,GK,21,Netherlands,9423,490000,660000,2029-06-30,Active,170000,GK,2026-10-17,1,0,/player/bernt-klaverboer-38621/,9423,EUR
+Tygo Land,Groningen,M,20,Netherlands,9423,490000,660000,2027-06-30,Loan,170000,CM,2025-08-28,1,0,/player/tygo-land-38728/,9423,EUR
+Oskar Zawada,Groningen,F,30,Poland,9423,490000,660000,2028-06-30,Active,170000,CF,2025-07-11,1,0,/player/oskar-zawada-35096/,9423,EUR
+Jacob Ondrejka,Groningen,F,24,Sweden,9423,490000,660000,2027-06-30,Loan,170000,LW,2026-08-14,1,0,/player/jacob-ondrejka-37501/,9423,EUR
+Yannick Eduardo,ADO Den Haag,F,20,Czech Republic,9423,490000,660000,2027-06-30,Loan,170000,CF,2026-07-21,1,0,/player/yannick-eduardo-38740/,9423,EUR
+Abdellah Ouazane,Ajax,F,17,Morocco,9423,490000,690000,2028-06-30,Active,200000,AM,2025-08-04,1,0,/player/abdellah-ouazane-39828/,9423,EUR
+Lucas Rosa,Ajax,D,26,Brazil,9423,490000,690000,2029-06-30,Active,200000,RB,2025-02-04,1,0,/player/lucas-rosa-36619/,9423,EUR
+Dave Kwakman,AZ Alkmaar,M,22,Netherlands,9423,490000,690000,2029-06-30,Active,200000,CM,2024-07-01,1,0,/player/dave-kwakman-38206/,9423,EUR
+Kees Smit,AZ Alkmaar,F,20,Netherlands,9423,490000,690000,2030-06-30,Active,200000,AM,2026-10-19,1,0,/player/kees-smit-38737/,9423,EUR
+Lewis Schouten,AZ Alkmaar,D,22,Netherlands,9423,490000,690000,2028-06-30,Active,200000,CB,2022-04-21,1,0,/player/lewis-schouten-38021/,9423,EUR
+Stije Resink,AZ Alkmaar,M,23,Netherlands,9423,490000,690000,2031-06-30,Active,200000,DM,2026-08-18,1,0,/player/stije-resink-37769/,9423,EUR
+Valdemar Byskov,AZ Alkmaar,M,21,Denmark,9423,490000,690000,2031-06-30,Active,200000,CM,2026-08-31,1,0,/player/valdemar-byskov-38377/,9423,EUR
+Ilyes Hamache,Cambuur Leeuwarden,F,23,France,9423,490000,660000,2029-06-30,Active,170000,LW,2026-07-01,1,0,/player/ilyes-hamache-37663/,9423,EUR
+Simon Graves,PEC Zwolle,D,27,Denmark,9423,490000,660000,2028-06-30,Active,170000,CB,2025-07-01,1,0,/player/simon-graves-36302/,9423,EUR
+Joël Drommel,Twente,GK,29,Netherlands,9423,490000,690000,2030-06-30,Active,200000,GK,2026-08-04,1,0,/player/joel-drommel-35385/,9423,EUR
+Hidde ter Avest,Willem II,D,29,Netherlands,9423,490000,660000,2027-06-30,Active,170000,RB,2026-07-28,1,0,/player/hidde-ter-avest-35570/,9423,EUR
+Koen Kostons,PEC Zwolle,F,26,Netherlands,9423,490000,660000,2029-06-30,Active,170000,CF,2025-07-17,1,0,/player/koen-kostons-36421/,9423,EUR
+Jan Zamburek,ADO Den Haag,M,25,Czech Republic,9423,490000,660000,2029-06-30,Active,170000,CM,2026-07-14,1,0,/player/jan-zamburek-36935/,9423,EUR
+Willum Thór Willumsson,NEC Nijmegen,F,27,Iceland,9423,490000,690000,2028-06-30,Active,200000,AM,2026-02-01,1,0,/player/willum-thor-willumsson-36091/,9423,EUR
+Artem Stepanov,Utrecht,F,19,Ukraine,9423,490000,660000,2027-06-30,Loan,170000,CF,2026-04-17,1,0,/player/artem-stepanov-39304/,9423,EUR
+Jamiro Monteiro,NEC Nijmegen,M,32,Cape Verde,9423,490000,690000,2028-06-30,Active,200000,CM,2026-07-13,1,0,/player/jamiro-monteiro-34296/,9423,EUR
+Arthur Zagré,Utrecht,D,24,Burkina Faso,9423,490000,660000,2029-06-30,Active,170000,LB,2026-07-11,1,0,/player/arthur-zagre-37168/,9423,EUR
+Bas Kuipers,Sparta Rotterdam,D,32,Netherlands,9423,490000,660000,2028-06-30,Active,170000,LB,2026-07-01,1,0,/player/bas-kuipers-34563/,9423,EUR
+Vasilios Barkas,Utrecht,GK,32,Greece,9423,490000,660000,2028-06-30,Active,170000,GK,2025-04-11,1,0,/player/vasilios-barkas-34484/,9423,EUR
+Bram Nuytinck,NEC Nijmegen,D,36,Netherlands,9423,490000,690000,2027-06-30,Active,200000,CB,2026-06-18,1,0,/player/bram-nuytinck-32997/,9423,EUR
+Vasilios Zagaritis,Heerenveen,D,25,Greece,9423,490000,660000,2028-06-30,Active,170000,LB,2025-07-01,1,0,/player/vasilios-zagaritis-37015/,9423,EUR
+Roberts Uldrikis,Heerenveen,F,28,Latvia,9423,490000,660000,2027-06-30,Active,170000,CF,2026-09-02,1,0,/player/roberts-uldrikis-35888/,9423,EUR
+Ringo Meerveld,Heerenveen,F,23,Netherlands,9423,490000,660000,2029-06-30,Active,170000,AM,2025-08-18,1,0,/player/ringo-meerveld-37611/,9423,EUR
+Mees Hilgers,Heerenveen,D,25,Indonesia,9423,490000,660000,2028-06-30,Active,170000,CB,2026-08-31,1,0,/player/mees-hilgers-37024/,9423,EUR
+Maxence Rivera,Heerenveen,F,24,France,9423,490000,660000,2028-06-30,Active,170000,LW,2025-07-01,1,0,/player/maxence-rivera-37406/,9423,EUR
+Liam Bossin,Feyenoord,GK,30,Ireland,9423,490000,690000,2027-06-30,Active,200000,GK,2025-07-01,1,0,/player/liam-bossin-35261/,9423,EUR
+Thijs Kraaijeveld,Feyenoord,D,19,Netherlands,9423,490000,690000,2028-06-30,Active,200000,CB,2025-02-25,1,0,/player/thijs-kraaijeveld-39205/,9423,EUR
+Tijme Wessels,Feyenoord,D,19,Netherlands,9423,490000,690000,2029-06-30,Active,200000,CB,2026-08-18,1,0,/player/tijme-wessels-39136/,9423,EUR
+Tobias van den Elshout,Feyenoord,F,19,Netherlands,9423,490000,690000,2029-06-30,Active,200000,AM,2026-03-13,1,0,/player/tobias-van-den-elshout-39115/,9423,EUR
+Marko Farji,Heerenveen,F,22,Iraq,9423,490000,660000,2030-06-30,Active,170000,LW,2026-09-01,1,0,/player/marko-farji-38062/,9423,EUR
+Iván Márquez,Fortuna Sittard,D,32,Spain,9423,490000,660000,2028-06-30,Active,170000,CB,2025-08-01,1,0,/player/ivan-marquez-34494/,9423,EUR
+Ryan Thomas,PEC Zwolle,M,31,New Zealand,9231,480000,650000,2028-06-30,Active,170000,DM,2026-04-29,1,0,/player/ryan-thomas-34688/,9231,EUR
+Ibrahim Cissoko,PEC Zwolle,F,23,Guinea,8654,450000,610000,2030-06-30,Active,160000,LW,2026-07-22,1,0,/player/ibrahim-cissoko-37706/,8654,EUR
+Isaac Babadi,Sparta Rotterdam,F,21,Netherlands,8462,440000,590000,2027-06-30,Loan,150000,AM,2026-09-02,1,0,/player/isaac-babadi-38448/,8462,EUR
+Márk Csinger,Groningen,D,23,Hungary,8462,440000,590000,2030-06-30,Active,150000,CB,2026-08-14,1,0,/player/mark-csinger-37772/,8462,EUR
+Devid Eugene Bouah,Cambuur Leeuwarden,M,25,Italy,8462,440000,590000,2028-06-30,Active,150000,RM,2026-08-17,1,0,/player/devid-eugene-bouah-37116/,8462,EUR
+Filip Bednarek,Sparta Rotterdam,GK,33,Poland,8462,440000,590000,2027-06-30,Active,150000,GK,2025-07-01,1,0,/player/filip-bednarek-33873/,8462,EUR
+Mexx Meerdink,AZ Alkmaar,F,23,Netherlands,7692,400000,560000,2030-06-30,Active,160000,CF,2025-04-17,1,0,/player/mexx-meerdink-37826/,7692,EUR
+Joeri Heerkens,Ajax,GK,20,Netherlands,7692,400000,560000,2030-06-30,Active,160000,GK,2025-07-28,1,0,/player/joeri-heerkens-38845/,7692,EUR
+Kjetil Haug,Go Ahead Eagles,GK,28,Norway,7692,400000,540000,2029-06-30,Active,140000,GK,2026-07-01,1,0,/player/kjetil-haug-35958/,7692,EUR
+Victor Jensen,Utrecht,F,26,Denmark,7692,400000,540000,2027-06-30,Active,140000,AM,2025-12-18,1,0,/player/victor-jensen-36564/,7692,EUR
+Elijah Dijkstra,AZ Alkmaar,D,20,Netherlands,7692,400000,560000,2029-06-30,Active,160000,RB,2024-08-05,1,0,/player/elijah-dijkstra-38934/,7692,EUR
+Andrea Natali,AZ Alkmaar,D,18,Italy,7692,400000,560000,2031-06-30,Active,160000,CB,2026-07-28,1,0,/player/andrea-natali-39475/,7692,EUR
+Aaron Bouwman,Ajax,D,19,Netherlands,7692,400000,560000,2030-06-30,Active,160000,CB,2025-12-15,1,0,/player/aaron-bouwman-39322/,7692,EUR
+Jofre Torrents,Ajax,D,19,Spain,7692,400000,560000,2030-06-30,Active,160000,LB,2026-08-17,1,0,/player/jofre-torrents-39110/,7692,EUR
+Evan Rottier,ADO Den Haag,F,24,Netherlands,7500,390000,530000,2027-06-30,Active,140000,AM,2025-02-04,1,0,/player/evan-rottier-37298/,7500,EUR
+Kristian Hlynsson,Twente,F,22,Iceland,7500,390000,550000,2029-06-30,Active,160000,AM,2025-07-08,1,0,/player/kristian-hlynsson-38009/,7500,EUR
+Aske Adelgaard,Twente,D,22,Denmark,7500,390000,550000,2030-06-30,Active,160000,LB,2026-07-01,1,0,/player/aske-adelgaard-37935/,7500,EUR
+Juho Kilo,ADO Den Haag,M,24,Finland,7500,390000,530000,2029-06-30,Active,140000,CM,2026-07-21,1,0,/player/juho-kilo-37430/,7500,EUR
+Kilian Nikièma,ADO Den Haag,GK,23,Burkina Faso,7500,390000,530000,2030-06-30,Active,140000,GK,2026-08-10,1,0,/player/kilian-nikiema-37794/,7500,EUR
+Nigel Thomas,ADO Den Haag,F,25,Curacao,7500,390000,530000,2027-06-30,Active,140000,LW,2025-08-08,1,0,/player/nigel-thomas-36923/,7500,EUR
+Othniël Raterink,ADO Den Haag,D,20,Netherlands,7500,390000,530000,2027-06-30,Loan,140000,RB,2026-08-12,1,0,/player/othniel-raterink-38814/,7500,EUR
+Pascal Mulder,ADO Den Haag,D,27,Netherlands,7500,390000,530000,2029-06-30,Active,140000,CB,2026-02-03,1,0,/player/pascal-mulder-36179/,7500,EUR
+Sekou Sylla,ADO Den Haag,D,27,Guinea,7500,390000,530000,2028-06-30,Active,140000,LB,2025-12-08,1,0,/player/sekou-sylla-36169/,7500,EUR
+Billy van Duijl,Cambuur Leeuwarden,D,20,Netherlands,7500,390000,530000,2027-06-30,Loan,140000,CB,2026-08-25,1,0,/player/billy-van-duijl-38629/,7500,EUR
+Maxim Dekker,Willem II,D,22,Netherlands,7500,390000,530000,2029-06-30,Active,140000,CB,2026-09-02,1,0,/player/maxim-dekker-38098/,7500,EUR
+Jason Ceka,Cambuur Leeuwarden,F,26,Germany,7500,390000,530000,2027-06-30,Loan,140000,RW,2026-09-02,1,0,/player/jason-ceka-36474/,7500,EUR
+Rafik El Arguioui,Cambuur Leeuwarden,F,21,Morocco,7500,390000,530000,2027-06-30,Loan,140000,AM,2026-07-31,1,0,/player/rafik-el-arguioui-38564/,7500,EUR
+Alireza Jahanbakhsh,Excelsior,F,33,Iran,7500,390000,530000,2027-06-30,Active,140000,RW,2026-08-10,1,0,/player/alireza-jahanbakhsh-34192/,7500,EUR
+Aymen Sliti,Excelsior,F,20,Netherlands,7500,390000,530000,2027-06-30,Loan,140000,RW,2026-08-04,1,0,/player/aymen-sliti-38800/,7500,EUR
+Kasey Bos,Excelsior,D,22,Australia,7500,390000,530000,2027-06-30,Loan,140000,LB,2026-07-01,1,0,/player/kasey-bos-38115/,7500,EUR
+Mannou Berger,Feyenoord,GK,21,Netherlands,7500,390000,550000,2027-06-30,Active,160000,GK,2025-02-10,1,0,/player/mannou-berger-38275/,7500,EUR
+Shaqueel van Persie,Feyenoord,F,19,Netherlands,7500,390000,550000,2028-06-30,Active,160000,CF,2025-01-09,1,0,/player/shaqueel-van-persie-39037/,7500,EUR
+Jasper Dahlhaus,Fortuna Sittard,D,24,Netherlands,7500,390000,530000,2028-06-30,Active,140000,LB,2025-11-03,1,0,/player/jasper-dahlhaus-37222/,7500,EUR
+Justin Hubner,Fortuna Sittard,D,22,Indonesia,7500,390000,530000,2028-06-30,Active,140000,CB,2025-07-29,1,0,/player/justin-hubner-37878/,7500,EUR
+Mattijs Branderhorst,Fortuna Sittard,GK,32,Netherlands,7500,390000,530000,2029-06-30,Active,140000,GK,2025-07-01,1,0,/player/mattijs-branderhorst-34334/,7500,EUR
+Vito van Crooij,Willem II,F,30,Netherlands,7500,390000,530000,2027-06-30,Active,140000,AM,2026-09-01,1,0,/player/vito-van-crooij-35093/,7500,EUR
+Etienne Vaessen,Groningen,GK,31,Suriname,7500,390000,530000,2029-06-30,Active,140000,GK,2026-06-23,1,0,/player/etienne-vaessen-34906/,7500,EUR
+Malcolm Jeng,Groningen,D,21,Sweden,7500,390000,530000,2027-06-30,Loan,140000,CB,2026-07-30,1,0,/player/malcolm-jeng-38420/,7500,EUR
+Thijmen Blokzijl,Groningen,D,21,Netherlands,7500,390000,530000,2028-06-30,Active,140000,CB,2026-08-25,1,0,/player/thijmen-blokzijl-38408/,7500,EUR
+Luca Oyen,Heerenveen,F,23,Belgium,7500,390000,530000,2029-06-30,Active,140000,LW,2026-01-05,1,0,/player/luca-oyen-37694/,7500,EUR
+Maas Willemsen,Heerenveen,D,23,Netherlands,7500,390000,530000,2029-06-30,Active,140000,CB,2025-07-01,1,0,/player/maas-willemsen-37740/,7500,EUR
+Marcus Linday,Heerenveen,M,23,Sweden,7500,390000,530000,2029-06-30,Active,140000,CM,2025-01-01,1,0,/player/marcus-linday-37774/,7500,EUR
+Guus Offerhaus,Utrecht,D,25,Netherlands,7500,390000,530000,2029-06-30,Active,140000,CB,2026-07-01,1,0,/player/guus-offerhaus-36894/,7500,EUR
+Almugera Kabar,NEC Nijmegen,D,20,Germany,7500,390000,550000,2027-06-30,Loan,160000,CB,2026-08-14,1,0,/player/almugera-kabar-38874/,7500,EUR
+Jalen Hawkins,ADO Den Haag,F,25,Germany,7500,390000,530000,2028-06-30,Active,140000,RW,2026-02-03,1,0,/player/jalen-hawkins-36915/,7500,EUR
+Dele Thomas,NEC Nijmegen,F,19,Netherlands,7500,390000,550000,2030-06-30,Active,160000,LW,2026-09-01,1,0,/player/dele-thomas-39286/,7500,EUR
+Deveron Fonville,NEC Nijmegen,D,23,Curacao,7500,390000,550000,2030-06-30,Active,160000,CB,2026-09-15,1,0,/player/deveron-fonville-37757/,7500,EUR
+Ángel Alarcón,Utrecht,F,22,Spain,7500,390000,530000,2029-06-30,Active,140000,RW,2026-07-01,1,0,/player/angel-alarcon-38122/,7500,EUR
+Noé Lebreton,NEC Nijmegen,F,22,France,7500,390000,550000,2030-06-30,Active,160000,AM,2026-10-28,1,0,/player/noe-lebreton-38099/,7500,EUR
+Philippe Sandler,NEC Nijmegen,D,29,Netherlands,7500,390000,550000,2029-06-30,Active,160000,CB,2024-08-30,1,0,/player/philippe-sandler-35471/,7500,EUR
+Younes Taha,Twente,F,23,Morocco,7500,390000,550000,2029-06-30,Active,160000,RW,2026-08-31,1,0,/player/younes-taha-37587/,7500,EUR
+Elias Sørensen,PEC Zwolle,F,26,Denmark,7500,390000,530000,2029-06-30,Active,140000,LW,2026-07-01,1,0,/player/elias-sorensen-36421/,7500,EUR
+Filip Krastev,PEC Zwolle,F,24,Bulgaria,7500,390000,530000,2027-06-30,Loan,140000,AM,2026-09-02,1,0,/player/filip-krastev-37179/,7500,EUR
+Nick Viergever,PEC Zwolle,D,37,Netherlands,7500,390000,530000,2027-06-30,Active,140000,CB,2026-07-01,1,0,/player/nick-viergever-32723/,7500,EUR
+Sydney van Hooijdonk,PEC Zwolle,F,26,Netherlands,7500,390000,530000,2027-06-30,Loan,140000,CF,2026-09-01,1,0,/player/sydney-van-hooijdonk-36562/,7500,EUR
+Jonas Jensen-Abbew,ADO Den Haag,D,24,Denmark,7500,390000,530000,2030-06-30,Active,140000,CB,2026-08-26,1,0,/player/jonas-jensen-abbew-37366/,7500,EUR
+Esmir Bajraktarevic,PSV,F,21,Bosnia-Herzegovina,7500,390000,550000,2029-06-30,Active,160000,RW,2025-01-02,1,0,/player/esmir-bajraktarevic-38421/,7500,EUR
+Fabian Merién,PSV,D,17,Netherlands,7500,390000,550000,2028-06-30,Active,160000,CB,2025-08-26,1,0,/player/fabian-merien-39717/,7500,EUR
+Mikkel Bro Hansen,PSV,F,17,Denmark,7500,390000,550000,2029-06-30,Active,160000,CF,2026-09-02,1,0,/player/mikkel-bro-hansen-39838/,7500,EUR
+Tijn Smolenaars,PSV,GK,21,Netherlands,7500,390000,550000,2028-06-30,Active,160000,GK,2026-01-30,1,0,/player/tijn-smolenaars-38406/,7500,EUR
+Cedric Hatenboer,Sparta Rotterdam,M,21,Netherlands,7500,390000,530000,2030-06-30,Active,140000,DM,2026-08-31,1,0,/player/cedric-hatenboer-38430/,7500,EUR
+Michael Brouwer,Sparta Rotterdam,GK,33,Netherlands,7500,390000,530000,2028-06-30,Active,140000,GK,2026-09-01,1,0,/player/michael-brouwer-33990/,7500,EUR
+Naci Ünüvar,Twente,F,23,Turkey,7500,390000,550000,2028-06-30,Active,160000,LW,2025-01-16,1,0,/player/naci-unuvar-37785/,7500,EUR
+Robin van Cruijsen,Sparta Rotterdam,F,20,Netherlands,7500,390000,530000,2030-06-30,Active,140000,AM,2026-07-30,1,0,/player/robin-van-cruijsen-38768/,7500,EUR
+Lars Unnerstall,Twente,GK,36,Germany,6923,360000,500000,2027-06-30,Active,140000,GK,2023-07-31,1,0,/player/lars-unnerstall-33074/,6923,EUR
+Andries Noppert,Heerenveen,GK,32,Netherlands,6923,360000,490000,2027-06-30,Active,130000,GK,2023-09-01,1,0,/player/andries-noppert-34431/,6923,EUR
+Niklas Vesterlund,Utrecht,D,27,Denmark,6731,350000,470000,2027-06-30,Active,120000,RB,2024-01-31,1,0,/player/niklas-vesterlund-36317/,6731,EUR
+Ivo Pinto,Fortuna Sittard,D,36,Portugal,6731,350000,470000,2027-06-30,Active,120000,RB,2025-11-08,1,0,/player/ivo-pinto-32880/,6731,EUR
+Mees de Wit,AZ Alkmaar,D,28,Netherlands,6731,350000,490000,2029-06-30,Active,140000,LB,2025-05-27,1,0,/player/mees-de-wit-35902/,6731,EUR
+Nikolas Panagiotou,Utrecht,D,26,Cyprus,6731,350000,470000,2029-06-30,Active,120000,CB,2026-09-02,1,0,/player/nikolas-panagiotou-36658/,6731,EUR
+Luka Reischl,ADO Den Haag,F,22,Austria,6731,350000,470000,2028-06-30,Active,120000,CF,2025-07-01,1,0,/player/luka-reischl-37996/,6731,EUR
+Teo Quintero,Sparta Rotterdam,D,27,Venezuela,6731,350000,470000,2027-06-30,Active,120000,CB,2024-07-01,1,0,/player/teo-quintero-36221/,6731,EUR
+Rome-Jayden Owusu-Oduro,AZ Alkmaar,GK,22,Netherlands,6731,350000,490000,2030-06-30,Active,140000,GK,2025-07-02,1,0,/player/rome-jayden-owusu-oduro-38170/,6731,EUR
+Sam Kersten,Heerenveen,D,28,Netherlands,6731,350000,470000,2027-06-30,Active,120000,CB,2024-07-01,1,0,/player/sam-kersten-35825/,6731,EUR
+Younes Namli,PEC Zwolle,F,32,Denmark,6731,350000,470000,2028-06-30,Active,120000,RW,2026-01-06,1,0,/player/younes-namli-34505/,6731,EUR
+Valentin Sulzbacher,Excelsior,M,21,Austria,6731,350000,470000,2029-06-30,Active,120000,CM,2026-07-27,1,0,/player/valentin-sulzbacher-38422/,6731,EUR
+Thom van Bergen,Groningen,F,22,Netherlands,6731,350000,470000,2028-06-30,Active,120000,AM,2025-12-24,1,0,/player/thom-van-bergen-37992/,6731,EUR
+Kristoffer Peterson,Fortuna Sittard,F,31,Sweden,6731,350000,470000,2028-06-30,Active,120000,LW,2025-11-28,1,0,/player/kristoffer-peterson-34666/,6731,EUR
+Jens Toornstra,Sparta Rotterdam,F,37,Netherlands,6154,320000,430000,2027-06-30,Active,110000,AM,2025-07-01,1,0,/player/jens-toornstra-32602/,6154,EUR
+Joris Kramer,Go Ahead Eagles,D,30,Netherlands,5769,300000,410000,2029-06-30,Active,110000,CB,2026-08-19,1,0,/player/joris-kramer-35279/,5769,EUR
+Ayoub Oufkir,AZ Alkmaar,F,20,Netherlands,5769,300000,420000,2030-06-30,Active,120000,RW,2026-01-01,1,0,/player/ayoub-oufkir-38721/,5769,EUR
+Stefán Ingi Sigurdarson,Go Ahead Eagles,F,25,Iceland,5769,300000,410000,2030-06-30,Active,110000,CF,2026-02-02,1,0,/player/stefan-ingi-sigurdarson-36918/,5769,EUR
+Boyd Reith,Sparta Rotterdam,D,27,Netherlands,5769,300000,410000,2027-06-30,Active,110000,RB,2024-07-01,1,0,/player/boyd-reith-36285/,5769,EUR
+Ro-Zangelo Daal,AZ Alkmaar,F,22,Netherlands,5769,300000,420000,2030-06-30,Active,120000,LW,2025-07-01,1,0,/player/ro-zangelo-daal-38027/,5769,EUR
+Marvin Peersman,Telstar,D,35,Belgium,5769,300000,380000,2028-06-30,Active,80000,CB,2026-07-06,1,0,/player/marvin-peersman-33279/,5769,EUR
+Miliano Jonathans,Utrecht,F,22,Indonesia,5769,300000,410000,2028-06-30,Active,110000,RW,2025-01-01,1,0,/player/miliano-jonathans-38082/,5769,EUR
+Philip Brittijn,Fortuna Sittard,M,22,Netherlands,5769,300000,410000,2028-06-30,Active,110000,CM,2025-07-01,1,0,/player/philip-brittijn-38086/,5769,EUR
+Ole Romeny,Fortuna Sittard,F,26,Indonesia,5769,300000,410000,2027-06-30,Loan,110000,CF,2026-07-11,1,0,/player/ole-romeny-36697/,5769,EUR
+Devin Haen,Willem II,F,22,Netherlands,5769,300000,410000,2028-06-30,Active,110000,CF,2025-07-03,1,0,/player/devin-haen-38156/,5769,EUR
+Chido Obi,Willem II,F,18,Denmark,5769,300000,410000,2027-06-30,Loan,110000,CF,2026-09-03,1,0,/player/chido-obi-39415/,5769,EUR
+Davy van den Berg,Utrecht,M,26,Netherlands,5769,300000,410000,2028-06-30,Active,110000,CM,2025-07-01,1,0,/player/davy-van-den-berg-36560/,5769,EUR
+Neville Ogidi Nwankwo,Utrecht,D,23,Netherlands,5769,300000,410000,2027-06-30,Active,110000,CB,2025-07-03,1,0,/player/neville-ogidi-nwankwo-37537/,5769,EUR
+Ar'jany Martha,Telstar,F,23,Curacao,5769,300000,380000,2027-06-30,Loan,80000,RW,2026-09-02,1,0,/player/ar-jany-martha-37868/,5769,EUR
+Nökkvi Thórisson,Telstar,F,27,Iceland,5769,300000,380000,2027-06-30,Loan,80000,CF,2026-08-29,1,0,/player/nokkvi-thorisson-36385/,5769,EUR
+Calvin Twigt,Willem II,M,23,Netherlands,5769,300000,410000,2030-06-30,Active,110000,DM,2026-08-17,1,0,/player/calvin-twigt-37651/,5769,EUR
+Victor Edvardsen,Go Ahead Eagles,F,30,Sweden,5769,300000,410000,2028-06-30,Active,110000,AM,2025-06-08,1,0,/player/victor-edvardsen-35078/,5769,EUR
+Rui Mendes,Telstar,F,26,Portugal,5769,300000,380000,2028-06-30,Active,80000,RW,2026-07-14,1,0,/player/rui-mendes-36474/,5769,EUR
+Tomas Galvez,Go Ahead Eagles,D,21,Finland,5769,300000,410000,2030-06-30,Active,110000,LB,2026-07-07,1,0,/player/tomas-galvez-38380/,5769,EUR
+Melle Meulensteen,Go Ahead Eagles,M,27,Netherlands,5769,300000,410000,2029-06-30,Active,110000,CM,2025-08-05,1,0,/player/melle-meulensteen-36345/,5769,EUR
+Rodrigo Guth,Fortuna Sittard,D,25,Brazil,5769,300000,410000,2027-06-30,Loan,110000,CB,2026-08-19,1,0,/player/rodrigo-guth-36840/,5769,EUR
+Alfons Sampsted,Go Ahead Eagles,D,28,Iceland,5769,300000,410000,2028-06-30,Active,110000,RB,2026-01-24,1,0,/player/alfons-sampsted-35891/,5769,EUR
+Yassin Oukili,Fortuna Sittard,M,25,Morocco,5577,290000,390000,2028-06-30,Active,100000,CM,2026-02-02,1,0,/player/yassin-oukili-36894/,5577,EUR
+Alwande Roaldsøy,Sparta Rotterdam,M,22,Norway,5577,290000,390000,2030-06-30,Active,100000,CM,2026-01-20,1,0,/player/alwande-roaldsoy-38147/,5577,EUR
+Marco Rente,Groningen,D,29,Germany,5577,290000,390000,2027-06-30,Active,100000,RB,2023-07-01,1,0,/player/marco-rente-35486/,5577,EUR
+Pelle Boevink,Groningen,GK,28,Netherlands,5577,290000,390000,2027-06-30,Active,100000,GK,2026-09-02,1,0,/player/pelle-boevink-35801/,5577,EUR
+Andrej Kostić,Sparta Rotterdam,F,19,Montenegro,5577,290000,390000,2027-06-30,Loan,100000,CF,2026-08-19,1,0,/player/andrej-kostic-39098/,5577,EUR
+Tika de Jonge,Groningen,M,23,Netherlands,5577,290000,390000,2028-06-30,Active,100000,CM,2025-04-10,1,0,/player/tika-de-jonge-37691/,5577,EUR
+Wouter Prins,Groningen,D,22,Netherlands,5577,290000,390000,2028-06-30,Active,100000,LB,2025-11-21,1,0,/player/wouter-prins-38023/,5577,EUR
+Levi Smans,Heerenveen,F,23,Netherlands,5577,290000,390000,2028-06-30,Active,100000,AM,2024-07-01,1,0,/player/levi-smans-37705/,5577,EUR
+Nolhan Courtens,Heerenveen,F,19,Democratic Republic of the Congo,5577,290000,390000,2030-06-30,Active,100000,AM,2026-10-16,1,0,/player/nolhan-courtens-39071/,5577,EUR
+Oliver Braude,Heerenveen,D,22,Norway,5577,290000,390000,2027-06-30,Active,100000,RB,2023-11-28,1,0,/player/oliver-braude-38038/,5577,EUR
+Stijn van Gassel,Excelsior,GK,29,Netherlands,5577,290000,390000,2027-06-30,Active,100000,GK,2025-07-01,1,0,/player/stijn-van-gassel-35356/,5577,EUR
+Rick Meissen,Excelsior,D,24,Netherlands,5577,290000,390000,2027-06-30,Active,100000,CB,2025-08-04,1,0,/player/rick-meissen-37311/,5577,EUR
+Noah Naujoks,Excelsior,F,24,Netherlands,5577,290000,390000,2027-06-30,Active,100000,AM,2025-01-16,1,0,/player/noah-naujoks-37378/,5577,EUR
+Darko Nejasmic,NEC Nijmegen,M,27,Croatia,5577,290000,410000,2027-06-30,Active,120000,DM,2025-09-01,1,0,/player/darko-nejasmic-36185/,5577,EUR
+Lennard Hartjes,Excelsior,M,23,Netherlands,5577,290000,390000,2028-06-30,Active,100000,CM,2026-08-12,1,0,/player/lennard-hartjes-37718/,5577,EUR
+Jan Plug,Excelsior,D,21,Netherlands,5577,290000,390000,2027-06-30,Loan,100000,CB,2026-07-13,1,0,/player/jan-plug-38444/,5577,EUR
+Irakli Yegoian,Excelsior,F,22,Georgia,5577,290000,390000,2028-06-30,Active,100000,AM,2025-08-19,1,0,/player/irakli-yegoian-38065/,5577,EUR
+Alessandro Ciranni,Willem II,D,30,Belgium,5577,290000,390000,2027-06-30,Active,100000,RB,2026-05-23,1,0,/player/alessandro-ciranni-35244/,5577,EUR
+Gonzalo Crettaz,NEC Nijmegen,GK,26,Spain,5577,290000,410000,2028-06-30,Active,120000,GK,2025-07-01,1,0,/player/gonzalo-crettaz-36584/,5577,EUR
+Isak Hansen-Aarøen,NEC Nijmegen,M,22,Norway,5577,290000,410000,2027-06-30,Active,120000,CM,2026-02-01,1,0,/player/isak-hansen-aaroen-38221/,5577,EUR
+Julian Baas,Sparta Rotterdam,M,24,Netherlands,5577,290000,390000,2027-06-30,Active,100000,CM,2024-07-01,1,0,/player/julian-baas-37362/,5577,EUR
+Tjaronn Chery,NEC Nijmegen,F,38,Suriname,5577,290000,410000,2028-06-30,Active,120000,AM,2025-07-01,1,0,/player/tjaronn-chery-32298/,5577,EUR
+Tobias Storm,NEC Nijmegen,D,22,Denmark,5577,290000,410000,2030-06-30,Active,120000,CB,2026-07-01,1,0,/player/tobias-storm-38172/,5577,EUR
+Dylan Mbayo,PEC Zwolle,F,24,Belgium,5577,290000,390000,2027-06-30,Active,100000,RW,2026-01-19,1,0,/player/dylan-mbayo-37175/,5577,EUR
+Marvin Young,Sparta Rotterdam,D,20,Netherlands,5577,290000,390000,2029-06-30,Active,100000,CB,2025-01-17,1,0,/player/marvin-young-38627/,5577,EUR
+Daan Rots,Twente,F,25,Netherlands,5577,290000,410000,2027-06-30,Active,120000,RW,2025-02-06,1,0,/player/daan-rots-37097/,5577,EUR
+Thomas van den Belt,Twente,M,25,Netherlands,5577,290000,410000,2029-06-30,Active,120000,CM,2025-07-01,1,0,/player/thomas-van-den-belt-37060/,5577,EUR
+Stav Lemkin,Twente,D,23,Israel,5577,290000,410000,2028-06-30,Active,120000,CB,2025-07-01,1,0,/player/stav-lemkin-37713/,5577,EUR
+Finn Stam,Willem II,D,23,Netherlands,5577,290000,390000,2029-06-30,Active,100000,CB,2026-07-01,1,0,/player/finn-stam-37724/,5577,EUR
+Ruud Nijstad,Twente,D,18,Netherlands,5577,290000,410000,2029-06-30,Active,120000,CB,2026-06-17,1,0,/player/ruud-nijstad-39464/,5577,EUR
+Thijs Jansen,Cambuur Leeuwarden,GK,24,Netherlands,5577,290000,390000,2028-06-30,Active,100000,GK,2026-10-02,1,0,/player/thijs-jansen-37224/,5577,EUR
+Jaden Slory,Willem II,F,21,Netherlands,5577,290000,390000,2027-06-30,Loan,100000,LW,2026-07-07,1,0,/player/jaden-slory-38481/,5577,EUR
+Rik Mulders,Cambuur Leeuwarden,D,26,Netherlands,5577,290000,390000,2028-06-30,Active,100000,RB,2025-07-23,1,0,/player/rik-mulders-36744/,5577,EUR
+Sherel Floranus,PEC Zwolle,D,28,Curacao,5577,290000,390000,2027-06-30,Active,100000,LB,2024-08-26,1,0,/player/sherel-floranus-36030/,5577,EUR
+Nicolas Binder,Cambuur Leeuwarden,F,24,Austria,5577,290000,390000,2027-06-30,Active,100000,CF,2025-07-01,1,0,/player/nicolas-binder-37269/,5577,EUR
+Tijs Velthuis,PEC Zwolle,D,24,Netherlands,5577,290000,390000,2029-06-30,Active,100000,CB,2026-07-01,1,0,/player/tijs-velthuis-37268/,5577,EUR
+Tobias Sommer,PEC Zwolle,M,24,Denmark,5577,290000,390000,2029-06-30,Active,100000,CM,2026-07-09,1,0,/player/tobias-sommer-37222/,5577,EUR
+Nicky Souren,Cambuur Leeuwarden,M,26,Curacao,5577,290000,390000,2027-06-30,Active,100000,DM,2024-07-01,1,0,/player/nicky-souren-36512/,5577,EUR
+Nick Verschuren,Sparta Rotterdam,D,21,Netherlands,5577,290000,390000,2030-06-30,Active,100000,CB,2026-07-01,1,0,/player/nick-verschuren-38365/,5577,EUR
+Jorn Berkhout,Cambuur Leeuwarden,D,24,Netherlands,5577,290000,390000,2028-06-30,Active,100000,CB,2025-07-01,1,0,/player/jorn-berkhout-37333/,5577,EUR
+Jamal Amofa,Cambuur Leeuwarden,D,27,Netherlands,5577,290000,390000,2027-06-30,Active,100000,CB,2025-07-01,1,0,/player/jamal-amofa-36124/,5577,EUR
+Ismaël Baouf,Cambuur Leeuwarden,D,19,Morocco,5577,290000,390000,2028-06-30,Active,100000,CB,2025-08-12,1,0,/player/ismael-baouf-38977/,5577,EUR
+Fabian Kvam,Cambuur Leeuwarden,F,20,Norway,5577,290000,390000,2028-06-30,Active,100000,LW,2026-01-21,1,0,/player/fabian-kvam-38643/,5577,EUR
+Max Bruns,Twente,D,23,Netherlands,5577,290000,410000,2029-06-30,Active,120000,CB,2026-04-17,1,0,/player/max-bruns-37566/,5577,EUR
+Nathan Tjoe-A-On,Willem II,D,24,Indonesia,5577,290000,390000,2027-06-30,Active,100000,LB,2025-07-21,1,0,/player/nathan-tjoe-a-on-37247/,5577,EUR
+Niclas Thiede,ADO Den Haag,GK,27,Germany,5577,290000,390000,2028-06-30,Active,100000,GK,2026-07-15,1,0,/player/niclas-thiede-36264/,5577,EUR
+Mylian Jiménez,ADO Den Haag,M,23,Netherlands,5577,290000,390000,2028-06-30,Active,100000,CM,2025-08-07,1,0,/player/mylian-jimenez-37634/,5577,EUR
+Donát Bárány,ADO Den Haag,F,26,Hungary,5577,290000,390000,2030-06-30,Active,100000,CF,2026-07-15,1,0,/player/donat-barany-36773/,5577,EUR
+Brynjólfur Willumsson,Groningen,F,26,Iceland,5577,290000,390000,2027-06-30,Active,100000,CF,2024-07-01,1,0,/player/brynjolfur-willumsson-36750/,5577,EUR
+David van der Werff,Groningen,F,22,Netherlands,5577,290000,390000,2030-06-30,Active,100000,RW,2026-08-19,1,0,/player/david-van-der-werff-38230/,5577,EUR
+Olivier Aertssen,PEC Zwolle,D,22,Netherlands,4615,240000,320000,2027-06-30,Active,80000,RB,2024-08-26,1,0,/player/olivier-aertssen-38206/,4615,EUR
+Daouda Weidmann,Twente,M,23,France,4615,240000,340000,2030-06-30,Active,100000,CM,2025-09-01,1,0,/player/daouda-weidmann-37745/,4615,EUR
+Morgan Costarelli,Cambuur Leeuwarden,D,21,France,4615,240000,320000,2029-06-30,Active,80000,LB,2026-07-01,1,0,/player/morgan-costarelli-38470/,4615,EUR
+Luca Plogmann,Cambuur Leeuwarden,GK,26,Germany,4615,240000,320000,2028-06-30,Active,80000,GK,2026-09-01,1,0,/player/luca-plogmann-36595/,4615,EUR
+Kasper Boogaard,Willem II,M,20,Netherlands,4615,240000,320000,2027-06-30,Loan,80000,DM,2026-07-23,1,0,/player/kasper-boogaard-38746/,4615,EUR
+Tino Jukic,Go Ahead Eagles,D,24,Croatia,4615,240000,320000,2030-06-30,Active,80000,CB,2026-08-27,1,0,/player/tino-jukic-37174/,4615,EUR
+Lanroy Machine,Heerenveen,F,20,France,4615,240000,320000,2027-06-30,Loan,80000,CF,2026-07-27,1,0,/player/lanroy-machine-38638/,4615,EUR
+Matisse Didden,Utrecht,D,24,Belgium,4615,240000,320000,2028-06-30,Active,80000,CB,2024-07-01,1,0,/player/matisse-didden-37172/,4615,EUR
+Eric da Silva Moreira,Excelsior,D,20,Germany,4615,240000,320000,2027-06-30,Loan,80000,RB,2026-08-26,1,0,/player/eric-da-silva-moreira-38840/,4615,EUR
+David Garden,Excelsior,F,22,Netherlands,4615,240000,320000,2028-06-30,Active,80000,CF,2026-07-08,1,0,/player/david-garden-38158/,4615,EUR
+Filip Thorvaldsen,Twente,F,20,Norway,4615,240000,340000,2031-06-30,Active,100000,RW,2026-08-11,1,0,/player/filip-thorvaldsen-38822/,4615,EUR
+Alonzo Engwanda,Utrecht,M,23,Belgium,4615,240000,320000,2028-06-30,Active,80000,DM,2024-07-01,1,0,/player/alonzo-engwanda-37648/,4615,EUR
+Nikolas Polster,NEC Nijmegen,GK,24,Austria,4615,240000,340000,2030-06-30,Active,100000,GK,2026-08-12,1,0,/player/nikolas-polster-37444/,4615,EUR
+Simon Janssen,Excelsior,D,25,Netherlands,4615,240000,320000,2027-06-30,Active,80000,LB,2025-09-01,1,0,/player/simon-janssen-36794/,4615,EUR
+Evert Linthorst,Go Ahead Eagles,M,26,Netherlands,4615,240000,320000,2028-06-30,Active,80000,DM,2025-05-29,1,0,/player/evert-linthorst-36588/,4615,EUR
+Casper Widell,Excelsior,D,23,Sweden,4615,240000,320000,2027-06-30,Active,80000,CB,2026-02-01,1,0,/player/casper-widell-37746/,4615,EUR
+Lushendry Martes,Sparta Rotterdam,D,18,Netherlands,4615,240000,320000,2030-06-30,Active,80000,RB,2026-02-16,1,0,/player/lushendry-martes-39574/,4615,EUR
+Ferdinand Pohl,Utrecht,D,19,Germany,4615,240000,320000,2029-06-30,Active,80000,CB,2026-07-01,1,0,/player/ferdinand-pohl-39115/,4615,EUR
+Oualid Agougil,Utrecht,M,21,Morocco,4615,240000,320000,2029-06-30,Active,80000,DM,2026-06-04,1,0,/player/oualid-agougil-38571/,4615,EUR
+Luuk Koopmans,Fortuna Sittard,GK,32,Netherlands,4615,240000,320000,2027-06-30,Active,80000,GK,2024-07-12,1,0,/player/luuk-koopmans-34291/,4615,EUR
+Syb van Ottele,Fortuna Sittard,D,24,Netherlands,4615,240000,320000,2027-06-30,Active,80000,CB,2024-07-13,1,0,/player/syb-van-ottele-37289/,4615,EUR
+Thomas Didillon,Willem II,GK,30,France,4615,240000,320000,2028-06-30,Active,80000,GK,2026-06-18,1,0,/player/thomas-didillon-35031/,4615,EUR
+Nick Marsman,Go Ahead Eagles,GK,35,Netherlands,4615,240000,320000,2027-06-30,Active,80000,GK,2026-07-01,1,0,/player/nick-marsman-33147/,4615,EUR
+Per Kloosterboer,Utrecht,D,21,Netherlands,4615,240000,320000,2029-06-30,Active,80000,CB,2026-07-01,1,0,/player/per-kloosterboer-38419/,4615,EUR
+Søren Tengstedt,Go Ahead Eagles,F,26,Denmark,4231,220000,300000,2027-06-30,Active,80000,RW,2024-01-27,1,0,/player/soren-tengstedt-36707/,4231,EUR
+Cameron Peupion,ADO Den Haag,F,23,Australia,3846,200000,270000,2027-06-30,Active,70000,LW,2025-01-31,1,0,/player/cameron-peupion-37522/,3846,EUR
+Gerrit Nauber,Go Ahead Eagles,D,34,Germany,3846,200000,270000,2027-06-30,Active,70000,CB,2026-07-04,1,0,/player/gerrit-nauber-33707/,3846,EUR
+Sven Simons,Fortuna Sittard,M,22,Netherlands,3846,200000,270000,2029-06-30,Active,70000,CM,2026-07-01,1,0,/player/sven-simons-38048/,3846,EUR
+Nils Eggens,Groningen,F,21,Netherlands,3846,200000,270000,2029-06-30,Active,70000,CF,2026-02-03,1,0,/player/nils-eggens-38450/,3846,EUR
+Thijs Oosting,PEC Zwolle,F,26,Netherlands,3846,200000,270000,2029-06-30,Active,70000,AM,2026-07-01,1,0,/player/thijs-oosting-36648/,3846,EUR
+Emirhan Demircan,Telstar,F,21,Turkey,3846,200000,250000,2027-06-30,Loan,50000,LW,2026-07-21,1,0,/player/emirhan-demircan-38372/,3846,EUR
+Thibo Baeten,Go Ahead Eagles,F,24,Belgium,3846,200000,270000,2029-06-30,Active,70000,LW,2026-02-04,1,0,/player/thibo-baeten-37411/,3846,EUR
+Lequincio Zeefuik,Fortuna Sittard,F,21,Netherlands,3846,200000,270000,2027-06-30,Loan,70000,CF,2026-07-01,1,0,/player/lequincio-zeefuik-38317/,3846,EUR
+Daniel van Vianen,Excelsior,M,23,Netherlands,3846,200000,270000,2029-06-30,Active,70000,DM,2026-07-01,1,0,/player/daniel-van-vianen-37739/,3846,EUR
+Jorg Schreuders,Groningen,D,21,Netherlands,3846,200000,270000,2027-06-30,Active,70000,RB,2024-08-07,1,0,/player/jorg-schreuders-38239/,3846,EUR
+Maxime Delanghe,Willem II,GK,25,Belgium,3846,200000,270000,2027-06-30,Loan,70000,GK,2026-09-01,1,0,/player/maxime-delanghe-37034/,3846,EUR
+Anthony Descotte,Fortuna Sittard,F,23,Belgium,3846,200000,270000,2027-06-30,Loan,70000,CF,2026-07-21,1,0,/player/anthony-descotte-37836/,3846,EUR
+Julius Dirksen,Go Ahead Eagles,D,23,Netherlands,3846,200000,270000,2029-06-30,Active,70000,CB,2026-02-04,1,0,/player/julius-dirksen-37654/,3846,EUR
+Richonell Margaret,Go Ahead Eagles,F,25,Suriname,3846,200000,270000,2029-06-30,Active,70000,CF,2025-07-04,1,0,/player/richonell-margaret-36776/,3846,EUR
+Hristiyan Petrov,Heerenveen,D,24,Bulgaria,3654,190000,260000,2029-06-30,Active,70000,CB,2025-01-09,1,0,/player/hristiyan-petrov-37431/,3654,EUR
+Justin Hoogma,Willem II,D,28,Netherlands,3654,190000,260000,2027-06-30,Active,70000,CB,2025-07-01,1,0,/player/justin-hoogma-35957/,3654,EUR
+Clement Bischoff,NEC Nijmegen,F,20,Denmark,3654,190000,270000,2027-06-30,Loan,80000,LW,2026-07-22,1,0,/player/clement-bischoff-38702/,3654,EUR
+Lovro Stubljar,Groningen,GK,22,Slovenia,3654,190000,260000,2029-06-30,Active,70000,GK,2025-08-15,1,0,/player/lovro-stubljar-38208/,3654,EUR
+Jan Bürger,PEC Zwolle,D,19,Germany,3654,190000,260000,2029-06-30,Active,70000,RB,2026-08-14,1,0,/player/jan-burger-39151/,3654,EUR
+Remko Pasveer,Twente,GK,42,Netherlands,3654,190000,270000,2027-06-30,Active,80000,GK,2026-07-02,1,0,/player/remko-pasveer-30628/,3654,EUR
+Milan Zonneveld,Sparta Rotterdam,F,22,Netherlands,3654,190000,260000,2029-06-30,Active,70000,CF,2026-02-03,1,0,/player/milan-zonneveld-37902/,3654,EUR
+Rijk Janse,Groningen,GK,24,Netherlands,3654,190000,260000,2028-06-30,Active,70000,GK,2026-07-01,1,0,/player/rijk-janse-37362/,3654,EUR
+Joel Ideho,Sparta Rotterdam,F,23,Netherlands,3654,190000,260000,2028-06-30,Active,70000,LW,2025-02-04,1,0,/player/joel-ideho-37819/,3654,EUR
+Wassim Bouziane,AZ Alkmaar,F,19,Netherlands,3462,180000,250000,2030-06-30,Active,70000,LW,2025-01-02,1,0,/player/wassim-bouziane-39073/,3462,EUR
+Bendegúz Kovács,AZ Alkmaar,F,19,Hungary,3462,180000,250000,2029-06-30,Active,70000,CF,2026-07-27,1,0,/player/bendeguz-kovacs-39172/,3462,EUR
+Shiloh 't Zand,Fortuna Sittard,F,23,Netherlands,3462,180000,240000,2027-06-30,Loan,60000,AM,2026-07-16,1,0,/player/shiloh-t-zand-37755/,3462,EUR
+Oskar Sivertsen,Go Ahead Eagles,F,22,Norway,3462,180000,240000,2028-06-30,Active,60000,LW,2025-02-03,1,0,/player/oskar-sivertsen-38032/,3462,EUR
+Ethan Apkakou,Cambuur Leeuwarden,M,19,France,3077,160000,220000,2029-06-30,Active,60000,DM,2026-01-01,1,0,/player/ethan-apkakou-39005/,3077,EUR
+Lasse Wilhelm,ADO Den Haag,D,23,Germany,3077,160000,220000,2029-06-30,Active,60000,CB,2026-07-14,1,0,/player/lasse-wilhelm-37700/,3077,EUR
+Jesse Bal,ADO Den Haag,F,19,Netherlands,3077,160000,220000,2029-06-30,Active,60000,CF,2026-07-06,1,0,/player/jesse-bal-38991/,3077,EUR
+Milan Hokke,ADO Den Haag,D,22,Netherlands,3077,160000,220000,2027-06-30,Active,60000,CB,2025-07-02,1,0,/player/milan-hokke-37905/,3077,EUR
+Siebe Wylin,Fortuna Sittard,D,23,Belgium,3077,160000,220000,2028-06-30,Active,60000,RB,2026-07-10,1,0,/player/siebe-wylin-37768/,3077,EUR
+Wiebe Kooistra,Cambuur Leeuwarden,D,20,Netherlands,3077,160000,220000,2027-06-30,Active,60000,RB,2024-07-03,1,0,/player/wiebe-kooistra-38921/,3077,EUR
+Wout Asselman,Cambuur Leeuwarden,M,21,Belgium,3077,160000,220000,2027-06-30,Loan,60000,DM,2026-09-02,1,0,/player/wout-asselman-38372/,3077,EUR
+Moussa Gbemou,Fortuna Sittard,M,18,Belgium,3077,160000,220000,2028-06-30,Active,60000,CM,2026-07-03,1,0,/player/moussa-gbemou-39334/,3077,EUR
+Nick de Groot,Fortuna Sittard,D,25,Netherlands,3077,160000,220000,2029-06-30,Active,60000,LB,2026-07-15,1,0,/player/nick-de-groot-37123/,3077,EUR
+Yacqub Finey,Excelsior,F,22,Sweden,3077,160000,220000,2029-06-30,Active,60000,AM,2026-07-01,1,0,/player/yacqub-finey-37888/,3077,EUR
+Lucas Jetten,Cambuur Leeuwarden,D,19,Netherlands,3077,160000,220000,2029-06-30,Active,60000,LB,2026-07-01,1,0,/player/lucas-jetten-39240/,3077,EUR
+Kaylen Reitmaier,Fortuna Sittard,GK,22,Germany,3077,160000,220000,2027-06-30,Active,60000,GK,2026-08-07,1,0,/player/kaylen-reitmaier-38082/,3077,EUR
+Iwan Henstra,Cambuur Leeuwarden,F,19,Netherlands,3077,160000,220000,2028-06-30,Active,60000,RW,2025-07-01,1,0,/player/iwan-henstra-39000/,3077,EUR
+Daan Visser,Cambuur Leeuwarden,M,21,Netherlands,3077,160000,220000,2029-06-30,Active,60000,DM,2025-09-25,1,0,/player/daan-visser-38296/,3077,EUR
+Jasper Schendelaar,PEC Zwolle,GK,26,Netherlands,2885,150000,200000,2027-06-30,Active,50000,GK,2026-03-27,1,0,/player/jasper-schendelaar-36771/,2885,EUR
+Hobie Verhulst,AZ Alkmaar,GK,33,Netherlands,2885,150000,210000,2028-06-30,Active,60000,GK,2025-05-28,1,0,/player/hobie-verhulst-34061/,2885,EUR
+Dean James,Go Ahead Eagles,D,26,Indonesia,2885,150000,200000,2028-06-30,Active,50000,LB,2025-01-22,1,0,/player/dean-james-36646/,2885,EUR
+Erik Flataker,Go Ahead Eagles,F,21,Norway,2885,150000,200000,2030-06-30,Active,50000,CF,2026-07-08,1,0,/player/erik-flataker-38347/,2885,EUR
+Mathis Suray,Go Ahead Eagles,F,25,Belgium,2885,150000,200000,2027-06-30,Active,50000,LW,2024-07-01,1,0,/player/mathis-suray-37098/,2885,EUR
+Ryan Metu,Groningen,F,18,Netherlands,2885,150000,200000,2029-06-30,Active,50000,LW,2026-05-01,1,0,/player/ryan-metu-39688/,2885,EUR
+Travis Hernes,Groningen,M,20,Norway,2885,150000,200000,2030-06-30,Active,50000,CM,2026-07-01,1,0,/player/travis-hernes-38660/,2885,EUR
+Tyrique Mercera,Groningen,D,22,Curacao,2885,150000,200000,2029-06-30,Active,50000,RB,2025-07-17,1,0,/player/tyrique-mercera-37974/,2885,EUR
+Bryan Linssen,NEC Nijmegen,F,35,Netherlands,2885,150000,210000,2028-06-30,Active,60000,CF,2026-04-02,1,0,/player/bryan-linssen-33154/,2885,EUR
+Damian van der Haar,PEC Zwolle,D,22,Netherlands,2885,150000,200000,2028-06-30,Active,50000,LB,2025-05-08,1,0,/player/damian-van-der-haar-38002/,2885,EUR
+Odysseus Velanas,PEC Zwolle,F,28,Netherlands,2885,150000,200000,2027-06-30,Active,50000,AM,2026-02-11,1,0,/player/odysseus-velanas-35951/,2885,EUR
+Tom de Graaff,PEC Zwolle,GK,21,Netherlands,2885,150000,200000,2030-06-30,Active,50000,GK,2026-07-01,1,0,/player/tom-de-graaff-38331/,2885,EUR
+Gijs Besselink,Twente,M,22,Netherlands,2885,150000,210000,2028-06-30,Active,60000,CM,2025-08-14,1,0,/player/gijs-besselink-38154/,2885,EUR
+Jari Schuurman,Willem II,F,29,Netherlands,2885,150000,200000,2027-06-30,Active,50000,AM,2025-07-01,1,0,/player/jari-schuurman-35483/,2885,EUR
+Thomas Verheydt,Willem II,F,34,Netherlands,2885,150000,200000,2027-06-30,Active,50000,CF,2026-05-23,1,0,/player/thomas-verheydt-33627/,2885,EUR
+Uriël van Aalst,Willem II,F,20,Netherlands,2885,150000,200000,2028-06-30,Active,50000,AM,2025-05-06,1,0,/player/uriel-van-aalst-38947/,2885,EUR
+Wouter van der Steen,Willem II,GK,36,Netherlands,2308,120000,160000,2027-06-30,Active,40000,GK,2026-06-25,1,0,/player/wouter-van-der-steen-33027/,2308,EUR
+Gabriel Brás,NEC Nijmegen,D,22,Portugal,2308,120000,170000,2027-06-30,Loan,50000,CB,2026-08-13,1,0,/player/gabriel-bras-38071/,2308,EUR
+Sem Eekhout,ADO Den Haag,GK,19,Netherlands,2308,120000,160000,2028-06-30,Active,40000,GK,2026-07-01,1,0,/player/sem-eekhout-39014/,2308,EUR
+Adam Tahaui,NEC Nijmegen,F,21,Morocco,2308,120000,170000,2030-06-30,Active,50000,RW,2026-07-07,1,0,/player/adam-tahaui-38554/,2308,EUR
+Emmanuel Chigozie Owen,Utrecht,F,19,Germany,2308,120000,160000,2030-06-30,Active,40000,RW,2026-07-01,1,0,/player/emmanuel-chigozie-owen-39244/,2308,EUR
+Abdelnour Soualhia,Telstar,D,25,France,2308,120000,150000,2027-06-30,Loan,30000,CB,2026-07-02,1,0,/player/abdelnour-soualhia-37069/,2308,EUR
+Illaijh de Ruijter,ADO Den Haag,F,19,Netherlands,2308,120000,160000,2028-06-30,Active,40000,LW,2026-03-24,1,0,/player/illaijh-de-ruijter-38974/,2308,EUR
+Darling Bladi,Heerenveen,D,22,France,2308,120000,160000,2029-06-30,Active,40000,LB,2026-07-03,1,0,/player/darling-bladi-38149/,2308,EUR
+Jamie Schuldes,Utrecht,D,19,Germany,2308,120000,160000,2030-06-30,Active,40000,CB,2026-07-01,1,0,/player/jamie-schuldes-39108/,2308,EUR
+Nikolas Brandis,Groningen,D,21,Slovakia,2308,120000,160000,2030-06-30,Active,40000,LB,2026-07-23,1,0,/player/nikolas-brandis-38478/,2308,EUR
+Gerald Alders,Telstar,D,21,Netherlands,2308,120000,150000,2027-06-30,Loan,30000,RB,2026-02-03,1,0,/player/gerald-alders-38479/,2308,EUR
+Jesper Mosselaar,Groningen,D,21,Netherlands,2308,120000,160000,2027-06-30,Active,40000,CB,2026-05-27,1,0,/player/jesper-mosselaar-38397/,2308,EUR
+Elvis van der Laan,Groningen,D,18,Sweden,2308,120000,160000,2028-06-30,Active,40000,CB,2025-07-01,1,0,/player/elvis-van-der-laan-39507/,2308,EUR
+Alvin Nordin,Groningen,M,18,Sweden,2308,120000,160000,2030-06-30,Active,40000,CM,2026-08-04,1,0,/player/alvin-nordin-39440/,2308,EUR
+Pascal Kuiper,Sparta Rotterdam,GK,22,Netherlands,2308,120000,160000,2027-06-30,Active,40000,GK,2026-03-30,1,0,/player/pascal-kuiper-38063/,2308,EUR
+Sami Bouhoudane,Cambuur Leeuwarden,F,18,Morocco,2308,120000,160000,2029-06-30,Active,40000,CF,2026-08-05,1,0,/player/sami-bouhoudane-39460/,2308,EUR
+Max de Ligt,Sparta Rotterdam,D,22,Netherlands,2308,120000,160000,2027-06-30,Active,40000,CB,2025-10-20,1,0,/player/max-de-ligt-38188/,2308,EUR
+Ronald Koeman Jr,Telstar,GK,31,Netherlands,2308,120000,150000,2028-06-30,Active,30000,GK,2026-07-02,1,0,/player/ronald-koeman-jr-34842/,2308,EUR
+Skye Vink,Cambuur Leeuwarden,F,20,Netherlands,2308,120000,160000,2029-06-30,Active,40000,CF,2026-07-01,1,0,/player/skye-vink-38899/,2308,EUR
+Krzysztof Kurowski,Twente,D,20,Poland,2308,120000,170000,2030-06-30,Active,50000,LB,2026-07-01,1,0,/player/krzysztof-kurowski-38958/,2308,EUR
+Giovanni van Zwam,Go Ahead Eagles,D,22,Netherlands,2308,120000,160000,2027-06-30,Active,40000,CB,2025-09-01,1,0,/player/giovanni-van-zwam-37988/,2308,EUR
+Ágúst Orri Thorsteinsson,Excelsior,F,21,Iceland,2308,120000,160000,2029-06-30,Active,40000,LW,2026-08-24,1,0,/player/agust-orri-thorsteinsson-38366/,2308,EUR
+Nick Fichtinger,PEC Zwolle,M,22,Netherlands,2308,120000,160000,2028-06-30,Active,40000,DM,2025-05-27,1,0,/player/nick-fichtinger-38083/,2308,EUR
+Sem van Duijn,Utrecht,F,22,Netherlands,2308,120000,160000,2027-06-30,Loan,40000,CF,2026-08-28,1,0,/player/sem-van-duijn-38064/,2308,EUR
+Osman Turay,Excelsior,D,18,Germany,2308,120000,160000,2029-06-30,Active,40000,LB,2026-07-29,1,0,/player/osman-turay-39524/,2308,EUR
+Caleb Kramer,ADO Den Haag,GK,20,Kenya,2308,120000,160000,2027-06-30,Active,40000,GK,2025-07-01,1,0,/player/caleb-kramer-38930/,2308,EUR
+Dani van Loenen,ADO Den Haag,F,19,Netherlands,2308,120000,160000,2029-06-30,Active,40000,LW,2026-07-01,1,0,/player/dani-van-loenen-39125/,2308,EUR
+Mario Domínguez,Excelsior,F,22,Spain,2308,120000,160000,2027-06-30,Loan,40000,CF,2026-08-08,1,0,/player/mario-dominguez-38027/,2308,EUR
+Ilano Silva Timas,Excelsior,F,23,Cape Verde,2308,120000,160000,2029-06-30,Active,40000,LW,2026-07-15,1,0,/player/ilano-silva-timas-37528/,2308,EUR
+Danyello Look,Cambuur Leeuwarden,F,19,Netherlands,2308,120000,160000,2028-06-30,Active,40000,LW,2026-05-13,1,0,/player/danyello-look-39163/,2308,EUR
+Finn de Bruin,ADO Den Haag,F,22,Netherlands,2308,120000,160000,2027-06-30,Active,40000,AM,2025-08-28,1,0,/player/finn-de-bruin-38082/,2308,EUR
+Celton Biai,Excelsior,GK,26,Guinea-Bissau,2308,120000,160000,2028-06-30,Active,40000,GK,2026-07-17,1,0,/player/celton-biai-36751/,2308,EUR
+Jeff Hardeveld,Telstar,D,31,Netherlands,2308,120000,150000,2028-06-30,Active,30000,LB,2026-06-30,1,0,/player/jeff-hardeveld-34757/,2308,EUR
+Mats Lemmens,Willem II,D,24,Belgium,2308,120000,160000,2028-06-30,Active,40000,CB,2026-07-23,1,0,/player/mats-lemmens-37325/,2308,EUR
+Jordy Bawuah,Twente,M,19,Belgium,2308,120000,170000,2029-06-30,Active,50000,DM,2026-08-31,1,0,/player/jordy-bawuah-39038/,2308,EUR
+Yassin Moslih,NEC Nijmegen,D,19,Netherlands,2308,120000,170000,2028-06-30,Active,50000,CB,2026-10-13,1,0,/player/yassin-moslih-39287/,2308,EUR
+Sem Valk,Telstar,D,24,Netherlands,2308,120000,150000,2029-06-30,Active,30000,CB,2026-08-24,1,0,/player/sem-valk-37303/,2308,EUR
+Sanyika Bergtop,ADO Den Haag,D,19,Suriname,2308,120000,160000,2028-06-30,Active,40000,RB,2025-09-30,1,0,/player/sanyika-bergtop-39294/,2308,EUR
+Nando Verdoni,Go Ahead Eagles,GK,23,Netherlands,1923,100000,140000,2029-06-30,Active,40000,GK,2025-11-04,1,0,/player/nando-verdoni-37811/,1923,EUR
+Armin Culum,Willem II,F,22,Sweden,1731,90000,120000,2028-06-30,Active,30000,LW,2025-08-30,1,0,/player/armin-culum-37930/,1731,EUR
+Prince Aning,Telstar,D,22,Netherlands,1731,90000,110000,2028-06-30,Active,20000,LB,2026-07-23,1,0,/player/prince-aning-38100/,1731,EUR
+Isaiah Ahmed,Telstar,M,20,Curacao,1731,90000,110000,2029-06-30,Active,20000,CM,2026-07-24,1,0,/player/isaiah-ahmed-38714/,1731,EUR
+Harrie Kuster,Telstar,F,20,Netherlands,1731,90000,110000,2029-06-30,Active,20000,AM,2026-08-04,1,0,/player/harrie-kuster-38606/,1731,EUR
+Gabi Caschili,Telstar,D,23,Netherlands,1731,90000,110000,2027-06-30,Active,20000,RB,2026-08-04,1,0,/player/gabi-caschili-37816/,1731,EUR
+Fofin Turay,Telstar,F,22,Netherlands,1731,90000,110000,2027-06-30,Active,20000,LW,2026-08-01,1,0,/player/fofin-turay-38145/,1731,EUR
+Juliën Mesbahi,Twente,D,20,Morocco,1731,90000,130000,2027-06-30,Active,40000,CB,2025-07-08,1,0,/player/julien-mesbahi-38748/,1731,EUR
+Daan Reiziger,Telstar,GK,25,Netherlands,1731,90000,110000,2029-06-30,Active,20000,GK,2026-09-25,1,0,/player/daan-reiziger-37060/,1731,EUR
+Lucas Vennegoor of Hesselink,Twente,F,20,Netherlands,1731,90000,130000,2028-06-30,Active,40000,CF,2025-09-08,1,0,/player/lucas-vennegoor-of-hesselink-38790/,1731,EUR
+Rik Suur,Sparta Rotterdam,GK,19,Netherlands,1731,90000,120000,2028-06-30,Active,30000,GK,2026-05-02,1,0,/player/rik-suur-39035/,1731,EUR
+Michal Rosiak,Twente,D,20,Poland,1731,90000,130000,2030-06-30,Active,40000,RB,2026-09-02,1,0,/player/michal-rosiak-38637/,1731,EUR
+Giannino Vianello,Sparta Rotterdam,D,19,Netherlands,1731,90000,120000,2029-06-30,Active,30000,LB,2025-10-27,1,0,/player/giannino-vianello-39243/,1731,EUR
+Jadiel Pereira da Gama,PEC Zwolle,M,16,Netherlands,1731,90000,120000,2029-06-30,Active,30000,DM,2026-01-27,1,0,/player/jadiel-pereira-da-gama-40162/,1731,EUR
+Givaro Rahajaän,PEC Zwolle,M,18,Netherlands,1731,90000,120000,2029-06-30,Active,30000,CM,2026-05-11,1,0,/player/givaro-rahajaan-39497/,1731,EUR
+Gabriël Reiziger,PEC Zwolle,F,20,Netherlands,1731,90000,120000,2028-06-30,Active,30000,AM,2025-05-28,1,0,/player/gabriel-reiziger-38635/,1731,EUR
+Duke Verduin,PEC Zwolle,GK,22,Netherlands,1731,90000,120000,2028-06-30,Active,30000,GK,2025-06-26,1,0,/player/duke-verduin-37924/,1731,EUR
+Yannick Gerritsen,Twente,GK,20,Netherlands,1731,90000,130000,2028-06-30,Active,40000,GK,2025-07-01,1,0,/player/yannick-gerritsen-38762/,1731,EUR
+Sam de Laat,NEC Nijmegen,M,20,Netherlands,1731,90000,130000,2027-06-30,Active,40000,CM,2025-07-08,1,0,/player/sam-de-laat-38880/,1731,EUR
+Merijn van de Wiel,NEC Nijmegen,M,20,Netherlands,1731,90000,130000,2028-06-30,Active,40000,DM,2026-07-01,1,0,/player/merijn-van-de-wiel-38709/,1731,EUR
+Kevin Kers,NEC Nijmegen,F,20,Netherlands,1731,90000,130000,2027-06-30,Active,40000,LW,2026-07-01,1,0,/player/kevin-kers-38721/,1731,EUR
+Joep Geneste,NEC Nijmegen,GK,19,Netherlands,1731,90000,130000,2028-06-30,Active,40000,GK,2026-10-12,1,0,/player/joep-geneste-39097/,1731,EUR
+Freek Entius,NEC Nijmegen,GK,20,Netherlands,1731,90000,130000,2027-06-30,Active,40000,GK,2026-01-29,1,0,/player/freek-entius-38863/,1731,EUR
+Timo Schreuder,Heerenveen,GK,19,Netherlands,1731,90000,120000,2027-06-30,Active,30000,GK,2026-06-30,1,0,/player/timo-schreuder-38985/,1731,EUR
+Mats Egbring,Heerenveen,D,19,Netherlands,1731,90000,120000,2028-06-30,Active,30000,RB,2025-08-21,1,0,/player/mats-egbring-38977/,1731,EUR
+Kevin Gadellaa,Utrecht,GK,23,Netherlands,1731,90000,120000,2027-06-30,Active,30000,GK,2024-07-01,1,0,/player/kevin-gadellaa-37719/,1731,EUR
+Mees Eppink,Utrecht,GK,20,Netherlands,1731,90000,120000,2029-06-30,Active,30000,GK,2026-01-14,1,0,/player/mees-eppink-38801/,1731,EUR
+Robbin Weijenberg,Go Ahead Eagles,M,21,Netherlands,1731,90000,120000,2027-06-30,Active,30000,CM,2024-12-19,1,0,/player/robbin-weijenberg-38299/,1731,EUR
+Pim Saathof,Go Ahead Eagles,D,22,Netherlands,1731,90000,120000,2027-06-30,Active,30000,CB,2024-08-21,1,0,/player/pim-saathof-37983/,1731,EUR
+Tijmen Holla,Excelsior,GK,20,Netherlands,1731,90000,120000,2027-06-30,Active,30000,GK,2025-07-01,1,0,/player/tijmen-holla-38923/,1731,EUR
+Nesto Groen,Excelsior,F,22,Netherlands,1731,90000,120000,2027-06-30,Active,30000,CF,2024-07-11,1,0,/player/nesto-groen-38190/,1731,EUR
+Marlon van de Wetering,Excelsior,D,18,Jamaica,1731,90000,120000,2029-06-30,Active,30000,RB,2026-07-01,1,0,/player/marlon-van-de-wetering-39412/,1731,EUR
+Amine Et-Taïbi,Willem II,D,23,Morocco,1731,90000,120000,2028-06-30,Active,30000,RB,2026-01-21,1,0,/player/amine-et-taibi-37657/,1731,EUR
+Amine Lachkar,Willem II,M,23,Netherlands,1731,90000,120000,2027-06-30,Active,30000,DM,2024-01-23,1,0,/player/amine-lachkar-37729/,1731,EUR
+Guilliano Cairo,Excelsior,D,20,Netherlands,1731,90000,120000,2028-06-30,Active,30000,CB,2026-07-01,1,0,/player/guilliano-cairo-38794/,1731,EUR
+Wiebe van der Heide,Cambuur Leeuwarden,F,20,Netherlands,1731,90000,120000,2028-06-30,Active,30000,AM,2026-07-01,1,0,/player/wiebe-van-der-heide-38846/,1731,EUR
+Matthijs Kalisvaart,Cambuur Leeuwarden,GK,20,Netherlands,1731,90000,120000,2028-06-30,Active,30000,GK,2026-07-01,1,0,/player/matthijs-kalisvaart-38874/,1731,EUR
+Jasper Meijster,Cambuur Leeuwarden,GK,21,Netherlands,1731,90000,120000,2027-06-30,Active,30000,GK,2025-07-01,1,0,/player/jasper-meijster-38355/,1731,EUR
+Nils Rossen,Telstar,M,22,Netherlands,1731,90000,110000,2027-06-30,Active,20000,DM,2026-04-02,1,0,/player/nils-rossen-38200/,1731,EUR
+Nigel Ogidi Nwankwo,Telstar,D,28,Netherlands,1538,80000,100000,2027-06-30,Active,20000,LB,2025-07-01,1,0,/player/nigel-ogidi-nwankwo-36011/,1538,EUR
+Tyrone Owusu,Telstar,M,27,Netherlands,1538,80000,100000,2027-06-30,Active,20000,CM,2025-03-27,1,0,/player/tyrone-owusu-36224/,1538,EUR
+Anass Zarrouk,Willem II,M,20,Netherlands,1346,70000,90000,2028-06-30,Active,20000,DM,2025-08-29,1,0,/player/anass-zarrouk-38916/,1346,EUR
+Jens Mathijsen,Willem II,D,19,Netherlands,1346,70000,90000,2027-06-30,Active,20000,CB,2024-08-20,1,0,/player/jens-mathijsen-39309/,1346,EUR
+Karst de Leeuw,Willem II,GK,22,Netherlands,1346,70000,90000,2027-06-30,Active,20000,GK,2025-07-01,1,0,/player/karst-de-leeuw-38096/,1346,EUR
+Noach Shenkman,Telstar,M,19,Netherlands,1346,70000,90000,2028-06-30,Active,20000,DM,2026-07-01,1,0,/player/noach-shenkman-38992/,1346,EUR
+Fabiano Rust,Telstar,F,21,Netherlands,1346,70000,90000,2028-06-30,Active,20000,AM,2026-07-23,1,0,/player/fabiano-rust-38368/,1346,EUR
+Ofosu Boakye,Go Ahead Eagles,F,19,Ghana,1346,70000,90000,2029-06-30,Active,20000,CF,2026-03-26,1,0,/player/ofosu-boakye-39273/,1346,EUR
+Eser Gürbüz,Willem II,F,19,Netherlands,1346,70000,90000,2027-06-30,Loan,20000,RW,2026-07-21,1,0,/player/eser-gurbuz-39147/,1346,EUR
+Per van Loon,Willem II,D,21,Netherlands,1346,70000,90000,2027-06-30,Active,20000,LB,2024-07-01,1,0,/player/per-van-loon-38352/,1346,EUR
+Eus Waayers,Go Ahead Eagles,D,20,Netherlands,1346,70000,90000,2029-06-30,Active,20000,RB,2026-02-02,1,0,/player/eus-waayers-38815/,1346,EUR
+Thijs Muller,Willem II,F,19,Netherlands,1346,70000,90000,2029-06-30,Active,20000,AM,2026-08-31,1,0,/player/thijs-muller-39188/,1346,EUR
+Patrick Brouwer,Telstar,F,25,Netherlands,1346,70000,90000,2028-06-30,Active,20000,AM,2025-07-01,1,0,/player/patrick-brouwer-36969/,1346,EUR
+Jelani Seedorf,Telstar,F,21,Netherlands,1154,60000,80000,2028-06-30,Active,20000,CF,2026-02-03,1,0,/player/jelani-seedorf-38333/,1154,EUR
+Yassir Salah Rahmouni,Go Ahead Eagles,M,20,Netherlands,1154,60000,80000,2029-06-30,Active,20000,CM,2026-02-04,1,0,/player/yassir-salah-rahmouni-38881/,1154,EUR
+Finn Mulder,Telstar,GK,18,Netherlands,1154,60000,80000,2029-06-30,Active,20000,GK,2026-07-01,1,0,/player/finn-mulder-39479/,1154,EUR
+Rojendro Oudsten,Telstar,M,18,Suriname,962,50000,60000,2028-06-30,Active,10000,CM,2025-08-08,1,0,/player/rojendro-oudsten-39398/,962,EUR
+Yamano Olfers,Telstar,D,20,Suriname,962,50000,60000,2027-06-30,Active,10000,CB,2025-07-01,1,0,/player/yamano-olfers-38931/,962,EUR
+Abdelraffie Benzzine,Telstar,D,20,Netherlands,962,50000,60000,2027-06-30,Active,10000,CB,2025-07-01,1,0,/player/abdelraffie-benzzine-38811/,962,EUR

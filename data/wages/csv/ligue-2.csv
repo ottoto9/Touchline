@@ -1,0 +1,473 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Ibrahima Sissoko,Nantes,M,28,Mali,,,,2028-06-30,Active,,DM,2026-01-12,1,1,/player/ibrahima-sissoko-35730/,,EUR
+Jessy Deminguet,Metz,M,28,France,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/jessy-deminguet-35802/,,EUR
+Florian Tardieu,Montpellier,M,34,France,,,,2028-06-30,Active,,CM,2026-07-08,1,1,/player/florian-tardieu-33716/,,EUR
+Joseph Okumu,Reims,D,29,Kenya,,,,2028-06-30,Active,,CB,2023-07-22,1,1,/player/joseph-okumu-35576/,,EUR
+Sambou Soumano,Reims,F,25,Senegal,,,,2030-06-30,Active,,CF,2026-07-07,1,1,/player/sambou-soumano-36904/,,EUR
+Fabien Centonze,Nantes,D,30,France,,,,2027-06-30,Active,,RB,2022-09-22,1,1,/player/fabien-centonze-35080/,,EUR
+Mohamed Daramy,Reims,F,24,Denmark,,,,2028-06-30,Active,,LW,2023-08-11,1,1,/player/mohamed-daramy-37263/,,EUR
+Yanis Zouaoui,Montpellier,D,28,France,,,,2028-06-30,Active,,LB,2026-08-28,1,1,/player/yanis-zouaoui-35913/,,EUR
+Mamadou Camara,Montpellier,F,25,Mali,,,,2030-06-30,Active,,CF,2026-07-16,1,1,/player/mamadou-camara-36929/,,EUR
+Mathieu Cafaro,Nantes,F,29,France,,,,2028-06-30,Active,,RW,2026-07-18,1,1,/player/mathieu-cafaro-35514/,,EUR
+Lucas Perrin,Nantes,D,27,France,,,,2028-06-30,Active,,CB,2026-07-08,1,1,/player/lucas-perrin-36118/,,EUR
+Maxime Dupé,Nantes,GK,33,France,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/maxime-dupe-34032/,,EUR
+Kelvin Amian,Nantes,D,28,France,,,,2028-06-30,Active,,RB,2024-01-25,1,1,/player/kelvin-amian-35834/,,EUR
+Killian Corredor,Nantes,F,25,France,,,,2030-06-30,Active,,CF,2026-07-14,1,1,/player/killian-corredor-36834/,,EUR
+Thomas Robinet,Nantes,F,30,France,,,,2028-06-30,Active,,CF,2026-09-01,1,1,/player/thomas-robinet-35295/,,EUR
+Nampalys Mendy,Metz,M,34,Senegal,,,,2027-06-30,Active,,DM,2026-07-31,1,1,/player/nampalys-mendy-33778/,,EUR
+Ignatius Ganago,Nantes,F,27,Cameroon,,,,2027-06-30,Active,,CF,2023-09-13,1,1,/player/ignatius-ganago-36207/,,EUR
+Thierno Ballo,St-Etienne,F,24,Austria,,,,2030-06-30,Active,,LW,2026-07-11,1,1,/player/thierno-ballo-37258/,,EUR
+Téji Savanier,Metz,F,34,France,,,,2027-06-30,Active,,AM,2026-08-10,1,1,/player/teji-savanier-33594/,,EUR
+Julien Le Cardinal,St-Etienne,D,29,France,,,,2028-06-30,Active,,CB,2026-02-02,1,1,/player/julien-le-cardinal-35645/,,EUR
+Maxime Colin,Metz,D,34,France,,,,2027-06-30,Active,,RB,2024-08-13,1,1,/player/maxime-colin-33557/,,EUR
+Balthazar Pierret,Nantes,M,26,France,,,,2029-06-30,Active,,DM,2026-09-01,1,1,/player/balthazar-pierret-36661/,,EUR
+Louis Leroux,Nantes,F,20,France,,,,2030-06-30,Active,,AM,2026-01-16,1,1,/player/louis-leroux-38740/,,EUR
+Ryad Hachem,Nantes,M,28,France,,,,2029-06-30,Active,,CM,2026-08-27,1,1,/player/ryad-hachem-35941/,,EUR
+Bouna Sarr,Metz,D,34,Senegal,,,,2028-06-30,Active,,RB,2026-02-02,1,1,/player/bouna-sarr-33634/,,EUR
+Florian Miguel,Metz,D,30,France,,,,2028-06-30,Active,,LB,2026-07-10,1,1,/player/florian-miguel-35309/,,EUR
+Fodé Doucouré,Nantes,D,25,Mali,,,,2029-06-30,Active,,RB,2026-09-01,1,1,/player/fode-doucoure-36925/,,EUR
+Youssef El Kachati,Reims,F,26,Morocco,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/youssef-el-kachati-36473/,,EUR
+Zuriko Davitashvili,St-Etienne,F,25,Georgia,,,,2028-06-30,Active,,LW,2024-07-11,1,1,/player/zuriko-davitashvili-36937/,,EUR
+Mahmoud Jaber,St-Etienne,M,26,Israel,,,,2029-06-30,Active,,DM,2025-07-01,1,1,/player/mahmoud-jaber-36438/,,EUR
+João Ferreira,St-Etienne,D,25,Portugal,,,,2029-06-30,Active,,RB,2025-08-06,1,1,/player/joao-ferreira-36972/,,EUR
+Jakob Breum,St-Etienne,F,22,Denmark,,,,2030-06-30,Active,,AM,2026-07-03,1,1,/player/jakob-breum-37942/,,EUR
+Irvin Cardona,St-Etienne,F,29,Malta,,,,2028-06-30,Active,,RW,2025-07-01,1,1,/player/irvin-cardona-35650/,,EUR
+Gautier Larsonneur,St-Etienne,GK,29,France,,,,2028-06-30,Active,,GK,2025-09-11,1,1,/player/gautier-larsonneur-35484/,,EUR
+Áron Csongvai,St-Etienne,M,25,Hungary,,,,2030-06-30,Active,,DM,2026-07-15,1,1,/player/aron-csongvai-36830/,,EUR
+Théo Leoni,Reims,M,26,Belgium,,,,2030-06-30,Active,,CM,2025-09-01,1,1,/player/theo-leoni-36637/,,EUR
+Sergio Akieme,Reims,D,28,Spain,,,,2028-06-30,Active,,LB,2024-02-01,1,1,/player/sergio-akieme-35780/,,EUR
+Daouda Guindo,Reims,D,23,Mali,,,,2031-06-30,Active,,LB,2026-07-01,1,1,/player/daouda-guindo-37543/,,EUR
+Julien Laporte,Montpellier,D,32,France,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/julien-laporte-34277/,,EUR
+Daylam Meddah,Montpellier,D,23,France,,,,2030-06-30,Active,,CB,2026-07-13,1,1,/player/daylam-meddah-37535/,,EUR
+Johann Lepenant,Nantes,M,23,France,,,,2029-06-30,Active,,DM,2025-07-01,1,1,/player/johann-lepenant-37551/,,EUR
+Tom Ritzy Hülsmann,Reims,GK,22,Germany,,,,2031-06-30,Active,,GK,2026-07-01,1,1,/player/tom-ritzy-hulsmann-38088/,,EUR
+Jonathan Fischer,Metz,GK,24,Denmark,,,,2029-06-30,Active,,GK,2025-07-29,1,1,/player/jonathan-fischer-37204/,,EUR
+Sohaib Naïr,St-Etienne,D,24,Algeria,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/sohaib-nair-37369/,,EUR
+Saïdou Sow,Nantes,D,24,Guinea,,,,2027-06-30,Loan,,CB,2026-08-07,1,1,/player/saidou-sow-37441/,,EUR
+Mory Gbane,Reims,M,25,Cote d'Ivoire,,,,2029-06-30,Active,,DM,2025-02-03,1,1,/player/mory-gbane-36885/,,EUR
+Abou Kanté,Laval,F,32,The Gambia,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/abou-kante-34557/,,EUR
+Frédéric Guilbert,Nantes,D,31,France,,,,2028-06-30,Active,,RB,2026-05-19,1,1,/player/frederic-guilbert-34692/,,EUR
+Francis Coquelin,Laval,M,35,France,,,,2027-06-30,Active,,DM,2026-07-06,1,1,/player/francis-coquelin-33371/,,EUR
+Tylel Tati,Nantes,D,18,France,,,,2030-06-30,Active,,CB,2026-04-02,1,1,/player/tylel-tati-39466/,,EUR
+Pape Meïssa Ba,Nancy,F,29,Senegal,,,,2028-06-30,Active,,CF,2026-09-01,1,1,/player/pape-meissa-ba-35615/,,EUR
+Armel Zohouri,Reims,D,25,Cote d'Ivoire,,,,2029-06-30,Active,,RB,2026-07-17,1,1,/player/armel-zohouri-36986/,,EUR
+Wilitty Younoussa,Nantes,M,24,Cameroon,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/wilitty-younoussa-37143/,,EUR
+Tom Ducrocq,Guingamp,M,27,France,,,,2029-06-30,Active,,DM,2026-07-30,1,1,/player/tom-ducrocq-36397/,,EUR
+Jean Ruiz,Metz,D,28,France,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/jean-ruiz-35891/,,EUR
+Steven Nzonzi,Dunkerque,M,37,France,,,,2027-06-30,Active,,DM,2026-07-31,1,1,/player/steven-nzonzi-32492/,,EUR
+Tuomas Ollila,Guingamp,D,26,Finland,,,,2027-06-30,Active,,LB,2026-08-27,1,1,/player/tuomas-ollila-36641/,,EUR
+Amin Cherni,Nantes,D,25,Tunisia,,,,2027-06-30,Loan,,LB,2026-09-01,1,1,/player/amin-cherni-37079/,,EUR
+Antoine Joujou,Nantes,F,23,France,,,,2029-06-30,Active,,LW,2026-08-21,1,1,/player/antoine-joujou-37692/,,EUR
+Junior Sambia,Clermont,D,29,Central African Republic,,,,2027-06-30,Active,,RB,2026-08-07,1,1,/player/junior-sambia-35315/,,EUR
+Théo Chennahi,Montpellier,M,21,France,,,,2030-06-30,Active,,CM,2026-10-22,1,1,/player/theo-chennahi-38389/,,EUR
+Augustine Boakye,St-Etienne,F,25,Ghana,,,,2028-06-30,Active,,AM,2024-07-13,1,1,/player/augustine-boakye-36833/,,EUR
+Alpha Sissoko,Montpellier,D,29,Mali,,,,2029-06-30,Active,,RB,2026-08-31,1,1,/player/alpha-sissoko-35496/,,EUR
+Tamar Svetlin,St-Etienne,M,25,Slovenia,,,,2030-06-30,Active,,DM,2026-08-10,1,1,/player/tamar-svetlin-37102/,,EUR
+Anthony Briançon,Pau,D,31,France,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/anthony-briancon-34666/,,EUR
+Aboubacar Lô,Laval,D,26,Senegal,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/aboubacar-lo-36527/,,EUR
+Kévin Cabral,Red Star,F,27,France,,,,2027-06-30,Active,,CF,2025-08-30,1,1,/player/kevin-cabral-36351/,,EUR
+Godson Kyeremeh,Red Star,F,26,France,,,,2027-06-30,Active,,RW,2026-09-01,1,1,/player/godson-kyeremeh-36691/,,EUR
+Yoann Salmier,Clermont,D,33,French Guiana,,,,2027-06-30,Active,,CB,2025-02-03,1,1,/player/yoann-salmier-33929/,,EUR
+Julio Tavarès,Dijon,F,37,Cape Verde,,,,2027-06-30,Active,,CF,2026-05-15,1,1,/player/julio-tavares-32466/,,EUR
+Kévin Pedro,St-Etienne,D,20,France,,,,2030-06-30,Active,,RB,2026-01-01,1,1,/player/kevin-pedro-38769/,,EUR
+Lucas Lavallée,St-Etienne,GK,23,France,,,,2027-06-30,Active,,GK,2026-07-29,1,1,/player/lucas-lavallee-37670/,,EUR
+Giorgi Abuashvili,Metz,F,23,Georgia,,,,2027-06-30,Loan,,LW,2026-07-07,1,1,/player/giorgi-abuashvili-37660/,,EUR
+Teddy Averlant,Guingamp,M,26,Gabon,,,,2029-06-30,Active,,RM,2026-07-01,1,1,/player/teddy-averlant-36435/,,EUR
+Rominigue Kouamé,Clermont,M,29,Mali,,,,2027-06-30,Active,,CM,2026-09-01,1,1,/player/rominigue-kouame-35416/,,EUR
+Jeovanni Dianganga,Guingamp,D,26,Belgium,,,,2029-06-30,Active,,CB,2026-07-29,1,1,/player/jeovanni-dianganga-36448/,,EUR
+Louicius Deedson,Sochaux,F,25,Haiti,,,,2029-06-30,Active,,RW,2026-08-27,1,1,/player/louicius-deedson-36933/,,EUR
+Victor Lobry,Sochaux,F,31,France,,,,2028-06-30,Active,,AM,2026-07-01,1,1,/player/victor-lobry-34866/,,EUR
+Vital Nsimba,Clermont,D,33,Democratic Republic of the Congo,,,,2027-06-30,Active,,LB,2026-07-06,1,1,/player/vital-nsimba-34158/,,EUR
+Simon Ngapandouetnbu,Montpellier,GK,23,Cameroon,,,,2028-06-30,Active,,GK,2025-08-07,1,1,/player/simon-ngapandouetnbu-37723/,,EUR
+Mickaël Barreto,Dijon,F,35,France,,,,2027-06-30,Active,,AM,2025-08-15,1,1,/player/mickael-barreto-33256/,,EUR
+Cristian Devenish,Metz,D,25,Colombia,,,,2029-06-30,Active,,CB,2026-07-31,1,1,/player/cristian-devenish-36916/,,EUR
+Boubacar Fofana,Sochaux,F,27,France,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/boubacar-fofana-36045/,,EUR
+Brandon Bokangu,Guingamp,F,26,Democratic Republic of the Congo,,,,2028-06-30,Active,,RW,2026-09-01,1,1,/player/brandon-bokangu-36504/,,EUR
+Jules Gaudin,Laval,D,26,France,,,,2027-06-30,Active,,LB,2026-07-01,1,1,/player/jules-gaudin-36655/,,EUR
+Maxence Prévot,Dunkerque,GK,29,France,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/maxence-prevot-35529/,,EUR
+Leonardo Buta,Red Star,D,24,Portugal,,,,2029-06-30,Active,,LB,2026-08-19,1,1,/player/leonardo-buta-37412/,,EUR
+Ben Old,St-Etienne,D,24,New Zealand,,,,2028-06-30,Active,,LB,2024-07-09,1,1,/player/ben-old-37481/,,EUR
+Chico Lamba,St-Etienne,D,23,Portugal,,,,2029-06-30,Active,,CB,2025-07-07,1,1,/player/chico-lamba-37690/,,EUR
+Alexis Sauvage,Reims,GK,34,France,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/alexis-sauvage-33541/,,EUR
+Quentin Bernard,Dijon,D,37,France,,,,2027-06-30,Active,,CB,2026-05-15,1,1,/player/quentin-bernard-32696/,,EUR
+Nachon Nsingi,Rodez,F,25,Belgium,,,,2029-06-30,Active,,CF,2026-08-17,1,1,/player/nachon-nsingi-37005/,,EUR
+Logan Ndenbe,Nancy,D,26,Belgium,,,,2029-06-30,Active,,LB,2026-07-01,1,1,/player/logan-ndenbe-36565/,,EUR
+Mathieu Michel,Montpellier,GK,35,France,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/mathieu-michel-33485/,,EUR
+Maxime Bernauer,St-Etienne,D,28,France,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/maxime-bernauer-35977/,,EUR
+Joshua Duffus,St-Etienne,F,21,Jamaica,,,,2029-06-30,Active,,CF,2025-08-13,1,1,/player/joshua-duffus-38503/,,EUR
+Yaya Fofana,Reims,M,22,Cote d'Ivoire,,,,2029-06-30,Active,,CM,2024-11-20,1,1,/player/yaya-fofana-38150/,,EUR
+Jordan Marié,Dijon,M,34,France,,,,2027-06-30,Active,,CM,2026-05-15,1,1,/player/jordan-marie-33510/,,EUR
+Mael Corboz,Grenoble,M,31,United States,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/mael-corboz-34583/,,EUR
+Martial Tia,Reims,F,19,Mali,,,,2030-06-30,Active,,AM,2025-11-04,1,1,/player/martial-tia-39041/,,EUR
+Quentin Braat,Rodez,GK,29,France,,,,2029-06-30,Active,,GK,2026-10-15,1,1,/player/quentin-braat-35617/,,EUR
+John Patrick,Reims,M,22,Ireland,,,,2029-06-30,Active,,CM,2025-01-15,1,1,/player/john-patrick-37888/,,EUR
+John Otomewo,Reims,M,19,Nigeria,,,,2027-06-30,Active,,DM,2026-07-16,1,1,/player/john-otomewo-39197/,,EUR
+Elie N'Tamon,Reims,D,22,Cote d'Ivoire,,,,2030-06-30,Active,,CB,2025-08-27,1,1,/player/elie-n-tamon-38099/,,EUR
+Edin Omeragic,Reims,GK,24,Switzerland,,,,2029-06-30,Active,,GK,2026-07-08,1,1,/player/edin-omeragic-37335/,,EUR
+Lorenzo Rajot,Pau,M,28,France,,,,2027-06-30,Active,,CM,2026-07-31,1,1,/player/lorenzo-rajot-35716/,,EUR
+Jessy Benet,Pau,M,31,France,,,,2029-06-30,Active,,CM,2026-07-15,1,1,/player/jessy-benet-34874/,,EUR
+Gaëtan Paquiez,Pau,D,32,France,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/gaetan-paquiez-34380/,,EUR
+Adrien Hunou,Clermont,F,32,France,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/adrien-hunou-34353/,,EUR
+Brice Maubleu,Pau,GK,36,France,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/brice-maubleu-32843/,,EUR
+Andy Pelmard,Clermont,D,26,Madagascar,,,,2027-06-30,Active,,CB,2023-07-12,1,1,/player/andy-pelmard-36597/,,EUR
+Abdel Hakim Abdallah,Pau,D,29,Comoros,,,,2029-06-30,Active,,LB,2026-08-21,1,1,/player/abdel-hakim-abdallah-35660/,,EUR
+Benjaloud Youssouf,Sochaux,D,32,Comoros,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/benjaloud-youssouf-34376/,,EUR
+Dylan Tavares,Sochaux,D,30,Cape Verde,,,,2027-06-30,Active,,LB,2025-07-01,1,1,/player/dylan-tavares-35307/,,EUR
+Zépiqueno Redmond,Annecy,F,20,Netherlands,,,,2027-06-30,Loan,,CF,2026-07-07,1,1,/player/zepiqueno-redmond-38890/,,EUR
+Kapit Djoco,Sochaux,F,30,France,,,,2027-06-30,Active,,CF,2025-07-15,1,1,/player/kapit-djoco-34951/,,EUR
+Kenji-Van Boto,Clermont,D,30,Madagascar,,,,2027-06-30,Active,,LB,2025-07-07,1,1,/player/kenji-van-boto-35131/,,EUR
+Luís Semedo,Clermont,F,23,Portugal,,,,2029-06-30,Active,,CF,2026-09-01,1,1,/player/luis-semedo-37844/,,EUR
+Lamine Diack,Nantes,M,25,Senegal,,,,2027-06-30,Active,,DM,2024-01-31,1,1,/player/lamine-diack-36845/,,EUR
+Mathis Clairicia,Sochaux,F,24,France,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/mathis-clairicia-37498/,,EUR
+Saad Agouzoul,Sochaux,D,29,Morocco,,,,2027-06-30,Active,,CB,2026-07-22,1,1,/player/saad-agouzoul-35652/,,EUR
+Yohan Demoncy,Sochaux,M,30,France,,,,2027-06-30,Active,,CM,2026-09-07,1,1,/player/yohan-demoncy-35162/,,EUR
+Nordine Kandil,Nancy,F,24,Morocco,,,,2028-06-30,Active,,LW,2026-08-09,1,1,/player/nordine-kandil-37195/,,EUR
+Ilyes Housni,Nancy,F,21,Morocco,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/ilyes-housni-38486/,,EUR
+Kadan Young,Annecy,F,20,England,,,,2027-06-30,Loan,,LW,2026-07-08,1,1,/player/kadan-young-38736/,,EUR
+Nicolas Pays,Montpellier,F,23,France,,,,2030-06-30,Active,,RW,2026-11-30,1,1,/player/nicolas-pays-37809/,,EUR
+Naoufel El Hannach,Montpellier,D,19,Morocco,,,,2027-06-30,Loan,,RB,2026-07-29,1,1,/player/naoufel-el-hannach-39058/,,EUR
+Laciné Megnan,Montpellier,F,16,France,,,,2029-06-30,Active,,CF,2026-10-22,1,1,/player/lacine-megnan-40244/,,EUR
+Yvann Maçon,Grenoble,D,27,Guadeloupe,,,,2027-06-30,Active,,RB,2026-09-01,1,1,/player/yvann-macon-36069/,,EUR
+Yohann Magnin,Grenoble,M,29,France,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/yohann-magnin-35602/,,EUR
+Pape Moussa Fall,Metz,F,22,Senegal,,,,2029-06-30,Active,,CF,2024-07-26,1,1,/player/pape-moussa-fall-38172/,,EUR
+Mamour Ndiaye,St-Etienne,GK,20,Senegal,,,,2030-06-30,Active,,GK,2026-07-10,1,1,/player/mamour-ndiaye-38647/,,EUR
+Morgan Bokele,Metz,F,22,Cameroon,,,,2028-06-30,Active,,LW,2024-02-01,1,1,/player/morgan-bokele-38059/,,EUR
+Nadir El Jamali,St-Etienne,F,19,France,,,,2029-06-30,Active,,AM,2026-08-11,1,1,/player/nadir-el-jamali-39189/,,EUR
+Gaëtan Robail,Dunkerque,F,32,France,,,,2027-06-30,Active,,LW,2026-09-06,1,1,/player/gaetan-robail-34343/,,EUR
+Lenny Vallier,Dunkerque,D,27,France,,,,2028-06-30,Active,,LB,2026-07-08,1,1,/player/lenny-vallier-36274/,,EUR
+Alexandre Olliero,Grenoble,GK,30,France,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/alexandre-olliero-35110/,,EUR
+Gaëtan Poussin,Red Star,GK,27,France,,,,2027-06-30,Active,,GK,2025-08-16,1,1,/player/gaetan-poussin-36173/,,EUR
+Mahamadou Diawara,Red Star,M,21,France,,,,2027-06-30,Loan,,CM,2026-09-01,1,1,/player/mahamadou-diawara-38400/,,EUR
+Samir Ben Brahim,Guingamp,M,23,France,,,,2029-06-30,Active,,RM,2026-07-01,1,1,/player/samir-ben-brahim-37618/,,EUR
+Donatien Gomis,Guingamp,D,31,Senegal,,,,2027-06-30,Active,,CB,2025-03-21,1,1,/player/donatien-gomis-34645/,,EUR
+Théo Guivarch,Clermont,GK,30,France,,,,2029-06-30,Active,,GK,2026-08-04,1,1,/player/theo-guivarch-35020/,,EUR
+Massamba N'Diaye,Clermont,GK,24,Senegal,,,,2028-06-30,Active,,GK,2023-08-03,1,1,/player/massamba-ndiaye-37172/,,EUR
+Amine Hemia,Guingamp,F,28,France,,,,2027-06-30,Active,,AM,2024-07-01,1,1,/player/amine-hemia-35817/,,EUR
+Dylan Louiserre,Guingamp,M,31,France,,,,2028-06-30,Active,,DM,2025-03-31,1,1,/player/dylan-louiserre-34732/,,EUR
+Jordan Morel,Dunkerque,M,23,France,,,,2029-06-30,Active,,CM,2026-07-21,1,1,/player/jordan-morel-37751/,,EUR
+Alexis Mirbach,Nantes,GK,21,France,,,,2030-06-30,Active,,GK,2026-05-20,1,1,/player/alexis-mirbach-38415/,,EUR
+Jahyann Pandore,Metz,F,18,France,,,,2030-06-30,Active,,LW,2026-07-24,1,1,/player/jahyann-pandore-39411/,,EUR
+Adel Lembezat,Dijon,F,28,France,,,,2029-06-30,Active,,AM,2026-10-13,1,1,/player/adel-lembezat-36040/,,EUR
+Christ-Owen Kouassi,Grenoble,D,23,Cote d'Ivoire,,,,2027-06-30,Loan,,RB,2026-09-01,1,1,/player/christ-owen-kouassi-37726/,,EUR
+Khalil Ayari,Dunkerque,F,21,Tunisia,,,,2027-06-30,Loan,,RW,2026-08-04,1,1,/player/khalil-ayari-38385/,,EUR
+Mehdi Jeannin,Sochaux,GK,35,Algeria,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/mehdi-jeannin-33348/,,EUR
+Yassine Benhattab,Nantes,F,23,France,,,,2028-06-30,Active,,RW,2024-08-30,1,1,/player/yassine-benhattab-37578/,,EUR
+Moha Ramos,Dunkerque,GK,26,Spain,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/moha-ramos-36629/,,EUR
+Believe Munongo,Metz,M,16,France,,,,2029-06-30,Active,,CM,2026-07-21,1,1,/player/believe-munongo-40140/,,EUR
+Mathieu Peybernes,Sochaux,D,35,France,,,,2027-06-30,Active,,CB,2025-06-12,1,1,/player/mathieu-peybernes-33167/,,EUR
+Théo Sainte-Luce,Montpellier,D,27,France,,,,2027-06-30,Active,,LB,2023-11-22,1,1,/player/theo-sainte-luce-36088/,,EUR
+Jonathan Mexique,Sochaux,M,31,Martinique,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/jonathan-mexique-34768/,,EUR
+Amine Salama,Reims,F,26,France,,,,2027-06-30,Active,,CF,2023-07-01,1,1,/player/amine-salama-36725/,,EUR
+Pierre Lemonnier,Red Star,D,33,France,,,,2027-06-30,Active,,CB,2025-02-03,1,1,/player/pierre-lemonnier-34156/,,EUR
+Benjamin Gomel,Sochaux,F,28,France,,,,2027-06-30,Active,,LW,2025-07-04,1,1,/player/benjamin-gomel-35929/,,EUR
+Pape Sy,Metz,GK,29,Senegal,,,,2029-06-30,Active,,GK,2026-09-24,1,1,/player/pape-sy-35552/,,EUR
+Julien Masson,Sochaux,M,28,France,,,,2027-06-30,Active,,DM,2025-07-01,1,1,/player/julien-masson-35964/,,EUR
+Jean-Tryfose Mambuku,Reims,D,18,Italy,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/jean-tryfose-mambuku-39637/,,EUR
+Damien Durand,Red Star,F,30,France,,,,2029-06-30,Active,,LW,2026-04-11,1,1,/player/damien-durand-34958/,,EUR
+Axel Bamba,Pau,D,27,Cote d'Ivoire,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/axel-bamba-36347/,,EUR
+Enzo Basilio,Nancy,GK,31,France,,,,2027-06-30,Active,,GK,2025-07-11,1,1,/player/enzo-basilio-34610/,,EUR
+Michel Mboula,Metz,D,23,Gabon,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/michel-mboula-37741/,,EUR
+Samuel Kotto,Reims,D,23,Cameroon,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/samuel-kotto-37867/,,EUR
+Egor Prutsev,Dunkerque,F,23,Russia,,,,2030-06-30,Active,,AM,2026-07-01,1,1,/player/egor-prutsev-37613/,,EUR
+Adrián Ortolá,Guingamp,GK,33,Spain,,,,2027-06-30,Active,,GK,2025-07-09,1,1,/player/adrian-ortola-34201/,,EUR
+Clément Vidal,Grenoble,D,26,France,,,,2029-06-30,Active,,CB,2026-06-26,1,1,/player/clement-vidal-36695/,,EUR
+Matthieu Huard,Red Star,D,28,France,,,,2027-06-30,Active,,LB,2025-07-30,1,1,/player/matthieu-huard-35924/,,EUR
+Erwin Koffi,Guingamp,D,31,France,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/erwin-koffi-34709/,,EUR
+Moussa Djitté,Grenoble,F,26,Senegal,,,,2027-06-30,Active,,CF,2025-09-03,1,1,/player/moussa-djitte-36437/,,EUR
+Paul Bellon,Dijon,M,26,France,,,,2029-06-30,Active,,DM,2026-11-04,1,1,/player/paul-bellon-36540/,,EUR
+Cyril Mandouki,Laval,M,35,Martinique,,,,2027-06-30,Active,,DM,2025-07-22,1,1,/player/cyril-mandouki-33471/,,EUR
+Julien Maggiotti,Laval,M,30,France,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/julien-maggiotti-34951/,,EUR
+Moïse Sahi Dion,Annecy,F,24,Cote d'Ivoire,,,,2029-06-30,Active,,CF,2026-02-02,1,1,/player/moise-sahi-dion-37245/,,EUR
+Thierno Baldé,Nancy,D,24,France,,,,2028-06-30,Active,,RB,2026-08-05,1,1,/player/thierno-balde-37417/,,EUR
+Mehdi Baaloudj,Rodez,F,25,Algeria,,,,2028-06-30,Active,,CF,2025-07-02,1,1,/player/mehdi-baaloudj-36924/,,EUR
+Kelian Nsona,Rodez,F,24,France,,,,2029-06-30,Active,,LW,2026-09-01,1,1,/player/kelian-nsona-37387/,,EUR
+Mamadou Samassa,Laval,GK,36,Mali,,,,2028-06-30,Active,,GK,2023-07-01,1,1,/player/mamadou-samassa-32920/,,EUR
+Mathys Tourraine,Pau,D,25,Morocco,,,,2028-06-30,Active,,RB,2026-07-30,1,1,/player/mathys-tourraine-36905/,,EUR
+Tom Pouilly,Pau,D,23,France,,,,2028-06-30,Active,,RB,2025-08-04,1,1,/player/tom-pouilly-37790/,,EUR
+Saîf-Eddine Khaoui,Red Star,F,31,Tunisia,,,,2027-06-30,Active,,AM,2025-07-01,1,1,/player/saif-eddine-khaoui-34816/,,EUR
+Hermann Esmel,Laval,M,27,France,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/hermann-esmel-36403/,,EUR
+Teddy Bouriaud,Laval,M,29,France,,,,2027-06-30,Active,,DM,2026-07-03,1,1,/player/teddy-bouriaud-35433/,,EUR
+Sam Sanna,Laval,M,27,France,,,,2029-06-30,Active,,DM,2025-03-06,1,1,/player/sam-sanna-36227/,,EUR
+Nicolas Saint-Ruf,Nancy,D,33,Guadeloupe,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/nicolas-saint-ruf-33901/,,EUR
+Jean Grillot,Clermont,D,20,France,,,,2028-06-30,Active,,CB,2026-08-05,1,1,/player/jean-grillot-38676/,,EUR
+Ivan M'Bahia,Clermont,D,21,Cote d'Ivoire,,,,2028-06-30,Active,,CB,2024-07-04,1,1,/player/ivan-m-bahia-38461/,,EUR
+Ethan Kena Kabeya,Clermont,D,20,Democratic Republic of the Congo,,,,2028-06-30,Active,,CB,2026-08-25,1,1,/player/ethan-kena-kabeya-38920/,,EUR
+Jovany Ikanga,Red Star,F,24,France,,,,2028-06-30,Active,,CF,2025-11-10,1,1,/player/jovany-ikanga-37339/,,EUR
+Christ Okou,Clermont,F,20,France,,,,2027-06-30,Loan,,CF,2026-07-29,1,1,/player/christ-okou-38744/,,EUR
+Ibou Sané,Metz,F,21,Senegal,,,,2028-06-30,Active,,CF,2023-07-22,1,1,/player/ibou-sane-38439/,,EUR
+Jean-Guy Akpa Akpro,Grenoble,F,21,France,,,,2027-06-30,Loan,,RW,2026-08-04,1,1,/player/jean-guy-akpa-akpro-38499/,,EUR
+Leonardo Cerri,Grenoble,F,23,Italy,,,,2029-06-30,Active,,CF,2026-08-03,1,1,/player/leonardo-cerri-37684/,,EUR
+Lucas Bernadou,Grenoble,M,25,France,,,,2027-06-30,Active,,CM,2026-01-19,1,1,/player/lucas-bernadou-36793/,,EUR
+Mamady Bangré,Grenoble,F,25,Burkina Faso,,,,2027-06-30,Active,,RW,2024-08-26,1,1,/player/mamady-bangre-37057/,,EUR
+Théo Borne,Grenoble,GK,24,France,,,,2027-06-30,Active,,GK,2026-08-01,1,1,/player/theo-borne-37452/,,EUR
+Ugo Bonnet,Grenoble,F,32,France,,,,2027-06-30,Active,,CF,2026-02-02,1,1,/player/ugo-bonnet-34229/,,EUR
+Aurélien Pelon,Grenoble,D,22,France,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/aurelien-pelon-38113/,,EUR
+Zé Leite,Grenoble,F,27,Portugal,,,,2027-06-30,Active,,RW,2026-07-09,1,1,/player/ze-leite-36404/,,EUR
+Florent Da Silva,Guingamp,M,23,France,,,,2030-06-30,Active,,CM,2026-07-09,1,1,/player/florent-da-silva-37713/,,EUR
+Souleymane Keita,Dunkerque,F,20,France,,,,2029-06-30,Active,,LW,2026-07-04,1,1,/player/souleymane-keita-38709/,,EUR
+Ousmane Touré,Dunkerque,D,21,France,,,,2027-06-30,Loan,,CB,2026-08-17,1,1,/player/ousmane-toure-38401/,,EUR
+Corentin Fatou,Laval,F,27,France,,,,2029-06-30,Active,,CF,2026-07-21,1,1,/player/corentin-fatou-36177/,,EUR
+Esteban Mouton,Laval,D,22,France,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/esteban-mouton-37874/,,EUR
+Opa Sangante,Dunkerque,D,35,Guinea-Bissau,,,,2027-06-30,Active,,CB,2026-06-19,1,1,/player/opa-sangante-33270/,,EUR
+Mathys Houdayer,Laval,F,21,France,,,,2028-06-30,Active,,CF,2026-01-01,1,1,/player/mathys-houdayer-38472/,,EUR
+William Bianda,Laval,D,26,France,,,,2027-06-30,Active,,CB,2024-07-10,1,1,/player/william-bianda-36646/,,EUR
+Abdourahmane Mbodji,Metz,F,18,Senegal,,,,2027-06-30,Active,,CF,2026-08-11,1,1,/player/abdourahmane-mbodji-39560/,,EUR
+Alassane Sy,Metz,M,21,Senegal,,,,2027-06-30,Active,,DM,2026-08-11,1,1,/player/alassane-sy-38385/,,EUR
+Nathan Mbala,Metz,F,18,Democratic Republic of the Congo,,,,2029-06-30,Active,,CF,2026-03-24,1,1,/player/nathan-mbala-39497/,,EUR
+Allan Linguet,Dunkerque,D,27,France,,,,2027-06-30,Active,,RB,2026-06-27,1,1,/player/allan-linguet-36389/,,EUR
+Alex Daho,Dunkerque,F,22,France,,,,2029-06-30,Active,,LW,2025-08-14,1,1,/player/alex-daho-37898/,,EUR
+Adrien Lebeau,Dunkerque,F,27,France,,,,2028-06-30,Active,,AM,2026-07-03,1,1,/player/adrien-lebeau-36349/,,EUR
+Daryll Benlahlou,Montpellier,F,20,Algeria,,,,2027-06-30,Loan,,CF,2026-07-21,1,1,/player/daryll-benlahlou-38860/,,EUR
+Everson Junior,Montpellier,M,22,France,,,,2028-07-30,Active,,DM,2025-08-15,1,1,/player/everson-junior-37932/,,EUR
+Grégory Ayem,Montpellier,F,20,France,,,,2029-06-30,Active,,AM,2026-07-21,1,1,/player/gregory-ayem-38729/,,EUR
+Yanis Barka,Dijon,F,28,France,,,,2028-06-30,Active,,SS,2026-07-03,1,1,/player/yanis-barka-35903/,,EUR
+Waly Diouf,Dijon,D,29,Senegal,,,,2027-06-30,Active,,CB,2025-07-29,1,1,/player/waly-diouf-35555/,,EUR
+Samy Chouchane,Dijon,M,22,Tunisia,,,,2028-06-30,Active,,CM,2026-08-24,1,1,/player/samy-chouchane-37869/,,EUR
+Paul Delecroix,Dijon,GK,37,France,,,,2027-06-30,Active,,GK,2026-03-11,1,1,/player/paul-delecroix-32430/,,EUR
+Moussa Faty,Dijon,D,26,France,,,,2028-06-30,Active,,LB,2026-07-01,1,1,/player/moussa-faty-36720/,,EUR
+Lenny Lacroix,Dijon,D,23,France,,,,2028-06-30,Active,,CB,2026-07-24,1,1,/player/lenny-lacroix-37658/,,EUR
+Ismaïl Bouleghcha,Dijon,D,23,Morocco,,,,2028-06-30,Active,,RB,2026-07-01,1,1,/player/ismail-bouleghcha-37599/,,EUR
+Hugo Vargas-Ríos,Dijon,M,31,France,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/hugo-vargas-rios-34640/,,EUR
+Yvan Djemba Mbappé,Montpellier,M,21,Cameroon,,,,2027-06-30,Active,,DM,2023-07-18,1,1,/player/yvan-djemba-mbappe-38456/,,EUR
+Jérémy Gélin,Nancy,M,29,France,,,,2027-06-30,Active,,DM,2025-11-21,1,1,/player/jeremy-gelin-35544/,,EUR
+Kouroufia Kébé,Nancy,M,20,France,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/kouroufia-kebe-38693/,,EUR
+Mamadou Fofana,Nancy,M,25,Mauritania,,,,2029-06-30,Active,,CM,2026-07-28,1,1,/player/mamadou-fofana-36786/,,EUR
+Ben-Chayeel Hamada,Dijon,M,23,Comoros,,,,2028-06-30,Active,,CM,2026-05-21,1,1,/player/ben-chayeel-hamada-37746/,,EUR
+Zakaria Fdaouch,Nancy,F,29,France,,,,2027-06-30,Active,,LW,2025-01-01,1,1,/player/zakaria-fdaouch-35500/,,EUR
+Ange Lago,Dijon,F,21,Cote d'Ivoire,,,,2029-06-30,Active,,CF,2026-08-29,1,1,/player/ange-lago-38348/,,EUR
+Dehmaine Tabibou,Nantes,M,21,France,,,,2030-06-30,Active,,CM,2025-07-09,1,1,/player/dehmaine-tabibou-38459/,,EUR
+Alexis Ntamack,Dijon,F,22,France,,,,2028-06-30,Active,,CF,2026-05-31,1,1,/player/alexis-ntamack-38181/,,EUR
+Malang Gomes,Nantes,M,21,France,,,,2027-06-30,Active,,DM,2025-07-01,1,1,/player/malang-gomes-38500/,,EUR
+Sacha Ziani,Nantes,M,23,France,,,,2027-06-30,Active,,DM,2022-01-01,1,1,/player/sacha-ziani-37840/,,EUR
+Sékou Doucouré,Nantes,D,21,Mali,,,,2029-06-30,Active,,CB,2026-05-21,1,1,/player/sekou-doucoure-38468/,,EUR
+Babacar Leye,Pau,F,26,France,,,,2029-06-30,Active,,CF,2026-07-07,1,1,/player/babacar-leye-36771/,,EUR
+Bilal Brahimi,Pau,F,26,France,,,,2027-06-30,Loan,,RW,2026-08-31,1,1,/player/bilal-brahimi-36613/,,EUR
+Hacène Benali,Pau,F,26,Algeria,,,,2027-06-30,Active,,CF,2026-07-31,1,1,/player/hacene-benali-36447/,,EUR
+Quentin Daubin,Pau,M,31,France,,,,2027-06-30,Active,,CM,2026-07-15,1,1,/player/quentin-daubin-34883/,,EUR
+Théo Epailly,Boulogne,F,27,France,,,,2027-06-30,Active,,LW,2026-08-11,1,1,/player/theo-epailly-36201/,,EUR
+Théo Brusco,Boulogne,D,26,France,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/theo-brusco-36484/,,EUR
+Samuel Renel,Red Star,M,24,Martinique,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/samuel-renel-37198/,,EUR
+Arone Gadou,Reims,F,17,France,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/arone-gadou-39832/,,EUR
+Mathieu Mion,Boulogne,D,26,France,,,,2027-06-30,Active,,LB,2026-09-01,1,1,/player/mathieu-mion-36771/,,EUR
+Tidiane Diarrassouba,Reims,F,18,France,,,,2028-06-30,Active,,RW,2025-06-20,1,1,/player/tidiane-diarrassouba-39689/,,EUR
+Benjamin Bešić,Boulogne,F,24,Bosnia-Herzegovina,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/benjamin-besic-37409/,,EUR
+Antonin Cartillier,Rodez,M,22,France,,,,2029-06-30,Active,,DM,2026-07-02,1,1,/player/antonin-cartillier-38161/,,EUR
+Damjan Pavlovic,Rodez,M,25,Serbia,,,,2029-06-30,Active,,DM,2026-07-14,1,1,/player/damjan-pavlovic-37081/,,EUR
+Jean Lambert Evan's,Rodez,D,27,France,,,,2027-06-30,Active,,LB,2025-08-06,1,1,/player/jean-lambert-evan-s-36146/,,EUR
+Mathis Touho,Rodez,F,21,France,,,,2029-06-30,Active,,LW,2026-07-02,1,1,/player/mathis-touho-38315/,,EUR
+Alexandre Pierre,Sochaux,GK,25,Haiti,,,,2028-06-30,Active,,GK,2025-12-03,1,1,/player/alexandre-pierre-36947/,,EUR
+Arthur Vitelli,Sochaux,D,26,France,,,,2027-06-30,Active,,CB,2024-07-09,1,1,/player/arthur-vitelli-36681/,,EUR
+Abdel Hbouch,Boulogne,F,27,France,,,,2027-06-30,Active,,AM,2026-07-09,1,1,/player/abdel-hbouch-36185/,,EUR
+Élie N'Gatta,Sochaux,D,20,Cote d'Ivoire,,,,2028-06-30,Active,,CB,2025-09-16,1,1,/player/elie-n-gatta-38763/,,EUR
+Landry Nomel,Sochaux,F,29,Cote d'Ivoire,,,,2027-06-30,Active,,LW,2026-07-17,1,1,/player/landry-nomel-35676/,,EUR
+François Lajugie,Annecy,D,30,France,,,,2029-06-30,Active,,CB,2026-06-29,1,1,/player/francois-lajugie-35095/,,EUR
+Florian Escales,Annecy,GK,30,France,,,,2028-06-30,Active,,GK,2025-05-22,1,1,/player/florian-escales-35098/,,EUR
+Marten-Chris Paalberg,St-Etienne,F,18,Estonia,,,,2030-06-30,Active,,CF,2026-11-10,1,1,/player/marten-chris-paalberg-39729/,,EUR
+Ahmed Kashi,Annecy,M,37,Algeria,,,,2027-06-30,Active,,DM,2025-05-10,1,1,/player/ahmed-kashi-32465/,,EUR
+Esteban Salles,Pau,GK,32,France,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/esteban-salles-34395/,,EUR
+Walid Bouabdeli,Nancy,F,26,France,,,,2027-06-30,Active,,AM,2025-05-11,1,1,/player/walid-bouabdeli-36740/,,EUR
+Nehemiah Fernandez,Nancy,D,21,France,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/nehemiah-fernandez-38332/,,EUR
+Gautier Ott,Guingamp,F,24,France,,,,2028-06-30,Active,,LW,2025-08-08,1,1,/player/gautier-ott-37263/,,EUR
+Idrissa Sabaly,Red Star,M,18,France,,,,2027-06-30,Loan,,DM,2025-12-04,1,1,/player/idrissa-sabaly-39409/,,EUR
+Yaël Mouanga,Montpellier,D,21,France,,,,2028-06-30,Active,,CB,2025-06-11,1,1,/player/yael-mouanga-38556/,,EUR
+Bradley Danger,Red Star,D,28,France,,,,2027-06-30,Active,,CB,2024-07-09,1,1,/player/bradley-danger-35824/,,EUR
+Sidi Cissé,Nancy,F,23,France,,,,2027-06-30,Active,,RW,2024-08-08,1,1,/player/sidi-cisse-37658/,,EUR
+Ylan El Hadary,Nancy,F,20,Madagascar,,,,2027-06-30,Loan,,LW,2026-08-27,1,1,/player/ylan-el-hadary-38948/,,EUR
+Ousmane Ba,Metz,GK,24,Senegal,,,,2027-06-30,Active,,GK,2025-09-10,1,1,/player/ousmane-ba-37413/,,EUR
+Sidi Bane,Laval,D,22,Senegal,,,,2028-06-30,Active,,CB,2026-02-02,1,1,/player/sidi-bane-38000/,,EUR
+Idris Mohamed,Metz,D,22,Comoros,,,,2030-06-30,Active,,CB,2026-07-24,1,1,/player/idris-mohamed-37950/,,EUR
+Édouard Soumah-Abbad,Metz,F,23,France,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/edouard-soumah-abbad-37711/,,EUR
+Alpha Touré,Metz,M,20,Senegal,,,,2028-06-30,Active,,DM,2024-07-12,1,1,/player/alpha-toure-38742/,,EUR
+Mathis Saka,Rodez,F,19,France,,,,2027-06-30,Loan,,AM,2026-08-31,1,1,/player/mathis-saka-38980/,,EUR
+Mathis Magnin,Rodez,D,24,Switzerland,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/mathis-magnin-37158/,,EUR
+Maïdine Douane,Clermont,F,24,Algeria,,,,2028-06-30,Active,,LW,2024-07-01,1,1,/player/maidine-douane-37491/,,EUR
+Teddy Bartouche,Guingamp,GK,29,Guadeloupe,,,,2027-06-30,Active,,GK,2025-06-27,1,1,/player/teddy-bartouche-35586/,,EUR
+Adrian Dabasse,Nancy,F,33,France,,,,2027-06-30,Active,,CF,2024-07-01,1,1,/player/adrian-dabasse-34177/,,EUR
+Matthéo Xantippe,Grenoble,D,24,France,,,,2029-06-30,Active,,LB,2026-07-17,1,1,/player/mattheo-xantippe-37357/,,EUR
+Issam Bouaoune,Nancy,M,23,Algeria,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/issam-bouaoune-37745/,,EUR
+Mouez Hassen,Red Star,GK,31,Tunisia,,,,2027-06-30,Active,,GK,2026-01-06,1,1,/player/mouez-hassen-34763/,,EUR
+Darly N'Landu,Guingamp,M,26,France,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/darly-n-landu-36721/,,EUR
+Bobby Allain,Grenoble,GK,34,France,,,,2027-06-30,Active,,GK,2023-08-08,1,1,/player/bobby-allain-33570/,,EUR
+Brandon Nsimba Ndezi,Dijon,M,26,France,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/brandon-nsimba-ndezi-36534/,,EUR
+Pascal Mozie,Annecy,M,18,Poland,,,,2029-06-30,Active,,DM,2026-07-16,1,1,/player/pascal-mozie-39574/,,EUR
+Nolan Ferro,Annecy,M,20,France,,,,2027-06-30,Active,,CM,2026-02-02,1,1,/player/nolan-ferro-38735/,,EUR
+Baptiste Mouazan,Grenoble,M,24,France,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/baptiste-mouazan-37161/,,EUR
+Thibault Delphis,Annecy,D,23,France,,,,2029-06-30,Active,,CB,2025-11-19,1,1,/player/thibault-delphis-37534/,,EUR
+Yanis Court,Laval,F,17,France,,,,2029-06-30,Active,,AM,2026-08-31,1,1,/player/yanis-court-39798/,,EUR
+Farouq Limouri,Grenoble,D,23,Netherlands,,,,2027-06-30,Active,,CB,2026-07-22,1,1,/player/farouq-limouri-37695/,,EUR
+Jonathan Do Marcolino,Annecy,D,20,Gabon,,,,2027-06-30,Active,,CB,2026-09-01,1,1,/player/jonathan-do-marcolino-38847/,,EUR
+Mohamed Koné,Annecy,M,19,Cote d'Ivoire,,,,2029-06-30,Active,,CM,2026-07-17,1,1,/player/mohamed-kone-39266/,,EUR
+Luan Gadegbeku,Pau,M,19,France,,,,2027-06-30,Loan,,CM,2026-08-12,1,1,/player/luan-gadegbeku-39154/,,EUR
+Dillon Hoogewerf,Grenoble,F,23,Netherlands,,,,2027-06-30,Active,,LW,2026-07-07,1,1,/player/dillon-hoogewerf-37679/,,EUR
+Lucas Margueron,Rodez,GK,25,France,,,,2028-06-30,Active,,GK,2025-07-14,1,1,/player/lucas-margueron-36934/,,EUR
+Loni Laurent,Rodez,D,25,France,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/loni-laurent-36998/,,EUR
+Kenny Nagera,Rodez,F,24,France,,,,2028-06-30,Active,,CF,2025-08-07,1,1,/player/kenny-nagera-37308/,,EUR
+Sakhalou Niakaté,Grenoble,D,20,France,,,,2027-06-30,Active,,RB,2026-07-11,1,1,/player/sakhalou-niakate-38674/,,EUR
+Jordan Mendes,Rodez,M,22,Cape Verde,,,,2028-06-30,Active,,DM,2025-07-01,1,1,/player/jordan-mendes-38053/,,EUR
+Jérémy Sebas,Pau,F,23,Martinique,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/jeremy-sebas-37725/,,EUR
+Esteban Marre,Annecy,D,22,France,,,,2028-06-30,Active,,RB,2026-07-01,1,1,/player/esteban-marre-37996/,,EUR
+Enzo Crombez,Rodez,GK,23,France,,,,2028-06-30,Active,,GK,2026-06-17,1,1,/player/enzo-crombez-37703/,,EUR
+Julien Kouadio,Annecy,D,26,Central African Republic,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/julien-kouadio-36425/,,EUR
+Cheick Doumbia,Rodez,D,21,Mali,,,,2027-06-30,Active,,LB,2024-08-08,1,1,/player/cheick-doumbia-38278/,,EUR
+Lassana Traoré,St-Etienne,D,19,Senegal,,,,2029-06-30,Active,,LB,2025-07-01,1,1,/player/lassana-traore-39208/,,EUR
+Paul Venot,Annecy,M,24,France,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/paul-venot-37171/,,EUR
+Chafik Gourichy,Laval,F,25,France,,,,2029-06-30,Active,,AM,2026-07-01,1,1,/player/chafik-gourichy-36804/,,EUR
+Théo Magnin,Red Star,D,23,Switzerland,,,,2028-06-30,Active,,RB,2026-02-01,1,1,/player/theo-magnin-37842/,,EUR
+Alexis Casadei,Annecy,M,21,France,,,,2029-06-30,Active,,CM,2026-07-07,1,1,/player/alexis-casadei-38344/,,EUR
+Julien Vetro,Sochaux,F,22,France,,,,2027-06-30,Active,,RW,2025-09-01,1,1,/player/julien-vetro-38040/,,EUR
+Arthur Lallias,Grenoble,F,23,France,,,,2029-06-30,Active,,SS,2026-01-15,1,1,/player/arthur-lallias-37793/,,EUR
+Yanel Zézé,Nantes,GK,18,France,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/yanel-zeze-39525/,,EUR
+Blondy Nna Noukeu,Boulogne,GK,25,Cameroon,,,,2027-06-30,Active,,GK,2026-01-17,1,1,/player/blondy-nna-noukeu-37151/,,EUR
+Strahinja Stojkovic,St-Etienne,D,19,Serbia,,,,2029-06-30,Active,,RB,2025-08-08,1,1,/player/strahinja-stojkovic-39149/,,EUR
+Soumaïla Sylla,Reims,GK,22,Guinea,,,,2029-06-30,Active,,GK,2026-06-16,1,1,/player/soumaila-sylla-38061/,,EUR
+Samba Diba,Grenoble,M,22,Senegal,,,,2028-06-30,Active,,DM,2025-01-31,1,1,/player/samba-diba-37979/,,EUR
+Guillaume Trani,Red Star,F,28,France,,,,2027-06-30,Active,,AM,2025-07-01,1,1,/player/guillaume-trani-35791/,,EUR
+Maël Debondt,Reims,D,19,Belgium,,,,2027-06-30,Active,,LB,2026-07-01,1,1,/player/mael-debondt-39213/,,EUR
+Mohamed Bechikh,Grenoble,F,21,Algeria,,,,2027-06-30,Active,,CF,2025-09-01,1,1,/player/mohamed-bechikh-38546/,,EUR
+Honoré Bayanginisa,Sochaux,M,21,Democratic Republic of the Congo,,,,2028-06-30,Active,,DM,2025-07-01,1,1,/player/honore-bayanginisa-38469/,,EUR
+Nordan Mukiele,Montpellier,F,20,France,,,,2027-06-30,Loan,,RW,2026-08-01,1,1,/player/nordan-mukiele-38760/,,EUR
+Clément Billemaz,Annecy,M,27,France,,,,2027-06-30,Active,,LM,2025-07-03,1,1,/player/clement-billemaz-36060/,,EUR
+Thibault Rambaud,Annecy,F,29,France,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/thibault-rambaud-35539/,,EUR
+Ange Loic N'Gatta,Grenoble,D,22,Cote d'Ivoire,,,,2028-06-30,Active,,RB,2025-07-01,1,1,/player/ange-loic-n-gatta-37966/,,EUR
+Nesta Zahui,Grenoble,D,23,France,,,,2029-06-30,Active,,RB,2026-07-18,1,1,/player/nesta-zahui-37685/,,EUR
+Layousse Samb,Laval,D,25,Senegal,,,,2028-06-30,Active,,LB,2025-10-07,1,1,/player/layousse-samb-36824/,,EUR
+Ludéric Etonde,Boulogne,F,26,France,,,,2027-06-30,Active,,CF,2026-09-01,1,1,/player/luderic-etonde-36768/,,EUR
+Steven Luyambula,Rodez,D,23,France,,,,2029-06-30,Active,,RB,2026-07-30,1,1,/player/steven-luyambula-37538/,,EUR
+Antoine Kerriou,Boulogne,D,23,France,,,,2028-06-30,Active,,CB,2026-01-31,1,1,/player/antoine-kerriou-37854/,,EUR
+Lenny Sylla,Reims,F,19,France,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/lenny-sylla-39046/,,EUR
+David Oduro,Annecy,D,20,Ghana,,,,2028-06-30,Active,,LB,2026-08-22,1,1,/player/david-oduro-38880/,,EUR
+Ilija Despotovic,Red Star,F,18,Switzerland,,,,2027-06-30,Active,,CF,2026-09-01,1,1,/player/ilija-despotovic-39457/,,EUR
+Axel Guéguin,Montpellier,F,21,France,,,,2028-06-30,Active,,RW,2026-07-10,1,1,/player/axel-gueguin-38435/,,EUR
+Noam Obougou,Nancy,F,20,France,,,,2027-06-30,Loan,,CF,2026-08-12,1,1,/player/noam-obougou-38791/,,EUR
+Elydjah Mendy,Nancy,D,26,Guinea-Bissau,,,,2028-06-30,Active,,CB,2025-08-27,1,1,/player/elydjah-mendy-36599/,,EUR
+Geoffrey Lembet,Nancy,GK,37,Central African Republic,,,,2027-06-30,Active,,GK,2026-07-31,1,1,/player/geoffrey-lembet-32409/,,EUR
+Florian Bianchini,Clermont,F,25,France,,,,2027-06-30,Loan,,RW,2026-09-01,1,1,/player/florian-bianchini-37067/,,EUR
+Adam Baallal,St-Etienne,M,19,Morocco,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/adam-baallal-39140/,,EUR
+Enzo Cantero,Clermont,F,21,France,,,,2028-06-30,Active,,RW,2025-06-26,1,1,/player/enzo-cantero-38487/,,EUR
+El Hadj Koné,Clermont,D,20,Cote d'Ivoire,,,,2029-06-30,Active,,LB,2026-02-25,1,1,/player/el-hadj-kone-38841/,,EUR
+Abdellah Baallal,Clermont,M,21,Morocco,,,,2027-06-30,Active,,CM,2025-12-10,1,1,/player/abdellah-baallal-38298/,,EUR
+Souleymane Basse,Pau,D,22,Senegal,,,,2028-06-30,Active,,LB,2026-01-21,1,1,/player/souleymane-basse-37931/,,EUR
+Cheick Konaté,Red Star,M,21,Cote d'Ivoire,,,,2027-06-30,Active,,DM,2024-08-01,1,1,/player/cheick-konate-38581/,,EUR
+Côme Bianay Balcot,Red Star,D,21,France,,,,2027-06-30,Loan,,RB,2026-09-01,1,1,/player/come-bianay-balcot-38485/,,EUR
+Dylan Durivaux,Red Star,D,25,France,,,,2027-06-30,Active,,CB,2024-07-25,1,1,/player/dylan-durivaux-37060/,,EUR
+Elyaz Zidane,Red Star,D,20,France,,,,2027-06-30,Active,,CB,2026-07-04,1,1,/player/elyaz-zidane-38712/,,EUR
+Islamdine Halifa,Red Star,M,21,France,,,,2027-06-30,Active,,DM,2025-08-24,1,1,/player/islamdine-halifa-38341/,,EUR
+Josué Escartin,Red Star,D,23,France,,,,2027-06-30,Active,,CB,2024-08-11,1,1,/player/josue-escartin-37701/,,EUR
+Hafiz Umar Ibrahim,Reims,F,20,Nigeria,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/hafiz-umar-ibrahim-38706/,,EUR
+Jonas Martin,Boulogne,M,36,France,,,,2027-06-30,Active,,DM,2025-09-14,1,1,/player/jonas-martin-32972/,,EUR
+Demba Thiam,Boulogne,D,36,France,,,,2027-06-30,Active,,RB,2026-06-08,1,1,/player/demba-thiam-32844/,,EUR
+Hermann Tebily,Rodez,F,24,France,,,,2028-06-30,Active,,CF,2025-07-30,1,1,/player/hermann-tebily-37280/,,EUR
+Hamza Kadamani,Metz,F,16,Luxembourg,,,,2029-06-30,Active,,LW,2026-07-25,1,1,/player/hamza-kadamani-40069/,,EUR
+Trévis Dago,Laval,F,21,France,,,,2029-06-30,Active,,CF,2026-01-01,1,1,/player/trevis-dago-38373/,,EUR
+Enzo Mayilla,Dunkerque,F,20,France,,,,2029-06-30,Active,,CF,2026-07-20,1,1,/player/enzo-mayilla-38719/,,EUR
+Joseph Mangondo,Metz,F,21,France,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/joseph-mangondo-38570/,,EUR
+Bram Lagae,Dunkerque,D,22,Belgium,,,,2028-06-30,Active,,CB,2026-01-23,1,1,/player/bram-lagae-38000/,,EUR
+Ryan Ponti,Rodez,M,28,Madagascar,,,,2027-06-30,Active,,LM,2025-07-01,1,1,/player/ryan-ponti-35968/,,EUR
+Jérémy Hatchi,Montpellier,F,21,Guadeloupe,,,,2027-06-30,Loan,,LW,2026-09-01,1,1,/player/jeremy-hatchi-38516/,,EUR
+Adrien Pinot,Boulogne,D,25,France,,,,2027-06-30,Active,,CB,2026-06-03,1,1,/player/adrien-pinot-37017/,,EUR
+Paul Eymard,St-Etienne,M,18,France,,,,2028-06-30,Active,,CM,2026-01-05,1,1,/player/paul-eymard-39452/,,EUR
+Julien Boyer,Boulogne,D,28,France,,,,2027-06-30,Active,,LB,2025-06-11,1,1,/player/julien-boyer-35895/,,EUR
+Kevin Kamdem,Montpellier,GK,20,Cameroon,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/kevin-kamdem-38747/,,EUR
+César Obongo,Dijon,D,20,Congo,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/cesar-obongo-38908/,,EUR
+Jasser Chamakh,Guingamp,M,22,France,,,,2028-06-30,Active,,LM,2026-07-01,1,1,/player/jasser-chamakh-37883/,,EUR
+Nabil Homssa,Montpellier,M,24,France,,,,2028-06-30,Active,,CM,2026-01-30,1,1,/player/nabil-homssa-37370/,,EUR
+Mattéo Veillon,Annecy,D,24,France,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/matteo-veillon-37316/,,EUR
+Tom Saettel,Pau,F,21,France,,,,2027-06-30,Active,,LW,2026-07-01,1,1,/player/tom-saettel-38522/,,EUR
+Royce Openda,Pau,F,24,Gabon,,,,2028-06-30,Active,,RW,2026-07-01,1,1,/player/royce-openda-37367/,,EUR
+Antoine Larose,Annecy,F,33,France,,,,2027-06-30,Active,,RW,2025-06-30,1,1,/player/antoine-larose-33997/,,EUR
+Joël Matondo,Guingamp,M,21,France,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/joel-matondo-38379/,,EUR
+Alexis Lefebvre,Pau,F,23,France,,,,2029-06-30,Active,,RW,2026-07-02,1,1,/player/alexis-lefebvre-37762/,,EUR
+Stanislas Kielt,Guingamp,F,24,France,,,,2029-06-30,Active,,CF,2025-08-27,1,1,/player/stanislas-kielt-37222/,,EUR
+Tanguy Ahile,Guingamp,M,21,France,,,,2029-06-30,Active,,DM,2026-05-07,1,1,/player/tanguy-ahile-38237/,,EUR
+Albin Demouchy,Guingamp,D,24,France,,,,2027-06-30,Active,,CB,2025-05-22,1,1,/player/albin-demouchy-37407/,,EUR
+Sacha Lima,Annecy,D,22,France,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/sacha-lima-38210/,,EUR
+Ethan Cortes,Sochaux,F,19,France,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/ethan-cortes-39262/,,EUR
+Vimoj Muntu Wa Mungu,Guingamp,D,21,France,,,,2029-06-30,Active,,LB,2026-07-01,1,1,/player/vimoj-muntu-wa-mungu-38275/,,EUR
+Romain Da Silva,Grenoble,M,22,Portugal,,,,2027-06-30,Active,,DM,-,1,1,/player/romain-da-silva-38002/,,EUR
+Sonny Duflos,Boulogne,M,31,France,,,,2027-06-30,Active,,CM,2025-06-11,1,1,/player/sonny-duflos-34858/,,EUR
+Octave Joly,Rodez,M,23,France,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/octave-joly-37515/,,EUR
+Raphaël Lipinski,Rodez,D,24,France,,,,2028-06-30,Active,,CB,2025-06-18,1,1,/player/raphael-lipinski-37467/,,EUR
+Viktor Dzodic,Montpellier,GK,19,Serbia,,,,2028-06-30,Active,,GK,2025-09-17,1,1,/player/viktor-dzodic-39036/,,EUR
+Wilfried Ndollo,Montpellier,D,21,Cameroon,,,,2028-06-30,Active,,RB,2026-07-01,1,1,/player/wilfried-ndollo-38546/,,EUR
+Pape Malick Dieng,Dunkerque,F,22,Senegal,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/pape-malick-dieng-37949/,,EUR
+Maxime Hautbois,Laval,GK,35,France,,,,2028-06-30,Active,,GK,2026-05-26,1,1,/player/maxime-hautbois-33241/,,EUR
+Yanis Issoufou,Montpellier,F,19,France,,,,2028-06-30,Active,,LW,2025-07-01,1,1,/player/yanis-issoufou-39018/,,EUR
+Mattéo Commaret,Laval,D,24,France,,,,2028-06-30,Active,,CB,2025-07-04,1,1,/player/matteo-commaret-37258/,,EUR
+Florian Rombogouera,Dijon,F,20,France,,,,2027-06-30,Active,,LW,2025-02-26,1,1,/player/florian-rombogouera-38768/,,EUR
+Noah Fatar,Boulogne,F,24,France,,,,2027-06-30,Active,,LW,2025-07-31,1,1,/player/noah-fatar-37302/,,EUR
+Alan Mondesir,Annecy,F,22,France,,,,2027-06-30,Active,,LW,2026-07-01,1,1,/player/alan-mondesir-37916/,,EUR
+Alessio Beaudouin,Laval,M,21,France,,,,2027-06-30,Active,,DM,2026-07-01,1,1,/player/alessio-beaudouin-38472/,,EUR
+Marie-Gaël Mukanya,Sochaux,F,23,Democratic Republic of the Congo,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/marie-gael-mukanya-37672/,,EUR
+Ylan Aka,Dijon,M,19,France,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/ylan-aka-39063/,,EUR
+Ibrahim Coulibaly,Clermont,D,20,France,,,,2028-06-30,Active,,RB,2025-07-01,1,1,/player/ibrahim-coulibaly-38693/,,EUR
+Corentin Issanchou,Rodez,F,21,France,,,,2027-06-30,Active,,AM,2025-07-01,1,1,/player/corentin-issanchou-38516/,,EUR
+Idriss Planeix,Guingamp,D,19,France,,,,2027-06-30,Active,,CB,2024-02-01,1,1,/player/idriss-planeix-39097/,,EUR
+Dylan Vangi,Rodez,D,21,France,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/dylan-vangi-38572/,,EUR
+Franck Atoen,Dunkerque,M,20,Cameroon,,,,2027-06-30,Loan,,DM,2026-07-03,1,1,/player/franck-atoen-38919/,,EUR
+Ethan Clavreul,Laval,F,20,France,,,,2029-06-30,Active,,LW,2025-08-19,1,1,/player/ethan-clavreul-38897/,,EUR
+Amadou Samoura,Guingamp,F,22,France,,,,2029-06-30,Active,,LW,2026-01-13,1,1,/player/amadou-samoura-37946/,,EUR
+Théna Massock,Dunkerque,M,18,France,,,,2030-06-30,Active,,DM,2026-06-28,1,1,/player/thena-massock-39343/,,EUR
+Thomas Callens,Annecy,GK,27,France,,,,2028-06-30,Active,,GK,2025-07-03,1,1,/player/thomas-callens-36044/,,EUR
+Noah Marec,Guingamp,GK,22,France,,,,2027-06-30,Active,,GK,2025-05-23,1,1,/player/noah-marec-38224/,,EUR
+Axel Bargain,Dijon,D,20,France,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/axel-bargain-38732/,,EUR
+Yannis Nahounou,Nancy,D,22,France,,,,2028-06-30,Active,,CB,2025-08-12,1,1,/player/yannis-nahounou-38123/,,EUR
+Yanis Kouini,Nancy,GK,22,Morocco,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/yanis-kouini-38008/,,EUR
+Victor Mayela,Dunkerque,D,22,Democratic Republic of the Congo,,,,2028-06-30,Active,,CB,2025-09-01,1,1,/player/victor-mayela-38099/,,EUR
+Ousmane Diop,Clermont,F,21,Senegal,,,,2027-06-30,Active,,RW,2024-08-19,1,1,/player/ousmane-diop-38513/,,EUR
+Yanis Dahalani,Rodez,M,21,France,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/yanis-dahalani-38406/,,EUR
+Yuliwes Bellache,Clermont,M,23,Algeria,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/yuliwes-bellache-37528/,,EUR
+Abdelmajid Djae,Dijon,F,21,Comoros,,,,2027-06-30,Active,,LW,2024-07-01,1,1,/player/abdelmajid-djae-38506/,,EUR
+Emmanuel Louisir,Annecy,D,20,France,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/emmanuel-louisir-38834/,,EUR
+Ylann Marie-Rose,Dijon,GK,18,France,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/ylann-marie-rose-39680/,,EUR
+Mohamed Sylla,Rodez,D,22,France,,,,2027-06-30,Active,,CB,2026-08-24,1,1,/player/mohamed-sylla-38016/,,EUR
+Mamadou Sidibé,Laval,D,21,Guinea,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/mamadou-sidibe-38401/,,EUR
+Chafik El Hansar,Nancy,M,21,France,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/chafik-el-hansar-38455/,,EUR
+Yanis Delaveau,Nancy,M,19,Algeria,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/yanis-delaveau-38966/,,EUR
+Dalangunypole Gomis,Sochaux,D,22,France,,,,2027-06-30,Loan,,CB,2026-07-06,1,1,/player/dalangunypole-gomis-38166/,,EUR
+Nolan Binet,Boulogne,M,22,France,,,,2027-06-30,Active,,DM,2025-07-01,1,1,/player/nolan-binet-38067/,,EUR
+Arthylio Nadé,Dunkerque,F,19,Cote d'Ivoire,,,,2029-06-30,Active,,CF,2026-09-01,1,1,/player/arthylio-nade-39160/,,EUR
+Enzo Tacafred,Nancy,D,21,France,,,,2028-06-30,Active,,RB,2026-01-09,1,1,/player/enzo-tacafred-38450/,,EUR
+Zayon Chtaï-Telamio,Guingamp,F,19,Tunisia,,,,2028-06-30,Active,,LW,2026-07-31,1,1,/player/zayon-chtai-telamio-39004/,,EUR
+Adam Yahi,Annecy,F,21,France,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/adam-yahi-38276/,,EUR
+Maedine Makhloufi,Dunkerque,D,21,Algeria,,,,2029-06-30,Active,,LB,2026-01-13,1,1,/player/maedine-makhloufi-38401/,,EUR
+Souleymane Fofana,Annecy,F,20,Cote d'Ivoire,,,,2030-06-30,Active,,AM,2026-09-01,1,1,/player/souleymane-fofana-38840/,,EUR
+Lenny Dziki Loussilaho,Dunkerque,D,21,Congo,,,,2028-06-30,Active,,RB,2025-08-08,1,1,/player/lenny-dziki-loussilaho-38477/,,EUR
+Rony Mimb Baheng,Pau,D,21,Cameroon,,,,2029-06-30,Active,,CB,2026-07-08,1,1,/player/rony-mimb-baheng-38464/,,EUR
+Anass Benyahya,Dijon,D,22,Morocco,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/anass-benyahya-38040/,,EUR
+Martin Lecolier,Boulogne,F,23,France,,,,2028-06-30,Active,,CF,2026-01-01,1,1,/player/martin-lecolier-37796/,,EUR
+Axel Dodote,Pau,D,19,France,,,,2027-06-30,Loan,,CB,2026-07-21,1,1,/player/axel-dodote-39100/,,EUR
+Yanis Benchaouch,Red Star,GK,20,Morocco,,,,2027-06-30,Active,,GK,2026-07-16,1,1,/player/yanis-benchaouch-38817/,,EUR
+Alpha Diallo,Laval,F,20,France,,,,2029-06-30,Active,,AM,2026-09-01,1,1,/player/alpha-diallo-38773/,,EUR
+Arthur Saintorens,Clermont,F,21,France,,,,2029-06-30,Active,,CF,2026-07-07,1,1,/player/arthur-saintorens-38418/,,EUR
+Héliohdino Tavares,Nancy,D,21,France,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/heliohdino-tavares-38274/,,EUR
+Kemo Cissé,Red Star,F,29,France,,,,2027-06-30,Active,,RW,2024-05-13,1,1,/player/kemo-cisse-35414/,,EUR
+Cheikh Fall,Pau,M,22,Senegal,,,,2028-06-30,Active,,CM,2025-08-19,1,1,/player/cheikh-fall-38042/,,EUR
+Jérémie Matumona,Guingamp,D,20,France,,,,2029-06-30,Active,,RB,2025-07-01,1,1,/player/jeremie-matumona-38871/,,EUR
+Joël-Emmanuel Coulibaly,Nancy,M,19,France,,,,2030-06-30,Active,,CM,2026-07-28,1,1,/player/joel-emmanuel-coulibaly-39213/,,EUR
+Mohamed-Amine Bouchenna,Clermont,F,20,France,,,,2027-06-30,Active,,RW,2023-08-16,1,1,/player/mohamed-amine-bouchenna-38883/,,EUR
+Joffrey Bultel,Boulogne,M,26,France,,,,2027-06-30,Active,,DM,2024-06-04,1,1,/player/joffrey-bultel-36599/,,EUR
+Allan Ackra,Clermont,M,22,France,,,,2027-06-30,Active,,CM,2024-07-01,1,1,/player/allan-ackra-38038/,,EUR
+Matéo Gonzalez,Annecy,GK,20,France,,,,2028-06-30,Active,,GK,2026-07-05,1,1,/player/mateo-gonzalez-38612/,,EUR
+Aleksandr Guboglo,Reims,D,19,Canada,,,,2027-06-30,Loan,,RB,2026-07-23,1,1,/player/aleksandr-guboglo-39161/,,EUR
+Aurélien Platret,Boulogne,M,23,France,,,,2027-06-30,Active,,RM,2025-07-01,1,1,/player/aurelien-platret-37672/,,EUR
+Kilyan Jusseron-Veniere,Annecy,F,20,France,,,,2028-06-30,Active,,AM,2024-12-19,1,1,/player/kilyan-jusseron-veniere-38947/,,EUR
+Kyllian Gasnier,Pau,F,24,France,,,,2027-06-30,Active,,AM,2024-08-22,1,1,/player/kyllian-gasnier-37437/,,EUR
+Oscar Lenne,Boulogne,D,19,France,,,,2027-06-30,Active,,LB,2026-07-01,1,1,/player/oscar-lenne-38969/,,EUR
+Louis Siliadin,Boulogne,D,24,France,,,,2027-06-30,Active,,LB,2025-07-01,1,1,/player/louis-siliadin-37185/,,EUR
+Ibrahim Koné,Boulogne,GK,36,Guinea,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/ibrahim-kone-32847/,,EUR
+Abdoulaye Mbaye,Pau,F,20,Senegal,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/abdoulaye-mbaye-38625/,,EUR
+Azamat Uriev,Boulogne,GK,22,France,,,,2027-06-30,Active,,GK,2025-06-14,1,1,/player/azamat-uriev-38134/,,EUR
+Julien Astic,Clermont,M,21,France,,,,2028-06-30,Active,,DM,2026-02-25,1,1,/player/julien-astic-38431/,,EUR
+Aymane Nassiri,Boulogne,F,21,France,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/aymane-nassiri-38369/,,EUR
+Xavier Lenogue,Boulogne,GK,29,Martinique,,,,2028-06-30,Active,,GK,2026-06-04,1,1,/player/xavier-lenogue-35426/,,EUR
+Hugo Barbier,Nancy,M,21,France,,,,2029-06-30,Active,,DM,2026-01-13,1,1,/player/hugo-barbier-38252/,,EUR
+Zakaria Ztouti,Nancy,F,19,France,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/zakaria-ztouti-39010/,,EUR
+Mouhamed Sissokho,Dunkerque,GK,21,Senegal,,,,2028-06-30,Active,,GK,2025-11-27,1,1,/player/mouhamed-sissokho-38373/,,EUR
+Maxime Adam,Pau,GK,23,France,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/maxime-adam-37734/,,EUR
+Lucas Rakotozafy,Pau,D,19,Madagascar,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/lucas-rakotozafy-39156/,,EUR
+Kenzo Noël,Nancy,GK,20,France,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/kenzo-noel-38926/,,EUR
+Jonathan Kapenga,Boulogne,D,22,France,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/jonathan-kapenga-38002/,,EUR
+Zoran Moco,Boulogne,D,23,Guadeloupe,,,,2028-06-30,Active,,RB,2026-02-01,1,1,/player/zoran-moco-37799/,,EUR
+Sohan Paillard,Boulogne,M,22,France,,,,2027-06-30,Active,,RM,2025-07-01,1,1,/player/sohan-paillard-37927/,,EUR
+Matys Donavin,Clermont,D,19,France,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/matys-donavin-39043/,,EUR
+Esteban Riou,Annecy,D,19,France,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/esteban-riou-38989/,,EUR

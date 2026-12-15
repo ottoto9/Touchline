@@ -1,0 +1,874 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Lionel Messi,Inter Miami,F,39,Argentina,441325,22948908,26008762,2028-12-31,Active,3059854,RW,2025-10-23,1,0,/player/lionel-messi-31952/,480769,USD
+Robert Lewandowski,Chicago Fire,F,38,Poland,282448,14687301,17909327,2028-06-30,Active,3222027,CF,2026-07-13,1,0,/player/robert-lewandowski-32376/,307692,USD
+Antoine Griezmann,Orlando City,F,35,France,184355,9586441,12794800,2028-06-30,Active,3208359,SS,2026-07-13,1,0,/player/antoine-griezmann-33318/,200832,USD
+Heung-min Son,LA FC,F,34,South Korea,183040,9518059,10237831,2027-12-31,Active,719771,LW,2025-08-06,1,0,/player/heung-min-son-33793/,199399,USD
+Breel Embolo,Atlanta United,F,29,Switzerland,171940,8940894,9924393,2030-06-30,Active,983498,CF,2026-08-23,1,0,/player/breel-embolo-35475/,187308,USD
+Rodrigo De Paul,Inter Miami,M,32,Argentina,133616,6948011,8893454,2029-12-31,Active,1945443,CM,2026-01-26,1,0,/player/rodrigo-de-paul-34478/,145558,USD
+Miguel Almirón,Atlanta United,F,32,Paraguay,106907,5559143,7225234,2027-12-31,Active,1666091,RW,2025-01-31,1,0,/player/miguel-almiron-34375/,116462,USD
+Hirving Lozano,LA Galaxy,F,31,Mexico,105918,5507738,8567592,2026-12-31,Loan,3059854,LW,2026-08-07,1,0,/player/hirving-lozano-34910/,115385,USD
+Allan Saint-Maximin,Charlotte FC,F,29,France,100255,5213257,6608367,2029-06-30,Active,1395110,LW,2026-07-13,1,0,/player/allan-saint-maximin-35501/,109215,USD
+Emil Forsberg,NY Red Bulls,F,34,Sweden,95415,4961554,5540440,2026-12-31,Active,578886,LW,2024-01-31,1,0,/player/emil-forsberg-33534/,103942,USD
+Sam Surridge,Nashville SC,F,28,England,93208,4846809,5446235,2028-06-30,Active,599425,CF,2026-02-21,1,0,/player/sam-surridge-36004/,101538,USD
+Riqui Puig,LA Galaxy,M,27,Spain,90472,4704526,5316975,2027-12-31,Active,612449,CM,2024-05-31,1,0,/player/riqui-puig-36385/,98558,USD
+Thomas Müller,Vancouver Whitecaps,F,37,Germany,88265,4589785,4729774,2027-06-30,Active,139988,SS,2026-09-29,1,0,/player/thomas-muller-32764/,96154,USD
+Jonathan Bamba,Chicago Fire,F,30,Cote d'Ivoire,88265,4589782,5123854,2027-12-31,Active,534072,LW,2025-01-31,1,0,/player/jonathan-bamba-35150/,96154,USD
+Carles Gil,NE Revolution,F,33,Spain,79439,4130803,4545796,2028-06-30,Active,414992,AM,2026-02-02,1,0,/player/carles-gil-33930/,86538,USD
+Denis Bouanga,LA FC,F,31,Gabon,70612,3671825,4533985,2028-12-31,Active,862160,LW,2024-03-08,1,0,/player/denis-bouanga-34649/,76923,USD
+Brais Méndez,Columbus Crew,F,29,Spain,70612,3671825,4773373,2029-06-30,Active,1101548,AM,2026-07-13,1,0,/player/brais-mendez-35437/,76923,USD
+Hany Mukhtar,Nashville SC,F,31,Germany,70612,3671825,4967674,2027-12-31,Active,1295849,AM,2026-09-17,1,0,/player/hany-mukhtar-34779/,76923,USD
+Kévin Denkey,FC Cincinnati,F,25,Togo,67081,3488234,3497414,2028-12-31,Active,9180,CF,2025-01-31,1,0,/player/kevin-denkey-36860/,73077,USD
+Aleksey Miranchuk,Atlanta United,F,30,Russia,67081,3488234,4668213,2027-12-31,Active,1179979,AM,2024-07-30,1,0,/player/aleksey-miranchuk-34989/,73077,USD
+Timo Werner,San Jose Earthquakes,F,30,Germany,66002,3432121,3917873,2028-06-30,Active,485752,CF,2026-01-29,1,0,/player/timo-werner-35130/,71901,USD
+Rafael Navarro,St. Louis City,F,26,Brazil,65316,3396438,4546087,2030-12-31,Active,1149648,CF,2026-09-02,1,0,/player/rafael-navarro-36630/,71154,USD
+Nicolás Fernández Mercau,NYC FC,F,26,Argentina,64433,3350540,3350540,2029-12-31,Active,,CF,2025-07-24,1,0,/player/nicolas-fernandez-mercau-36536/,70192,USD
+Miles Robinson,FC Cincinnati,D,29,United States,61786,3212847,3625927,2027-12-31,Active,413080,CB,2025-09-10,1,0,/player/miles-robinson-35503/,67308,USD
+Ryan Gauld,Vancouver Whitecaps,F,30,Scotland,61786,3212847,3373489,2027-12-31,Active,160642,AM,2024-01-25,1,0,/player/ryan-gauld-35049/,67308,USD
+Eduard Löwen,San Jose Earthquakes,M,29,Germany,61601,3203262,3370373,2028-06-30,Active,167111,CM,2026-08-26,1,0,/player/eduard-lowen-35458/,67107,USD
+Joseph Paintsil,LA Galaxy,F,28,Ghana,61009,3172457,4132639,2027-12-31,Active,960182,LW,2024-02-21,1,0,/player/joseph-paintsil-35827/,66462,USD
+Facundo Torres,Austin,F,26,Uruguay,59314,3084333,4043598,2030-06-30,Active,959264,RW,2026-01-26,1,0,/player/facundo-torres-36629/,64615,USD
+Brandon Vazquez,Austin,F,27,United States,59138,3075154,3398070,2028-12-31,Active,322917,CF,2025-01-31,1,0,/player/brandon-vazquez-36082/,64423,USD
+Jack Harrison,NE Revolution,F,29,England,57372,2983358,3350540,2030-06-30,Active,367183,LW,2026-07-26,1,0,/player/jack-harrison-35389/,62500,USD
+Dejan Joveljić,Seattle Sounders,F,27,Serbia,56742,2950574,3391744,2030-06-30,Active,441170,CF,2026-08-25,1,0,/player/dejan-joveljic-36379/,61813,USD
+Josh Sargent,Toronto FC,F,26,United States,56666,2946640,4833652,2031-06-30,Active,1887012,CF,2026-02-27,1,0,/player/josh-sargent-36576/,61731,USD
+Evander,FC Cincinnati,F,28,Brazil,56490,2937460,4347818,2027-12-31,Active,1410358,AM,2025-02-17,1,0,/player/evander-35955/,61538,USD
+Eric-Maxim Choupo-Moting,NY Red Bulls,F,37,Cameroon,56490,2937460,3240998,2026-12-31,Active,303538,CF,2025-01-01,1,0,/player/eric-maxim-choupo-moting-32590/,61538,USD
+Philip Zinckernagel,Chicago Fire,F,31,Denmark,56490,2937460,3499973,2028-06-30,Active,562513,RW,2026-09-02,1,0,/player/philip-zinckernagel-34684/,61538,USD
+André Luiz,Sporting KC,F,24,Brazil,52959,2753869,3046391,2031-06-30,Active,292522,RW,2026-08-18,1,0,/player/andre-luiz-37310/,57692,USD
+Anders Dreyer,San Diego FC,F,28,Denmark,52591,2734746,3269073,2029-12-31,Active,534327,RW,2026-01-14,1,0,/player/anders-dreyer-35917/,57292,USD
+Germán Berterame,Inter Miami,F,27,Mexico,49428,2570278,3510448,2029-06-30,Active,940171,CF,2026-01-30,1,0,/player/german-berterame-36112/,53846,USD
+Santiago Rodríguez,Columbus Crew,F,26,Uruguay,49075,2551919,3577031,2030-06-30,Active,1025112,AM,2026-09-02,1,0,/player/santiago-rodriguez-36533/,53462,USD
+Pep Biel,Charlotte FC,F,30,Spain,48987,2547329,2768155,2027-12-31,Active,220826,AM,2026-01-26,1,0,/player/pep-biel-35313/,53365,USD
+Wessam Abou Ali,Columbus Crew,F,27,Palestine,48987,2547329,3315429,2027-12-31,Active,768100,CF,2025-07-26,1,0,/player/wessam-abou-ali-36164/,53365,USD
+David Costa,Portland Timbers,F,25,Portugal,48104,2501431,3144000,2028-12-31,Active,642569,AM,2025-02-17,1,0,/player/david-costa-36896/,52404,USD
+Alexis Sánchez,CF Montreal,F,37,Chile,46604,2423405,2721740,2027-06-30,Active,298336,SS,2026-08-11,1,0,/player/alexis-sanchez-32496/,50769,USD
+Roman Bürki,St. Louis City,GK,35,Switzerland,44133,2294891,2524380,2027-12-31,Active,229489,GK,2025-10-18,1,0,/player/roman-burki-33191/,48077,USD
+Liel Abada,Charlotte FC,F,24,Israel,44133,2294891,2431207,2026-12-31,Active,136317,RW,2024-03-07,1,0,/player/liel-abada-37167/,48077,USD
+Petar Musa,FC Dallas,F,28,Croatia,43250,2248993,2643714,2027-12-31,Active,394721,CF,2024-02-01,1,0,/player/petar-musa-35858/,47115,USD
+Bénie Traoré,NYC FC,F,23,Cote d'Ivoire,42367,2203095,2303153,2030-06-30,Active,100058,LW,2026-07-13,1,0,/player/benie-traore-37590/,46154,USD
+Jordan Morris,Seattle Sounders,F,31,United States,41705,2168672,2177851,2027-12-31,Active,9180,CF,2023-01-19,1,0,/player/jordan-morris-34633/,45433,USD
+Mateusz Bogusz,Houston Dynamo,F,25,Poland,41485,2157194,2314212,2028-06-30,Active,157018,AM,2026-01-29,1,0,/player/mateusz-bogusz-37125/,45192,USD
+Carlo Holse,St. Louis City,F,27,Denmark,40602,2111299,2397113,2028-12-31,Active,285813,AM,2026-07-28,1,0,/player/carlo-holse-36313/,44231,USD
+Elias Achouri,San Diego FC,F,27,Tunisia,40602,2111299,2417412,2029-06-30,Active,306113,LW,2026-07-24,1,0,/player/elias-achouri-36201/,44231,USD
+Kristoffer Velde,Portland Timbers,F,26,Norway,40249,2092940,2778654,2028-12-31,Active,685713,LW,2025-08-13,1,0,/player/kristoffer-velde-36412/,43846,USD
+Djordje Mihailovic,Toronto FC,F,27,United States,40234,2092178,2596168,2028-12-31,Active,503989,AM,2025-08-07,1,0,/player/djordje-mihailovic-36109/,43830,USD
+Morgan Guilavogui,Real Salt Lake,F,28,Guinea,38837,2019504,2042912,2029-06-30,Active,23408,RW,2026-02-03,1,0,/player/morgan-guilavogui-35864/,42308,USD
+Albert Rusnák,Seattle Sounders,F,32,Slovakia,38837,2019504,2072269,2026-12-31,Active,52765,AM,2025-01-09,1,0,/player/albert-rusnak-34522/,42308,USD
+João Klauss,LA Galaxy,F,29,Brazil,38616,2008029,2675843,2026-12-31,Active,667813,CF,2026-01-27,1,0,/player/joao-klauss-35490/,42067,USD
+Tai Baribo,DC United,F,28,Israel,37071,1927708,2156279,2030-06-30,Active,228571,CF,2025-12-17,1,0,/player/tai-baribo-35810/,40385,USD
+Paxten Aaronson,Colorado Rapids,F,23,United States,35306,1835913,2045264,2030-12-31,Active,209352,AM,2025-08-21,1,0,/player/paxten-aaronson-37859/,38462,USD
+Cristian Espinoza,Nashville SC,F,31,Argentina,34570,1797664,2151292,2028-12-31,Active,353628,RW,2026-01-09,1,0,/player/cristian-espinoza-34792/,37660,USD
+Thiago Martins,NYC FC,D,31,Brazil,31775,1652321,2076417,2026-12-31,Active,424096,CB,2025-12-01,1,0,/player/thiago-martins-34775/,34615,USD
+Morgan Whittaker,Colorado Rapids,F,25,England,31775,1652321,1852436,2030-06-30,Active,200114,RW,2026-09-02,1,0,/player/morgan-whittaker-36898/,34615,USD
+Marcus Ingvartsen,San Diego FC,F,30,Denmark,31775,1652321,1652321,2027-12-31,Active,,CF,2025-01-31,1,0,/player/marcus-ingvartsen-35068/,34615,USD
+Sergio Reguilón,Inter Miami,D,29,Spain,30010,1560526,1652321,2027-12-31,Active,91796,LB,2026-01-26,1,0,/player/sergio-reguilon-35415/,32692,USD
+Cristian Roldán,Seattle Sounders,M,31,United States,29039,1510038,1621111,2027-12-31,Active,111073,CM,2023-01-19,1,0,/player/cristian-roldan-34853/,31635,USD
+Jesús Ferreira,Seattle Sounders,F,25,United States,28937,1504718,1728454,2027-12-31,Active,223736,CF,2025-01-08,1,0,/player/jesus-ferreira-36884/,31523,USD
+Lewis Morgan,Toronto FC,F,29,Scotland,28936,1504668,1715209,2026-12-31,Active,210541,LW,2026-09-02,1,0,/player/lewis-morgan-35338/,31522,USD
+Matt Miazga,FC Cincinnati,D,31,United States,28933,1504530,1504530,2026-12-31,Active,,CB,2025-11-26,1,0,/player/matt-miazga-34899/,31519,USD
+Myrto Uzuni,Austin,F,31,Albania,28245,1468730,2115889,2027-12-31,Active,647159,LW,2025-01-31,1,0,/player/myrto-uzuni-34850/,30769,USD
+Martín Ojeda,Orlando City,F,27,Argentina,28245,1468730,1632310,2029-06-30,Active,163580,AM,2025-11-17,1,0,/player/martin-ojeda-36126/,30769,USD
+Marco Pašalić,Orlando City,F,25,Croatia,28245,1468730,1515240,2027-12-31,Active,46510,RW,2025-02-05,1,0,/player/marco-pasalic-36783/,30769,USD
+Vincent Janssen,Portland Timbers,F,32,Netherlands,27803,1445781,1603985,2028-06-30,Active,158204,CF,2026-07-29,1,0,/player/vincent-janssen-34500/,30288,USD
+Elias Saad,Nashville SC,F,26,Tunisia,27803,1445781,1585540,2027-06-30,Loan,139759,LW,2026-07-16,1,0,/player/elias-saad-36521/,30288,USD
+Lyle Foster,Houston Dynamo,F,26,South Africa,27539,1432012,1642407,2027-06-30,Loan,210396,CF,2026-09-02,1,0,/player/lyle-foster-36772/,30000,USD
+Damion Downs,St. Louis City,F,22,United States,27539,1432012,1509120,2027-06-30,Loan,77108,CF,2026-09-02,1,0,/player/damion-downs-38174/,30000,USD
+Guilherme,Houston Dynamo,F,31,Brazil,26984,1403162,1767277,2028-06-30,Active,364115,LW,2026-01-26,1,0,/player/guilherme-34802/,29396,USD
+Obinna Nwobodo,FC Cincinnati,M,29,Nigeria,26480,1376934,1697966,2027-12-31,Active,321031,DM,2025-05-15,1,0,/player/obinna-nwobodo-35398/,28846,USD
+Leonardo Campana,NE Revolution,F,26,Ecuador,26391,1372337,1484634,2027-12-31,Active,112296,CF,2024-12-19,1,0,/player/leonardo-campana-36731/,28750,USD
+Luca de la Torre,Charlotte FC,M,28,United States,25727,1337817,1479587,2029-06-30,Active,141770,CM,2026-01-26,1,0,/player/luca-de-la-torre-35938/,28027,USD
+Angus Gunn,San Jose Earthquakes,GK,30,Scotland,25677,1335209,1486171,2030-06-30,Active,150963,GK,2026-07-13,1,0,/player/angus-gunn-35086/,27972,USD
+Tyler Boyd,LA FC,F,31,United States,25244,1312678,1317267,2026-12-31,Active,4590,LW,2026-01-14,1,0,/player/tyler-boyd-34698/,27500,USD
+Hannes Wolf,NYC FC,F,27,Austria,24714,1285139,1386114,2027-12-31,Active,100975,RW,2024-01-31,1,0,/player/hannes-wolf-36266/,26923,USD
+Kelvin Yeboah,Minnesota United,F,26,Italy,24008,1248421,1434490,2027-12-31,Active,186070,CF,2024-07-27,1,0,/player/kelvin-yeboah-36652/,26154,USD
+Matt Turner,NE Revolution,GK,32,United States,23676,1231154,1398222,2026-12-31,Loan,167068,GK,2026-07-13,1,0,/player/matt-turner-34509/,25792,USD
+Júnior Alonso,Atlanta United,D,33,Paraguay,23302,1211702,1554406,2029-06-30,Active,342703,CB,2026-07-13,1,0,/player/junior-alonso-34009/,25385,USD
+Sam Adekugbe,Vancouver Whitecaps,D,31,Canada,22949,1193343,1274123,2026-12-31,Active,80780,LB,2023-08-02,1,0,/player/sam-adekugbe-34715/,25000,USD
+Prince Osei Owusu,CF Montreal,F,29,Ghana,22949,1193343,1219964,2028-06-30,Active,26621,CF,2025-01-13,1,0,/player/prince-osei-owusu-35437/,25000,USD
+Dániel Sallói,Toronto FC,F,30,Hungary,22949,1193343,1233121,2026-12-31,Active,39778,LW,2026-02-19,1,0,/player/daniel-salloi-35265/,25000,USD
+Kai Wagner,Philadelphia Union,D,29,Germany,22949,1193343,1507730,2029-06-30,Active,314387,LB,2026-07-17,1,0,/player/kai-wagner-35476/,25000,USD
+Lucas Halter,Houston Dynamo,D,26,Brazil,22331,1161218,1300672,2030-06-30,Active,139453,CB,2026-01-26,1,0,/player/lucas-halter-36648/,24327,USD
+Talles Magno,NYC FC,F,24,Brazil,22066,1147445,1253010,2027-12-31,Active,105565,LW,2021-05-18,1,0,/player/talles-magno-37433/,24038,USD
+James Sands,NYC FC,M,26,United States,22066,1147445,1210555,2030-06-30,Active,63109,DM,2026-06-18,1,0,/player/james-sands-36713/,24038,USD
+Enea Mihaj,Atlanta United,D,28,Albania,21448,1115317,1429258,2028-12-31,Active,313941,CB,2025-07-24,1,0,/player/enea-mihaj-35981/,23365,USD
+Julian Gressel,Minnesota United,M,32,United States,21254,1105224,1105224,2026-12-31,Active,,RM,2025-04-29,1,0,/player/julian-gressel-34319/,23154,USD
+Leo Walta,LA FC,F,23,Finland,21184,1101548,1101548,2026-12-31,Loan,,AM,2026-08-31,1,0,/player/leo-walta-37796/,23077,USD
+André Franco,Chicago Fire,F,28,Portugal,21184,1101548,1199559,2028-06-30,Active,98011,AM,2026-01-26,1,0,/player/andre-franco-35897/,23077,USD
+Rob Holding,Colorado Rapids,D,30,England,21184,1101548,1101548,2026-12-31,Active,,CB,2025-08-03,1,0,/player/rob-holding-34962/,23077,USD
+Louis Munteanu,DC United,F,24,Romania,21007,1092368,1500032,2029-06-30,Active,407664,CF,2026-01-26,1,0,/player/louis-munteanu-37423/,22885,USD
+Justen Glad,Real Salt Lake,D,29,United States,20301,1055650,1220882,2027-12-31,Active,165232,CB,2026-12-04,1,0,/player/justen-glad-35489/,22115,USD
+Tomás Chancalay,Minnesota United,F,27,Argentina,20301,1055650,1169821,2028-06-30,Active,114171,LW,2025-12-26,1,0,/player/tomas-chancalay-36161/,22115,USD
+Jackson Yueill,NE Revolution,M,29,United States,20144,1047468,1047468,2027-12-31,Active,,CM,2024-12-18,1,0,/player/jackson-yueill-35508/,21944,USD
+Walker Zimmerman,Toronto FC,D,33,United States,20124,1046470,1567903,2028-06-30,Active,521433,CB,2026-01-02,1,0,/player/walker-zimmerman-34108/,21923,USD
+Cheikh Sabaly,Vancouver Whitecaps,F,27,Senegal,19579,1018097,1298658,2029-06-30,Active,280560,LW,2026-02-05,1,0,/player/cheikh-sabaly-36223/,21329,USD
+Zack Steffen,Colorado Rapids,GK,31,United States,19418,1009752,1009752,2026-12-31,Active,,GK,2024-01-31,1,0,/player/zack-steffen-34791/,21154,USD
+Lasse Berg Johnsen,Sporting KC,M,27,Norway,19418,1009752,1093515,2028-06-30,Active,83764,CM,2026-02-18,1,0,/player/lasse-berg-johnsen-36390/,21154,USD
+Teenage Hadebe,FC Cincinnati,D,30,Zimbabwe,19065,991393,1129086,2026-12-31,Active,137693,CB,2025-11-26,1,0,/player/teenage-hadebe-34959/,20769,USD
+Emmanuel Sabbi,Vancouver Whitecaps,F,28,United States,19065,991393,1071943,2027-12-31,Active,80551,RW,2025-02-11,1,0,/player/emmanuel-sabbi-35788/,20769,USD
+Brian White,Vancouver Whitecaps,F,30,United States,18800,977623,977623,2027-12-31,Active,,CF,2025-02-26,1,0,/player/brian-white-35098/,20481,USD
+Steven Alzate,Atlanta United,M,28,Colombia,18751,975040,1264106,2030-12-31,Active,289065,CM,2025-08-04,1,0,/player/steven-alzate-36046/,20427,USD
+Marco Delgado,LA FC,M,31,United States,18624,968444,968444,2028-12-31,Active,,CM,2025-01-22,1,0,/player/marco-delgado-34835/,20288,USD
+Mathías Laborda,Vancouver Whitecaps,D,26,Uruguay,18536,963854,1095696,2026-12-31,Active,131841,CB,2025-12-08,1,0,/player/mathias-laborda-36418/,20192,USD
+Dániel Gazdag,NE Revolution,F,30,Hungary,18006,936315,1058883,2027-06-30,Active,122567,AM,2026-09-01,1,0,/player/daniel-gazdag-35126/,19615,USD
+Andre Blake,Philadelphia Union,GK,35,Jamaica,17653,917956,1084336,2027-12-31,Active,166380,GK,2026-12-08,1,0,/player/andre-blake-33198/,19231,USD
+Cédric Bakambu,San Diego FC,F,35,Democratic Republic of the Congo,17653,917956,132339,2026-12-31,Active,-785617,CF,2026-09-02,1,0,/player/cedric-bakambu-33339/,19231,USD
+Pedro de la Vega,Seattle Sounders,F,25,Argentina,17653,917956,1265862,2027-12-31,Active,347905,RW,2024-01-31,1,0,/player/pedro-de-la-vega-36929/,19231,USD
+Paul Arriola,Seattle Sounders,F,31,United States,17653,917956,1048765,2027-12-31,Active,130809,RW,2025-01-13,1,0,/player/paul-arriola-34735/,19231,USD
+Paulo Díaz,Atlanta United,D,32,Chile,17653,917956,1211702,2028-06-30,Active,293746,CB,2026-07-14,1,0,/player/paulo-diaz-34571/,19231,USD
+Andrés Cubas,Vancouver Whitecaps,M,30,Paraguay,17653,917956,1058709,2028-06-30,Active,140753,DM,2026-02-24,1,0,/player/andres-cubas-35207/,19231,USD
+Gonzalo Tapia,Columbus Crew,F,24,Chile,17653,917956,1055037,2027-05-31,Loan,137081,CF,2026-08-05,1,0,/player/gonzalo-tapia-37305/,19231,USD
+Alexandru Mățan,St. Louis City,F,27,Romania,17653,917956,1032701,2029-12-31,Active,114745,AM,2026-07-21,1,0,/player/alexandru-matan-36401/,19231,USD
+Bongokuhle Hlongwane,Minnesota United,F,26,South Africa,17653,917956,1048765,2027-12-31,Active,130809,RW,2024-11-27,1,0,/player/bongokuhle-hlongwane-36697/,19231,USD
+Keaton Parks,NYC FC,M,29,United States,17653,917956,1037291,2026-12-31,Active,119334,DM,2024-01-19,1,0,/player/keaton-parks-35648/,19231,USD
+Tim Ream,Charlotte FC,D,38,United States,17653,917956,1035225,2026-12-31,Active,117269,CB,2024-08-07,1,0,/player/tim-ream-32055/,19231,USD
+José Caicedo,Portland Timbers,M,24,Colombia,17653,917956,986811,2030-06-30,Active,68855,DM,2026-03-12,1,0,/player/jose-caicedo-37399/,19231,USD
+Maurice Malone,Minnesota United,F,26,Germany,17653,917956,970463,2030-06-30,Active,52507,CF,2026-08-24,1,0,/player/maurice-malone-36755/,19231,USD
+Jeppe Tverskov,San Diego FC,M,33,Denmark,17653,917956,1006692,2027-12-31,Active,88736,DM,2025-10-24,1,0,/player/jeppe-tverskov-34040/,19231,USD
+Sergi Roberto,LA Galaxy,M,34,Spain,17653,917956,1065594,2028-06-30,Active,147638,CM,2026-08-08,1,0,/player/sergi-roberto-33641/,19231,USD
+Tristan Blackmon,Vancouver Whitecaps,D,30,United States,17212,895007,895007,2030-06-30,Active,,CB,2026-02-25,1,0,/player/tristan-blackmon-35289/,18750,USD
+Jack Elliott,Chicago Fire,D,31,England,16956,881707,967778,2028-06-30,Active,86071,CB,2026-09-17,1,0,/player/jack-elliott-34936/,18471,USD
+Shapi Suleymanov,Sporting KC,F,26,Russia,16770,872058,977649,2026-12-31,Active,105591,RW,2025-02-03,1,0,/player/shapi-suleymanov-36510/,18269,USD
+Youssef Maziz,Colorado Rapids,F,28,France,16770,872051,964484,2028-12-31,Active,92433,AM,2026-07-31,1,0,/player/youssef-maziz-35970/,18269,USD
+Kyogo Furuhashi,LA Galaxy,F,31,Japan,16271,846068,1015638,2031-06-30,Active,169569,CF,2026-07-21,1,0,/player/kyogo-furuhashi-34719/,17725,USD
+Sam Vines,San Diego FC,D,27,United States,15888,826161,837635,2026-12-31,Loan,11474,LB,2026-09-02,1,0,/player/sam-vines-36311/,17308,USD
+Yeimar Gómez Andrade,Seattle Sounders,D,34,Colombia,15888,826161,901892,2026-12-31,Active,75731,CB,2025-11-25,1,0,/player/yeimar-gomez-andrade-33785/,17308,USD
+Cade Cowell,NY Red Bulls,F,22,United States,15888,826161,1085483,2026-12-31,Loan,259323,LW,2026-01-26,1,0,/player/cade-cowell-37908/,17308,USD
+Joaquín Pereyra,Minnesota United,M,27,Argentina,15888,826161,999654,2028-12-31,Active,173494,CM,2025-10-23,1,0,/player/joaquin-pereyra-36130/,17308,USD
+Harry Toffolo,Charlotte FC,D,31,England,15888,826161,936315,2028-12-31,Active,110155,LB,2025-08-05,1,0,/player/harry-toffolo-34930/,17308,USD
+Saba Lobjanidze,Real Salt Lake,F,31,Georgia,15888,826161,916809,2026-12-31,Active,90648,LW,2026-07-13,1,0,/player/saba-lobjanidze-34686/,17308,USD
+Patrick Schulte,Columbus Crew,GK,25,United States,15888,826161,947407,2027-12-31,Active,121246,GK,2025-02-17,1,0,/player/patrick-schulte-36963/,17308,USD
+Jack Maher,Nashville SC,D,26,United States,15888,826161,913795,2027-12-31,Active,87635,CB,2022-11-16,1,0,/player/jack-maher-36461/,17308,USD
+Alhassan Yusuf,NE Revolution,M,26,Nigeria,15888,826161,913652,2027-12-31,Active,87491,CM,2024-08-12,1,0,/player/alhassan-yusuf-36725/,17308,USD
+Casemiro,Inter Miami,M,34,Brazil,15817,822493,3247611,2027-06-30,Active,2425118,DM,2026-07-22,1,0,/player/casemiro-33657/,17231,USD
+DeJuan Jones,San Jose Earthquakes,D,29,United States,15746,818813,824551,2027-12-31,Active,5737,LB,2025-04-22,1,0,/player/dejuan-jones-35605/,17154,USD
+Niklas Dorsch,Toronto FC,M,28,Germany,15711,816985,1013326,2031-06-30,Active,196341,DM,2026-07-28,1,0,/player/niklas-dorsch-35810/,17115,USD
+Sean Johnson,DC United,GK,37,United States,15596,810991,810991,2027-06-30,Active,,GK,2025-12-23,1,0,/player/sean-johnson-32659/,16990,USD
+Dave Romney,San Jose Earthquakes,D,33,United States,15585,810441,883418,2026-12-31,Active,72978,CB,2024-12-09,1,0,/player/dave-romney-34132/,16978,USD
+Artur,Houston Dynamo,M,30,Brazil,15446,803215,879750,2027-12-31,Active,76535,DM,2026-12-07,1,0,/player/artur-35135/,16827,USD
+Richie Laryea,Toronto FC,D,31,Canada,15446,803212,1114801,2027-12-31,Active,311589,RB,2026-11-24,1,0,/player/richie-laryea-34706/,16827,USD
+André Gomes,Columbus Crew,M,33,Portugal,15446,803212,892202,2027-06-30,Active,88990,CM,2026-02-19,1,0,/player/andre-gomes-34180/,16827,USD
+Andreas Hanche-Olsen,Chicago Fire,D,29,Norway,15358,798622,853699,2031-06-30,Active,55077,CB,2026-09-01,1,0,/player/andreas-hanche-olsen-35447/,16731,USD
+Alexander Aravena,Portland Timbers,F,24,Chile,15131,786820,942108,2026-12-31,Loan,155288,LW,2026-02-25,1,0,/player/alexander-aravena-37505/,16484,USD
+Loïc Williams,Colorado Rapids,D,24,Spain,15067,783502,893657,2030-06-30,Active,110155,CB,2026-07-13,1,0,/player/loic-williams-37263/,16414,USD
+Eric Bailly,Columbus Crew,D,32,Cote d'Ivoire,15005,780263,865289,2027-06-30,Active,85026,CB,2026-07-17,1,0,/player/eric-bailly-34436/,16346,USD
+Moisés Mosquera,Sporting KC,D,25,Colombia,15005,780263,849110,2031-06-30,Active,68847,CB,2026-07-13,1,0,/player/moises-mosquera-37035/,16346,USD
+Henry Kessler,Charlotte FC,D,28,United States,15005,780263,886310,2026-12-31,Active,106047,CB,2026-01-29,1,0,/player/henry-kessler-35971/,16346,USD
+Cole Bassett,Portland Timbers,F,25,United States,15005,780263,780263,2027-12-31,Active,,AM,2026-02-02,1,0,/player/cole-bassett-37100/,16346,USD
+Facundo Mura,Inter Miami,D,27,Argentina,15005,780263,942626,2029-06-30,Active,162364,RB,2026-01-26,1,0,/player/facundo-mura-36242/,16346,USD
+Marcelo Saracchi,Houston Dynamo,D,28,Uruguay,15005,780259,870625,2029-06-30,Active,90365,LB,2026-08-11,1,0,/player/marcelo-saracchi-35908/,16346,USD
+Steven Moreira,Columbus Crew,D,32,Cape Verde,14829,771083,846356,2026-12-31,Active,75272,RB,2025-11-26,1,0,/player/steven-moreira-34559/,16154,USD
+Hassani Dotson,Seattle Sounders,M,29,United States,14619,760183,760183,2028-06-30,Active,,CM,2025-12-16,1,0,/player/hassani-dotson-35648/,15925,USD
+Jakob Glesnes,LA Galaxy,D,32,Norway,14583,758312,1164430,2029-06-30,Active,406119,CB,2026-03-11,1,0,/player/jakob-glesnes-34418/,15886,USD
+Pablo Ruiz,LA Galaxy,M,27,Argentina,14564,757314,836717,2026-12-31,Active,79403,CM,2026-09-02,1,0,/player/pablo-ruiz-36149/,15865,USD
+Timothy Tillman,LA FC,M,27,United States,14564,757314,809087,2028-12-31,Active,51773,CM,2025-09-18,1,0,/player/timothy-tillman-36164/,15865,USD
+Owen Wolff,Sporting KC,M,21,United States,14178,737234,737234,2031-06-30,Active,,CM,2026-08-26,1,0,/player/owen-wolff-38351/,15445,USD
+Santiago Moreno,FC Dallas,F,26,Colombia,14178,737234,861398,2027-12-31,Loan,124165,RW,2026-12-08,1,0,/player/santiago-moreno-36637/,15445,USD
+Luis Suárez,Inter Miami,F,39,Uruguay,14178,737234,737234,2026-12-31,Active,,CF,2025-12-17,1,0,/player/luis-suarez-31801/,15445,USD
+Daryl Dike,Orlando City,F,26,United States,14122,734369,761907,2027-06-30,Active,27539,CF,2026-07-17,1,0,/player/daryl-dike-36680/,15385,USD
+Dor Turgeman,NE Revolution,F,22,Israel,14122,734365,734365,2028-12-31,Active,,CF,2025-08-20,1,0,/player/dor-turgeman-37918/,15385,USD
+Jonathan Osorio,Toronto FC,M,34,Canada,14122,734365,994452,2026-12-31,Active,260087,CM,2022-12-12,1,0,/player/jonathan-osorio-33767/,15385,USD
+Mamadou Fofana,NE Revolution,D,28,Mali,14122,734365,841077,2027-12-31,Active,106712,CB,2025-01-31,1,0,/player/mamadou-fofana-35816/,15385,USD
+Matti Peltola,DC United,M,24,Finland,14122,734365,804130,2027-12-31,Active,69765,DM,2024-02-02,1,0,/player/matti-peltola-37440/,15385,USD
+Ronaldo Vieira,San Jose Earthquakes,M,28,Guinea-Bissau,14122,734365,783801,2026-12-31,Active,49436,CM,2025-08-07,1,0,/player/ronaldo-vieira-35995/,15385,USD
+Ashley Westwood,Charlotte FC,M,36,England,14122,734365,764963,2026-12-31,Active,30598,DM,2024-09-10,1,0,/player/ashley-westwood-32964/,15385,USD
+Sean Zawadzki,Columbus Crew,D,26,United States,14122,734365,826620,2030-12-31,Active,92255,CB,2026-01-13,1,0,/player/sean-zawadzki-36637/,15385,USD
+Nouhou Tolo,Seattle Sounders,D,29,Cameroon,14122,734365,766494,2029-06-30,Active,32128,LB,2026-03-10,1,0,/player/nouhou-tolo-35604/,15385,USD
+Robin Lod,Chicago Fire,M,33,Finland,14122,734365,795562,2028-06-30,Active,61197,CM,2025-12-26,1,0,/player/robin-lod-34076/,15385,USD
+Joshua Wynder,NE Revolution,D,21,United States,14122,734365,795358,2027-06-30,Active,60993,CB,2026-09-02,1,0,/player/joshua-wynder-38474/,15385,USD
+Andre Dozzell,DC United,M,27,England,14122,734365,852093,2028-12-31,Active,117728,CM,2026-07-13,1,0,/player/andre-dozzell-36282/,15385,USD
+Gabriel Pirani,San Diego FC,F,24,Brazil,14122,734365,795593,2027-12-31,Active,61228,AM,2026-11-20,1,0,/player/gabriel-pirani-37358/,15385,USD
+Sayed Abu Farkhi,Colorado Rapids,F,20,Israel,14122,734365,734365,2030-06-30,Active,,CF,2026-09-01,1,0,/player/sayed-abu-farkhi-38848/,15385,USD
+Shaq Moore,FC Dallas,D,29,United States,14122,734365,798622,2026-12-31,Active,64257,RB,2024-12-27,1,0,/player/shaq-moore-35371/,15385,USD
+Hugo Lloris,LA FC,GK,39,France,14122,734365,734365,2026-12-31,Active,,GK,2025-12-04,1,0,/player/hugo-lloris-31772/,15385,USD
+Michael Boxall,Minnesota United,D,38,New Zealand,14122,734365,851404,2026-12-31,Active,117039,CB,2024-09-24,1,0,/player/michael-boxall-32373/,15385,USD
+Hamzat Ojediran,Colorado Rapids,M,22,Nigeria,14122,734365,809332,2029-06-30,Active,74967,DM,2026-01-26,1,0,/player/hamzat-ojediran-37939/,15385,USD
+Kamal Miller,Portland Timbers,D,29,Canada,14078,732066,755015,2026-12-31,Active,22949,CB,2024-01-04,1,0,/player/kamal-miller-35566/,15336,USD
+Darren Yapi,Colorado Rapids,F,21,United States,14034,729775,752724,2029-06-30,Active,22949,CF,2026-05-05,1,0,/player/darren-yapi-38310/,15288,USD
+Kristijan Kahlina,Charlotte FC,GK,34,Croatia,13681,711416,746987,2026-12-31,Active,35571,GK,2024-10-01,1,0,/player/kristijan-kahlina-33809/,14904,USD
+Brayan Ceballos,CF Montreal,D,25,Colombia,13681,711416,785426,2027-12-31,Active,74010,CB,2026-07-24,1,0,/player/brayan-ceballos-37035/,14904,USD
+Yohei Takaoka,Vancouver Whitecaps,GK,30,Japan,13641,709330,772752,2027-06-30,Active,63423,GK,2025-12-18,1,0,/player/yohei-takaoka-35140/,14860,USD
+Justin Haak,LA Galaxy,D,24,United States,13290,691075,744060,2027-06-30,Active,52984,CB,2026-11-20,1,0,/player/justin-haak-37146/,14478,USD
+Antônio Carlos,Houston Dynamo,D,33,Brazil,13240,688467,764360,2026-12-31,Active,75893,CB,2025-07-30,1,0,/player/antonio-carlos-34035/,14423,USD
+Daniel Pereira,CF Montreal,M,26,Venezuela,13240,688467,728628,2028-12-31,Active,40161,CM,2026-07-13,1,0,/player/daniel-pereira-36721/,14423,USD
+Reggie Cannon,Colorado Rapids,D,28,United States,13240,688467,772460,2027-12-31,Active,83993,RB,2024-09-11,1,0,/player/reggie-cannon-35957/,14423,USD
+Anderson Julio,FC Dallas,F,30,Ecuador,13240,688467,752724,2026-12-31,Active,64257,RW,2025-11-20,1,0,/player/anderson-julio-35216/,14423,USD
+Jonathan Bond,Houston Dynamo,GK,33,England,13240,688467,743273,2027-12-31,Active,54806,GK,2026-12-07,1,0,/player/jonathan-bond-34108/,14423,USD
+Stijn Spierings,Real Salt Lake,M,30,Netherlands,13240,688467,719065,2028-06-30,Active,30598,CM,2026-01-26,1,0,/player/stijn-spierings-35136/,14423,USD
+Alonso Martínez,NYC FC,F,27,Costa Rica,13240,688467,780569,2027-12-31,Active,92101,CF,2025-02-28,1,0,/player/alonso-martinez-36083/,14423,USD
+Lukas Engel,Real Salt Lake,D,27,Denmark,13240,688467,763864,2028-12-31,Active,75396,LB,2026-01-26,1,0,/player/lukas-engel-36143/,14423,USD
+Micael,Inter Miami,D,26,Brazil,13240,688467,818762,2026-12-31,Loan,130295,CB,2026-01-26,1,0,/player/micael-36750/,14423,USD
+Julian Hall,NY Red Bulls,F,18,United States,13181,685405,895701,2030-06-30,Active,210296,CF,2026-08-27,1,0,/player/julian-hall-39531/,14359,USD
+Dayne St Clair,Inter Miami,GK,29,Canada,13157,684165,742379,2026-12-31,Active,58214,GK,2026-01-04,1,0,/player/dayne-st-clair-35559/,14333,USD
+Sebastien Ibeagha,FC Dallas,D,34,United States,12887,670108,728513,2026-12-31,Active,58405,CB,2025-11-20,1,0,/player/sebastien-ibeagha-33624/,14038,USD
+Sergio Vásquez,LA FC,M,22,Ecuador,12887,670108,700229,2030-06-30,Active,30121,DM,2026-08-25,1,0,/player/sergio-vasquez-37990/,14038,USD
+Henry Wingo,Toronto FC,D,30,United States,12798,665518,730722,2026-12-31,Active,65203,RB,2024-07-18,1,0,/player/henry-wingo-34976/,13942,USD
+Braian Ojeda,Orlando City,M,26,Paraguay,12798,665518,835799,2029-06-30,Active,170281,DM,2026-01-02,1,0,/player/braian-ojeda-36704/,13942,USD
+Mathieu Choinière,LA FC,M,27,Canada,12798,665518,665518,2028-12-31,Active,,CM,2026-01-26,1,0,/player/mathieu-choiniere-36198/,13942,USD
+Sergi Palencia,LA FC,D,30,Spain,12798,665518,683877,2028-12-31,Active,18359,RB,2025-09-16,1,0,/player/sergi-palencia-35147/,13942,USD
+Ryan Porteous,LA FC,D,27,Scotland,12798,665518,697885,2028-12-31,Active,32367,CB,2025-08-04,1,0,/player/ryan-porteous-36244/,13942,USD
+Eddie Segura,LA FC,D,29,Colombia,12754,663223,663223,2030-06-30,Active,,CB,2026-10-12,1,0,/player/eddie-segura-35463/,13894,USD
+Jeremy Ebobisse,LA FC,F,29,United States,12754,663223,663223,2027-12-31,Active,,CF,2024-12-23,1,0,/player/jeremy-ebobisse-35475/,13894,USD
+Jorge Ruvalcaba,NY Red Bulls,F,25,Mexico,12710,660929,723834,2030-06-30,Active,62906,LW,2026-02-02,1,0,/player/jorge-ruvalcaba-37095/,13846,USD
+Raul Gustavo,NYC FC,D,27,Brazil,12710,660929,727535,2027-12-31,Active,66607,CB,2025-08-15,1,0,/player/raul-gustavo-36274/,13846,USD
+Edvard Tagseth,Nashville SC,M,25,Norway,12710,660929,676228,2027-12-31,Active,15300,CM,2026-02-11,1,0,/player/edvard-tagseth-36914/,13846,USD
+Alejandro Piedrahita,Toronto FC,F,24,Colombia,12710,660929,731887,2027-06-30,Loan,70958,LW,2026-09-02,1,0,/player/alejandro-piedrahita-37502/,13846,USD
+Dominik Marczuk,Real Salt Lake,F,22,Poland,12710,660929,730234,2027-12-31,Active,69306,RW,2024-08-14,1,0,/player/dominik-marczuk-37926/,13846,USD
+Giuliano Galoppo,Atlanta United,M,27,Argentina,12710,660929,660929,2027-06-30,Loan,,CM,2026-09-02,1,0,/player/giuliano-galoppo-36329/,13846,USD
+Bruno Damiani,Philadelphia Union,F,24,Uruguay,12710,660929,778060,2028-12-31,Active,117131,CF,2025-02-18,1,0,/player/bruno-damiani-37364/,13846,USD
+Ranko Veselinović,Vancouver Whitecaps,D,27,Serbia,12622,656339,717957,2026-12-31,Active,61618,CB,2023-08-02,1,0,/player/ranko-veselinovic-36243/,13750,USD
+Luca Langoni,NE Revolution,F,24,Argentina,12622,656339,722691,2027-12-31,Active,66353,RW,2024-08-02,1,0,/player/luca-langoni-37296/,13750,USD
+Diadié Samassékou,Houston Dynamo,M,30,Mali,12622,656335,708544,2026-12-31,Active,52209,DM,2025-08-21,1,0,/player/diadie-samassekou-35075/,13750,USD
+Onni Valakari,San Diego FC,F,27,Finland,12445,647159,717658,2028-12-31,Active,70499,AM,2026-01-26,1,0,/player/onni-valakari-36390/,13558,USD
+Telasco Segovia,Inter Miami,M,23,Venezuela,12357,642569,716986,2029-12-31,Active,74417,CM,2025-01-31,1,0,/player/telasco-segovia-37713/,13462,USD
+Griffin Dorsey,Orlando City,D,27,United States,12357,642569,704890,2028-06-30,Active,62321,RB,2026-02-18,1,0,/player/griffin-dorsey-36224/,13462,USD
+Idan Toklomati,Charlotte FC,F,22,Israel,12357,642569,717383,2029-06-30,Active,74813,CF,2026-02-18,1,0,/player/idan-toklomati-38208/,13462,USD
+Jeisson Palacios,Nashville SC,D,32,Colombia,12357,642569,1007457,2028-06-30,Active,364888,CB,2026-10-11,1,0,/player/jeisson-palacios-34413/,13462,USD
+Tomas Ostrák,St. Louis City,F,26,Czech Republic,12357,642569,735283,2026-12-31,Active,92714,AM,2022-07-01,1,0,/player/tomas-ostrak-36561/,13462,USD
+Daniel,FC Dallas,GK,32,Brazil,12357,642569,706826,2028-06-30,Active,64257,GK,2026-07-13,1,0,/player/daniel-34460/,13462,USD
+Anton Salétros,Chicago Fire,M,30,Sweden,12357,642569,688467,2028-12-31,Active,45898,CM,2026-01-26,1,0,/player/anton-saletros-35167/,13462,USD
+Julián Malatini,FC Cincinnati,D,25,Argentina,12357,642569,732223,2027-06-30,Loan,89654,CB,2026-09-02,1,0,/player/julian-malatini-37042/,13462,USD
+Andrés Perea,NYC FC,M,25,United States,12269,637980,694893,2028-06-30,Active,56913,DM,2024-01-15,1,0,/player/andres-perea-36844/,13365,USD
+Eduard Atuesta,Orlando City,M,29,Colombia,12136,631095,757543,2029-06-30,Active,126448,CM,2026-02-19,1,0,/player/eduard-atuesta-35599/,13221,USD
+Niko Tsakiris,San Jose Earthquakes,M,21,United States,12105,629455,693253,2029-06-30,Active,63798,CM,2026-02-19,1,0,/player/niko-tsakiris-38522/,13187,USD
+Sang-bin Jeong,St. Louis City,F,24,South Korea,12095,628915,726868,2026-12-31,Active,97953,CF,2025-10-21,1,0,/player/sang-bin-jeong-37347/,13175,USD
+Malte Amundsen,Columbus Crew,D,28,Denmark,11916,619621,686172,2027-12-31,Active,66552,CB,2024-08-15,1,0,/player/malte-amundsen-35837/,12981,USD
+Matt Freese,NYC FC,GK,28,United States,11916,619621,730540,2030-12-31,Active,110919,GK,2025-09-18,1,0,/player/matt-freese-36040/,12981,USD
+Griffin Yow,NE Revolution,F,23,United States,11916,619621,744348,2029-06-30,Active,124727,RW,2026-01-26,1,0,/player/griffin-yow-37524/,12981,USD
+Matt Polster,NE Revolution,M,33,United States,11916,619621,673168,2027-12-31,Active,53547,DM,2025-05-16,1,0,/player/matt-polster-34128/,12981,USD
+Jalen Neal,CF Montreal,D,23,United States,11916,619621,694204,2027-12-31,Active,74584,CB,2025-01-06,1,0,/player/jalen-neal-37857/,12981,USD
+Nectarios Triantis,Minnesota United,M,23,Greece,11828,615031,672554,2029-12-31,Active,57524,CM,2025-08-21,1,0,/player/nectarios-triantis-37752/,12885,USD
+Marcelo Herrera,Columbus Crew,D,27,Argentina,11651,605851,660240,2029-06-30,Active,54389,RB,2026-07-13,1,0,/player/marcelo-herrera-36102/,12692,USD
+Or Blorian,Sporting KC,D,26,Israel,11651,605851,691794,2029-06-30,Active,85943,CB,2026-07-13,1,0,/player/or-blorian-36592/,12692,USD
+Alex Muyl,Nashville SC,F,30,United States,11563,601261,601261,2029-06-30,Active,,RW,2026-12-02,1,0,/player/alex-muyl-34972/,12596,USD
+Mauricio Amaro,Atlanta United,M,21,Uruguay,11479,596928,654805,2029-06-30,Active,57877,CM,2026-08-07,1,0,/player/mauricio-amaro-38552/,12505,USD
+Ibrahim Sadiq,Colorado Rapids,F,26,Ghana,11475,596675,795566,2028-06-30,Active,198891,RW,2026-09-02,1,0,/player/ibrahim-sadiq-36653/,12500,USD
+Benjamín Kuscevic,Toronto FC,D,30,Chile,11475,596675,738938,2026-12-31,Loan,142263,CB,2026-03-05,1,0,/player/benjamin-kuscevic-35187/,12500,USD
+Danny Musovski,Seattle Sounders,F,30,North Macedonia,11474,596672,654433,2028-06-30,Active,57761,CF,2025-11-25,1,0,/player/danny-musovski-35033/,12500,USD
+Brayan Vera,CF Montreal,D,27,Colombia,11474,596672,686631,2028-06-30,Active,89960,CB,2025-12-10,1,0,/player/brayan-vera-36175/,12500,USD
+Danley Jean Jacques,Philadelphia Union,M,26,Haiti,11474,596672,644864,2027-12-31,Active,48193,DM,2026-12-08,1,0,/player/danley-jean-jacques-36666/,12500,USD
+Yevhen Cheberko,LA FC,D,28,Ukraine,11474,596672,640963,2029-12-31,Active,44291,CB,2026-12-05,1,0,/player/yevhen-cheberko-35818/,12500,USD
+Armindo Sieb,LA FC,F,23,Germany,11474,596672,610441,2029-06-30,Active,13769,SS,2026-08-13,1,0,/player/armindo-sieb-37669/,12500,USD
+DeAndre Yedlin,Real Salt Lake,D,33,United States,11474,596672,667049,2027-12-31,Active,70377,RB,2025-11-03,1,0,/player/deandre-yedlin-34159/,12500,USD
+David Schnegg,Charlotte FC,D,27,Austria,11474,596672,694204,2026-12-31,Active,97533,LB,2026-01-15,1,0,/player/david-schnegg-36067/,12500,USD
+David Ayala,Inter Miami,M,24,Argentina,11474,596672,707744,2026-12-31,Active,111073,DM,2026-01-09,1,0,/player/david-ayala-37463/,12500,USD
+Sean Nealis,DC United,D,29,United States,11474,596672,664371,2026-12-31,Active,67699,CB,2025-12-22,1,0,/player/sean-nealis-35443/,12500,USD
+Ahmed Qasem,Nashville SC,F,23,Iraq,11474,596672,596672,2027-12-31,Active,,LW,2025-02-18,1,0,/player/ahmed-qasem-37814/,12500,USD
+Besard Šabović,Austin,M,28,Sweden,11474,596672,596672,2027-12-31,Active,,CM,2025-01-31,1,0,/player/besard-sabovic-35800/,12500,USD
+Maxwell Woledzi,Nashville SC,D,25,Ghana,11474,596672,612736,2028-12-31,Active,16064,CB,2026-01-26,1,0,/player/maxwell-woledzi-37074/,12500,USD
+Fallou Fall,St. Louis City,D,22,Senegal,11395,592541,682885,2028-12-31,Active,90344,CB,2025-07-24,1,0,/player/fallou-fall-38092/,12413,USD
+Maya Yoshida,LA Galaxy,D,38,Japan,11298,587492,657056,2026-12-31,Active,69564,CB,2025-01-18,1,0,/player/maya-yoshida-32379/,12308,USD
+Lucas Sanabria,LA Galaxy,M,22,Uruguay,11298,587492,681858,2029-12-31,Active,94366,DM,2025-02-08,1,0,/player/lucas-sanabria-37981/,12308,USD
+Gonzalo Luján,Inter Miami,D,25,Argentina,11121,578312,846126,2027-12-31,Active,267814,CB,2025-01-31,1,0,/player/gonzalo-lujan-37008/,12115,USD
+Andrew Gutman,Chicago Fire,D,29,United States,11033,573723,573723,2026-12-31,Active,,LB,2023-12-12,1,0,/player/andrew-gutman-35340/,12019,USD
+Tadeo Allende,Inter Miami,F,27,Argentina,11033,573723,917956,2030-06-30,Active,344234,RW,2026-01-26,1,0,/player/tadeo-allende-36211/,12019,USD
+Igor Jesus,LA FC,M,23,Brazil,11033,573723,634936,2028-12-31,Active,61213,DM,2025-01-31,1,0,/player/igor-jesus-37687/,12019,USD
+Omir Fernandez,Portland Timbers,F,27,United States,11033,573723,630521,2026-12-31,Active,56799,RW,2025-04-18,1,0,/player/omir-fernandez-36199/,12019,USD
+Álex Roldán,Seattle Sounders,D,30,El Salvador,11033,573723,604061,2029-06-30,Active,30338,RB,2023-12-15,1,0,/player/alex-roldan-35274/,12019,USD
+Jackson Ragen,Seattle Sounders,D,27,United States,11033,573723,582902,2027-12-31,Active,9180,CB,2024-09-25,1,0,/player/jackson-ragen-36062/,12019,USD
+Agustín Bouzat,Houston Dynamo,M,32,Argentina,11033,573719,647844,2028-06-30,Active,74125,DM,2026-01-26,1,0,/player/agustin-bouzat-34421/,12019,USD
+Marco Reus,LA Galaxy,F,37,Germany,10669,554780,828331,2027-12-31,Active,273551,AM,2026-02-28,1,0,/player/marco-reus-32659/,11622,USD
+Aiden O'Neill,NYC FC,M,28,Australia,10592,550774,579174,2028-12-31,Active,28400,DM,2025-04-23,1,0,/player/aiden-o-neill-35980/,11538,USD
+Timo Baumgartl,St. Louis City,D,30,Germany,10592,550774,636449,2026-12-31,Active,85676,CB,2025-01-31,1,0,/player/timo-baumgartl-35128/,11538,USD
+Indiana Vassilev,Philadelphia Union,F,25,United States,10592,550774,610441,2028-12-31,Active,59667,RW,2025-02-21,1,0,/player/indiana-vassilev-36938/,11538,USD
+Capita,Sporting KC,F,24,Angola,10592,550774,604676,2029-06-30,Active,53902,LW,2026-03-13,1,0,/player/capita-37266/,11538,USD
+David Brekalo,Orlando City,D,27,Slovenia,10592,550774,626964,2027-12-31,Active,76190,CB,2023-03-14,1,0,/player/david-brekalo-36132/,11538,USD
+Dylan Chambost,Columbus Crew,M,29,France,10592,550774,638209,2029-06-30,Active,87435,CM,2026-04-23,1,0,/player/dylan-chambost-35661/,11538,USD
+Samuel Gidi,FC Cincinnati,M,22,Slovakia,10592,550774,615995,2028-12-31,Active,65221,CM,2025-08-19,1,0,/player/samuel-gidi-38092/,11538,USD
+Luighi,NYC FC,F,20,Brazil,10592,550774,610019,2026-12-31,Loan,59245,CF,2026-07-28,1,0,/player/luighi-38837/,11538,USD
+Duncan McGuire,Houston Dynamo,F,25,United States,10592,550774,845438,2027-12-31,Active,294664,CF,2026-07-13,1,0,/player/duncan-mcguire-36927/,11538,USD
+Chris Durkin,St. Louis City,M,26,United States,10592,550774,613654,2028-06-30,Active,62880,DM,2025-10-21,1,0,/player/chris-durkin-36564/,11538,USD
+Tristan Muyumba,Atlanta United,M,29,France,10592,550774,588961,2027-12-31,Active,38187,DM,2026-11-25,1,0,/player/tristan-muyumba-35496/,11538,USD
+Taylor Booth,Real Salt Lake,F,25,United States,10592,550774,567985,2027-06-30,Loan,17212,RW,2026-09-02,1,0,/player/taylor-booth-37042/,11538,USD
+Conrad Wallem,St. Louis City,M,26,Norway,10592,550774,603270,2029-06-30,Active,52496,RM,2026-01-26,1,0,/player/conrad-wallem-36686/,11538,USD
+Amahl Pellegrino,San Diego FC,F,36,Norway,10592,550774,592082,2026-12-31,Active,41308,LW,2025-12-09,1,0,/player/amahl-pellegrino-33042/,11538,USD
+Brad Stuver,Austin,GK,35,United States,10592,550774,579843,2026-12-31,Active,29069,GK,2025-09-25,1,0,/player/brad-stuver-33344/,11538,USD
+Daniel Edelman,St. Louis City,M,23,United States,10592,550774,620860,2029-06-30,Active,70086,DM,2026-01-13,1,0,/player/daniel-edelman-37739/,11538,USD
+Noah Allen,Chicago Fire,D,22,Greece,10592,550774,649964,2026-12-31,Loan,99190,LB,2026-09-02,1,0,/player/noah-allen-38105/,11538,USD
+Herman Johansson,FC Dallas,M,28,Sweden,10592,550774,679288,2029-06-30,Active,128514,RM,2026-01-26,1,0,/player/herman-johansson-35719/,11538,USD
+Erik Thommy,LA Galaxy,F,32,Germany,10592,550774,648689,2027-06-30,Active,97916,AM,2026-01-29,1,0,/player/erik-thommy-34566/,11538,USD
+David Doudera,FC Cincinnati,M,28,Czech Republic,10592,550774,641116,2028-06-30,Active,90343,RM,2026-09-02,1,0,/player/david-doudera-35946/,11538,USD
+Maxime Crépeau,Orlando City,GK,32,Canada,10592,550774,550774,2028-06-30,Active,,GK,2026-01-06,1,0,/player/maxime-crepeau-34465/,11538,USD
+Luka Jovanović,San Jose Earthquakes,F,21,Australia,10592,550774,615286,2028-06-30,Active,64512,CF,2026-07-16,1,0,/player/luka-jovanovic-38492/,11538,USD
+Przemysław Płacheta,Austin,F,28,Poland,10592,550774,625128,2029-12-31,Active,74354,LW,2026-07-13,1,0,/player/przemyslaw-placheta-35877/,11538,USD
+Frankie Amaya,CF Montreal,M,25,United States,10592,550774,593000,2026-12-31,Loan,42226,CM,2026-03-26,1,0,/player/frankie-amaya-36795/,11538,USD
+Josef Martínez,Columbus Crew,F,33,Venezuela,10592,550774,622527,2026-12-31,Active,71754,CF,2026-08-13,1,0,/player/josef-martinez-34108/,11538,USD
+Gennadiy Synchuk,CF Montreal,F,20,Ukraine,10592,550774,557658,2028-12-31,Active,6885,RW,2025-01-31,1,0,/player/gennadiy-synchuk-38908/,11538,USD
+Maximiliano Falcón,Inter Miami,D,29,Uruguay,10592,550774,618932,2028-12-31,Active,68158,CB,2025-02-01,1,0,/player/maximiliano-falcon-35551/,11538,USD
+Japhet Sery Larsen,Philadelphia Union,D,26,Denmark,10592,550774,619896,2029-06-30,Active,69122,CB,2026-01-26,1,0,/player/japhet-sery-larsen-36626/,11538,USD
+Mbekezeli Mbokazi,Chicago Fire,D,20,South Africa,10468,544348,601831,2029-12-31,Active,57482,CB,2026-01-26,1,0,/player/mbekezeli-mbokazi-38614/,11404,USD
+Osaze Urhoghide,FC Dallas,D,26,England,10239,532415,591147,2028-12-31,Active,58733,CB,2025-02-11,1,0,/player/osaze-urhoghide-36711/,11154,USD
+Milan Iloski,Philadelphia Union,F,27,United States,10150,527825,576655,2027-12-31,Active,48830,CF,2025-08-05,1,0,/player/milan-iloski-36370/,11058,USD
+Robert Voloder,NY Red Bulls,D,25,Germany,10150,527825,629030,2028-12-31,Active,101205,CB,2026-01-12,1,0,/player/robert-voloder-37020/,11058,USD
+Ramiro,FC Dallas,M,33,Brazil,10150,527825,527825,2027-12-31,Active,,CM,2026-12-08,1,0,/player/ramiro-34111/,11058,USD
+Robert Taylor,LA Galaxy,F,31,Finland,10150,527825,581372,2026-12-31,Active,53547,LW,2026-07-15,1,0,/player/robert-taylor-34628/,11058,USD
+Ilay Feingold,NE Revolution,D,22,Israel,10150,527825,527825,2027-12-31,Active,,RB,2025-01-31,1,0,/player/ilay-feingold-38222/,11058,USD
+Oleksandr Svatok,Austin,D,31,Ukraine,10150,527825,532415,2027-12-31,Active,4590,CB,2024-07-18,1,0,/player/oleksandr-svatok-34604/,11058,USD
+Djé D'Avilla,Chicago Fire,M,23,Cote d'Ivoire,10115,525989,629246,2028-12-31,Active,103257,DM,2025-04-01,1,0,/player/dje-d-avilla-37746/,11019,USD
+Antony,Portland Timbers,F,25,Brazil,9886,514056,611397,2027-12-31,Active,97342,LW,2026-12-01,1,0,/player/antony-37142/,10769,USD
+Keisuke Kurokawa,DC United,D,29,Japan,9709,504876,565002,2029-06-30,Active,60126,LB,2026-01-26,1,0,/player/keisuke-kurokawa-35533/,10577,USD
+Joao Ortiz,Portland Timbers,M,30,Ecuador,9709,504876,551348,2027-12-31,Active,46472,DM,2025-01-31,1,0,/player/joao-ortiz-35186/,10577,USD
+Andy Nájar,Nashville SC,D,33,Honduras,9709,504876,553833,2026-12-31,Active,48957,RB,2026-02-04,1,0,/player/andy-najar-34044/,10577,USD
+Wil Trapp,Minnesota United,M,33,United States,9709,504876,553069,2028-06-30,Active,48193,DM,2026-12-01,1,0,/player/wil-trapp-33984/,10577,USD
+Duane Holmes,Houston Dynamo,M,31,United States,9709,504876,576477,2026-12-31,Active,71601,RM,2025-03-11,1,0,/player/duane-holmes-34644/,10577,USD
+Wikelman Carmona,CF Montreal,F,23,Venezuela,9709,504876,509466,2027-12-31,Active,4590,AM,2026-02-09,1,0,/player/wikelman-carmona-37676/,10577,USD
+Thomas Gillier,CF Montreal,GK,22,Chile,9709,504876,504876,2026-12-31,Loan,,GK,2026-06-19,1,0,/player/thomas-gillier-38135/,10577,USD
+Mateo Silvetti,Inter Miami,F,20,Argentina,9709,504876,557271,2029-12-31,Active,52395,LW,2025-08-21,1,0,/player/mateo-silvetti-38731/,10577,USD
+Mikkel Desler,Austin,D,31,Denmark,9709,504876,504876,2027-12-31,Active,,RB,2024-07-18,1,0,/player/mikkel-desler-34749/,10577,USD
+Jackson Hopkins,DC United,F,22,United States,9709,504876,642383,2029-06-30,Active,137507,AM,2026-05-27,1,0,/player/jackson-hopkins-38169/,10577,USD
+Tayvon Gray,NYC FC,D,24,Jamaica,9709,504876,609523,2026-12-31,Active,104647,RB,2025-12-01,1,0,/player/tayvon-gray-37487/,10577,USD
+Emir Karić,Sporting KC,D,29,Bosnia-Herzegovina,9709,504876,576782,2028-12-31,Active,71906,LB,2026-07-13,1,0,/player/emir-karic-35590/,10577,USD
+Ryan Hollingshead,LA FC,D,35,United States,9709,504876,504876,2027-12-31,Active,,LB,2025-10-24,1,0,/player/ryan-hollingshead-33344/,10577,USD
+Kimito Nono,DC United,D,24,Japan,9709,504876,625931,2029-06-30,Active,121055,RB,2026-07-29,1,0,/player/kimito-nono-37341/,10577,USD
+Kye Rowles,DC United,D,28,Australia,9709,504876,689997,2027-12-31,Active,185121,CB,2026-11-24,1,0,/player/kye-rowles-35970/,10577,USD
+Iván Angulo,Orlando City,F,27,Colombia,9709,504872,534853,2026-12-31,Active,29980,LW,2025-11-17,1,0,/player/ivan-angulo-36241/,10577,USD
+Agustín Ojeda,NYC FC,F,22,Argentina,9533,495696,557964,2028-12-31,Active,62268,LW,2024-02-02,1,0,/player/agustin-ojeda-38157/,10385,USD
+Samuel Piette,CF Montreal,M,31,Canada,9449,491336,570066,2027-12-31,Active,78729,DM,2025-02-21,1,0,/player/samuel-piette-34650/,10293,USD
+Christian Ramirez,Austin,F,35,United States,9268,481927,530120,2028-06-30,Active,48193,CF,2026-10-16,1,0,/player/christian-ramirez-33332/,10096,USD
+Lucas Bartlett,DC United,D,29,United States,9268,481927,537578,2027-12-31,Active,55651,CB,2024-08-08,1,0,/player/lucas-bartlett-35637/,10096,USD
+Héctor Herrera,Houston Dynamo,M,36,Mexico,9268,481927,522088,2026-12-31,Active,40161,CM,2026-01-26,1,0,/player/hector-herrera-32982/,10096,USD
+Ibrahim Aliyu,Houston Dynamo,F,24,Nigeria,9268,481927,529091,2027-12-31,Active,47164,CF,2026-12-07,1,0,/player/ibrahim-aliyu-37272/,10096,USD
+Roman Celentano,FC Cincinnati,GK,25,United States,9268,481927,526907,2027-12-31,Active,44980,GK,2023-09-01,1,0,/player/roman-celentano-36783/,10096,USD
+Adrián Marín,Orlando City,D,29,Spain,9268,481927,530553,2026-12-31,Active,48626,LB,2025-08-07,1,0,/player/adrian-marin-35439/,10096,USD
+Tomás Jacob,Atlanta United,D,22,Argentina,9268,481927,589787,2029-06-30,Active,107860,CB,2026-01-26,1,0,/player/tomas-jacob-38097/,10096,USD
+John McCarthy,NY Red Bulls,GK,34,United States,9268,481927,540830,2026-12-31,Active,58903,GK,2025-08-21,1,0,/player/john-mccarthy-33789/,10096,USD
+Paul Rothrock,Seattle Sounders,F,27,United States,9268,481927,481927,2029-06-30,Active,,LW,2025-12-29,1,0,/player/paul-rothrock-36169/,10096,USD
+Christopher McVey,San Diego FC,D,29,Sweden,9268,481927,529489,2027-12-31,Active,47562,CB,2024-12-12,1,0,/player/christopher-mcvey-35532/,10096,USD
+Joel Waterman,Portland Timbers,D,30,Canada,9127,474583,598094,2027-12-31,Active,123511,CB,2026-09-02,1,0,/player/joel-waterman-35088/,9942,USD
+Anass Zaroury,Columbus Crew,F,25,Morocco,9109,473665,740791,2027-06-30,Active,267125,LW,2026-09-02,1,0,/player/anass-zaroury-36837/,9923,USD
+Nathan Ordaz,DC United,F,22,El Salvador,8827,458978,500286,2029-12-31,Active,41308,CF,2026-07-13,1,0,/player/nathan-ordaz-37998/,9615,USD
+Robin Jansson,Orlando City,D,34,Sweden,8827,458978,486517,2027-12-31,Active,27539,CB,2025-12-01,1,0,/player/robin-jansson-33557/,9615,USD
+Lawrence Ennali,Houston Dynamo,F,24,Germany,8827,458978,527136,2027-12-31,Active,68158,LW,2026-12-07,1,0,/player/lawrence-ennali-37322/,9615,USD
+Brandt Bronico,Charlotte FC,M,31,United States,8827,458978,506406,2027-12-31,Active,47428,CM,2025-11-12,1,0,/player/brandt-bronico-34870/,9615,USD
+Daniel Munie,San Jose Earthquakes,D,26,United States,8827,458978,526907,2028-12-31,Active,67929,CB,2025-10-23,1,0,/player/daniel-munie-36566/,9615,USD
+Mohamed Farsi,Columbus Crew,M,26,Algeria,8827,458978,486517,2027-12-31,Active,27539,RM,2024-02-21,1,0,/player/mohamed-farsi-36510/,9615,USD
+Patrick Yazbek,Nashville SC,M,24,Australia,8827,458978,565473,2027-12-31,Active,106495,CM,2024-07-22,1,0,/player/patrick-yazbek-37351/,9615,USD
+Juan Manuel Sanabria,Real Salt Lake,D,26,Uruguay,8827,458978,458978,2030-06-30,Active,,LB,2026-02-10,1,0,/player/juan-manuel-sanabria-36614/,9615,USD
+Jamal Thiaré,Columbus Crew,F,33,Senegal,8827,458978,486517,2026-12-31,Active,27539,CF,2026-02-02,1,0,/player/jamal-thiare-34059/,9615,USD
+Juan Jose Arias,Real Salt Lake,D,22,Colombia,8827,458978,518773,2026-12-31,Loan,59795,CB,2026-07-14,1,0,/player/juan-jose-arias-37994/,9615,USD
+Theodore Ku-DiPietro,Colorado Rapids,F,24,United States,8827,458978,510384,2027-12-31,Active,51406,AM,2025-02-10,1,0,/player/theodore-ku-dipietro-37284/,9615,USD
+Thayllon,LA FC,F,20,Brazil,8827,458978,509312,2027-06-30,Loan,50334,RW,2026-09-02,1,0,/player/thayllon-38947/,9615,USD
+Quinn Sullivan,Philadelphia Union,M,22,United States,8827,458978,521399,2027-12-31,Active,62421,CM,2024-10-23,1,0,/player/quinn-sullivan-38073/,9615,USD
+Luis Otávio,Orlando City,M,19,Brazil,8827,458978,522317,2028-06-30,Active,63339,DM,2026-01-26,1,0,/player/luis-otavio-39184/,9615,USD
+Iago Teodoro,Orlando City,D,21,Brazil,8827,458978,528284,2029-06-30,Active,69306,CB,2026-02-07,1,0,/player/iago-teodoro-38460/,9615,USD
+Agustín Anello,Philadelphia Union,F,24,United States,8827,458978,495357,2029-06-30,Active,36379,LW,2026-02-10,1,0,/player/agustin-anello-37368/,9615,USD
+Tiago,Orlando City,F,21,Brazil,8827,458978,551003,2028-06-30,Active,92025,LW,2026-01-26,1,0,/player/tiago-38450/,9615,USD
+Joseph Rosales,Austin,D,25,Honduras,8827,458978,485255,2029-06-30,Active,26276,LB,2025-12-23,1,0,/player/joseph-rosales-36836/,9615,USD
+Pavel Bucha,FC Cincinnati,M,28,Czech Republic,8826,458971,503751,2026-12-31,Active,44780,CM,2024-02-07,1,0,/player/pavel-bucha-35865/,9615,USD
+Miguel Ángel Navarro,Colorado Rapids,D,27,Venezuela,8791,457142,503757,2026-12-31,Loan,46615,LB,2026-02-17,1,0,/player/miguel-angel-navarro-36217/,9577,USD
+Luc De Fougerolles,Real Salt Lake,D,20,Canada,8685,451634,489145,2026-12-31,Loan,37510,CB,2026-09-02,1,0,/player/luc-de-fougerolles-38637/,9462,USD
+Nkosi Tafari,LA FC,D,29,United States,8500,441996,441996,2026-12-31,Active,,CB,2025-11-26,1,0,/player/nkosi-tafari-35512/,9260,USD
+Maxi Moralez,NYC FC,F,39,Argentina,8473,440619,458978,2026-12-31,Active,18359,AM,2026-01-12,1,0,/player/maxi-moralez-31835/,9231,USD
+Carlos Garcés,LA Galaxy,D,24,Colombia,8473,440619,475501,2028-12-31,Active,34882,CB,2024-04-01,1,0,/player/carlos-garces-37175/,9231,USD
+Dagur Dan Thórhallsson,San Diego FC,D,26,Iceland,8473,440619,487091,2028-06-30,Active,46472,RB,2026-07-24,1,0,/player/dagur-dan-thorhallsson-36648/,9231,USD
+Wilder Cartagena,Orlando City,M,31,Peru,8473,440619,486746,2026-12-31,Active,46127,DM,2025-11-12,1,0,/player/wilder-cartagena-34600/,9231,USD
+Daniel Job,FC Dallas,F,21,Nigeria,8420,437865,882156,2030-06-30,Active,444291,LW,2026-09-02,1,0,/player/daniel-job-38590/,9173,USD
+Matheus Pereira,Toronto FC,D,25,Brazil,8420,437865,609431,2028-06-30,Active,171566,LB,2026-01-26,1,0,/player/matheus-pereira-36881/,9173,USD
+Juan David Mosquera,Portland Timbers,D,24,Colombia,8385,436029,497211,2027-12-31,Active,61182,RB,2024-02-13,1,0,/player/juan-david-mosquera-37504/,9135,USD
+Nathan Byrne,Charlotte FC,D,34,England,8385,436029,457831,2026-12-31,Active,21801,RB,2024-09-25,1,0,/player/nathan-byrne-33760/,9135,USD
+Jacob Shaffelburg,LA FC,F,26,Canada,8385,436029,477337,2027-12-31,Active,41308,LW,2026-12-04,1,0,/player/jacob-shaffelburg-36490/,9135,USD
+Nikola Petković,Seattle Sounders,M,23,Serbia,8297,431439,473895,2026-12-31,Loan,42455,CM,2026-01-08,1,0,/player/nikola-petkovic-37675/,9038,USD
+Rafael,Real Salt Lake,GK,36,Brazil,8297,431439,646012,2027-12-31,Active,214572,GK,2025-09-11,1,0,/player/rafael-33013/,9038,USD
+Sebastián Ramírez,Vancouver Whitecaps,M,20,Colombia,8246,428796,449542,2027-06-30,Loan,20746,DM,2026-08-20,1,0,/player/sebastian-ramirez-38757/,8983,USD
+Lautaro Giaccone,Columbus Crew,F,25,Argentina,8237,428341,504862,2027-06-30,Loan,76521,RW,2026-07-13,1,0,/player/lautaro-giaccone-36923/,8974,USD
+Josh Atencio,Colorado Rapids,M,24,United States,8165,424555,424555,2027-12-31,Active,,DM,2025-02-15,1,0,/player/josh-atencio-37287/,8894,USD
+Lalas Abubakar,FC Dallas,D,31,Ghana,8120,422260,454388,2026-12-31,Active,32128,CB,2024-12-19,1,0,/player/lalas-abubakar-34693/,8846,USD
+Johan Gómez,Chicago Fire,F,25,United States,8032,417670,472747,2029-06-30,Active,55077,AM,2026-09-02,1,0,/player/johan-gomez-37095/,8750,USD
+Nicolás Romero,Minnesota United,D,22,Argentina,8032,417670,452093,2027-12-31,Active,34423,CB,2025-01-31,1,0,/player/nicolas-romero-37953/,8750,USD
+Ezekiel Alladoh,Philadelphia Union,F,20,Ghana,7944,413080,495696,2028-12-31,Active,82616,CF,2026-01-26,1,0,/player/ezekiel-alladoh-38608/,8654,USD
+Sekou Bangoura,Columbus Crew,M,24,Guinea,7944,413080,497686,2029-06-30,Active,84605,CM,2026-01-26,1,0,/player/sekou-bangoura-37351/,8654,USD
+Jimer Fory,Portland Timbers,D,24,Colombia,7944,413080,431439,2028-12-31,Active,18359,LB,2025-02-04,1,0,/player/jimer-fory-37400/,8654,USD
+Sam Junqua,Real Salt Lake,D,29,United States,7944,413080,443201,2028-06-30,Active,30121,LB,2024-12-23,1,0,/player/sam-junqua-35378/,8654,USD
+Theo Corbeanu,Toronto FC,F,24,Canada,7944,413080,455880,2027-12-31,Active,42800,RW,2026-01-26,1,0,/player/theo-corbeanu-37393/,8654,USD
+Alexandros Katranis,Real Salt Lake,D,28,Greece,7944,413080,477223,2026-12-31,Active,64142,LB,2025-11-07,1,0,/player/alexandros-katranis-35919/,8654,USD
+Cavan Sullivan,Philadelphia Union,F,16,United States,7944,413080,563625,2028-12-31,Active,150545,AM,2024-05-09,1,0,/player/cavan-sullivan-40084/,8654,USD
+Diego Luna,Real Salt Lake,M,23,United States,7944,413080,459743,2027-12-31,Active,46662,LM,2026-12-04,1,0,/player/diego-luna-37871/,8654,USD
+Ian Harkes,San Jose Earthquakes,M,31,United States,7944,413080,413080,2026-12-31,Active,,CM,2024-12-09,1,0,/player/ian-harkes-34788/,8654,USD
+Zorhan Bassong,Sporting KC,M,27,Canada,7944,413080,496461,2029-06-30,Active,83381,CM,2026-03-30,1,0,/player/zorhan-bassong-36287/,8654,USD
+Oliver Larraz,Vancouver Whitecaps,M,24,United States,7944,413080,455919,2027-06-30,Active,42838,CM,2026-01-15,1,0,/player/oliver-larraz-37150/,8654,USD
+Drake Callender,Minnesota United,GK,28,United States,7944,413080,464410,2026-12-31,Active,51329,GK,2025-12-29,1,0,/player/drake-callender-35710/,8654,USD
+Aaron Long,LA FC,D,33,United States,7856,408491,963854,2027-12-31,Active,555364,CB,2024-12-12,1,0,/player/aaron-long-33889/,8558,USD
+Maren Haile-Selassie,Chicago Fire,M,27,Switzerland,7838,407573,443832,2029-06-30,Active,36259,RM,2026-10-09,1,0,/player/maren-haile-selassie-36232/,8538,USD
+Benjamin Kikanovic,San Jose Earthquakes,D,26,United States,7803,405737,460240,2029-06-30,Active,54504,RB,2025-11-26,1,0,/player/benjamin-kikanovic-36531/,8500,USD
+Justin Che,NY Red Bulls,D,22,United States,7767,403901,460508,2028-12-31,Active,56608,RB,2026-01-26,1,0,/player/justin-che-37943/,8462,USD
+Bryan Ramírez,FC Cincinnati,F,26,Ecuador,7679,399311,627974,2029-06-30,Active,228663,RW,2026-01-26,1,0,/player/bryan-ramirez-36749/,8365,USD
+Jefferson Díaz,Minnesota United,D,25,Colombia,7679,399311,399311,2026-12-31,Active,,CB,2024-07-29,1,0,/player/jefferson-diaz-36865/,8365,USD
+Mamadou Mbacke,St. Louis City,D,23,Senegal,7679,399311,455628,2028-06-30,Active,56317,CB,2026-01-29,1,0,/player/mamadou-mbacke-37581/,8365,USD
+Nelson Palacio,Toronto FC,M,25,Colombia,7591,394721,434347,2027-12-31,Active,39625,CM,2026-11-24,1,0,/player/nelson-palacio-37058/,8269,USD
+Jahkeele Marshall-Rutty,NY Red Bulls,D,22,Canada,7503,390131,434882,2027-12-31,Active,44750,RB,2026-02-09,1,0,/player/jahkeele-marshall-rutty-38154/,8173,USD
+Jake Davis,Sporting KC,D,24,United States,7503,390131,401606,2027-12-31,Active,11474,RB,2024-04-30,1,0,/player/jake-davis-37259/,8173,USD
+Jared Stroud,DC United,F,30,United States,7503,390131,429145,2026-12-31,Active,39013,LW,2023-12-12,1,0,/player/jared-stroud-35256/,8173,USD
+Vítor Costa,San Jose Earthquakes,D,32,Brazil,7503,390131,425319,2026-12-31,Active,35188,LB,2025-11-26,1,0,/player/vitor-costa-34516/,8173,USD
+Ethan Horvath,NY Red Bulls,GK,31,United States,7502,390124,481844,2027-06-30,Active,91719,GK,2026-01-29,1,0,/player/ethan-horvath-34859/,8173,USD
+Owen Gene,Minnesota United,M,23,Guadeloupe,7414,385542,413172,2027-12-31,Active,27630,CM,2025-02-11,1,0,/player/owen-gene-37699/,8077,USD
+Matías Galarza,Inter Miami,M,24,Paraguay,7414,385542,388729,2026-12-31,Loan,3187,CM,2026-09-02,1,0,/player/matias-galarza-37298/,8077,USD
+Aleksa Cvetkovic,Vancouver Whitecaps,M,21,Serbia,7414,385542,452644,2030-06-30,Active,67103,DM,2026-08-10,1,0,/player/aleksa-cvetkovic-38485/,8077,USD
+Ayoub Jabbari,FC Cincinnati,F,26,Morocco,7414,385542,435846,2028-12-31,Active,50304,CF,2026-01-26,1,0,/player/ayoub-jabbari-36555/,8077,USD
+Matthew Longstaff,CF Montreal,M,26,England,7344,381870,400109,2026-12-31,Active,18239,CM,2025-10-20,1,0,/player/matthew-longstaff-36606/,8000,USD
+Dylan Nealis,NY Red Bulls,D,28,United States,7282,378657,378657,2027-12-31,Active,,RB,2024-05-09,1,0,/player/dylan-nealis-36006/,7933,USD
+Daniel Lovitz,Nashville SC,D,35,United States,7238,376362,392426,2028-06-30,Active,16064,LB,2026-12-02,1,0,/player/daniel-lovitz-33477/,7885,USD
+Rui Modesto,Vancouver Whitecaps,M,26,Angola,7202,374526,442895,2030-06-30,Active,68368,RM,2026-09-01,1,0,/player/rui-modesto-36440/,7846,USD
+Brooklyn Raines,NE Revolution,M,21,United States,7061,367183,406884,2029-06-30,Active,39702,CM,2025-12-23,1,0,/player/brooklyn-raines-38422/,7692,USD
+Efraín Morales,CF Montreal,D,22,Bolivia,7061,367183,414228,2028-12-31,Active,47045,CB,2025-07-24,1,0,/player/efrain-morales-38050/,7692,USD
+Caden Clark,Seattle Sounders,F,23,United States,7061,367183,396557,2026-12-31,Active,29375,AM,2026-09-02,1,0,/player/caden-clark-37768/,7692,USD
+Noah Streit,CF Montreal,F,20,Switzerland,7061,367183,414304,2029-12-31,Active,47121,RW,2026-02-09,1,0,/player/noah-streit-38636/,7692,USD
+John Pulskamp,Sporting KC,GK,25,United States,7061,367183,390476,2026-12-31,Active,23293,GK,2025-10-23,1,0,/player/john-pulskamp-37000/,7692,USD
+Riquelme Fillipi,Inter Miami,F,19,Brazil,7061,367183,412917,2030-06-30,Active,45734,LW,2026-09-02,1,0,/player/riquelme-fillipi-38975/,7692,USD
+Dante Polvara,St. Louis City,D,26,United States,7061,367183,400969,2028-06-30,Active,33786,CB,2026-01-30,1,0,/player/dante-polvara-36698/,7692,USD
+Geovane Jesus,FC Dallas,D,25,Brazil,7061,367183,410326,2026-12-31,Active,43144,RB,2023-01-31,1,0,/player/geovane-jesus-37103/,7692,USD
+Jon Gallagher,Austin,D,30,Ireland,7061,367183,367183,2028-06-30,Active,,RB,2026-01-14,1,0,/player/jon-gallagher-35118/,7692,USD
+Simon Becher,St. Louis City,F,27,United States,7061,367183,407917,2028-06-30,Active,40734,CF,2026-02-26,1,0,/player/simon-becher-36361/,7692,USD
+Ian Murphy,San Diego FC,D,26,United States,7061,367183,410785,2026-12-31,Active,43603,CB,2026-07-13,1,0,/player/ian-murphy-36541/,7692,USD
+Tylon Smith,NE Revolution,D,21,South Africa,7061,367183,410021,2027-06-30,Loan,42838,CB,2026-08-13,1,0,/player/tylon-smith-38481/,7692,USD
+Vinícius Nogueira,Orlando City,D,24,Brazil,7061,367183,407789,2027-06-30,Loan,40607,LB,2026-08-27,1,0,/player/vinicius-nogueira-37236/,7692,USD
+Kyle Duncan,Minnesota United,D,29,Jamaica,7061,367183,401963,2026-12-31,Active,34780,RB,2026-02-13,1,0,/player/kyle-duncan-35650/,7692,USD
+Joaquín Valiente,FC Dallas,F,25,Uruguay,7061,367183,405757,2028-06-30,Active,38574,AM,2026-02-13,1,0,/player/joaquin-valiente-36994/,7692,USD
+Noel Caliskan,Real Salt Lake,M,26,Germany,7061,367183,417716,2029-06-30,Active,50533,CM,2026-05-01,1,0,/player/noel-caliskan-36767/,7692,USD
+Édier Ocampo,Vancouver Whitecaps,D,22,Colombia,7061,367183,416568,2027-12-31,Active,49385,RB,2024-08-08,1,0,/player/edier-ocampo-37897/,7692,USD
+Kenji Cabrera,Vancouver Whitecaps,F,23,Peru,7061,367183,403949,2028-12-31,Active,36767,LW,2025-07-24,1,0,/player/kenji-cabrera-37648/,7692,USD
+Emeka Eneli,Real Salt Lake,M,26,United States,7061,367183,404819,2028-12-31,Active,37636,DM,2024-08-22,1,0,/player/emeka-eneli-36451/,7692,USD
+Brandon Bye,Portland Timbers,D,30,United States,7061,367183,406196,2027-12-31,Active,39013,RB,2025-12-22,1,0,/player/brandon-bye-35032/,7692,USD
+Fabian Herbers,CF Montreal,M,33,Germany,7061,367183,403901,2026-12-31,Active,36718,CM,2025-01-03,1,0,/player/fabian-herbers-34198/,7692,USD
+Jovan Lukić,Philadelphia Union,M,24,Serbia,6973,362593,405163,2029-06-30,Active,42570,CM,2026-09-17,1,0,/player/jovan-lukic-37276/,7596,USD
+Cameron Harper,NY Red Bulls,F,24,United States,6885,358003,396328,2027-12-31,Active,38325,RW,2024-04-03,1,0,/player/cameron-harper-37214/,7500,USD
+Bruno Caicedo,Vancouver Whitecaps,F,21,Ecuador,6885,358003,394859,2029-06-30,Active,36856,LW,2026-01-30,1,0,/player/bruno-caicedo-38367/,7500,USD
+Diego Chará,Portland Timbers,M,40,Colombia,6850,356207,356207,2026-12-31,Active,,CM,2025-11-14,1,0,/player/diego-chara-31507/,7462,USD
+Yannick Bright,Inter Miami,M,25,Italy,6796,353413,426108,2028-12-31,Active,72695,DM,2025-10-28,1,0,/player/yannick-bright-37137/,7404,USD
+Ralph Priso-Mbongue,Vancouver Whitecaps,M,24,Canada,6669,346803,439584,2029-06-30,Active,92782,DM,2024-12-11,1,0,/player/ralph-priso-mbongue-37470/,7265,USD
+Calvin Harris,Sporting KC,F,26,England,6620,344234,344234,2027-06-30,Active,,RW,2026-01-15,1,0,/player/calvin-harris-36605/,7212,USD
+Derrick Etienne,Toronto FC,F,29,Haiti,6620,344234,344234,2026-12-31,Active,,LW,2024-04-23,1,0,/player/derrick-etienne-35394/,7212,USD
+Peglow,DC United,F,24,Brazil,6620,344234,574927,2027-12-31,Active,230693,LW,2025-01-31,1,0,/player/peglow-37263/,7212,USD
+Ian Fray,Inter Miami,D,24,Jamaica,6620,344234,393803,2029-06-30,Active,49570,CB,2025-12-11,1,0,/player/ian-fray-37499/,7212,USD
+Žan Kolmanič,Austin,D,26,Slovenia,6620,344234,344234,2026-12-31,Active,,LB,2024-04-26,1,0,/player/zan-kolmanic-36588/,7212,USD
+Julián Aude,LA Galaxy,D,23,Argentina,6620,344234,353413,2027-12-31,Active,9180,LB,2023-03-21,1,0,/player/julian-aude-37704/,7212,USD
+Raheem Edwards,Toronto FC,D,31,Canada,6620,344234,380346,2026-12-31,Active,36112,LB,2026-02-17,1,0,/player/raheem-edwards-34897/,7212,USD
+Brendan Hines-Ike,Austin,D,31,United States,6620,344234,344234,2026-12-31,Active,,CB,2025-11-25,1,0,/player/brendan-hines-ike-34668/,7212,USD
+Silvan Hefti,DC United,D,28,Switzerland,6532,339644,399158,2027-06-30,Active,59514,RB,2026-01-29,1,0,/player/silvan-hefti-35728/,7115,USD
+Stefan Frei,Seattle Sounders,GK,40,United States,6443,335054,358691,2027-12-31,Active,23637,GK,2025-12-15,1,0,/player/stefan-frei-31522/,7019,USD
+Ender Echenique,FC Cincinnati,F,22,Venezuela,6292,327160,409941,2028-12-31,Active,82781,RW,2025-07-24,1,0,/player/ender-echenique-38079/,6854,USD
+Christian Cappis,FC Dallas,M,27,United States,6214,323121,323121,2027-12-31,Active,,CM,2025-07-24,1,0,/player/christian-cappis-36385/,6769,USD
+Tanner Beason,NE Revolution,D,29,United States,6179,321285,321285,2026-12-31,Active,,CB,2024-12-20,1,0,/player/tanner-beason-35512/,6731,USD
+Logan Farrington,FC Dallas,F,24,United States,6179,321285,382788,2028-06-30,Active,61503,CF,2026-07-10,1,0,/player/logan-farrington-37239/,6731,USD
+Tomas Totland,St. Louis City,D,26,Norway,6179,321285,359621,2026-12-31,Active,38337,RB,2024-01-31,1,0,/player/tomas-totland-36431/,6731,USD
+Fricio Caicedo,Inter Miami,D,18,Ecuador,6179,321285,326639,2027-06-30,Loan,5354,CB,2026-07-14,1,0,/player/fricio-caicedo-39555/,6731,USD
+Paul Marie,San Jose Earthquakes,D,31,France,6179,321285,351118,2026-12-31,Active,29834,RB,2023-11-29,1,0,/player/paul-marie-34782/,6731,USD
+John Nelson,LA Galaxy,D,28,United States,6179,321285,321285,2028-06-30,Active,,LB,2026-01-21,1,0,/player/john-nelson-35987/,6731,USD
+Ousseni Bouda,San Jose Earthquakes,F,26,Burkina Faso,6179,321285,321285,2027-12-31,Active,,RW,2025-06-20,1,0,/player/ousseni-bouda-36644/,6731,USD
+Viktor Radojević,CF Montreal,D,22,Serbia,6179,321285,327710,2026-12-31,Loan,6426,LB,2026-09-02,1,0,/player/viktor-radojevic-38182/,6731,USD
+Anthony Markanich,Minnesota United,D,26,United States,6179,321285,363235,2028-12-31,Active,41951,LB,2025-09-02,1,0,/player/anthony-markanich-36520/,6731,USD
+Cherrion Valerius,Minnesota United,D,20,Netherlands,6179,321285,369398,2026-12-31,Loan,48114,RB,2026-09-02,1,0,/player/cherrion-valerius-38617/,6731,USD
+CJ dos Santos,San Diego FC,GK,26,Cape Verde,6179,321285,358806,2027-12-31,Active,37521,GK,2025-05-29,1,0,/player/cj-dos-santos-36762/,6731,USD
+Rudy Camacho,Columbus Crew,D,35,France,6179,321285,380952,2026-12-31,Active,59667,CB,2025-12-19,1,0,/player/rudy-camacho-33302/,6731,USD
+Djibril Diani,Charlotte FC,M,28,France,6179,321285,356116,2026-12-31,Active,34831,DM,2025-11-21,1,0,/player/djibril-diani-35837/,6731,USD
+Brooks Lennon,Columbus Crew,D,28,United States,6179,321285,358449,2027-06-30,Active,37164,RB,2026-07-01,1,0,/player/brooks-lennon-35695/,6731,USD
+Warren Madrigal,Nashville SC,F,22,Costa Rica,6179,321285,370395,2029-06-30,Active,49111,LW,2026-01-26,1,0,/player/warren-madrigal-38192/,6731,USD
+Sergio Oregel,Chicago Fire,M,21,United States,6179,321285,360298,2028-12-31,Active,39013,CM,2022-01-01,1,0,/player/sergio-oregel-38488/,6731,USD
+Tim Parker,NY Red Bulls,D,33,United States,6179,321285,355708,2026-12-31,Active,34423,CB,2025-12-19,1,0,/player/tim-parker-34023/,6731,USD
+Leonardo Barroso,Chicago Fire,D,21,Portugal,6179,321285,363052,2028-12-31,Active,41767,RB,2025-01-31,1,0,/player/leonardo-barroso-38515/,6731,USD
+Aníbal Godoy,San Diego FC,M,36,Panama,5737,298336,328934,2026-12-31,Active,30598,DM,2025-12-09,1,0,/player/anibal-godoy-32914/,6250,USD
+Mateja Djordjević,Austin,D,23,Serbia,5737,298336,307515,2028-12-31,Active,9180,CB,2025-07-24,1,0,/player/mateja-djordjevic-37638/,6250,USD
+Nathan Harriel,Philadelphia Union,D,25,United States,5737,298336,386735,2026-12-31,Active,88399,RB,2023-03-23,1,0,/player/nathan-harriel-37004/,6250,USD
+Ariel Lassiter,Portland Timbers,F,31,Costa Rica,5737,298336,328628,2027-12-31,Active,30293,LW,2026-12-01,1,0,/player/ariel-lassiter-34604/,6250,USD
+Alex Mighten,San Diego FC,F,24,England,5737,298336,305030,2026-12-31,Active,6694,LW,2024-08-30,1,0,/player/alex-mighten-37357/,6250,USD
+Will Sands,NE Revolution,D,26,United States,5737,298336,305985,2030-06-30,Active,7649,LB,2026-06-09,1,0,/player/will-sands-36713/,6250,USD
+Elijah Wynder,LA Galaxy,M,23,United States,5737,298336,323312,2027-12-31,Active,24976,CM,2025-01-26,1,0,/player/elijah-wynder-37690/,6250,USD
+Archie Goodwin,Charlotte FC,F,21,Australia,5737,298336,336144,2028-12-31,Active,37808,CF,2025-08-13,1,0,/player/archie-goodwin-38298/,6250,USD
+Guilherme Biro,Austin,D,26,Brazil,5737,298336,298336,2027-12-31,Active,,LB,2024-01-31,1,0,/player/guilherme-biro-36647/,6250,USD
+Jesús Bueno,Philadelphia Union,M,27,Venezuela,5737,298336,329661,2026-12-31,Active,31325,DM,2023-12-01,1,0,/player/jesus-bueno-36265/,6250,USD
+Emilio Aristizábal,Toronto FC,F,21,Colombia,5737,298332,316500,2026-12-31,Loan,18168,CF,2026-02-17,1,0,/player/emilio-aristizabal-38569/,6250,USD
+Lucas Hoyos,Atlanta United,GK,37,Argentina,5561,289156,314553,2027-06-30,Active,25397,GK,2026-11-25,1,0,/player/lucas-hoyos-32627/,6058,USD
+JT Marcinkowski,LA Galaxy,GK,29,United States,5331,277223,277223,2029-06-30,Active,,GK,2026-09-25,1,0,/player/jt-marcinkowski-35559/,5808,USD
+Kevin O'Toole,NYC FC,D,27,Ireland,5296,275387,296806,2029-06-30,Active,21419,LB,2026-07-16,1,0,/player/kevin-o-toole-36143/,5769,USD
+Philippe Ndinga,Philadelphia Union,D,21,Congo,5296,275387,304991,2029-06-30,Active,29604,LB,2026-02-27,1,0,/player/philippe-ndinga-38506/,5769,USD
+James Pantemis,Portland Timbers,GK,29,Canada,5296,275387,294511,2026-12-31,Active,19124,GK,2025-11-14,1,0,/player/james-pantemis-35482/,5769,USD
+Dusan Zagar,Real Salt Lake,F,19,Serbia,5296,275387,277260,2029-06-30,Active,1873,LW,2026-09-02,1,0,/player/dusan-zagar-39018/,5769,USD
+Baye Coulibaly,Charlotte FC,M,20,Mali,5296,275387,302467,2028-12-31,Active,27080,CM,2025-09-03,1,0,/player/baye-coulibaly-38725/,5769,USD
+Keegan Rosenberry,Colorado Rapids,D,32,United States,5296,275387,275387,2027-12-31,Active,,RB,2024-11-26,1,0,/player/keegan-rosenberry-34314/,5769,USD
+Bryce Duke,San Diego FC,F,25,United States,5296,275387,308892,2027-06-30,Active,33505,AM,2026-02-09,1,0,/player/bryce-duke-36950/,5769,USD
+Yadaly Diaby,Vancouver Whitecaps,F,26,Guinea,5296,275387,344571,2030-06-30,Active,69184,CF,2026-09-01,1,0,/player/yadaly-diaby-36747/,5769,USD
+Diego Borges,Sporting KC,D,21,Brazil,5296,275387,302926,2030-06-30,Active,27539,CB,2026-03-17,1,0,/player/diego-borges-38336/,5769,USD
+Mitja Ilenic,NYC FC,M,21,Slovenia,5296,275387,359563,2026-12-31,Active,84177,RM,2023-01-31,1,0,/player/mitja-ilenic-38347/,5769,USD
+Wayne Frederick,Colorado Rapids,M,22,Trinidad and Tobago,5296,275387,310361,2030-06-30,Active,34974,CM,2026-07-24,1,0,/player/wayne-frederick-38151/,5769,USD
+Alonso Coello,Toronto FC,M,26,Spain,5296,275387,307515,2027-12-31,Active,32128,CM,2025-01-16,1,0,/player/alonso-coello-36445/,5769,USD
+Diego Fagúndez,NE Revolution,F,31,Uruguay,5296,275387,290304,2026-12-31,Active,14917,LW,2026-03-13,1,0,/player/diego-fagundez-34744/,5769,USD
+Zac McGraw,Portland Timbers,D,29,Canada,5208,270797,313712,2026-12-31,Active,42914,CB,2025-02-18,1,0,/player/zac-mcgraw-35589/,5673,USD
+Ariath Piol,Real Salt Lake,F,21,Australia,5190,269879,320237,2027-12-31,Active,50358,CF,2025-01-31,1,0,/player/ariath-piol-38271/,5654,USD
+Bode Davis,CF Montreal,D,24,United States,5119,266207,294480,2027-12-31,Active,28273,RB,2025-08-21,1,0,/player/bode-davis-37309/,5577,USD
+Carlos Harvey,Minnesota United,M,26,Panama,5031,261618,291050,2028-12-31,Active,29432,DM,2025-06-03,1,0,/player/carlos-harvey-36559/,5481,USD
+Alvas Powell,FC Cincinnati,D,32,Jamaica,5031,261618,299024,2026-12-31,Active,37407,RB,2025-12-12,1,0,/player/alvas-powell-34533/,5481,USD
+Ethan Kohler,NE Revolution,D,21,United States,4943,257028,283465,2029-06-30,Active,26437,CB,2026-01-26,1,0,/player/ethan-kohler-38492/,5385,USD
+Brandon Servania,DC United,M,27,United States,4855,252438,278804,2026-12-31,Active,26366,CM,2025-02-11,1,0,/player/brandon-servania-36231/,5288,USD
+Reed Baker-Whiting,Nashville SC,D,21,United States,4855,252438,259782,2028-12-31,Active,7344,LB,2026-02-18,1,0,/player/reed-baker-whiting-38442/,5288,USD
+Ran Binyamin,FC Dallas,M,22,Israel,4855,252438,277299,2029-06-30,Active,24861,CM,2026-01-26,1,0,/player/ran-binyamin-38023/,5288,USD
+Kai Trewin,NYC FC,M,25,Australia,4855,252438,285982,2029-06-30,Active,33544,DM,2026-01-27,1,0,/player/kai-trewin-37029/,5288,USD
+Tyrese Spicer,Orlando City,F,25,Trinidad and Tobago,4855,252438,286288,2028-06-30,Active,33850,LW,2025-12-20,1,0,/player/tyrese-spicer-36864/,5288,USD
+Finn Surman,Portland Timbers,D,22,New Zealand,4855,252438,278355,2027-12-31,Active,25917,CB,2026-12-01,1,0,/player/finn-surman-37887/,5288,USD
+Pedro Soma,San Diego FC,M,20,United States,4855,252438,298752,2027-12-31,Active,46314,DM,2025-07-28,1,0,/player/pedro-soma-38898/,5288,USD
+Julián Bazán,NY Red Bulls,D,20,Colombia,4854,252431,287160,2028-06-30,Active,34729,CB,2026-03-26,1,0,/player/julian-bazan-38681/,5288,USD
+Célio Pompeu,St. Louis City,F,26,Brazil,4815,250373,283654,2026-12-31,Active,33281,LW,2024-04-26,1,0,/player/celio-pompeu-36504/,5245,USD
+Elías Báez,Atlanta United,D,21,Argentina,4673,242989,269609,2028-12-31,Active,26621,LB,2026-02-03,1,0,/player/elias-baez-38278/,5091,USD
+Kyle Hiebert,St. Louis City,D,29,Canada,4590,238669,265289,2026-12-31,Active,26621,CB,2023-12-04,1,0,/player/kyle-hiebert-35641/,5000,USD
+Patrickson Delgado,FC Dallas,M,22,Ecuador,4590,238669,262793,2027-12-31,Active,24124,DM,2025-01-31,1,0,/player/patrickson-delgado-37911/,5000,USD
+Andrew Thomas,Seattle Sounders,GK,28,United States,4457,231784,231784,2027-12-31,Active,,GK,2024-05-07,1,0,/player/andrew-thomas-36039/,4856,USD
+Jonathan Sirois,FC Dallas,GK,25,Canada,4413,229489,245668,2027-12-31,Active,16179,GK,2026-12-08,1,0,/player/jonathan-sirois-37069/,4808,USD
+Bernard Kamungo,FC Dallas,F,24,Tanzania,4413,229489,257946,2027-12-31,Active,28457,RW,2025-01-07,1,0,/player/bernard-kamungo-37257/,4808,USD
+Tah Anunga,FC Cincinnati,M,30,Cameroon,4413,229489,240964,2026-12-31,Active,11474,CM,2025-11-26,1,0,/player/tah-anunga-35287/,4808,USD
+Alex Bono,DC United,GK,32,United States,4413,229489,240964,2026-12-31,Active,11474,GK,2026-01-26,1,0,/player/alex-bono-34449/,4808,USD
+Famara Camara,Nashville SC,M,21,Senegal,4413,229489,306368,2029-06-30,Active,76879,DM,2026-07-27,1,0,/player/famara-camara-38452/,4808,USD
+Puso Dithejane,Chicago Fire,F,22,South Africa,4413,229489,260013,2030-06-30,Active,30524,RW,2026-01-26,1,0,/player/puso-dithejane-38192/,4808,USD
+Chris Brady,Chicago Fire,GK,22,United States,4413,229489,319754,2029-12-31,Active,90265,GK,2022-05-16,1,0,/player/chris-brady-38049/,4808,USD
+Andrew Privett,Charlotte FC,D,26,United States,4413,229489,258313,2028-12-31,Active,28824,CB,2024-05-23,1,0,/player/andrew-privett-36740/,4808,USD
+Jonathan González,San Jose Earthquakes,M,27,Mexico,4413,229489,253012,2026-12-31,Active,23523,DM,2026-02-20,1,0,/player/jonathan-gonzalez-36263/,4808,USD
+Preston Judd,San Jose Earthquakes,F,27,United States,4413,229489,274813,2029-06-30,Active,45324,CF,2026-07-15,1,0,/player/preston-judd-36308/,4808,USD
+Beau Leroux,San Jose Earthquakes,M,23,United States,4413,229485,229485,2028-06-30,Active,,CM,2025-12-30,1,0,/player/beau-leroux-37864/,4808,USD
+Alex Bonetig,Portland Timbers,D,24,Australia,4237,220310,239587,2028-06-30,Active,19277,CB,2026-01-26,1,0,/player/alex-bonetig-37488/,4615,USD
+Dawid Bugaj,CF Montreal,D,22,Poland,4237,220310,245645,2027-12-31,Active,25336,RB,2026-11-24,1,0,/player/dawid-bugaj-38177/,4615,USD
+Morrison Agyemang,Charlotte FC,D,21,Ghana,4237,220310,240578,2029-06-30,Active,20268,CB,2026-02-20,1,0,/player/morrison-agyemang-38342/,4615,USD
+Mauricio González,Minnesota United,F,21,Colombia,4237,220310,220310,2030-06-30,Active,,LW,2026-01-26,1,0,/player/mauricio-gonzalez-38245/,4615,USD
+Evan Louro,FC Cincinnati,GK,30,United States,4193,218015,238334,2026-12-31,Active,20319,GK,2025-11-26,1,0,/player/evan-louro-35083/,4567,USD
+Osvald Søe,San Diego FC,D,20,Denmark,4148,215716,215716,2028-06-30,Active,,CB,2026-01-26,1,0,/player/osvald-soe-38661/,4519,USD
+Josh Bauer,Nashville SC,D,28,United States,4060,211130,232855,2026-12-31,Active,21725,CB,2024-12-10,1,0,/player/josh-bauer-35998/,4423,USD
+Tyler Miller,Charlotte FC,GK,33,United States,4004,208192,230338,2028-06-30,Active,22146,GK,2026-01-26,1,0,/player/tyler-miller-34040/,4362,USD
+Peyton Miller,NE Revolution,D,18,United States,4004,208192,268433,2029-06-30,Active,60241,LB,2026-07-14,1,0,/player/peyton-miller-39394/,4362,USD
+Ben Lundt,St. Louis City,GK,30,Germany,3972,206540,206540,2027-12-31,Active,,GK,2025-11-10,1,0,/player/ben-lundt-34966/,4327,USD
+Felipe Andrade,Houston Dynamo,D,24,Brazil,3972,206540,313941,2029-06-30,Active,107401,LB,2026-12-07,1,0,/player/felipe-andrade-37405/,4327,USD
+Ilie Sánchez,Austin,M,35,Spain,3972,206540,206540,2026-12-31,Active,,DM,2025-11-25,1,0,/player/ilie-sanchez-33198/,4327,USD
+Jack Skahan,San Jose Earthquakes,M,28,United States,3972,206540,206540,2026-12-31,Active,,CM,2025-11-26,1,0,/player/jack-skahan-35833/,4327,USD
+Daniel Ríos,CF Montreal,F,31,Mexico,3972,206540,217616,2029-06-30,Active,11076,CF,2026-11-20,1,0,/player/daniel-rios-34752/,4327,USD
+Jon Bell,Austin,D,29,Jamaica,3972,206540,206540,2028-06-30,Active,,CB,2025-12-16,1,0,/player/jon-bell-35668/,4327,USD
+Jimmy Maurer,Houston Dynamo,GK,37,United States,3972,206540,206540,2026-12-31,Active,,GK,2024-12-17,1,0,/player/jimmy-maurer-32430/,4327,USD
+Luka Gavran,Toronto FC,GK,26,Canada,3972,206540,229007,2027-12-31,Active,22467,GK,2025-01-20,1,0,/player/luka-gavran-36655/,4327,USD
+Ryan Raposo,LA FC,M,27,Canada,3884,201950,201950,2028-06-30,Active,,LM,2026-01-29,1,0,/player/ryan-raposo-36224/,4231,USD
+Rodolfo Aloko,Charlotte FC,F,19,Benin,3884,201950,231019,2030-06-30,Active,29069,RW,2026-04-10,1,0,/player/rodolfo-aloko-39077/,4231,USD
+Stefan Cleveland,Sporting KC,GK,32,United States,3795,197361,217556,2026-12-31,Active,20195,GK,2025-12-10,1,0,/player/stefan-cleveland-34478/,4135,USD
+Pablo Sisniega,San Diego FC,GK,31,Mexico,3795,197361,215249,2027-12-31,Active,17888,GK,2026-02-26,1,0,/player/pablo-sisniega-34887/,4135,USD
+Wilson Harris,NE Revolution,F,26,United States,3707,192771,219392,2026-12-31,Active,26621,CF,2026-07-13,1,0,/player/wilson-harris-36492/,4038,USD
+Ronald Hernández,Portland Timbers,D,28,Venezuela,3707,192771,211818,2026-12-31,Active,19048,RB,2026-09-02,1,0,/player/ronald-hernandez-35694/,4038,USD
+Earl Edwards,San Jose Earthquakes,GK,34,United States,3707,192771,202180,2026-12-31,Active,9409,GK,2025-11-26,1,0,/player/earl-edwards-33627/,4038,USD
+Ivan Losenko,CF Montreal,M,22,Ukraine,3707,192771,227653,2026-12-31,Loan,34882,CM,2026-01-26,1,0,/player/ivan-losenko-38192/,4038,USD
+DJ Taylor,Minnesota United,D,29,United States,3707,192771,220417,2026-12-31,Active,27646,RB,2023-12-01,1,0,/player/dj-taylor-35668/,4038,USD
+AJ Marcucci,NY Red Bulls,GK,27,United States,3619,188181,211185,2029-12-31,Active,23004,GK,2025-12-22,1,0,/player/aj-marcucci-36372/,3942,USD
+Belal Halbouni,Vancouver Whitecaps,D,26,Syria,3601,187263,211344,2028-06-30,Active,24081,CB,2026-11-06,1,0,/player/belal-halbouni-36523/,3923,USD
+Calegari,LA Galaxy,D,24,Brazil,3531,183595,201954,2029-06-30,Active,18359,RB,2026-09-02,1,0,/player/calegari-37314/,3846,USD
+Kaick,FC Dallas,M,20,Brazil,3531,183591,269237,2028-12-31,Active,85645,DM,2025-03-05,1,0,/player/kaick-38685/,3846,USD
+Mauricio Pineda,Chicago Fire,D,28,United States,3531,183591,293890,2027-12-31,Active,110299,CB,2025-09-16,1,0,/player/mauricio-pineda-35720/,3846,USD
+Joe Willis,Nashville SC,GK,38,United States,3531,183591,198279,2026-12-31,Active,14687,GK,2025-12-09,1,0,/player/joe-willis-32365/,3846,USD
+Amar Sejdić,Columbus Crew,M,29,United States,3531,183591,196948,2026-12-31,Active,13356,DM,2025-11-26,1,0,/player/amar-sejdic-35398/,3846,USD
+Geiner Martínez,Philadelphia Union,D,23,Colombia,3531,183591,330652,2028-06-30,Active,147060,CB,2026-02-03,1,0,/player/geiner-martinez-37630/,3846,USD
+Rocco Ríos Novo,Inter Miami,GK,24,Argentina,3531,183591,205714,2029-06-30,Active,22123,GK,2026-01-26,1,0,/player/rocco-rios-novo-37411/,3846,USD
+Novak Mićović,LA Galaxy,GK,24,Serbia,3531,183591,183591,2026-12-31,Active,,GK,2024-01-31,1,0,/player/novak-micovic-37189/,3846,USD
+Sam Rogers,Chicago Fire,D,27,United States,3531,183591,204704,2028-06-30,Active,21113,CB,2026-12-01,1,0,/player/sam-rogers-36297/,3846,USD
+Lukas MacNaughton,St. Louis City,D,31,Canada,3531,183591,201313,2027-06-30,Active,17722,CB,2026-02-10,1,0,/player/lukas-macnaughton-34766/,3846,USD
+Zach Booth,Real Salt Lake,F,22,United States,3531,183591,199655,2026-12-31,Loan,16064,LW,2026-01-26,1,0,/player/zach-booth-38034/,3846,USD
+Nolan Norris,FC Dallas,D,21,United States,3531,183591,200704,2029-06-30,Active,17113,LB,2026-01-15,1,0,/player/nolan-norris-38400/,3846,USD
+Mason Stajduhar,Real Salt Lake,GK,28,United States,3531,183591,197957,2026-12-31,Active,14366,GK,2025-11-07,1,0,/player/mason-stajduhar-35766/,3846,USD
+David Ruíz,NY Red Bulls,M,22,Honduras,3531,183591,212862,2026-12-31,Loan,29271,DM,2026-09-02,1,0,/player/david-ruiz-38025/,3846,USD
+Thomas Hasal,LA FC,GK,27,Canada,3531,183591,192893,2026-12-31,Active,9302,GK,2025-11-26,1,0,/player/thomas-hasal-36350/,3846,USD
+Rafael Santos,St. Louis City,D,28,Brazil,3531,183591,207783,2027-06-30,Active,24192,LB,2026-01-27,1,0,/player/rafael-santos-35831/,3846,USD
+Anzor Mekvabishvili,Chicago Fire,M,25,Georgia,3442,179001,262113,2029-06-30,Active,83112,DM,2026-09-01,1,0,/player/anzor-mekvabishvili-37047/,3750,USD
+Emmanuel Boateng,San Diego FC,M,32,Ghana,3266,169826,169826,2026-12-31,Active,,LM,2025-01-06,1,0,/player/emmanuel-boateng-34351/,3558,USD
+Bryan Acosta,Nashville SC,M,32,Honduras,3266,169822,184050,2027-06-30,Active,14228,CM,2026-12-02,1,0,/player/bryan-acosta-34297/,3558,USD
+Andy Rojas,NY Red Bulls,F,20,Costa Rica,3266,169822,195645,2028-12-31,Active,25823,LW,2025-08-19,1,0,/player/andy-rojas-38691/,3558,USD
+Peter Stroud,Minnesota United,M,24,United States,3266,169822,204780,2026-12-31,Active,34959,CM,2025-12-16,1,0,/player/peter-stroud-37369/,3558,USD
+Nick Markanich,Houston Dynamo,F,26,United States,3265,169787,186141,2026-12-31,Loan,16354,RW,2026-01-26,1,0,/player/nick-markanich-36520/,3557,USD
+Jaziel Orozco,St. Louis City,D,22,United States,3178,165232,179346,2026-12-31,Active,14114,RB,2025-10-21,1,0,/player/jaziel-orozco-38140/,3462,USD
+Brian Romero,Charlotte FC,F,20,United States,3089,160642,170587,2026-12-31,Active,9944,RW,2022-08-03,1,0,/player/brian-romero-38848/,3365,USD
+Juan Mina,NY Red Bulls,D,22,Colombia,3089,160642,174808,2026-12-31,Active,14166,RB,2023-07-31,1,0,/player/juan-mina-38195/,3365,USD
+Damian Las,Austin,GK,24,United States,3089,160642,160642,2027-12-31,Active,,GK,2022-01-25,1,0,/player/damian-las-37357/,3365,USD
+Philip Quinton,Real Salt Lake,D,26,United States,3089,160642,160642,2026-12-31,Active,,CB,2025-11-07,1,0,/player/philip-quinton-36480/,3365,USD
+Jonathan Dean,Chicago Fire,D,29,United States,3089,160642,193413,2027-12-31,Active,32771,RB,2025-09-22,1,0,/player/jonathan-dean-35565/,3365,USD
+Oscar Verhoeven,San Diego FC,D,20,United States,3089,160642,172938,2027-12-31,Active,12296,RB,2026-11-20,1,0,/player/oscar-verhoeven-38868/,3365,USD
+Josh Cohen,Chicago Fire,GK,34,United States,2913,151463,166380,2027-06-30,Active,14917,GK,2026-01-01,1,0,/player/josh-cohen-33834/,3173,USD
+Nicholas Hagen,Columbus Crew,GK,30,Guatemala,2913,151463,168537,2026-12-31,Active,17074,GK,2025-01-09,1,0,/player/nicholas-hagen-35279/,3173,USD
+Jeremy Rafanello,Philadelphia Union,F,26,United States,2913,151463,170855,2026-12-31,Active,19392,AM,2024-10-16,1,0,/player/jeremy-rafanello-36630/,3173,USD
+Isaac Boehmer,Vancouver Whitecaps,GK,24,Canada,2913,151463,159495,2027-12-31,Active,8032,GK,2025-12-08,1,0,/player/isaac-boehmer-37215/,3173,USD
+Javier Otero,Orlando City,GK,23,Venezuela,2824,146873,150315,2027-12-31,Active,3442,GK,2026-11-24,1,0,/player/javier-otero-37578/,3077,USD
+Nehuén Benedetti,NY Red Bulls,M,21,Argentina,2824,146873,178818,2029-12-31,Active,31945,CM,2026-01-26,1,0,/player/nehuen-benedetti-38407/,3077,USD
+Devin Padelford,NY Red Bulls,D,23,United States,2824,146873,164773,2026-12-31,Loan,17900,LB,2026-09-02,1,0,/player/devin-padelford-37624/,3077,USD
+Luis Rivera,Real Salt Lake,D,18,United States,2824,146873,157062,2026-12-31,Active,10189,LB,2025-03-14,1,0,/player/luis-rivera-39417/,3077,USD
+Nicolas Hansen,Colorado Rapids,GK,25,Denmark,2824,146873,146873,2028-12-31,Active,,GK,2026-01-22,1,0,/player/nicolas-hansen-37082/,3077,USD
+Caden Glover,St. Louis City,F,19,United States,2648,137693,142283,2027-12-31,Active,4590,CF,2023-01-09,1,0,/player/caden-glover-39149/,2885,USD
+Dante Sealy,CF Montreal,F,23,Trinidad and Tobago,2648,137693,154237,2027-12-31,Active,16543,RW,2026-11-24,1,0,/player/dante-sealy-37728/,2885,USD
+Chris Mueller,Chicago Fire,F,30,United States,2648,137693,171291,2026-12-31,Active,33597,RW,2025-09-22,1,0,/player/chris-mueller-35306/,2885,USD
+Ronald Donkor,NY Red Bulls,M,21,Ghana,2648,137693,161010,2030-06-30,Active,23316,CM,2026-06-02,1,0,/player/ronald-donkor-38311/,2885,USD
+Tomás Romero,NYC FC,GK,25,El Salvador,2648,137693,150241,2026-12-31,Active,12548,GK,2025-12-01,1,0,/player/tomas-romero-36879/,2885,USD
+Nimfasha Berchimas,Charlotte FC,F,18,United States,2648,137693,151402,2026-12-31,Active,13709,LW,2022-11-17,1,0,/player/nimfasha-berchimas-39500/,2885,USD
+Manu Duah,San Diego FC,D,21,Ghana,2648,137693,194258,2030-06-30,Active,56564,CB,2026-09-03,1,0,/player/manu-duah-38508/,2885,USD
+Mohammed Sofo,NY Red Bulls,F,21,Ghana,2648,137693,190935,2027-12-31,Active,53241,LW,2026-11-25,1,0,/player/mohammed-sofo-38321/,2885,USD
+Thomas Williams,Nashville SC,D,22,United States,2648,137693,150430,2027-12-31,Active,12737,CB,2026-12-02,1,0,/player/thomas-williams-38214/,2885,USD
+Jeff Gal,Chicago Fire,GK,33,United States,2648,137693,151463,2026-12-31,Active,13769,GK,2025-09-22,1,0,/player/jeff-gal-34065/,2885,USD
+Noel Buck,San Jose Earthquakes,M,21,England,2648,137693,137693,2026-12-31,Active,,CM,2025-11-26,1,0,/player/noel-buck-38447/,2885,USD
+Brian Schwake,Nashville SC,GK,25,United States,2648,137693,153115,2026-12-31,Active,15422,GK,2025-01-31,1,0,/player/brian-schwake-37127/,2885,USD
+Máximo Carrizo,NYC FC,M,18,United States,2648,137693,168466,2027-12-31,Active,30773,CM,2022-02-28,1,0,/player/maximo-carrizo-39506/,2885,USD
+Jules-Anthony Vilsaint,Toronto FC,F,23,Canada,2648,137693,144004,2026-12-31,Active,6311,CF,2025-08-13,1,0,/player/jules-anthony-vilsaint-37627/,2885,USD
+Kobe Franklin,Toronto FC,D,23,Canada,2648,137693,147609,2026-12-31,Active,9916,RB,2025-10-24,1,0,/player/kobe-franklin-37751/,2885,USD
+Taha Habroune,Columbus Crew,M,20,United States,2471,128514,139529,2027-12-31,Active,11015,CM,2024-01-17,1,0,/player/taha-habroune-38753/,2692,USD
+David Vazquez,San Diego FC,M,20,United States,2471,128514,143091,2027-12-31,Active,14577,RM,2026-01-01,1,0,/player/david-vazquez-38770/,2692,USD
+Jack Neeley,Charlotte FC,D,21,United States,2471,128514,130350,2026-12-31,Active,1836,CB,2023-03-24,1,0,/player/jack-neeley-38422/,2692,USD
+Kosi Thompson,Colorado Rapids,D,23,Canada,2471,128514,133342,2026-12-31,Active,4828,RB,2026-03-26,1,0,/player/kosi-thompson-37648/,2692,USD
+Ben Bender,Philadelphia Union,M,25,United States,2471,128514,137388,2027-06-30,Active,8874,CM,2025-05-09,1,0,/player/ben-bender-36957/,2692,USD
+Hunter Sulte,Portland Timbers,GK,24,United States,2383,123924,137464,2028-06-30,Active,13540,GK,2021-01-01,1,0,/player/hunter-sulte-37371/,2596,USD
+William Yarbrough,Toronto FC,GK,37,United States,2383,123924,137693,2027-06-30,Active,13769,GK,2026-11-24,1,0,/player/william-yarbrough-32587/,2596,USD
+Victor Loturi,CF Montreal,M,25,Canada,2383,123924,134481,2027-12-31,Active,10556,CM,2026-11-24,1,0,/player/victor-loturi-37032/,2596,USD
+Tyson Pearce,St. Louis City,D,19,United States,2295,119334,119334,2027-12-31,Active,,RB,2024-01-01,1,0,/player/tyson-pearce-39306/,2500,USD
+Omar Valencia,NY Red Bulls,D,22,Panama,2295,119334,130694,2027-12-31,Active,11360,LB,2024-12-09,1,0,/player/omar-valencia-38146/,2500,USD
+Santiago Morales,Inter Miami,M,19,United States,2295,119334,126984,2027-12-31,Active,7649,CM,2023-09-12,1,0,/player/santiago-morales-39122/,2500,USD
+Tahir Reid-Brown,St. Louis City,D,20,United States,2207,114745,128062,2027-12-31,Active,13318,LB,2026-08-13,1,0,/player/tahir-reid-brown-38900/,2404,USD
+George Marks,Philadelphia Union,GK,26,United States,2207,114745,121285,2027-06-30,Active,6540,GK,2026-12-08,1,0,/player/george-marks-36474/,2404,USD
+Jackson Travis,Colorado Rapids,D,22,United States,2207,114745,117039,2027-12-31,Active,2295,LB,2026-11-25,1,0,/player/jackson-travis-38040/,2404,USD
+Gerardo Valenzuela,FC Cincinnati,F,21,United States,2207,114745,130847,2026-12-31,Active,16103,AM,2023-05-25,1,0,/player/gerardo-valenzuela-38258/,2404,USD
+Robert Turdean,Chicago Fire,F,16,United States,2207,114745,144970,2028-12-31,Active,30226,AM,2025-01-22,1,0,/player/robert-turdean-40192/,2404,USD
+Micah Burton,Austin,F,20,United States,2207,114745,124842,2027-12-31,Active,10098,AM,2024-01-10,1,0,/player/micah-burton-38802/,2404,USD
+Luke Brennan,Atlanta United,M,21,United States,2207,114745,114745,2027-12-31,Active,,RM,2024-01-01,1,0,/player/luke-brennan-38407/,2404,USD
+Noah Cobb,Colorado Rapids,D,21,United States,2207,114745,114745,2027-12-31,Active,,CB,2026-11-25,1,0,/player/noah-cobb-38553/,2404,USD
+Zane Monlouis,Toronto FC,D,22,Jamaica,2207,114745,126578,2026-12-31,Active,11833,CB,2025-02-22,1,0,/player/zane-monlouis-37910/,2404,USD
+Justin Reynolds,Sporting KC,D,22,United States,2178,113276,113276,2027-12-31,Active,,RB,2026-11-10,1,0,/player/justin-reynolds-38203/,2373,USD
+David Mimbang,San Diego FC,M,18,Cameroon,2165,112561,112561,2027-06-30,Loan,,CM,2026-09-02,1,0,/player/david-mimbang-39675/,2358,USD
+Ajani Fortune,Atlanta United,M,23,Trinidad and Tobago,2118,110155,110155,2026-12-31,Active,,CM,2025-11-18,1,0,/player/ajani-fortune-37620/,2308,USD
+Edwyn Mendoza,San Jose Earthquakes,M,20,United States,2118,110155,121574,2027-12-31,Active,11419,DM,2025-02-27,1,0,/player/edwyn-mendoza-38840/,2308,USD
+Kimani Stewart-Baynes,Colorado Rapids,F,21,Canada,2030,105565,106483,2026-12-31,Active,918,LW,2024-01-17,1,0,/player/kimani-stewart-baynes-38369/,2212,USD
+Hosei Kijima,DC United,M,24,Japan,2002,104096,104096,2027-12-31,Active,,CM,2026-11-24,1,0,/player/hosei-kijima-37438/,2181,USD
+Cody Baker,NE Revolution,D,22,United States,2002,104096,109332,2026-12-31,Loan,5236,RB,2026-07-15,1,0,/player/cody-baker-37990/,2181,USD
+Andrew Farrell,NE Revolution,D,34,United States,2002,104096,104096,2026-12-31,Active,,CB,2025-11-21,1,0,/player/andrew-farrell-33696/,2181,USD
+Tyger Smalls,Charlotte FC,F,23,England,2002,104096,104096,2026-12-31,Active,,RW,2025-11-21,1,0,/player/tyger-smalls-37517/,2181,USD
+Chris Rindov,LA Galaxy,D,24,United States,2002,104096,112128,2026-12-31,Active,8032,CB,2025-09-05,1,0,/player/chris-rindov-37172/,2181,USD
+Luca Petrasso,CF Montreal,D,26,Canada,2002,104096,134595,2029-06-30,Active,30499,LB,2025-10-20,1,0,/player/luca-petrasso-36693/,2181,USD
+Brady Scott,LA Galaxy,GK,27,United States,2002,104096,104096,2026-12-31,Active,,GK,2025-10-30,1,0,/player/brady-scott-36341/,2181,USD
+Zidane Yáñez,Nashville SC,F,18,Chile,2002,104096,107921,2028-12-31,Active,3825,CF,2026-07-20,1,0,/player/zidane-yanez-39473/,2181,USD
+Eric Miller,Portland Timbers,D,33,United States,2002,104096,104096,2026-12-31,Active,,RB,2025-12-23,1,0,/player/eric-miller-33984/,2181,USD
+Drew Baiera,NYC FC,D,19,United States,2002,104096,109545,2027-12-31,Active,5449,RB,2023-07-06,1,0,/player/drew-baiera-39141/,2181,USD
+Kalani Kossa-Rienzi,Seattle Sounders,D,24,United States,2002,104096,104096,2026-12-31,Active,,RB,2025-11-25,1,0,/player/kalani-kossa-rienzi-37434/,2181,USD
+Kee-hee Kim,Seattle Sounders,D,37,South Korea,2002,104096,104096,2026-12-31,Active,,CB,2025-11-25,1,0,/player/kee-hee-kim-32702/,2181,USD
+Max Anchor,Seattle Sounders,GK,22,Canada,2002,104096,110928,2027-06-30,Active,6831,GK,2026-12-01,1,0,/player/max-anchor-38189/,2181,USD
+Jude Terry,LA FC,M,17,United States,2002,104096,137508,2027-12-31,Active,33412,CM,2025-01-01,1,0,/player/jude-terry-39729/,2181,USD
+Peter Kingston,Seattle Sounders,M,25,United States,2002,104096,104096,2027-06-30,Active,,DM,2026-12-01,1,0,/player/peter-kingston-37086/,2181,USD
+Ryan Sailor,Seattle Sounders,D,27,United States,2002,104096,104096,2027-06-30,Active,,CB,2026-12-01,1,0,/player/ryan-sailor-36126/,2181,USD
+Joran Gerbet,Orlando City,M,25,France,2002,104096,104096,2027-12-31,Active,,DM,2026-11-24,1,0,/player/joran-gerbet-37072/,2181,USD
+Cesar Ruvalcaba,Columbus Crew,D,25,United States,2002,104096,104096,2026-12-31,Active,,CB,2025-11-26,1,0,/player/cesar-ruvalcaba-37085/,2181,USD
+Stuart Hawkins,Seattle Sounders,D,19,United States,2002,104096,115131,2027-12-31,Active,11035,CB,2026-12-01,1,0,/player/stuart-hawkins-38978/,2181,USD
+Matthew Corcoran,Nashville SC,M,20,United States,2002,104096,124537,2027-12-31,Active,20441,DM,2025-02-11,1,0,/player/matthew-corcoran-38765/,2181,USD
+Cayman Togashi,Atlanta United,F,33,Japan,2002,104096,104096,2026-12-31,Active,,CF,2025-11-18,1,0,/player/cayman-togashi-34191/,2181,USD
+Ian James,Sporting KC,D,18,United States,2002,104096,108317,2027-12-31,Active,4221,CB,2024-12-06,1,0,/player/ian-james-39605/,2181,USD
+Georgi Minoungou,Colorado Rapids,F,24,Burkina Faso,2002,104096,104096,2028-12-31,Active,,RW,2026-03-27,1,0,/player/georgi-minoungou-37462/,2181,USD
+Trey Muse,Portland Timbers,GK,27,United States,2002,104096,104096,2026-12-31,Active,,GK,2025-11-14,1,0,/player/trey-muse-36367/,2181,USD
+Jayden Reid,Sporting KC,D,25,United States,2002,104096,107084,2027-12-31,Active,2988,LB,2026-11-10,1,0,/player/jayden-reid-37133/,2181,USD
+Tyler Hall,Inter Miami,D,20,United States,2002,104096,104096,2027-12-31,Active,,CB,2024-01-10,1,0,/player/tyler-hall-38753/,2181,USD
+Rubén Ramos Jr,Sporting KC,F,19,United States,2002,104096,104096,2027-06-30,Loan,,AM,2026-09-02,1,0,/player/ruben-ramos-jr-39104/,2181,USD
+Adam Beaudry,Colorado Rapids,GK,20,United States,2002,104096,106391,2027-12-31,Active,2295,GK,2024-01-10,1,0,/player/adam-beaudry-38825/,2181,USD
+Stephen Afrifa,Sporting KC,F,25,Canada,2002,104096,104096,2026-12-31,Active,,LW,2025-10-23,1,0,/player/stephen-afrifa-36941/,2181,USD
+Wyatt Meyer,Sporting KC,D,25,United States,2002,104096,106988,2027-12-31,Active,2892,CB,2026-11-10,1,0,/player/wyatt-meyer-36902/,2181,USD
+Fabian Mrozek,FC Cincinnati,GK,22,Poland,2002,104096,138520,2026-12-31,Loan,34423,GK,2026-03-05,1,0,/player/fabian-mrozek-37892/,2181,USD
+Malachi Jones,NYC FC,F,23,Sierra Leone,2002,104096,104096,2027-12-31,Active,,LW,2026-11-12,1,0,/player/malachi-jones-37887/,2181,USD
+Luis Barraza,Inter Miami,GK,29,United States,2002,104096,110981,2027-06-30,Active,6885,GK,2026-01-23,1,0,/player/luis-barraza-35377/,2181,USD
+Tristan Himes,Orlando City,GK,23,United States,2002,104096,112493,2027-06-30,Active,8397,GK,2026-07-16,1,0,/player/tristan-himes-37817/,2181,USD
+Israel Boatwright,Inter Miami,D,21,Dominican Republic,2002,104096,105932,2026-12-31,Active,1836,RB,2024-01-10,1,0,/player/israel-boatwright-38505/,2181,USD
+Kristian Fletcher,FC Cincinnati,F,21,United States,2002,104096,116335,2026-12-31,Active,12239,CF,2026-01-13,1,0,/player/kristian-fletcher-38570/,2181,USD
+Kyle Smith,FC Cincinnati,D,34,United States,2002,104096,108686,2026-12-31,Active,4590,RB,2026-01-07,1,0,/player/kyle-smith-33612/,2181,USD
+Nick Hagglund,FC Cincinnati,D,33,United States,2002,104096,119396,2027-12-31,Active,15300,CB,2025-01-15,1,0,/player/nick-hagglund-33861/,2181,USD
+Miguel Perez,St. Louis City,M,21,United States,2002,104096,104096,2026-12-31,Active,,CM,2025-10-21,1,0,/player/miguel-perez-38470/,2181,USD
+MyKhi Joyner,St. Louis City,M,20,United States,2002,104096,119959,2028-12-31,Active,15862,LM,2025-01-01,1,0,/player/mykhi-joyner-38959/,2181,USD
+Cole Mrowka,Columbus Crew,M,20,Philippines,2002,104096,122463,2026-12-31,Active,18366,CM,2024-03-05,1,0,/player/cole-mrowka-38813/,2181,USD
+Evan Bush,Columbus Crew,GK,40,United States,2002,104096,104096,2026-12-31,Active,,GK,2025-12-11,1,0,/player/evan-bush-31477/,2181,USD
+Marcos Zambrano,NE Revolution,F,21,United States,2002,104096,124529,2026-12-31,Loan,20433,CF,2026-03-27,1,0,/player/marcos-zambrano-38372/,2181,USD
+Jonathan Shore,NYC FC,M,19,United States,2002,104096,115571,2027-12-31,Active,11474,CM,2023-03-17,1,0,/player/jonathan-shore-39185/,2181,USD
+Isaac Walker,Charlotte FC,GK,26,United States,2002,104096,111418,2026-12-31,Active,7322,GK,2026-02-06,1,0,/player/isaac-walker-36710/,2181,USD
+Kobi Henry,Real Salt Lake,D,22,Trinidad and Tobago,2002,104096,111418,2027-12-31,Active,7322,CB,2026-01-26,1,0,/player/kobi-henry-38103/,2181,USD
+Ștefan Chirilă,FC Cincinnati,F,19,Romania,2002,104096,117664,2028-12-31,Active,13567,CF,2025-01-01,1,0,/player/stefan-chirila-39097/,2181,USD
+Luca Moisa,Real Salt Lake,M,18,United States,2002,104096,104096,2027-12-31,Active,,CM,2025-03-14,1,0,/player/luca-moisa-39558/,2181,USD
+Stiven Jimenez,FC Cincinnati,M,19,Mexico,2002,104096,104096,2026-12-31,Active,,CM,2025-11-26,1,0,/player/stiven-jimenez-39257/,2181,USD
+Tom Barlow,FC Cincinnati,F,31,United States,2002,104096,111746,2026-12-31,Active,7649,CF,2026-01-12,1,0,/player/tom-barlow-34888/,2181,USD
+Álvaro Augusto,FC Dallas,D,21,Brazil,2002,104096,115220,2027-12-31,Active,11124,CB,2025-02-13,1,0,/player/alvaro-augusto-38459/,2181,USD
+Lazar Stefanović,Toronto FC,D,20,Canada,2002,104096,115025,2028-12-31,Active,10929,CB,2025-02-26,1,0,/player/lazar-stefanovic-38939/,2181,USD
+Luke Pruter,Columbus Crew,GK,25,United States,2002,104096,104096,2026-12-31,Active,,GK,2026-01-09,1,0,/player/luke-pruter-37137/,2181,USD
+Alejandro Bedoya,Philadelphia Union,M,39,United States,2002,104096,208192,2026-12-31,Active,104096,CM,2026-01-08,1,0,/player/alejandro-bedoya-31896/,2181,USD
+Nicksoen Gomis,Toronto FC,D,24,France,2002,104096,104096,2027-12-31,Active,,CB,2026-11-24,1,0,/player/nicksoen-gomis-37330/,2181,USD
+Franco Negri,Houston Dynamo,D,31,Argentina,2002,104096,106120,2028-06-30,Active,2024,LB,2026-12-07,1,0,/player/franco-negri-34750/,2181,USD
+Andrew Rick,Philadelphia Union,GK,20,United States,2002,104096,113198,2028-12-31,Active,9102,GK,2024-05-05,1,0,/player/andrew-rick-38747/,2181,USD
+Sergio Santos,Atlanta United,F,32,Brazil,2002,104096,156971,2026-12-31,Active,52874,CF,2026-02-18,1,0,/player/sergio-santos-34581/,2181,USD
+Adrián Zendejas,Vancouver Whitecaps,GK,31,United States,2002,104096,104096,2026-12-31,Active,,GK,2025-12-08,1,0,/player/adrian-zendejas-34941/,2181,USD
+Morris Duggan,Minnesota United,D,25,Germany,2002,104096,104096,2026-12-31,Active,,CB,2024-02-23,1,0,/player/morris-duggan-36823/,2181,USD
+Matthew Edwards,Atlanta United,D,23,United States,2002,104096,104096,2027-12-31,Active,,CB,2026-11-25,1,0,/player/matthew-edwards-37669/,2181,USD
+Clay Holstad,FC Dallas,M,26,United States,2002,104096,121615,2026-12-31,Loan,17518,CM,2026-07-27,1,0,/player/clay-holstad-36537/,2181,USD
+Jeevan Badwal,Vancouver Whitecaps,M,20,Canada,2002,104096,104096,2027-12-31,Active,,CM,2024-09-13,1,0,/player/jeevan-badwal-38787/,2181,USD
+Sam Sarver,FC Dallas,F,23,United States,2002,104096,104096,2026-12-31,Active,,RW,2025-07-24,1,0,/player/sam-sarver-37683/,2181,USD
+Kwasi Poku,Vancouver Whitecaps,F,23,Canada,2002,104096,124063,2028-06-30,Active,19966,CF,2026-07-30,1,0,/player/kwasi-poku-37658/,2181,USD
+Jayden Hibbert,Atlanta United,GK,22,Canada,2002,104096,104096,2027-12-31,Active,,GK,2026-11-25,1,0,/player/jayden-hibbert-38204/,2181,USD
+Sergi Solans,Real Salt Lake,F,23,Spain,2002,104096,207825,2030-06-30,Active,103729,CF,2026-08-25,1,0,/player/sergi-solans-37678/,2181,USD
+Fafà Picault,Atlanta United,F,35,Haiti,2002,104096,130579,2026-12-31,Active,26483,LW,2026-02-17,1,0,/player/fafa-picault-33292/,2181,USD
+Ali Fadal,Colorado Rapids,M,22,Ghana,2002,104096,104096,2026-12-31,Active,,CM,2025-02-08,1,0,/player/ali-fadal-38000/,2181,USD
+Michael Collodi,FC Dallas,GK,25,United States,2002,104096,115502,2026-12-31,Active,11406,GK,2025-01-09,1,0,/player/michael-collodi-37036/,2181,USD
+Adri Mehmeti,NY Red Bulls,M,17,United States,2002,104096,145937,2028-12-31,Active,41840,CM,2024-12-10,1,0,/player/adri-mehmeti-39909/,2181,USD
+Frankie Westfield,Philadelphia Union,D,20,United States,2002,104096,115006,2028-12-31,Active,10910,RB,2025-02-06,1,0,/player/frankie-westfield-38695/,2181,USD
+Jordan Adebayo-Smith,Minnesota United,F,25,United States,2002,104096,119903,2026-12-31,Active,15807,CF,2024-01-15,1,0,/player/jordan-adebayo-smith-36902/,2181,USD
+JD Gunn,NE Revolution,GK,26,Panama,2002,104096,106649,2026-12-31,Active,2553,GK,2026-02-05,1,0,/player/jd-gunn-36546/,2181,USD
+Duran Ferree,San Diego FC,GK,19,United States,2002,104096,104096,2027-12-31,Active,,GK,2023-12-13,1,0,/player/duran-ferree-38988/,2181,USD
+Aziel Jackson,Minnesota United,F,24,United States,2002,104096,153558,2026-12-31,Loan,49462,AM,2026-08-13,1,0,/player/aziel-jackson-37189/,2181,USD
+Alec Smir,Minnesota United,GK,27,United States,2002,104096,104096,2026-12-31,Active,,GK,2024-11-27,1,0,/player/alec-smir-36263/,2181,USD
+Kieran Sargeant,San Diego FC,D,23,United States,2002,104096,112156,2027-06-30,Active,8060,LB,2026-11-20,1,0,/player/kieran-sargeant-37756/,2181,USD
+Jacob Arroyave,NYC FC,M,18,United States,2002,104096,116028,2027-12-31,Active,11932,CM,2025-01-10,1,0,/player/jacob-arroyave-39398/,2181,USD
+Willy Kumado,San Diego FC,D,23,Ghana,2002,104096,115511,2026-12-31,Active,11415,RB,2025-02-10,1,0,/player/willy-kumado-37545/,2181,USD
+Sébastian Breza,CF Montreal,GK,28,Canada,2002,104096,113276,2027-12-31,Active,9180,GK,2025-10-20,1,0,/player/sebastian-breza-35869/,2181,USD
+Gabriel Segal,DC United,F,25,United States,2002,104096,104096,2027-06-30,Active,,CF,2026-01-04,1,0,/player/gabriel-segal-37028/,2181,USD
+Darius Johnson,San Jose Earthquakes,F,26,Grenada,2002,104096,104096,2026-12-31,Active,,LW,2026-05-19,1,0,/player/darius-johnson-36600/,2181,USD
+Garrison Tubbs,DC United,D,24,United States,2002,104096,104096,2026-12-31,Active,,CB,2024-10-25,1,0,/player/garrison-tubbs-37304/,2181,USD
+Nico Cavallo,NYC FC,D,24,United States,2002,104096,105793,2027-12-31,Active,1696,LB,2026-11-12,1,0,/player/nico-cavallo-37252/,2181,USD
+Francesco Montali,San Jose Earthquakes,GK,26,United States,2002,104096,107014,2026-12-31,Active,2917,GK,2025-11-26,1,0,/player/francesco-montali-36775/,2181,USD
+Neil Pierre,Philadelphia Union,D,18,United States,2002,104096,199977,2031-06-30,Active,95881,CB,2026-10-22,1,0,/player/neil-pierre-39374/,2181,USD
+Jamar Ricketts,San Jose Earthquakes,D,24,United States,2002,104096,105553,2029-06-30,Active,1457,LB,2026-07-16,1,0,/player/jamar-ricketts-37188/,2181,USD
+Damario McIntosh,NE Revolution,D,19,Jamaica,2002,104096,112311,2028-12-31,Active,8215,RB,2025-01-22,1,0,/player/damario-mcintosh-39311/,2181,USD
+Kaedren Spivey,San Jose Earthquakes,M,17,United States,2002,104096,106850,2028-12-31,Active,2754,CM,2025-02-27,1,0,/player/kaedren-spivey-39961/,2181,USD
+Greg Ranjitsingh,NYC FC,GK,33,Trinidad and Tobago,2002,104096,104096,2026-12-31,Active,,GK,2025-01-14,1,0,/player/greg-ranjitsingh-34168/,2181,USD
+Sal Olivas,Philadelphia Union,F,20,United States,2002,104096,126201,2028-12-31,Active,22104,CF,2025-02-20,1,0,/player/sal-olivas-38909/,2181,USD
+Nick Fernández,San Jose Earthquakes,M,24,United States,2002,104096,105844,2026-12-31,Active,1748,DM,2025-11-26,1,0,/player/nick-fernandez-37247/,2181,USD
+Nonso Adimabua,San Jose Earthquakes,F,26,Nigeria,2002,104096,107663,2026-12-31,Active,3566,CF,2026-02-20,1,0,/player/nonso-adimabua-36776/,2181,USD
+Isaiah Parente,LA Galaxy,M,26,United States,2002,104096,104096,2026-12-31,Active,,CM,2025-10-30,1,0,/player/isaiah-parente-36601/,2181,USD
+Will Reilly,Atlanta United,M,23,United States,1554,80803,80803,2027-12-31,Active,,CM,2026-11-25,1,0,/player/will-reilly-37603/,1693,USD
+Peter Molinari,NYC FC,M,17,United States,1554,80803,87825,2026-12-31,Active,7022,DM,2026-01-02,1,0,/player/peter-molinari-39841/,1693,USD
+Max Murray,NYC FC,D,24,United States,1554,80803,82499,2027-12-31,Active,1696,CB,2026-11-12,1,0,/player/max-murray-37354/,1693,USD
+Mac Learned,NYC FC,GK,24,United States,1554,80803,80803,2026-12-31,Active,,GK,2026-01-09,1,0,/player/mac-learned-37473/,1693,USD
+Kevin Pierre Jr,NYC FC,M,23,United States,1554,80803,82824,2026-12-31,Active,2020,CM,2026-02-20,1,0,/player/kevin-pierre-jr-37793/,1693,USD
+Alex Harris,Colorado Rapids,F,21,United States,1554,80803,82639,2027-12-31,Active,1836,RW,2024-12-20,1,0,/player/alex-harris-38399/,1693,USD
+Matthew Dos Santos,NY Red Bulls,D,18,United States,1554,80803,96161,2029-06-30,Active,15358,LB,2026-03-06,1,0,/player/matthew-dos-santos-39604/,1693,USD
+Mijahir Jiménez,NY Red Bulls,F,19,Panama,1554,80803,112581,2028-06-30,Active,31778,CF,2026-08-14,1,0,/player/mijahir-jimenez-39169/,1693,USD
+Rafael Mosquera,NY Red Bulls,F,21,Panama,1554,80803,91727,2028-12-31,Active,10924,LW,2025-08-21,1,0,/player/rafael-mosquera-38496/,1693,USD
+Kamran Acito,NYC FC,D,22,United States,1554,80803,80803,2026-12-31,Active,,CB,2025-12-22,1,0,/player/kamran-acito-38051/,1693,USD
+Tanner Rosborough,NY Red Bulls,F,18,United States,1554,80803,96425,2028-12-31,Active,15622,CF,2025-01-01,1,0,/player/tanner-rosborough-39528/,1693,USD
+Tobias Szewczyk,NY Red Bulls,GK,17,United States,1554,80803,101563,2029-12-31,Active,20760,GK,2026-01-01,1,0,/player/tobias-szewczyk-39839/,1693,USD
+Bernardo Rhein,Orlando City,M,18,United States,1554,80803,93840,2028-06-30,Active,13037,LM,2026-07-25,1,0,/player/bernardo-rhein-39346/,1693,USD
+Clovis Archange,Orlando City,D,18,Canada,1554,80803,92947,2027-12-31,Active,12144,CB,2026-07-17,1,0,/player/clovis-archange-39630/,1693,USD
+Donavan Phillip,Colorado Rapids,F,21,St Lucia,1554,80803,80803,2027-12-31,Active,,CF,2026-01-23,1,0,/player/donavan-phillip-38356/,1693,USD
+Gustavo Caraballo,Orlando City,F,18,Venezuela,1554,80803,86655,2027-12-31,Active,5852,RW,2025-03-14,1,0,/player/gustavo-caraballo-39689/,1693,USD
+Harvey Sarajian,Orlando City,F,21,United States,1554,80803,80803,2028-06-30,Active,,LW,2026-01-16,1,0,/player/harvey-sarajian-38378/,1693,USD
+Cooper Flax,NYC FC,F,22,United States,1554,80803,80803,2026-12-31,Active,,AM,2025-12-22,1,0,/player/cooper-flax-38007/,1693,USD
+Justin Ellis,Orlando City,F,19,United States,1554,80803,103200,2027-06-30,Active,22397,CF,2026-02-20,1,0,/player/justin-ellis-39216/,1693,USD
+Dean Boltz,Chicago Fire,F,20,United States,1554,80803,82639,2027-12-31,Active,1836,CF,2024-12-20,1,0,/player/dean-boltz-38875/,1693,USD
+David Poreba,Chicago Fire,F,23,Poland,1554,80803,90747,2026-12-31,Active,9944,AM,2025-11-26,1,0,/player/david-poreba-37591/,1693,USD
+Arnau Farnós,NYC FC,F,23,Spain,1554,80803,80803,2026-12-31,Active,,SS,2026-04-25,1,0,/player/arnau-farnos-37639/,1693,USD
+Nolan Miller,Orlando City,D,22,United States,1554,80803,80803,2027-06-30,Active,,CB,2026-11-24,1,0,/player/nolan-miller-38202/,1693,USD
+Grant Gilmore,Colorado Rapids,D,18,United States,1554,80803,90977,2029-12-31,Active,10174,CB,2026-07-01,1,0,/player/grant-gilmore-39614/,1693,USD
+Zakaria Taifi,Orlando City,D,20,Morocco,1554,80803,91725,2027-12-31,Active,10922,RB,2026-11-24,1,0,/player/zakaria-taifi-38626/,1693,USD
+Kaka Scabin,FC Dallas,D,19,United States,1554,80803,80803,2027-12-31,Active,,CB,2026-01-05,1,0,/player/kaka-scabin-39085/,1693,USD
+Mamadou Billo Diop,Colorado Rapids,F,19,Senegal,1554,80803,80803,2028-06-30,Active,,CF,2026-03-14,1,0,/player/mamadou-billo-diop-38974/,1693,USD
+Finn Sundstrom,Philadelphia Union,D,19,United States,1554,80803,93893,2028-12-31,Active,13090,CB,2025-12-30,1,0,/player/finn-sundstrom-39040/,1693,USD
+Judah Siqueira,NE Revolution,M,17,United States,1554,80803,98876,2028-06-30,Active,18073,CM,2026-08-27,1,0,/player/judah-siqueira-39899/,1693,USD
+Kaiden Moore,Philadelphia Union,D,19,United States,1554,80803,80803,2026-12-31,Loan,,CB,2026-01-21,1,0,/player/kaiden-moore-39213/,1693,USD
+Adrian Gill,Atlanta United,M,20,United States,1554,80803,80803,2027-06-30,Active,,CM,2026-01-27,1,0,/player/adrian-gill-38720/,1693,USD
+Malik Jakupović,Philadelphia Union,F,17,United States,1554,80803,95966,2030-06-30,Active,15163,CF,2026-04-02,1,0,/player/malik-jakupovic-39988/,1693,USD
+Sydney Wathuta,Colorado Rapids,M,22,Canada,1554,80803,80803,2027-06-30,Active,,CM,2026-02-02,1,0,/player/sydney-wathuta-38149/,1693,USD
+Donovan Parisian,NE Revolution,GK,21,Armenia,1554,80803,80803,2026-12-31,Active,,GK,2025-01-03,1,0,/player/donovan-parisian-38257/,1693,USD
+Cristiano Oliveira,NE Revolution,F,18,United States,1554,80803,90901,2029-12-31,Active,10098,AM,2026-01-14,1,0,/player/cristiano-oliveira-39537/,1693,USD
+Will Cleary,Charlotte FC,D,23,United States,1554,80803,81982,2026-12-31,Active,1179,RB,2026-02-19,1,0,/player/will-cleary-37669/,1693,USD
+Xavier Valdez,Nashville SC,GK,22,Dominican Republic,1554,80803,89983,2027-12-31,Active,9180,GK,2026-12-02,1,0,/player/xavier-valdez-37948/,1693,USD
+Gage Guerra,Portland Timbers,F,23,United States,1554,80803,80803,2027-12-31,Active,,CF,2026-12-01,1,0,/player/gage-guerra-37611/,1693,USD
+Ian Smith,Portland Timbers,D,24,United States,1554,80803,80803,2027-12-31,Active,,LB,2026-12-01,1,0,/player/ian-smith-37463/,1693,USD
+Shak Mohammed,Nashville SC,F,23,Ghana,1554,80803,82333,2027-06-30,Active,1530,RW,2026-12-02,1,0,/player/shak-mohammed-37860/,1693,USD
+Owen Presthus,Nashville SC,D,20,United States,1554,80803,86486,2027-06-30,Loan,5683,RB,2026-08-31,1,0,/player/owen-presthus-38769/,1693,USD
+Malachi Molina,Nashville SC,D,19,Jamaica,1554,80803,92476,2026-12-31,Loan,11673,RB,2026-02-18,1,0,/player/malachi-molina-39001/,1693,USD
+Sawyer Jura,Portland Timbers,D,20,United States,1554,80803,83863,2027-12-31,Active,3060,RB,2026-01-01,1,0,/player/sawyer-jura-38785/,1693,USD
+Aiden Hezarkhani,Real Salt Lake,F,19,United States,1554,80803,86639,2028-12-31,Active,5836,RW,2025-03-14,1,0,/player/aiden-hezarkhani-39261/,1693,USD
+Jordan Knight,Nashville SC,D,24,Canada,1554,80803,86158,2026-12-31,Active,5354,LB,2025-09-11,1,0,/player/jordan-knight-37420/,1693,USD
+Antonio Riquelme,Real Salt Lake,M,18,Chile,1554,80803,84213,2026-12-31,Active,3410,CM,2026-01-09,1,0,/player/antonio-riquelme-39668/,1693,USD
+Chance Cowell,Real Salt Lake,F,18,United States,1554,80803,84213,2027-12-31,Active,3410,LW,2026-01-06,1,0,/player/chance-cowell-39634/,1693,USD
+Colin Guske,Real Salt Lake,M,19,United States,1554,80803,90722,2026-12-31,Loan,9919,DM,2026-08-21,1,0,/player/colin-guske-39111/,1693,USD
+Mikah Thomas,Charlotte FC,D,21,United States,1554,80803,81173,2026-12-31,Active,370,LB,2025-02-20,1,0,/player/mikah-thomas-38404/,1693,USD
+Chase Adams,Columbus Crew,F,18,United States,1554,80803,104925,2029-06-30,Active,24122,CF,2026-01-07,1,0,/player/chase-adams-39555/,1693,USD
+Diego Rocío,Real Salt Lake,F,19,Mexico,1554,80803,90842,2028-12-31,Active,10040,RW,2026-01-01,1,0,/player/diego-rocio-39330/,1693,USD
+Gio Villa,Real Salt Lake,D,18,United States,1554,80803,83863,2028-12-31,Active,3060,RB,2025-03-14,1,0,/player/gio-villa-39450/,1693,USD
+Griffin Dillon,Real Salt Lake,M,23,United States,1554,80803,85065,2027-12-31,Active,4262,CM,2026-12-04,1,0,/player/griffin-dillon-37736/,1693,USD
+Jason Shokalook,Real Salt Lake,F,23,United States,1554,80803,80803,2027-12-31,Active,,CF,2026-12-04,1,0,/player/jason-shokalook-37529/,1693,USD
+Lineker Rodrigues,Real Salt Lake,F,24,Brazil,1554,80803,80803,2027-06-30,Active,,CF,2026-08-10,1,0,/player/lineker-rodrigues-37327/,1693,USD
+Max Kerkvliet,Real Salt Lake,GK,20,United States,1554,80803,80803,2027-12-31,Active,,GK,2026-12-04,1,0,/player/max-kerkvliet-38626/,1693,USD
+Omar Marquez,Real Salt Lake,F,18,Mexico,1554,80803,95100,2028-12-31,Active,14297,RW,2025-03-14,1,0,/player/omar-marquez-39499/,1693,USD
+Owen Anderson,Real Salt Lake,F,19,United States,1554,80803,86210,2028-12-31,Active,5407,AM,2025-03-14,1,0,/player/owen-anderson-39239/,1693,USD
+Marcus Caldeira,Minnesota United,F,21,Canada,1554,80803,80803,2027-06-30,Active,,CF,2026-11-19,1,0,/player/marcus-caldeira-38274/,1693,USD
+Mamadou Dieng,Minnesota United,F,22,Senegal,1554,80803,83692,2027-12-31,Active,2889,CF,2026-11-19,1,0,/player/mamadou-dieng-38021/,1693,USD
+Van Parker,Real Salt Lake,F,17,Canada,1554,80803,82792,2030-06-30,Active,1989,RW,2026-02-02,1,0,/player/van-parker-39842/,1693,USD
+Alejandro Alvarado,San Diego FC,M,23,United States,1554,80803,87708,2027-12-31,Active,6905,CM,2026-11-20,1,0,/player/alejandro-alvarado-37831/,1693,USD
+Kieran Chandler,Minnesota United,D,21,United States,1554,80803,80803,2027-12-31,Active,,LB,2026-11-19,1,0,/player/kieran-chandler-38512/,1693,USD
+Kayne Rizvanovich,Minnesota United,GK,18,United States,1554,80803,85822,2027-12-31,Active,5019,GK,2026-01-16,1,0,/player/kayne-rizvanovich-39381/,1693,USD
+Aron John,Charlotte FC,M,20,United States,1554,80803,80803,2028-06-30,Active,,CM,2026-04-21,1,0,/player/aron-john-38810/,1693,USD
+Stanislav Lapkes,Columbus Crew,GK,20,Belarus,1554,80803,98327,2027-12-31,Active,17524,GK,2025-01-22,1,0,/player/stanislav-lapkes-38779/,1693,USD
+Bryan Zamblé,San Diego FC,F,18,Cote d'Ivoire,1554,80803,80803,2027-06-30,Active,,LW,2026-11-20,1,0,/player/bryan-zamble-39497/,1693,USD
+Darius Randell,Minnesota United,F,19,United States,1554,80803,90344,2027-12-31,Active,9541,RW,2026-11-19,1,0,/player/darius-randell-39319/,1693,USD
+Tarun Karumanchi,Columbus Crew,M,23,United States,1554,80803,80803,2027-06-30,Active,,DM,2026-07-30,1,0,/player/tarun-karumanchi-37712/,1693,USD
+Andrew Johnson,Charlotte FC,D,22,St. Vincent & Grenadinen,1554,80803,81982,2026-12-31,Active,1179,CB,2026-02-19,1,0,/player/andrew-johnson-38020/,1693,USD
+Ian Pilcher,San Diego FC,D,23,United States,1554,80803,80803,2027-12-31,Active,,CB,2026-11-20,1,0,/player/ian-pilcher-37701/,1693,USD
+Marcus Alstrup,San Diego FC,GK,22,Denmark,1554,80803,86581,2026-12-31,Active,5778,GK,2026-07-24,1,0,/player/marcus-alstrup-38070/,1693,USD
+Troy Elgersma,LA Galaxy,F,22,United States,1554,80803,80803,2027-06-30,Active,,LW,2026-11-20,1,0,/player/troy-elgersma-38124/,1693,USD
+Tristan Brown,Columbus Crew,D,18,United States,1554,80803,84809,2028-12-31,Active,4006,LB,2025-06-10,1,0,/player/tristan-brown-39372/,1693,USD
+Riley Dalgado,LA Galaxy,D,20,United States,1554,80803,80803,2027-12-31,Active,,LB,2026-01-01,1,0,/player/riley-dalgado-38942/,1693,USD
+Samsy Keita,CF Montreal,GK,17,Canada,1554,80803,95008,2029-06-30,Active,14205,GK,2026-02-06,1,0,/player/samsy-keita-40021/,1693,USD
+Owen Graham-Roache,CF Montreal,F,18,Canada,1554,80803,90832,2026-12-31,Active,10029,CF,2025-02-01,1,0,/player/owen-graham-roache-39489/,1693,USD
+Gavin Turner,DC United,F,19,United States,1554,80803,101213,2027-12-31,Active,20410,AM,2025-02-21,1,0,/player/gavin-turner-39087/,1693,USD
+Jaidyn Contreras,FC Dallas,F,18,United States,1554,80803,80803,2027-12-31,Active,,LW,2026-01-05,1,0,/player/jaidyn-contreras-39351/,1693,USD
+Grant Leveille,DC United,GK,18,Haiti,1554,80803,88812,2029-06-30,Active,8009,GK,2026-02-25,1,0,/player/grant-leveille-39632/,1693,USD
+Max Floriani,San Jose Earthquakes,D,23,United States,1554,80803,83098,2026-12-31,Active,2295,CB,2025-11-26,1,0,/player/max-floriani-37658/,1693,USD
+Nate Crockford,San Jose Earthquakes,GK,24,United States,1554,80803,80803,2026-12-31,Active,,GK,2026-01-12,1,0,/player/nate-crockford-37505/,1693,USD
+Olger Escobar,CF Montreal,F,19,Guatemala,1554,80803,90378,2027-12-31,Active,9575,AM,2026-11-24,1,0,/player/olger-escobar-38971/,1693,USD
+Joshua Torquato,FC Dallas,D,19,United States,1554,80803,88147,2027-12-31,Active,7344,LB,2025-07-18,1,0,/player/joshua-torquato-39287/,1693,USD
+Reid Roberts,San Jose Earthquakes,D,22,United States,1554,80803,80803,2029-06-30,Active,,CB,2026-07-16,1,0,/player/reid-roberts-37964/,1693,USD
+Rohan Rajagopal,San Jose Earthquakes,M,19,United States,1554,80803,80803,2027-12-31,Active,,DM,2026-01-01,1,0,/player/rohan-rajagopal-39245/,1693,USD
+Kamil Castillo,DC United,M,16,Dominican Republic,1554,80803,107677,2030-12-31,Active,26874,CM,2026-07-31,1,0,/player/kamil-castillo-40181/,1693,USD
+Harbor Miller,LA Galaxy,D,19,United States,1554,80803,80803,2027-12-31,Active,,RB,2025-01-01,1,0,/player/harbor-miller-39254/,1693,USD
+Antino Lopez,Seattle Sounders,D,24,United States,1554,80803,80803,2026-12-31,Active,,CB,2026-03-18,1,0,/player/antino-lopez-37397/,1693,USD
+Tommy Mihalić,LA FC,F,23,Croatia,1554,80803,80803,2026-12-31,Active,,LW,2026-08-29,1,0,/player/tommy-mihalic-37569/,1693,USD
+Josh Nteziryayo,CF Montreal,M,17,Canada,1554,80803,93457,2028-12-31,Active,12654,DM,2025-12-15,1,0,/player/josh-nteziryayo-39767/,1693,USD
+Nikola Marković,DC United,D,22,Canada,1554,80803,86158,2029-06-30,Active,5354,CB,2026-01-20,1,0,/player/nikola-markovic-38190/,1693,USD
+Emil Gazdov,CF Montreal,GK,22,Canada,1554,80803,88282,2026-12-31,Active,7479,GK,2025-02-28,1,0,/player/emil-gazdov-37875/,1693,USD
+Oscar Avilez,DC United,F,16,United States,1554,80803,100026,2028-12-31,Active,19223,LW,2025-10-16,1,0,/player/oscar-avilez-40241/,1693,USD
+Kenny Nielsen,LA FC,D,24,United States,1554,80803,80803,2027-12-31,Active,,CB,2026-12-04,1,0,/player/kenny-nielsen-37300/,1693,USD
+Sebastian Gomez,Seattle Sounders,F,20,United States,1554,80803,86967,2029-12-31,Active,6164,AM,2026-01-13,1,0,/player/sebastian-gomez-38858/,1693,USD
+Snyder Brunell,Seattle Sounders,M,19,United States,1554,80803,90007,2028-12-31,Active,9203,DM,2025-07-29,1,0,/player/snyder-brunell-39168/,1693,USD
+Ademar Chávez,FC Cincinnati,F,17,Mexico,1554,80803,104500,2029-12-31,Active,23697,AM,2026-01-05,1,0,/player/ademar-chavez-39825/,1693,USD
+Brandan Craig,CF Montreal,D,22,United States,1554,80803,89804,2027-12-31,Active,9001,CB,2026-11-24,1,0,/player/brandan-craig-38084/,1693,USD
+Cooper Sanchez,Atlanta United,M,18,United States,1554,80803,80803,2027-12-31,Active,,CM,2026-11-25,1,0,/player/cooper-sanchez-39533/,1693,USD
+Andrei Chirilă,FC Cincinnati,D,18,United States,1554,80803,94406,2029-06-30,Active,13603,CB,2026-04-02,1,0,/player/andrei-chirila-39675/,1693,USD
+Ayoub Lajhar,FC Cincinnati,M,22,Libya,1554,80803,80803,2026-12-31,Active,,LM,2026-05-09,1,0,/player/ayoub-lajhar-38178/,1693,USD
+Christian Díaz,LA FC,D,20,United States,1554,80803,80803,2027-06-30,Active,,CB,2026-03-23,1,0,/player/christian-diaz-38806/,1693,USD
+Jack Kortkamp,Sporting KC,GK,18,United States,1554,80803,82639,2027-12-31,Active,1836,GK,2024-12-06,1,0,/player/jack-kortkamp-39475/,1693,USD
+Jacob Bartlett,Sporting KC,M,20,United States,1554,80803,83557,2027-12-31,Active,2754,DM,2025-01-09,1,0,/player/jacob-bartlett-38632/,1693,USD
+Cabral Carter,LA FC,GK,22,United States,1554,80803,84245,2027-12-31,Active,3442,GK,2026-01-08,1,0,/player/cabral-carter-38173/,1693,USD
+Jansen Miller,Sporting KC,D,24,United States,1554,80803,82345,2027-12-31,Active,1542,CB,2026-11-10,1,0,/player/jansen-miller-37297/,1693,USD
+Kwaku Agyabeng,Sporting KC,M,20,Ghana,1554,80803,81568,2028-06-30,Active,765,CM,2025-12-18,1,0,/player/kwaku-agyabeng-38895/,1693,USD
+Tate Johnson,Vancouver Whitecaps,D,21,United States,1554,80803,81721,2030-06-30,Active,918,LB,2026-08-28,1,0,/player/tate-johnson-38543/,1693,USD
+Riley Thomas,Austin,D,24,United States,1554,80803,80803,2026-12-31,Active,,RB,2025-11-25,1,0,/player/riley-thomas-37330/,1693,USD
+Seymour Reid,Sporting KC,F,18,Jamaica,1554,80803,94403,2027-06-30,Loan,13600,CF,2026-09-02,1,0,/player/seymour-reid-39511/,1693,USD
+Taylor Calheira,Sporting KC,F,24,United States,1554,80803,92552,2028-06-30,Active,11749,CF,2026-02-19,1,0,/player/taylor-calheira-37372/,1693,USD
+Preston Plambeck,Inter Miami,M,20,United States,1554,80803,80803,2026-12-31,Active,,LM,2026-05-13,1,0,/player/preston-plambeck-38706/,1693,USD
+Brendan McSorley,St. Louis City,F,24,United States,1554,80803,80803,2026-12-31,Active,,CF,2025-10-21,1,0,/player/brendan-mcsorley-37288/,1693,USD
+Charles-Emile Brunet,St. Louis City,M,22,Canada,1554,80803,80803,2026-12-31,Active,,DM,2026-09-02,1,0,/player/charles-emile-brunet-37951/,1693,USD
+Lovend's Delinois,Inter Miami,F,21,Haiti,1554,80803,89470,2027-06-30,Active,8666,CF,2026-08-15,1,0,/player/lovend-s-delinois-38265/,1693,USD
+Kenji Mboma Dem,FC Cincinnati,F,24,France,1554,80803,80803,2026-12-31,Active,,CF,2025-11-26,1,0,/player/kenji-mboma-dem-37278/,1693,USD
+Ezequiel Abadia-Reda,Inter Miami,D,20,United States,1554,80803,80803,2026-12-31,Active,,LB,2026-04-03,1,0,/player/ezequiel-abadia-reda-38769/,1693,USD
+Palmer Ault,St. Louis City,F,22,United States,1554,80803,88507,2027-06-30,Active,7703,CF,2026-07-15,1,0,/player/palmer-ault-38096/,1693,USD
+Jorge Alastuey,Austin,M,23,Spain,1554,80803,80803,2027-06-30,Active,,CM,2026-11-25,1,0,/player/jorge-alastuey-37755/,1693,USD
+Daniel Sumalla,Inter Miami,D,19,United States,1554,80803,80803,2026-12-31,Active,,CB,2026-07-22,1,0,/player/daniel-sumalla-39258/,1693,USD
+Dániel Pintér,Inter Miami,F,19,United States,1554,80803,80803,2028-06-30,Active,,LW,2026-01-21,1,0,/player/daniel-pinter-39239/,1693,USD
+Alexander Shaw,Inter Miami,M,18,United States,1554,80803,80803,2026-12-31,Active,,CM,2026-03-20,1,0,/player/alexander-shaw-39541/,1693,USD
+Reese Miller,Houston Dynamo,D,22,United States,1554,80803,85065,2026-12-31,Active,4262,LB,2025-12-18,1,0,/player/reese-miller-38003/,1693,USD
+Zach Zengue,St. Louis City,F,22,United States,1554,80803,80803,2026-12-31,Active,,LW,2026-07-13,1,0,/player/zach-zengue-38016/,1693,USD
+Adisa De Rosario,Toronto FC,GK,21,Canada,1554,80803,96053,2027-12-31,Active,15250,GK,2026-11-24,1,0,/player/adisa-de-rosario-38287/,1693,USD
+Matthew Arana,Houston Dynamo,M,16,Mexico,1554,80803,93619,2028-06-30,Active,12816,CM,2026-02-21,1,0,/player/matthew-arana-40418/,1693,USD
+Ervin Torres,Austin,M,18,United States,1554,80803,95949,2028-12-31,Active,15146,CM,2025-11-24,1,0,/player/ervin-torres-39400/,1693,USD
+Christopher Applewhite,Austin,D,19,United States,1554,80803,89473,2027-06-30,Loan,8670,CB,2026-09-02,1,0,/player/christopher-applewhite-39317/,1693,USD
+Jackson Gilman,Toronto FC,D,22,United States,1554,80803,80803,2027-06-30,Active,,CB,2026-11-24,1,0,/player/jackson-gilman-38106/,1693,USD
+Logan Erb,Houston Dynamo,GK,22,United States,1554,80803,85712,2027-06-30,Active,4909,GK,2026-12-07,1,0,/player/logan-erb-37993/,1693,USD
+Malik Henry,Toronto FC,M,24,Canada,1554,80803,80803,2026-12-31,Active,,RM,2025-10-24,1,0,/player/malik-henry-37460/,1693,USD
+Markus Cimermancic,Toronto FC,M,21,Canada,1554,80803,93522,2027-12-31,Active,12719,CM,2026-11-24,1,0,/player/markus-cimermancic-38261/,1693,USD
+Benji Flowers,FC Dallas,F,15,Mexico,1554,80803,178701,2031-06-30,Active,97898,LW,2026-07-23,1,0,/player/benji-flowers-40647/,1693,USD
+Richard Chukwu,Toronto FC,D,18,Canada,1554,80803,106412,2030-06-30,Active,25609,CB,2026-07-16,1,0,/player/richard-chukwu-39503/,1693,USD
+Blake Gillingham,Houston Dynamo,GK,23,United States,1554,80803,80803,2027-12-31,Active,,GK,2026-12-07,1,0,/player/blake-gillingham-37540/,1693,USD
+Stefan Kapor,Toronto FC,D,17,Canada,1554,80803,89721,2029-12-31,Active,8918,CB,2026-01-01,1,0,/player/stefan-kapor-39907/,1693,USD
+Caleb Swann,FC Dallas,M,19,United States,1554,80803,80803,2027-12-31,Active,,CM,2026-01-05,1,0,/player/caleb-swann-39117/,1693,USD
+Agustin Resch,Houston Dynamo,D,24,Argentina,1554,80803,80803,2030-06-30,Active,,CB,2026-12-07,1,0,/player/agustin-resch-37315/,1693,USD
+Santiago Pita,Atlanta United,F,19,Venezuela,1554,80803,80803,2027-12-31,Active,,AM,2026-11-25,1,0,/player/santiago-pita-39234/,1693,USD
+Slade Starnes,FC Dallas,D,22,United States,1554,80803,85803,2027-06-30,Active,5000,CB,2026-01-05,1,0,/player/slade-starnes-37904/,1693,USD
+Daniel Baran,FC Dallas,F,19,Poland,1554,80803,93853,2026-12-31,Active,13050,LW,2025-01-09,1,0,/player/daniel-baran-38976/,1693,USD
+Mihail Gherasimencov,Vancouver Whitecaps,D,21,Moldova,1554,80803,89728,2028-06-30,Active,8925,LB,2026-01-01,1,0,/player/mihail-gherasimencov-38436/,1693,USD
+Nikola Djordjevic,Vancouver Whitecaps,D,23,United States,1554,80803,80803,2026-12-31,Active,,RB,2025-12-15,1,0,/player/nikola-djordjevic-37574/,1693,USD
+Ricky Louis,FC Dallas,F,21,Haiti,1554,80803,81568,2026-12-31,Active,765,CF,2025-12-18,1,0,/player/ricky-louis-38264/,1693,USD
+Diego García,FC Dallas,M,19,United States,1554,80803,93325,2027-12-31,Active,12522,CM,2025-01-09,1,0,/player/diego-garcia-39007/,1693,USD
+Rayan Elloumi,Vancouver Whitecaps,F,18,Tunisia,1554,80803,95165,2028-12-31,Active,14362,CF,2025-09-12,1,0,/player/rayan-elloumi-39342/,1693,USD
+Nicholas Simmonds,FC Dallas,F,19,Jamaica,1554,80803,94278,2026-12-31,Active,13475,CF,2025-12-18,1,0,/player/nicholas-simmonds-39068/,1693,USD
+Dominik Chong Qui,Atlanta United,D,18,United States,1554,80803,80803,2028-12-31,Active,,LB,2025-04-04,1,0,/player/dominik-chong-qui-39445/,1693,USD
+Enzo Newman,FC Dallas,D,20,United States,1554,80803,80803,2026-12-31,Active,,RB,2025-01-24,1,0,/player/enzo-newman-38694/,1693,USD
+Hugo Picard,Columbus Crew,M,23,France,,,,2028-12-31,Inactive,,LM,2025-07-24,1,1,/player/hugo-picard-37750/,,USD

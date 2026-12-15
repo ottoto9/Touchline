@@ -1,0 +1,491 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Ousmane Dembélé,PSG,F,29,France,349615,18180000,27270000,2028-06-30,Active,9090000,CF,2023-08-12,1,0,/player/ousmane-dembele-35565/,349615,EUR
+Khvicha Kvaratskhelia,PSG,F,25,Georgia,314615,16360000,24540000,2029-06-30,Active,8180000,LW,2025-01-17,1,0,/player/khvicha-kvaratskhelia-36934/,314615,EUR
+Ferran Torres,PSG,F,26,Spain,262308,13640000,20460000,2031-06-30,Active,6820000,CF,2026-08-15,1,0,/player/ferran-torres-36585/,262308,EUR
+Achraf Hakimi,PSG,D,27,Morocco,262308,13640000,20460000,2029-06-30,Active,6820000,RB,2025-02-07,1,0,/player/achraf-hakimi-36103/,262308,EUR
+Vitinha,PSG,M,26,Portugal,262308,13640000,20460000,2029-06-30,Active,6820000,DM,2025-02-07,1,0,/player/vitinha-36569/,262308,EUR
+Marquinhos,PSG,D,32,Brazil,258654,13450000,20180000,2028-06-30,Active,6730000,CB,2023-05-19,1,0,/player/marquinhos-34468/,258654,EUR
+Lucas Hernández,PSG,D,30,France,255192,13270000,19910000,2028-06-30,Active,6640000,LB,2023-07-09,1,0,/player/lucas-hernandez-35109/,255192,EUR
+João Neves,PSG,M,21,Portugal,244808,12730000,19090000,2031-06-30,Active,6360000,CM,2026-09-04,1,0,/player/joao-neves-38257/,244808,EUR
+Willian Pacho,PSG,D,24,Ecuador,244808,12730000,19090000,2031-06-30,Active,6360000,CB,2026-09-04,1,0,/player/willian-pacho-37180/,244808,EUR
+Nuno Mendes,PSG,D,24,Portugal,227308,11820000,17730000,2029-06-30,Active,5910000,LB,2025-02-07,1,0,/player/nuno-mendes-37426/,227308,EUR
+Warren Zaïre-Emery,PSG,M,20,France,220192,11450000,17180000,2029-06-30,Active,5730000,CM,2024-04-27,1,0,/player/warren-zaire-emery-38784/,220192,EUR
+Fabián Ruiz,PSG,M,30,Spain,192308,10000000,15000000,2029-06-30,Active,5000000,CM,2026-09-04,1,0,/player/fabian-ruiz-35158/,192308,EUR
+Maghnes Akliouche,PSG,F,24,France,174808,9090000,13640000,2031-06-30,Active,4550000,RW,2026-08-06,1,0,/player/maghnes-akliouche-37312/,174808,EUR
+Lucas Digne,PSG,D,33,France,157308,8180000,12270000,2029-06-30,Active,4090000,LB,2026-08-09,1,0,/player/lucas-digne-34170/,157308,EUR
+Loïs Openda,Lyon,F,26,Belgium,139808,7270000,9090000,2027-06-30,Loan,1820000,CF,2026-07-28,1,0,/player/lois-openda-36572/,139808,EUR
+Mika Godts,PSG,F,21,Belgium,139808,7270000,10910000,2031-06-30,Active,3640000,LW,2026-08-15,1,0,/player/mika-godts-38510/,139808,EUR
+Désiré Doué,PSG,F,21,France,139808,7270000,10910000,2029-06-30,Active,3640000,RW,2024-08-17,1,0,/player/desire-doue-38506/,139808,EUR
+Lucas Chevalier,PSG,GK,24,France,129423,6730000,10090000,2030-06-30,Active,3360000,GK,2025-08-09,1,0,/player/lucas-chevalier-37201/,129423,EUR
+Pierre-Emile Højbjerg,Marseille,M,31,Denmark,122308,6360000,7950000,2028-06-30,Active,1590000,DM,2025-07-01,1,0,/player/pierre-emile-hojbjerg-34916/,122308,EUR
+Senny Mayulu,PSG,M,20,France,122308,6360000,9540000,2031-06-30,Active,3180000,CM,2026-09-04,1,0,/player/senny-mayulu-38854/,122308,EUR
+Ilya Zabarnyi,PSG,D,24,Ukraine,111923,5820000,8730000,2030-06-30,Active,2910000,CB,2025-08-12,1,0,/player/ilya-zabarnyi-37500/,111923,EUR
+Estéban Lepaul,Rennes,F,26,France,111923,5820000,7570000,2030-06-30,Active,1750000,CF,2026-06-25,1,0,/player/esteban-lepaul-36634/,111923,EUR
+Geoffrey Kondogbia,Marseille,M,33,Central African Republic,104808,5450000,6810000,2027-06-30,Active,1360000,DM,2023-07-01,1,0,/player/geoffrey-kondogbia-34015/,104808,EUR
+Lucas Beraldo,PSG,D,22,Brazil,104808,5450000,8180000,2031-06-30,Active,2730000,CB,2026-09-04,1,0,/player/lucas-beraldo-37949/,104808,EUR
+Moussa Niakhaté,Lyon,D,30,Senegal,104808,5450000,6810000,2028-06-30,Active,1360000,CB,2024-07-04,1,0,/player/moussa-niakhate-35132/,104808,EUR
+Corentin Tolisso,Lyon,M,32,France,104808,5450000,6810000,2029-06-30,Active,1360000,CM,2026-07-06,1,0,/player/corentin-tolisso-34549/,104808,EUR
+Igor Paixão,Marseille,F,26,Brazil,97885,5090000,6360000,2030-06-30,Active,1270000,LW,2025-08-01,1,0,/player/igor-paixao-36705/,97885,EUR
+Brice Samba,Rennes,GK,32,France,97885,5090000,6620000,2029-06-30,Active,1530000,GK,2025-01-08,1,0,/player/brice-samba-34449/,97885,EUR
+Morgan Sanson,Nice,M,32,France,97885,5090000,6360000,2027-06-30,Active,1270000,CM,2024-07-01,1,0,/player/morgan-sanson-34564/,97885,EUR
+Nayef Aguerd,Marseille,D,30,Morocco,94423,4910000,6140000,2030-06-30,Active,1230000,CB,2025-09-01,1,0,/player/nayef-aguerd-35154/,94423,EUR
+Ludovic Blas,Rennes,M,28,France,90962,4730000,6150000,2027-06-30,Active,1420000,RM,2023-07-05,1,0,/player/ludovic-blas-35795/,90962,EUR
+Denis Zakaria,Monaco,M,29,Switzerland,88462,4600000,5980000,2028-06-30,Active,1380000,DM,2023-08-14,1,0,/player/denis-zakaria-35389/,88462,EUR
+Amine Gouiri,Marseille,F,26,Algeria,87500,4550000,5690000,2029-06-30,Active,1140000,CF,2025-01-31,1,0,/player/amine-gouiri-36572/,87500,EUR
+Matvey Safonov,PSG,GK,27,Russia,87500,4550000,6820000,2029-06-30,Active,2270000,GK,2024-07-01,1,0,/player/matvey-safonov-36216/,87500,EUR
+Jonathan Clauss,Nice,D,33,France,87500,4550000,5690000,2028-06-30,Active,1140000,RB,2026-01-08,1,0,/player/jonathan-clauss-33872/,87500,EUR
+Benjamin André,Lille,M,36,France,87500,4550000,5910000,2028-06-30,Active,1360000,DM,2025-07-26,1,0,/player/benjamin-andre-33088/,87500,EUR
+Sebastian Szymański,Rennes,F,27,Poland,87500,4550000,5910000,2029-06-30,Active,1360000,AM,2026-01-22,1,0,/player/sebastian-szymanski-36290/,87500,EUR
+Olivier Giroud,Lille,F,39,France,87500,4550000,5910000,2027-06-30,Active,1360000,CF,2026-06-08,1,0,/player/olivier-giroud-31685/,87500,EUR
+Mohamed Amoura,Nice,F,26,Algeria,87500,4550000,5690000,2027-06-30,Loan,1140000,CF,2026-08-31,1,0,/player/mohamed-amoura-36655/,87500,EUR
+Timothy Weah,Marseille,D,26,United States,87500,4550000,5690000,2030-06-30,Active,1140000,RB,2026-07-01,1,0,/player/timothy-weah-36578/,87500,EUR
+Takumi Minamino,Monaco,F,31,Japan,84038,4370000,5680000,2027-06-30,Active,1310000,LW,2025-03-04,1,0,/player/takumi-minamino-34715/,84038,EUR
+Aleksandr Golovin,Monaco,F,30,Russia,84038,4370000,5680000,2029-06-30,Active,1310000,AM,2024-10-04,1,0,/player/aleksandr-golovin-35215/,84038,EUR
+Sofiane Diop,Nice,F,26,Morocco,83846,4360000,5450000,2027-06-30,Active,1090000,LW,2022-08-29,1,0,/player/sofiane-diop-36686/,83846,EUR
+Valentin Rongier,Rennes,M,31,France,76923,4000000,5200000,2028-06-30,Active,1200000,CM,2025-07-21,1,0,/player/valentin-rongier-34675/,76923,EUR
+Angel Gomes,Marseille,F,26,England,76923,4000000,5000000,2028-06-30,Active,1000000,AM,2025-07-04,1,0,/player/angel-gomes-36769/,76923,EUR
+Eric Dier,Monaco,D,32,England,75192,3910000,5080000,2028-06-30,Active,1170000,CB,2025-07-01,1,0,/player/eric-dier-34349/,75192,EUR
+Ernest Nuamah,Lyon,F,22,Ghana,73462,3820000,4770000,2028-06-30,Active,950000,RW,2024-07-07,1,0,/player/ernest-nuamah-37926/,73462,EUR
+Ayase Ueda,Lille,F,28,Japan,70000,3640000,4730000,2030-06-30,Active,1090000,CF,2026-08-31,1,0,/player/ayase-ueda-36035/,70000,EUR
+Boulaye Dia,Rennes,F,29,Senegal,70000,3640000,4730000,2027-06-30,Loan,1090000,CF,2026-09-01,1,0,/player/boulaye-dia-35385/,70000,EUR
+Axel Witsel,Nice,M,37,Belgium,70000,3640000,4550000,2027-06-30,Active,910000,DM,2026-08-18,1,0,/player/axel-witsel-32520/,70000,EUR
+Florian Thauvin,Lens,F,33,France,70000,3640000,4730000,2028-06-30,Active,1090000,RW,2025-08-08,1,0,/player/florian-thauvin-33995/,70000,EUR
+Emerson,Marseille,D,32,Italy,70000,3640000,4550000,2027-06-30,Active,910000,LB,2025-09-01,1,0,/player/emerson-34549/,70000,EUR
+Folarin Balogun,Monaco,F,25,United States,66346,3450000,4480000,2028-06-30,Active,1030000,CF,2023-08-30,1,0,/player/folarin-balogun-37075/,66346,EUR
+Vanderson,Monaco,D,25,Brazil,66346,3450000,4480000,2028-06-30,Active,1030000,RB,2024-02-02,1,0,/player/vanderson-37063/,66346,EUR
+Nicolás Tagliafico,Lyon,D,34,Argentina,62885,3270000,4090000,2027-06-30,Active,820000,LB,2025-08-01,1,0,/player/nicolas-tagliafico-33847/,62885,EUR
+Adrien Thomasson,Rennes,M,32,France,62885,3270000,4250000,2029-06-30,Active,980000,CM,2026-07-01,1,0,/player/adrien-thomasson-34313/,62885,EUR
+Odsonne Édouard,Lens,F,28,France,62885,3270000,4250000,2028-06-30,Active,980000,CF,2025-09-01,1,0,/player/odsonne-edouard-35811/,62885,EUR
+Przemyslaw Frankowski,Rennes,D,31,Poland,62885,3270000,4250000,2027-06-30,Loan,980000,RB,2026-07-01,1,0,/player/przemyslaw-frankowski-34801/,62885,EUR
+Mohammed Salisu,Monaco,D,27,Ghana,61923,3220000,4190000,2028-06-30,Active,970000,CB,2023-08-01,1,0,/player/mohammed-salisu-36267/,61923,EUR
+Amine Harit,Marseille,F,29,Morocco,59615,3100000,3880000,2027-06-30,Active,780000,LW,2023-07-01,1,0,/player/amine-harit-35599/,59615,EUR
+Amadou Haidara,Lens,M,28,Mali,59423,3090000,4020000,2029-06-30,Active,930000,CM,2026-01-01,1,0,/player/amadou-haidara-35826/,59423,EUR
+Filip Jørgensen,Strasbourg,GK,24,Denmark,59423,3090000,3860000,2027-06-30,Loan,770000,GK,2026-08-11,1,0,/player/filip-jorgensen-37362/,59423,EUR
+Neal Maupay,Marseille,F,30,France,57692,3000000,3750000,2028-06-30,Active,750000,CF,2025-07-01,1,0,/player/neal-maupay-35291/,57692,EUR
+Yehvann Diouf,Nice,GK,26,Senegal,55962,2910000,3640000,2030-06-30,Active,730000,GK,2025-07-03,1,0,/player/yehvann-diouf-36480/,55962,EUR
+Diego Coppola,Paris FC,D,22,Italy,55962,2910000,3640000,2031-06-30,Active,730000,CB,2026-07-16,1,0,/player/diego-coppola-37983/,55962,EUR
+Nabil Bentaleb,Lille,M,31,Algeria,55962,2910000,3780000,2028-06-30,Active,870000,DM,2026-07-30,1,0,/player/nabil-bentaleb-34662/,55962,EUR
+Tanner Tessmann,Lyon,M,24,United States,55962,2910000,3640000,2029-06-30,Active,730000,DM,2024-08-27,1,0,/player/tanner-tessmann-37158/,55962,EUR
+Quentin Merlin,Rennes,D,24,France,55962,2910000,3780000,2029-06-30,Active,870000,LB,2025-07-22,1,0,/player/quentin-merlin-37392/,55962,EUR
+Mahdi Camara,Rennes,M,28,France,55962,2910000,3780000,2029-06-30,Active,870000,CM,2025-08-13,1,0,/player/mahdi-camara-35976/,55962,EUR
+Mika Biereth,Monaco,F,23,Denmark,55192,2870000,3730000,2030-06-30,Active,860000,CF,2025-07-17,1,0,/player/mika-biereth-37660/,55192,EUR
+Ansu Fati,Monaco,F,23,Spain,55192,2870000,3730000,2030-06-30,Active,860000,LW,2026-07-01,1,0,/player/ansu-fati-37560/,55192,EUR
+Pavel Sulc,Lyon,F,25,Czech Republic,52500,2730000,3410000,2029-06-30,Active,680000,AM,2025-08-04,1,0,/player/pavel-sulc-36889/,52500,EUR
+Gauthier Hein,Nice,F,30,France,52500,2730000,3410000,2029-06-30,Active,680000,RW,2026-08-04,1,0,/player/gauthier-hein-35284/,52500,EUR
+Brendan Chardonnet,Brest,D,31,France,52500,2730000,3410000,2027-06-30,Active,680000,CB,2024-11-07,1,0,/player/brendan-chardonnet-34690/,52500,EUR
+Lassine Sinayoko,Paris FC,F,26,Mali,52500,2730000,3410000,2029-06-30,Active,680000,CF,2026-07-21,1,0,/player/lassine-sinayoko-36502/,52500,EUR
+Youssouf Ndayishimiye,Nice,D,27,Burundi,52500,2730000,3410000,2027-06-30,Active,680000,CB,2023-01-25,1,0,/player/youssouf-ndayishimiye-36095/,52500,EUR
+Kevin Trapp,Paris FC,GK,36,Germany,52500,2730000,3410000,2028-06-30,Active,680000,GK,2025-08-19,1,0,/player/kevin-trapp-33062/,52500,EUR
+Eliezer Mayenda,Rennes,F,21,Spain,52500,2730000,3550000,2031-06-30,Active,820000,CF,2026-07-05,1,0,/player/eliezer-mayenda-38480/,52500,EUR
+Yvon Mvogo,Lorient,GK,32,Switzerland,52500,2730000,3550000,2027-06-30,Active,820000,GK,2025-09-01,1,0,/player/yvon-mvogo-34491/,52500,EUR
+Mads Bidstrup,Lyon,M,25,Denmark,52500,2730000,3410000,2031-06-30,Active,680000,CM,2026-07-01,1,0,/player/mads-bidstrup-36947/,52500,EUR
+Jean-Clair Todibo,Lens,D,26,France,52500,2730000,3550000,2027-06-30,Loan,820000,CB,2026-09-01,1,0,/player/jean-clair-todibo-36524/,52500,EUR
+Jonathan Gradit,Lens,D,33,France,52500,2730000,3550000,2028-06-30,Active,820000,CB,2025-04-09,1,0,/player/jonathan-gradit-33932/,52500,EUR
+Anthony Lopes,Angers,GK,35,Portugal,52500,2730000,3410000,2028-06-30,Active,680000,GK,2026-07-01,1,0,/player/anthony-lopes-33147/,52500,EUR
+Thorgan Hazard,Lens,F,33,Belgium,52500,2730000,3550000,2028-06-30,Active,820000,AM,2026-07-13,1,0,/player/thorgan-hazard-34057/,52500,EUR
+Moses Simon,Paris FC,F,31,Nigeria,52500,2730000,3410000,2028-06-30,Active,680000,LW,2025-07-01,1,0,/player/moses-simon-34892/,52500,EUR
+Ludovic Ajorque,Brest,F,32,France,49038,2550000,3190000,2027-06-30,Active,640000,CF,2025-07-01,1,0,/player/ludovic-ajorque-34390/,49038,EUR
+Abner,Lyon,D,26,Brazil,49038,2550000,3190000,2029-06-30,Active,640000,LB,2024-07-05,1,0,/player/abner-36673/,49038,EUR
+Ismaël Doukouré,Strasbourg,D,23,France,49038,2550000,3190000,2028-06-30,Active,640000,CB,2025-08-20,1,0,/player/ismael-doukoure-37826/,49038,EUR
+Dário Essugo,Strasbourg,M,21,Portugal,49038,2550000,3190000,2027-06-30,Loan,640000,DM,2026-09-01,1,0,/player/dario-essugo-38425/,49038,EUR
+Pablo Pagis,Paris FC,F,23,France,49038,2550000,3190000,2031-06-30,Active,640000,LW,2026-07-17,1,0,/player/pablo-pagis-37619/,49038,EUR
+Matthis Abline,Monaco,F,23,France,48654,2530000,3290000,2031-06-30,Active,760000,CF,2026-07-30,1,0,/player/matthis-abline-37708/,48654,EUR
+Hugo Magnetti,Brest,M,28,France,45385,2360000,2950000,2027-06-30,Active,590000,CM,2024-03-04,1,0,/player/hugo-magnetti-35945/,45385,EUR
+Laurent Abergel,Nice,M,33,France,45385,2360000,2950000,2029-06-30,Active,590000,DM,2026-07-02,1,0,/player/laurent-abergel-34001/,45385,EUR
+Mama Baldé,Brest,F,30,Guinea-Bissau,45385,2360000,2950000,2027-06-30,Active,590000,CF,2024-08-30,1,0,/player/mama-balde-35009/,45385,EUR
+Conrad Harder,Strasbourg,F,21,Denmark,45385,2360000,2950000,2027-06-30,Loan,590000,CF,2026-09-01,1,0,/player/conrad-harder-38449/,45385,EUR
+Mousa Al-Tamari,Rennes,F,29,Jordan,45385,2360000,3070000,2028-06-30,Active,710000,RW,2025-02-03,1,0,/player/mousa-al-tamari-35591/,45385,EUR
+Ruben Aguilar,Lens,D,33,France,45385,2360000,3070000,2028-06-30,Active,710000,RB,2025-05-16,1,0,/player/ruben-aguilar-34085/,45385,EUR
+Gaëtan Perrin,Lille,F,30,France,45385,2360000,3070000,2028-06-30,Active,710000,RW,2026-02-02,1,0,/player/gaetan-perrin-35223/,45385,EUR
+Pierre Lees-Melou,Paris FC,M,33,France,45385,2360000,2950000,2027-06-30,Active,590000,DM,2025-08-28,1,0,/player/pierre-lees-melou-34114/,45385,EUR
+Romain Perraud,Lille,D,28,France,45385,2360000,3070000,2028-06-30,Active,710000,LB,2025-08-08,1,0,/player/romain-perraud-35695/,45385,EUR
+Otávio,Paris FC,D,24,Brazil,45385,2360000,2950000,2030-06-30,Active,590000,CB,2025-07-23,1,0,/player/otavio-37367/,45385,EUR
+Montassar Talbi,Lorient,D,28,Tunisia,45385,2360000,3070000,2027-06-30,Active,710000,CB,2022-07-18,1,0,/player/montassar-talbi-35941/,45385,EUR
+Keito Nakamura,Lyon,F,26,Japan,45385,2360000,2950000,2030-06-30,Active,590000,LW,2026-09-02,1,0,/player/keito-nakamura-36735/,45385,EUR
+Jordan Teze,Monaco,D,26,Netherlands,44231,2300000,2990000,2029-06-30,Active,690000,RB,2024-08-20,1,0,/player/jordan-teze-36433/,44231,EUR
+Jordan Lefort,Angers,D,33,Mauritania,41923,2180000,2730000,2029-06-30,Active,550000,CB,2025-12-20,1,0,/player/jordan-lefort-34190/,41923,EUR
+Alexsandro,Lille,D,27,Brazil,41923,2180000,2830000,2028-06-30,Active,650000,CB,2024-01-15,1,0,/player/alexsandro-36381/,41923,EUR
+Rasmus Nicolaisen,Toulouse,D,29,Denmark,41923,2180000,2730000,2029-06-30,Active,550000,CB,2026-05-28,1,0,/player/rasmus-nicolaisen-35505/,41923,EUR
+Haris Belkebla,Angers,M,32,Algeria,41923,2180000,2730000,2028-06-30,Active,550000,CM,2026-06-11,1,0,/player/haris-belkebla-34362/,41923,EUR
+Ali Abdi,Nice,D,32,Tunisia,41923,2180000,2730000,2027-06-30,Active,550000,LB,2025-02-20,1,0,/player/ali-abdi-34323/,41923,EUR
+Saud Abdulhamid,Lens,D,27,Saudi Arabia,41923,2180000,2830000,2029-06-30,Active,650000,RB,2026-07-01,1,0,/player/saud-abdulhamid-36359/,41923,EUR
+Karim Coulibaly,Strasbourg,D,19,Germany,41923,2180000,2730000,2031-06-30,Active,550000,CB,2026-08-21,1,0,/player/karim-coulibaly-39225/,41923,EUR
+Gautier Lloris,Brest,D,31,France,41923,2180000,2730000,2028-06-30,Active,550000,CB,2026-08-12,1,0,/player/gautier-lloris-34898/,41923,EUR
+Jérémy Le Douaron,Troyes,F,28,France,41923,2180000,2830000,2027-06-30,Loan,650000,CF,2026-08-31,1,0,/player/jeremy-le-douaron-35906/,41923,EUR
+Joaquín Panichelli,Strasbourg,F,23,Argentina,41923,2180000,2730000,2030-06-30,Active,550000,CF,2025-07-27,1,0,/player/joaquin-panichelli-37536/,41923,EUR
+Clinton Mata,Lyon,D,33,Angola,41923,2180000,2730000,2028-06-30,Active,550000,CB,2025-08-13,1,0,/player/clinton-mata-33915/,41923,EUR
+Luca Koleosho,Paris FC,F,21,Italy,41923,2180000,2730000,2031-06-30,Active,550000,RW,2026-07-29,1,0,/player/luca-koleosho-38245/,41923,EUR
+Ismaëlo Ganiou,Lens,D,21,France,41923,2180000,2830000,2030-06-30,Active,650000,CB,2026-08-08,1,0,/player/ismaelo-ganiou-38425/,41923,EUR
+Abdallah Sima,Lens,F,25,Senegal,41923,2180000,2830000,2029-06-30,Active,650000,LW,2025-08-29,1,0,/player/abdallah-sima-37059/,41923,EUR
+Patrick Zabi,Paris FC,M,19,Cote d'Ivoire,41923,2180000,2730000,2027-06-30,Active,550000,CM,2026-07-01,1,0,/player/patrick-zabi-38984/,41923,EUR
+Hákon Arnar Haraldsson,Lille,F,23,Iceland,41923,2180000,2830000,2030-06-30,Active,650000,AM,2026-01-24,1,0,/player/hakon-arnar-haraldsson-37721/,41923,EUR
+Dilane Bakwa,Lille,F,24,France,41923,2180000,2830000,2027-06-30,Loan,650000,RW,2026-08-26,1,0,/player/dilane-bakwa-37494/,41923,EUR
+Axel Tuanzebe,Auxerre,D,28,Democratic Republic of the Congo,41923,2180000,2730000,2027-06-30,Active,550000,CB,2026-09-01,1,0,/player/axel-tuanzebe-35748/,41923,EUR
+Jean-Victor Makengo,Lorient,F,28,France,38462,2000000,2600000,2027-06-30,Active,600000,AM,2023-01-30,1,0,/player/jean-victor-makengo-35958/,38462,EUR
+Anthony Rouault,Rennes,D,25,France,38462,2000000,2600000,2029-06-30,Active,600000,CB,2025-02-03,1,0,/player/anthony-rouault-37040/,38462,EUR
+Branco van den Boomen,Angers,M,31,Netherlands,38462,2000000,2500000,2029-06-30,Active,500000,CM,2026-07-11,1,0,/player/branco-van-den-boomen-34901/,38462,EUR
+Hamari Traoré,Paris FC,D,34,Mali,38462,2000000,2500000,2027-06-30,Active,500000,RB,2025-09-01,1,0,/player/hamari-traore-33630/,38462,EUR
+Dro Fernández,PSG,F,18,Spain,38462,2000000,3000000,2030-06-30,Active,1000000,AM,2026-01-26,1,0,/player/dro-fernandez-39459/,38462,EUR
+Tiago Santos,Lille,D,24,Portugal,38462,2000000,2600000,2029-06-30,Active,600000,RB,2024-10-29,1,0,/player/tiago-santos-37460/,38462,EUR
+Lucas Tousart,Brest,M,29,France,38462,2000000,2500000,2027-06-30,Active,500000,CM,2025-09-01,1,0,/player/lucas-tousart-35549/,38462,EUR
+Samson Baidoo,Lens,D,22,Austria,38462,2000000,2600000,2030-06-30,Active,600000,CB,2025-07-17,1,0,/player/samson-baidoo-38077/,38462,EUR
+Matthieu Udol,Lens,D,30,France,38462,2000000,2600000,2028-06-30,Active,600000,LB,2025-07-15,1,0,/player/matthieu-udol-35144/,38462,EUR
+Thilo Kehrer,Monaco,D,29,Germany,37500,1950000,2540000,2028-06-30,Active,590000,CB,2024-01-05,1,0,/player/thilo-kehrer-35329/,37500,EUR
+Elye Wahi,Nice,F,23,Cote d'Ivoire,35000,1820000,2270000,2027-06-30,Loan,450000,CF,2026-08-24,1,0,/player/elye-wahi-37623/,35000,EUR
+Glen Kamara,Rennes,M,30,Finland,35000,1820000,2370000,2028-06-30,Inactive,550000,CM,2024-07-16,1,0,/player/glen-kamara-35000/,35000,EUR
+Issa Soumaré,Rennes,F,25,Senegal,35000,1820000,2370000,2030-06-30,Active,550000,LW,2026-07-01,1,0,/player/issa-soumare-36809/,35000,EUR
+Djibril Sidibé,Le Mans,D,34,France,35000,1820000,2270000,2028-06-30,Active,450000,RB,2026-08-18,1,0,/player/djibril-sidibe-33814/,35000,EUR
+Habib Diallo,Le Mans,F,31,Senegal,35000,1820000,2270000,2029-06-30,Active,450000,CF,2026-09-01,1,0,/player/habib-diallo-34865/,35000,EUR
+Kenny Lala,Brest,D,34,France,35000,1820000,2270000,2027-06-30,Active,450000,RB,2024-12-11,1,0,/player/kenny-lala-33514/,35000,EUR
+Franjo Ivanović,Lens,F,22,Croatia,35000,1820000,2370000,2027-06-30,Loan,550000,CF,2026-08-12,1,0,/player/franjo-ivanovic-37895/,35000,EUR
+Hicham Boudaoui,Nice,M,26,Algeria,35000,1820000,2270000,2027-06-30,Active,450000,CM,2023-01-25,1,0,/player/hicham-boudaoui-36426/,35000,EUR
+Berke Özer,Lille,GK,26,Turkey,35000,1820000,2370000,2029-06-30,Active,550000,GK,2025-08-14,1,0,/player/berke-ozer-36671/,35000,EUR
+Hamza Igamane,Lille,F,23,Morocco,35000,1820000,2370000,2031-06-30,Active,550000,CF,2026-11-07,1,0,/player/hamza-igamane-37562/,35000,EUR
+Tanguy Nianzou,Lille,D,24,France,35000,1820000,2370000,2029-06-30,Active,550000,CB,2026-11-07,1,0,/player/tanguy-nianzou-37414/,35000,EUR
+Mark McKenzie,Toulouse,D,27,United States,35000,1820000,2270000,2027-06-30,Active,450000,CB,2024-08-16,1,0,/player/mark-mckenzie-36216/,35000,EUR
+Carlens Arcus,Angers,D,30,Haiti,35000,1820000,2270000,2027-06-30,Active,450000,RB,2026-05-13,1,0,/player/carlens-arcus-35244/,35000,EUR
+Ulisses Garcia,Marseille,D,30,Switzerland,35000,1820000,2270000,2028-06-30,Active,450000,LB,2024-01-16,1,0,/player/ulisses-garcia-35075/,35000,EUR
+Cristian Cásseres Jr,Toulouse,M,26,Venezuela,35000,1820000,2270000,2028-06-30,Active,450000,CM,2026-09-07,1,0,/player/cristian-casseres-jr-36545/,35000,EUR
+Dominik Greif,Lyon,GK,29,Slovakia,35000,1820000,2270000,2029-06-30,Active,450000,GK,2025-08-18,1,0,/player/dominik-greif-35526/,35000,EUR
+Ilan Kebbal,Paris FC,F,28,Algeria,35000,1820000,2270000,2028-06-30,Active,450000,RW,2024-10-10,1,0,/player/ilan-kebbal-35986/,35000,EUR
+Zachary Athekame,Lyon,D,21,Switzerland,35000,1820000,2270000,2027-06-30,Loan,450000,RB,2026-08-14,1,0,/player/zachary-athekame-38334/,35000,EUR
+CJ Egan-Riley,Marseille,D,23,England,35000,1820000,2270000,2029-06-30,Active,450000,CB,2025-07-01,1,0,/player/cj-egan-riley-37623/,35000,EUR
+Romain Faivre,Auxerre,F,28,France,33269,1730000,2160000,2027-06-30,Loan,430000,AM,2026-07-03,1,0,/player/romain-faivre-35990/,33269,EUR
+Philipp Köhn,Monaco,GK,28,Switzerland,33077,1720000,2240000,2028-06-30,Active,520000,GK,2023-07-15,1,0,/player/philipp-kohn-35887/,33077,EUR
+Mathys Detourbet,Monaco,F,19,France,33077,1720000,2240000,2027-06-30,Loan,520000,LW,2026-07-02,1,0,/player/mathys-detourbet-39201/,33077,EUR
+Aron Dønnum,Toulouse,M,28,Norway,31538,1640000,2050000,2027-06-30,Active,410000,RM,2023-09-01,1,0,/player/aron-donnum-35905/,31538,EUR
+Quentin Ndjantou,PSG,F,19,France,31538,1640000,2460000,2028-06-30,Active,820000,LW,2025-07-28,1,0,/player/quentin-ndjantou-39286/,31538,EUR
+Sékou Mara,Strasbourg,F,24,France,31538,1640000,2050000,2029-06-30,Active,410000,CF,2024-08-21,1,0,/player/sekou-mara-37467/,31538,EUR
+Jonathan Ikoné,Paris FC,F,28,France,31538,1640000,2050000,2027-06-30,Active,410000,RW,2025-09-01,1,0,/player/jonathan-ikone-35917/,31538,EUR
+Nathan N'Goumou,Nice,F,26,Cameroon,31538,1640000,2050000,2027-06-30,Active,410000,RW,2026-08-17,1,0,/player/nathan-ngoumou-36599/,31538,EUR
+Rémy Descamps,Lyon,GK,30,France,31538,1640000,2050000,2029-06-30,Active,410000,GK,2026-03-09,1,0,/player/remy-descamps-35241/,31538,EUR
+Maxime Lopez,Paris FC,M,28,France,31538,1640000,2050000,2027-06-30,Active,410000,DM,2024-08-29,1,0,/player/maxime-lopez-35768/,31538,EUR
+Jim Allevinah,Angers,F,31,Gabon,31538,1640000,2050000,2027-06-30,Active,410000,RW,2024-07-01,1,0,/player/jim-allevinah-34757/,31538,EUR
+Moïse Bombito,Nice,D,26,Canada,31538,1640000,2050000,2028-06-30,Active,410000,CB,2024-08-19,1,0,/player/moise-bombito-36615/,31538,EUR
+Osame Sahraoui,Lille,F,25,Morocco,29808,1550000,2010000,2029-06-30,Active,460000,LW,2024-08-01,1,0,/player/osame-sahraoui-37053/,29808,EUR
+Lamine Camara,Monaco,M,22,Senegal,28654,1490000,1940000,2029-06-30,Active,450000,CM,2024-07-30,1,0,/player/lamine-camara-37987/,28654,EUR
+Lukas Hradecky,Monaco,GK,36,Finland,28654,1490000,1940000,2027-06-30,Active,450000,GK,2025-08-08,1,0,/player/lukas-hradecky-32836/,28654,EUR
+Samir El Mourabet,Strasbourg,M,21,Morocco,27885,1450000,1810000,2031-06-30,Active,360000,CM,2026-10-28,1,0,/player/samir-el-mourabet-38631/,27885,EUR
+Yassine Titraoui,Lens,M,23,Algeria,27885,1450000,1890000,2031-06-30,Active,440000,CM,2026-08-03,1,0,/player/yassine-titraoui-37828/,27885,EUR
+Alidu Seidu,Rennes,D,26,Ghana,27885,1450000,1890000,2029-06-30,Active,440000,CB,2025-03-28,1,0,/player/alidu-seidu-36681/,27885,EUR
+Aiyegun Tosin,Lorient,F,28,Benin,27885,1450000,1890000,2027-06-30,Active,440000,CF,2023-07-25,1,0,/player/aiyegun-tosin-35972/,27885,EUR
+Sebastian Nanasi,Strasbourg,F,24,Sweden,27885,1450000,1810000,2029-06-30,Active,360000,LW,2024-08-23,1,0,/player/sebastian-nanasi-37392/,27885,EUR
+Lucas Høgsberg,Strasbourg,D,20,Denmark,27885,1450000,1810000,2030-06-30,Active,360000,CB,2025-08-09,1,0,/player/lucas-hogsberg-38891/,27885,EUR
+Mohamed Abdelmonem,Nice,D,27,Egypt,27885,1450000,1810000,2028-06-30,Active,360000,CB,2024-08-29,1,0,/player/mohamed-abdelmonem-36192/,27885,EUR
+Calvin Verdonk,Lille,D,29,Indonesia,27885,1450000,1890000,2028-06-30,Active,440000,LB,2025-09-01,1,0,/player/calvin-verdonk-35546/,27885,EUR
+Arnaud Nordin,Rennes,F,28,France,27885,1450000,1890000,2029-06-30,Active,440000,RW,2026-07-01,1,0,/player/arnaud-nordin-35963/,27885,EUR
+Jean-Philippe Krasso,Paris FC,F,29,Cote d'Ivoire,27885,1450000,1810000,2027-06-30,Active,360000,CF,2024-07-06,1,0,/player/jean-philippe-krasso-35628/,27885,EUR
+Josh Maja,Le Havre,F,27,Nigeria,27885,1450000,1810000,2027-06-30,Active,360000,CF,2026-07-31,1,0,/player/josh-maja-36156/,27885,EUR
+Christian Mawissa,Monaco,D,21,France,26538,1380000,1790000,2029-06-30,Active,410000,CB,2024-08-11,1,0,/player/christian-mawissa-38460/,26538,EUR
+Isak Jansson,Nice,F,24,Sweden,26154,1360000,1700000,2027-06-30,Active,340000,LW,2025-07-10,1,0,/player/isak-jansson-37287/,26154,EUR
+Joris Chotard,Brest,M,24,France,26154,1360000,1700000,2029-06-30,Active,340000,DM,2025-08-23,1,0,/player/joris-chotard-37158/,26154,EUR
+Cameron Archer,Auxerre,F,24,England,26154,1360000,1700000,2027-06-30,Loan,340000,CF,2026-09-01,1,0,/player/cameron-archer-37234/,26154,EUR
+Danny Loader,Auxerre,F,26,Cameroon,26154,1360000,1700000,2029-06-30,Active,340000,LW,2026-07-02,1,0,/player/danny-loader-36766/,26154,EUR
+Michal Skoras,Lens,F,26,Poland,24423,1270000,1650000,2031-06-30,Active,380000,LW,2026-07-14,1,0,/player/michal-skoras-36571/,24423,EUR
+Başar Önal,Lille,F,22,Turkey,24423,1270000,1650000,2030-06-30,Active,380000,LW,2026-07-08,1,0,/player/basar-onal-38174/,24423,EUR
+Tyler Morton,Lyon,M,23,England,24423,1270000,1590000,2030-06-30,Active,320000,DM,2025-08-05,1,0,/player/tyler-morton-37560/,24423,EUR
+Bryan Reynolds,Rennes,D,25,United States,24423,1270000,1650000,2030-06-30,Active,380000,RB,2026-07-09,1,0,/player/bryan-reynolds-37070/,24423,EUR
+Martial Godo,Strasbourg,F,23,Cote d'Ivoire,24423,1270000,1590000,2030-06-30,Active,320000,LW,2025-09-01,1,0,/player/martial-godo-37694/,24423,EUR
+Sinaly Diomandé,Auxerre,D,25,Cote d'Ivoire,24423,1270000,1590000,2027-06-30,Active,320000,CB,2024-08-30,1,0,/player/sinaly-diomande-36990/,24423,EUR
+Niklas Schmidt,Toulouse,M,28,Germany,24423,1270000,1590000,2027-06-30,Active,320000,CM,2023-08-04,1,0,/player/niklas-schmidt-35855/,24423,EUR
+Oso,Strasbourg,F,23,Spain,24423,1270000,1590000,2031-06-30,Active,320000,LW,2026-08-30,1,0,/player/oso-37811/,24423,EUR
+Casper Tengstedt,Toulouse,F,26,Denmark,24423,1270000,1590000,2027-06-30,Active,320000,CF,2026-08-31,1,0,/player/casper-tengstedt-36678/,24423,EUR
+Michaël Cuisance,Lens,M,27,France,24423,1270000,1650000,2030-06-30,Active,380000,CM,2026-07-01,1,0,/player/michael-cuisance-36388/,24423,EUR
+Naouirou Ahamada,Auxerre,M,24,France,24423,1270000,1590000,2027-06-30,Active,320000,CM,2026-01-07,1,0,/player/naouirou-ahamada-37344/,24423,EUR
+Ahmed Touba,Le Havre,D,28,Algeria,24423,1270000,1590000,2027-06-30,Active,320000,CB,2026-08-27,1,0,/player/ahmed-touba-35867/,24423,EUR
+Souleymane Isaak Touré,Lorient,D,23,France,24423,1270000,1650000,2028-06-30,Active,380000,CB,2023-09-01,1,0,/player/souleymane-isaak-toure-37708/,24423,EUR
+Arnaud Bodart,Lille,GK,28,Belgium,24423,1270000,1650000,2027-06-30,Active,380000,GK,2025-07-01,1,0,/player/arnaud-bodart-35865/,24423,EUR
+Bamo Meïté,Marseille,D,24,Cote d'Ivoire,24423,1270000,1590000,2028-06-30,Active,320000,CB,2024-07-01,1,0,/player/bamo-meite-37228/,24423,EUR
+Renaud Ripart,Troyes,F,33,France,24423,1270000,1650000,2027-06-30,Active,380000,CF,2026-07-09,1,0,/player/renaud-ripart-34042/,24423,EUR
+Kévin Danois,Auxerre,M,22,France,22692,1180000,1480000,2029-06-30,Active,300000,CM,2025-10-03,1,0,/player/kevin-danois-38166/,22692,EUR
+Salis Abdul Samed,Nice,M,26,Ghana,22692,1180000,1480000,2028-06-30,Active,300000,DM,2025-08-14,1,0,/player/salis-abdul-samed-36611/,22692,EUR
+Charlie Cresswell,Rennes,D,24,England,22692,1180000,1530000,2027-06-30,Loan,350000,CB,2026-08-04,1,0,/player/charlie-cresswell-37485/,22692,EUR
+Ngal'ayel Mukau,Lille,M,21,Democratic Republic of the Congo,22692,1180000,1530000,2028-06-30,Active,350000,DM,2024-07-11,1,0,/player/ngal-ayel-mukau-38294/,22692,EUR
+Amir Richardson,Le Havre,M,24,Morocco,22692,1180000,1480000,2027-06-30,Loan,300000,CM,2026-07-18,1,0,/player/amir-richardson-37280/,22692,EUR
+Nazinho,Monaco,D,23,Portugal,22115,1150000,1490000,2030-06-30,Active,340000,LB,2026-07-01,1,0,/player/nazinho-37822/,22115,EUR
+Faris Moumbagna,Marseille,F,26,Cameroon,21154,1100000,1380000,2028-06-30,Active,280000,CF,2024-01-20,1,0,/player/faris-moumbagna-36708/,21154,EUR
+Mohamed Bamba,Lorient,F,24,Cote d'Ivoire,20962,1090000,1420000,2028-06-30,Active,330000,CF,2024-01-26,1,0,/player/mohamed-bamba-37235/,20962,EUR
+Ethan Mbappé,Lille,F,19,France,20962,1090000,1420000,2029-06-30,Active,330000,RW,2026-11-27,1,0,/player/ethan-mbappe-39080/,20962,EUR
+Nathaniel Adjei,Lorient,D,24,Ghana,20962,1090000,1420000,2028-06-30,Active,330000,CB,2024-07-01,1,0,/player/nathaniel-adjei-37489/,20962,EUR
+Noah Cadiou,Lorient,M,27,Guadeloupe,20962,1090000,1420000,2029-06-30,Active,330000,CM,2025-07-04,1,0,/player/noah-cadiou-36094/,20962,EUR
+Noah Mbamba,Lorient,M,21,Belgium,20962,1090000,1420000,2027-06-30,Loan,330000,CM,2026-08-08,1,0,/player/noah-mbamba-38357/,20962,EUR
+Ruben Kluivert,Lyon,D,25,Netherlands,20962,1090000,1360000,2030-06-30,Active,270000,CB,2025-07-25,1,0,/player/ruben-kluivert-37032/,20962,EUR
+Mathis Amougou,Toulouse,M,20,France,20962,1090000,1360000,2027-06-30,Loan,270000,CM,2026-09-01,1,0,/player/mathis-amougou-38735/,20962,EUR
+Louis Mafouta,Le Mans,F,32,Central African Republic,20962,1090000,1360000,2028-06-30,Active,270000,CF,2026-07-11,1,0,/player/louis-mafouta-34517/,20962,EUR
+Mbwana Samatta,Le Havre,F,33,Tanzania,20962,1090000,1360000,2027-06-30,Active,270000,CF,2025-08-05,1,0,/player/mbwana-samatta-33961/,20962,EUR
+Florian Sotoca,Lens,F,35,France,20962,1090000,1420000,2027-06-30,Active,330000,CF,2026-03-06,1,0,/player/florian-sotoca-33171/,20962,EUR
+Elias Jelert,Le Havre,D,23,Denmark,20962,1090000,1360000,2027-06-30,Loan,270000,RB,2026-08-21,1,0,/player/elias-jelert-37784/,20962,EUR
+Nathan Ngoy,Lille,D,23,Belgium,20962,1090000,1420000,2029-06-30,Active,330000,CB,2025-07-24,1,0,/player/nathan-ngoy-37782/,20962,EUR
+Jeyland Mitchell,Strasbourg,D,21,Costa Rica,20962,1090000,1360000,2031-06-30,Active,270000,CB,2026-08-19,1,0,/player/jeyland-mitchell-38259/,20962,EUR
+Diogo Sousa,Strasbourg,M,20,Portugal,20962,1090000,1360000,2031-06-30,Active,270000,DM,2026-07-01,1,0,/player/diogo-sousa-38737/,20962,EUR
+Alec Georgen,Lorient,D,27,France,20962,1090000,1420000,2029-06-30,Active,330000,RB,2026-07-01,1,0,/player/alec-georgen-36055/,20962,EUR
+Alexis Vossah,Toulouse,M,18,France,20962,1090000,1360000,2030-06-30,Active,270000,CM,2026-07-27,1,0,/player/alexis-vossah-39518/,20962,EUR
+Panos Katseris,Lorient,M,25,Greece,19231,1000000,1300000,2028-06-30,Active,300000,RM,2024-01-23,1,0,/player/panos-katseris-37077/,19231,EUR
+Guillaume Restes,Toulouse,GK,21,France,19231,1000000,1250000,2028-06-30,Active,250000,GK,2023-10-31,1,0,/player/guillaume-restes-38422/,19231,EUR
+Adrien Monfray,Troyes,D,35,France,19231,1000000,1300000,2027-06-30,Active,300000,CB,2024-07-01,1,0,/player/adrien-monfray-33227/,19231,EUR
+Ismaël Boura,Troyes,D,26,Comoros,19231,1000000,1300000,2027-06-30,Active,300000,LB,2024-02-20,1,0,/player/ismael-boura-36752/,19231,EUR
+Timothé Nkada,Troyes,F,27,France,19231,1000000,1300000,2027-06-30,Loan,300000,CF,2026-09-01,1,0,/player/timothe-nkada-36361/,19231,EUR
+Junior Diaz,Troyes,D,23,Cote d'Ivoire,19231,1000000,1300000,2029-06-30,Active,300000,CB,2024-08-08,1,0,/player/junior-diaz-37825/,19231,EUR
+Djaoui Cissé,Rennes,M,22,France,19231,1000000,1300000,2030-06-30,Active,300000,CM,2025-09-26,1,0,/player/djaoui-cisse-38017/,19231,EUR
+Rassoul Ndiaye,Le Havre,M,24,Senegal,19231,1000000,1250000,2028-06-30,Active,250000,CM,2026-01-16,1,0,/player/rassoul-ndiaye-37236/,19231,EUR
+Sadibou Sané,Monaco,D,22,Senegal,17692,920000,1200000,2031-06-30,Active,280000,CB,2026-07-07,1,0,/player/sadibou-sane-38148/,17692,EUR
+Stanis Idumbo,Monaco,F,21,Belgium,17692,920000,1200000,2030-06-30,Active,280000,AM,2025-08-30,1,0,/player/stanis-idumbo-38532/,17692,EUR
+Gauthier Gallon,Le Havre,GK,33,France,17500,910000,1140000,2027-06-30,Active,230000,GK,2026-08-26,1,0,/player/gauthier-gallon-34082/,17500,EUR
+Vincent Marchetti,Paris FC,M,29,France,17500,910000,1140000,2027-06-30,Active,230000,CM,2024-01-29,1,0,/player/vincent-marchetti-35615/,17500,EUR
+Thibault De Smet,Paris FC,D,28,Belgium,17500,910000,1140000,2027-06-30,Active,230000,LB,2025-07-01,1,0,/player/thibault-de-smet-35951/,17500,EUR
+Robin Risser,Lens,GK,21,France,17500,910000,1180000,2030-06-30,Active,270000,GK,2025-07-04,1,0,/player/robin-risser-38323/,17500,EUR
+Deivid Washington,Strasbourg,F,21,Brazil,17500,910000,1140000,2031-06-30,Active,230000,CF,2026-09-01,1,0,/player/deivid-washington-38508/,17500,EUR
+Rudy Matondo,Paris FC,M,18,France,17500,910000,1140000,2030-06-30,Active,230000,CM,2026-10-15,1,0,/player/rudy-matondo-39520/,17500,EUR
+Lucas Buades,Le Mans,D,28,France,17500,910000,1140000,2028-06-30,Active,230000,RB,2026-07-08,1,0,/player/lucas-buades-35792/,17500,EUR
+Marvin Senaya,Auxerre,D,25,Ghana,17500,910000,1140000,2029-06-30,Active,230000,RB,2025-07-01,1,0,/player/marvin-senaya-36919/,17500,EUR
+Harold Voyer,Le Mans,D,29,Martinique,17500,910000,1140000,2028-06-30,Active,230000,CB,2026-07-03,1,0,/player/harold-voyer-35515/,17500,EUR
+Jeffrey de Lange,Marseille,GK,28,Netherlands,17500,910000,1140000,2027-06-30,Active,230000,GK,2024-08-08,1,0,/player/jeffrey-de-lange-35886/,17500,EUR
+Seko Fofana,Rennes,M,31,Cote d'Ivoire,17500,910000,1180000,2029-06-30,Inactive,270000,CM,2025-01-01,1,0,/player/seko-fofana-34826/,17500,EUR
+Maxi Oyedele,Strasbourg,M,21,Poland,17500,910000,1140000,2030-06-30,Active,230000,DM,2025-07-16,1,0,/player/maxi-oyedele-38298/,17500,EUR
+Obed Nkambadio,Paris FC,GK,23,France,17500,910000,1140000,2027-06-30,Active,230000,GK,2024-10-05,1,0,/player/obed-nkambadio-37659/,17500,EUR
+Himad Abdelli,Marseille,F,26,Algeria,17500,910000,1140000,2030-06-30,Active,230000,AM,2026-02-02,1,0,/player/himad-abdelli-36481/,17500,EUR
+Bingourou Kamara,Lorient,GK,29,Senegal,17500,910000,1180000,2027-06-30,Active,270000,GK,2025-07-25,1,0,/player/bingourou-kamara-35359/,17500,EUR
+Nhoa Sangui,Paris FC,D,20,France,17500,910000,1140000,2030-06-30,Active,230000,LB,2025-07-01,1,0,/player/nhoa-sangui-38775/,17500,EUR
+David Odogu,Toulouse,D,20,Germany,17500,910000,1140000,2027-06-30,Loan,230000,CB,2026-08-18,1,0,/player/david-odogu-38871/,17500,EUR
+Théo Le Bris,Lorient,M,23,France,17500,910000,1180000,2029-06-30,Active,270000,RM,2026-10-18,1,0,/player/theo-le-bris-37530/,17500,EUR
+Samuel Amo-Ameyaw,Strasbourg,F,20,England,17500,910000,1140000,2029-06-30,Active,230000,RW,2025-07-01,1,0,/player/samuel-amo-ameyaw-38916/,17500,EUR
+Khalis Merah,Lyon,M,19,France,17500,910000,1140000,2029-06-30,Active,230000,CM,2025-08-26,1,0,/player/khalis-merah-39137/,17500,EUR
+Adama Camara,Paris FC,M,30,France,17500,910000,1140000,2028-06-30,Active,230000,DM,2026-10-09,1,0,/player/adama-camara-35356/,17500,EUR
+Giovanni Reyna,Strasbourg,F,23,United States,17500,910000,1140000,2031-06-30,Active,230000,AM,2026-08-04,1,0,/player/giovanni-reyna-37573/,17500,EUR
+Timothée Pembélé,Le Havre,D,23,France,17500,910000,1140000,2029-06-30,Active,230000,RB,2026-07-16,1,0,/player/timothee-pembele-37508/,17500,EUR
+Jacobo Ortega,Strasbourg,F,20,Spain,17500,910000,1140000,2031-06-30,Active,230000,CF,2026-08-17,1,0,/player/jacobo-ortega-38866/,17500,EUR
+Egil Selvik,Brest,GK,29,Norway,17500,910000,1140000,2027-06-30,Loan,230000,GK,2026-08-13,1,0,/player/egil-selvik-35641/,17500,EUR
+Jhoanner Chávez,Lens,D,24,Ecuador,17500,910000,1180000,2028-06-30,Active,270000,LB,2024-07-01,1,0,/player/jhoanner-chavez-37371/,17500,EUR
+Ayumu Seko,Le Havre,D,26,Japan,15769,820000,1020000,2028-06-30,Active,200000,CB,2025-07-22,1,0,/player/ayumu-seko-36684/,15769,EUR
+Thomas Jørgensen,Toulouse,M,20,Denmark,15769,820000,1020000,2030-06-30,Active,200000,CM,2026-08-19,1,0,/player/thomas-jorgensen-38625/,15769,EUR
+Arsène Kouassi,Lorient,D,22,Burkina Faso,15769,820000,1070000,2029-06-30,Active,250000,LB,2025-07-24,1,0,/player/arsene-kouassi-37988/,15769,EUR
+Yann Gboho,Toulouse,F,25,France,15769,820000,1020000,2027-06-30,Active,200000,LW,2024-01-08,1,0,/player/yann-gboho-36905/,15769,EUR
+Merwan Ifnaoui,Troyes,F,27,France,15769,820000,1070000,2027-06-30,Active,250000,RW,2025-07-01,1,0,/player/merwan-ifnaoui-36090/,15769,EUR
+Giovani Versini,Brest,F,22,France,15769,820000,1020000,2030-06-30,Active,200000,RW,2026-09-02,1,0,/player/giovani-versini-38064/,15769,EUR
+Emmanuel Biumla,Angers,D,21,France,15769,820000,1020000,2028-06-30,Active,200000,CB,2025-06-19,1,0,/player/emmanuel-biumla-38480/,15769,EUR
+Maurits Kjærgaard,Lille,M,23,Denmark,15769,820000,1070000,2031-06-30,Active,250000,CM,2026-09-01,1,0,/player/maurits-kjaergaard-37798/,15769,EUR
+Gessime Yassine,Strasbourg,F,20,Morocco,15769,820000,1020000,2030-06-30,Active,200000,RW,2026-01-17,1,0,/player/gessime-yassine-38678/,15769,EUR
+Antoine Mille,Troyes,M,29,France,15769,820000,1070000,2028-06-30,Active,250000,CM,2025-07-30,1,0,/player/antoine-mille-35656/,15769,EUR
+Noah Nartey,Lyon,F,20,Denmark,15769,820000,1020000,2030-06-30,Active,200000,AM,2026-01-19,1,0,/player/noah-nartey-38630/,15769,EUR
+Abu Francis,Toulouse,M,25,Ghana,15769,820000,1020000,2029-06-30,Active,200000,CM,2025-08-06,1,0,/player/abu-francis-37008/,15769,EUR
+Paul Akouokou,Lyon,M,28,Cote d'Ivoire,14423,750000,940000,2027-06-30,Active,190000,DM,2023-09-01,1,0,/player/paul-akouokou-35784/,14423,EUR
+Rémi Himbert,Lyon,F,18,France,14038,730000,910000,2028-06-30,Active,180000,LW,2026-03-10,1,0,/player/remi-himbert-39507/,14038,EUR
+Amine Sbaï,Angers,F,25,Morocco,14038,730000,910000,2027-06-30,Active,180000,LW,2025-10-08,1,0,/player/amine-sbai-36835/,14038,EUR
+Louis Mouton,Angers,F,24,France,14038,730000,910000,2028-06-30,Active,180000,AM,2025-07-01,1,0,/player/louis-mouton-37410/,14038,EUR
+Prosper Peter,Angers,F,19,France,14038,730000,910000,2028-06-30,Active,180000,CF,2026-03-10,1,0,/player/prosper-peter-39303/,14038,EUR
+Assane Dioussé,Auxerre,M,28,Senegal,14038,730000,910000,2029-06-30,Active,180000,DM,2026-11-10,1,0,/player/assane-diousse-35693/,14038,EUR
+Clément Akpa,Auxerre,D,24,Cote d'Ivoire,14038,730000,910000,2028-06-30,Active,180000,CB,2025-09-24,1,0,/player/clement-akpa-37219/,14038,EUR
+Lamine Sy,Auxerre,D,24,France,14038,730000,910000,2030-06-30,Active,180000,RB,2026-08-27,1,0,/player/lamine-sy-37478/,14038,EUR
+Mamadou Diop,Auxerre,GK,26,Mauritania,14038,730000,910000,2030-06-30,Active,180000,GK,2026-07-06,1,0,/player/mamadou-diop-36528/,14038,EUR
+Paul Nardi,Auxerre,GK,32,France,14038,730000,910000,2028-06-30,Active,180000,GK,2026-07-22,1,0,/player/paul-nardi-34472/,14038,EUR
+Pierre Ekwah,Auxerre,M,24,France,14038,730000,910000,2027-06-30,Loan,180000,DM,2026-08-26,1,0,/player/pierre-ekwah-37271/,14038,EUR
+Kamory Doumbia,Brest,F,23,Mali,14038,730000,910000,2029-06-30,Active,180000,AM,2024-08-30,1,0,/player/kamory-doumbia-37670/,14038,EUR
+Mathieu Patouillet,Brest,GK,22,France,14038,730000,910000,2029-06-30,Active,180000,GK,2026-08-26,1,0,/player/mathieu-patouillet-38037/,14038,EUR
+Noah Edjouma,Brest,F,20,France,14038,730000,910000,2027-06-30,Loan,180000,RW,2026-09-01,1,0,/player/noah-edjouma-38629/,14038,EUR
+Junior Mwanga,Le Havre,M,23,France,14038,730000,910000,2030-06-30,Active,180000,DM,2026-07-29,1,0,/player/junior-mwanga-37752/,14038,EUR
+Rayan Fofana,Le Havre,F,20,France,14038,730000,910000,2027-06-30,Loan,180000,CF,2026-08-31,1,0,/player/rayan-fofana-38760/,14038,EUR
+Simon Ebonog,Le Havre,M,22,France,14038,730000,910000,2029-06-30,Active,180000,CM,2026-01-15,1,0,/player/simon-ebonog-38215/,14038,EUR
+Vincent Sasso,Le Havre,D,35,France,14038,730000,910000,2027-06-30,Active,180000,CB,2026-07-13,1,0,/player/vincent-sasso-33285/,14038,EUR
+Samuel Yohou,Le Mans,D,35,France,14038,730000,910000,2028-06-30,Active,180000,CB,2026-07-10,1,0,/player/samuel-yohou-33456/,14038,EUR
+Yasser Larouci,Le Mans,D,25,Algeria,14038,730000,910000,2029-06-30,Active,180000,LB,2026-07-14,1,0,/player/yasser-larouci-36892/,14038,EUR
+Andrija Bulatovic,Lens,M,19,Montenegro,14038,730000,950000,2030-06-30,Active,220000,CM,2026-02-25,1,0,/player/andrija-bulatovic-39078/,14038,EUR
+Maik Nawrocki,Lens,D,25,Poland,14038,730000,950000,2030-06-30,Active,220000,CB,2026-07-17,1,0,/player/maik-nawrocki-36929/,14038,EUR
+Nidal Celik,Lens,D,20,Bosnia-Herzegovina,14038,730000,950000,2029-06-30,Active,220000,CB,2025-02-03,1,0,/player/nidal-celik-38915/,14038,EUR
+Orlando Gill,Lille,GK,26,Paraguay,14038,730000,950000,2031-06-30,Active,220000,GK,2026-08-26,1,0,/player/orlando-gill-36688/,14038,EUR
+Arthur Avom,Lorient,M,21,Cameroon,14038,730000,950000,2027-06-30,Active,220000,CM,2024-07-01,1,0,/player/arthur-avom-38336/,14038,EUR
+Benjamin Leroy,Lorient,GK,37,France,14038,730000,950000,2027-06-30,Active,220000,GK,2026-05-27,1,0,/player/benjamin-leroy-32605/,14038,EUR
+Formose Mendy,Lorient,D,25,Senegal,14038,730000,950000,2028-06-30,Active,220000,CB,2023-07-20,1,0,/player/formose-mendy-36893/,14038,EUR
+Isak Jensen,Lorient,F,22,Denmark,14038,730000,950000,2027-06-30,Loan,220000,LW,2026-08-24,1,0,/player/isak-jensen-37978/,14038,EUR
+Srdjan Kuzmic,Lorient,D,22,Slovenia,14038,730000,950000,2030-06-30,Active,220000,LB,2026-08-31,1,0,/player/srdjan-kuzmic-38002/,14038,EUR
+Felix Bacher,Lyon,D,25,Austria,14038,730000,910000,2031-06-30,Active,180000,CB,2026-08-02,1,0,/player/felix-bacher-36824/,14038,EUR
+Derek Cornelius,Marseille,D,28,Canada,14038,730000,910000,2028-06-30,Active,180000,CB,2024-08-04,1,0,/player/derek-cornelius-35759/,14038,EUR
+Hamed Junior Traorè,Marseille,F,26,Cote d'Ivoire,14038,730000,910000,2030-06-30,Inactive,180000,LW,2026-07-01,1,0,/player/hamed-junior-traore-36572/,14038,EUR
+Antoine Mendy,Nice,D,22,Senegal,14038,730000,910000,2028-06-30,Active,180000,CB,2024-08-26,1,0,/player/antoine-mendy-38134/,14038,EUR
+Mamadou Mbow,Paris FC,D,26,Senegal,14038,730000,910000,2028-06-30,Active,180000,CB,2023-07-20,1,0,/player/mamadou-mbow-36593/,14038,EUR
+Samir Chergui,Paris FC,D,27,Algeria,14038,730000,910000,2027-06-30,Active,180000,CB,2022-06-21,1,0,/player/samir-chergui-36197/,14038,EUR
+Alessandro Longoni,PSG,GK,18,Italy,14038,730000,1090000,2031-06-30,Active,360000,GK,2026-07-06,1,0,/player/alessandro-longoni-39478/,14038,EUR
+Abdelhamid Ait Boudlal,Rennes,D,20,Morocco,14038,730000,950000,2028-06-30,Active,220000,CB,2024-07-02,1,0,/player/abdelhamid-ait-boudlal-38823/,14038,EUR
+Nicolas Lemaître,Rennes,GK,29,France,14038,730000,950000,2028-06-30,Active,220000,GK,2026-07-01,1,0,/player/nicolas-lemaitre-35442/,14038,EUR
+Fábio Baldé,Strasbourg,F,21,Portugal,14038,730000,910000,2031-06-30,Active,180000,LW,2026-08-14,1,0,/player/fabio-balde-38553/,14038,EUR
+Mateo Del Blanco,Strasbourg,D,22,Argentina,14038,730000,910000,2031-06-30,Active,180000,LB,2026-07-08,1,0,/player/mateo-del-blanco-37925/,14038,EUR
+Pape Demba Diop,Strasbourg,M,23,Senegal,14038,730000,910000,2030-06-30,Active,180000,CM,2025-07-01,1,0,/player/pape-demba-diop-37868/,14038,EUR
+Seny Koumbassa,Toulouse,D,19,France,14038,730000,910000,2030-06-30,Active,180000,CB,2026-04-15,1,0,/player/seny-koumbassa-39253/,14038,EUR
+Iron Gomis,Troyes,M,26,France,14038,730000,950000,2028-06-30,Active,220000,CM,2026-07-16,1,0,/player/iron-gomis-36472/,14038,EUR
+Edan Diop,Monaco,M,22,France,13269,690000,900000,2028-06-30,Active,210000,CM,2023-08-10,1,0,/player/edan-diop-38227/,13269,EUR
+Pape Cabral,Monaco,M,19,France,13269,690000,900000,2031-06-30,Active,210000,CM,2026-08-05,1,0,/player/pape-cabral-39102/,13269,EUR
+Mamadou Coulibaly,Monaco,M,22,France,13269,690000,900000,2028-06-30,Active,210000,CM,2024-10-10,1,0,/player/mamadou-coulibaly-38098/,13269,EUR
+Niels Nkounkou,Nice,D,25,France,12885,670000,840000,2027-06-30,Loan,170000,LB,2026-09-01,1,0,/player/niels-nkounkou-36831/,12885,EUR
+Bradley Locko,Brest,D,24,France,12308,640000,800000,2027-06-30,Active,160000,LB,2023-07-27,1,0,/player/bradley-locko-37382/,12308,EUR
+Patrick Beach,Troyes,GK,23,Australia,12308,640000,830000,2031-06-30,Active,190000,GK,2026-07-19,1,0,/player/patrick-beach-37839/,12308,EUR
+Luck Zogbé,Brest,D,21,Cote d'Ivoire,12308,640000,800000,2029-06-30,Active,160000,RB,2025-07-02,1,0,/player/luck-zogbe-38435/,12308,EUR
+Joseph Nonge,Brest,M,21,Belgium,12308,640000,800000,2029-06-30,Active,160000,CM,2026-08-05,1,0,/player/joseph-nonge-38487/,12308,EUR
+Nicolas Kocik,Le Mans,GK,28,France,12308,640000,800000,2027-06-30,Active,160000,GK,2024-05-31,1,0,/player/nicolas-kocik-36011/,12308,EUR
+Santiago Hidalgo,Toulouse,F,21,Argentina,12308,640000,800000,2029-06-30,Active,160000,CF,2025-07-31,1,0,/player/santiago-hidalgo-38400/,12308,EUR
+Lionel Mpasi-Nzau,Le Havre,GK,32,Democratic Republic of the Congo,12308,640000,800000,2027-06-30,Active,160000,GK,2025-07-13,1,0,/player/lionel-mpasi-nzau-34547/,12308,EUR
+Daren Mosengo,Le Havre,M,20,France,12308,640000,800000,2027-06-30,Active,160000,DM,2025-07-01,1,0,/player/daren-mosengo-38940/,12308,EUR
+Alexandre Phliponeau,Troyes,M,26,France,12308,640000,830000,2028-06-30,Active,190000,DM,2025-06-06,1,0,/player/alexandre-phliponeau-36551/,12308,EUR
+Keyliane Abdallah,Marseille,F,20,France,12308,640000,800000,2028-06-30,Active,160000,RW,2026-07-01,1,0,/player/keyliane-abdallah-38812/,12308,EUR
+Yassin Belkhdim,Angers,M,24,Morocco,12308,640000,800000,2028-06-30,Active,160000,CM,2025-06-19,1,0,/player/yassin-belkhdim-37301/,12308,EUR
+Pathé Mboup,Brest,F,22,Senegal,12308,640000,800000,2030-06-30,Active,160000,LW,2025-08-31,1,0,/player/pathe-mboup-37913/,12308,EUR
+Mamadou Koné,Lorient,F,19,Cote d'Ivoire,12308,640000,830000,2030-06-30,Active,190000,CF,2026-10-15,1,0,/player/mamadou-kone-39041/,12308,EUR
+Erwan Colas,Le Mans,F,29,France,12308,640000,800000,2029-06-30,Active,160000,LW,2026-06-22,1,0,/player/erwan-colas-35542/,12308,EUR
+Souleymane Faye,Lorient,F,23,Senegal,12308,640000,830000,2027-06-30,Loan,190000,RW,2026-08-02,1,0,/player/souleymane-faye-37660/,12308,EUR
+Niko Sigur,Toulouse,M,22,Canada,12308,640000,800000,2027-06-30,Active,160000,DM,2026-09-01,1,0,/player/niko-sigur-37873/,12308,EUR
+Lilian Raolisoa,Angers,D,26,France,12308,640000,800000,2028-06-30,Active,160000,RB,2025-07-30,1,0,/player/lilian-raolisoa-36693/,12308,EUR
+Kaïl Boudache,Lyon,F,20,Algeria,12308,640000,800000,2031-06-30,Active,160000,RW,2026-07-01,1,0,/player/kail-boudache-38883/,12308,EUR
+Hugo Picard,Troyes,M,23,France,12308,640000,830000,2027-06-30,Loan,190000,LM,2026-08-17,1,0,/player/hugo-picard-37750/,12308,EUR
+Antoine Rabillard,Le Mans,F,30,France,12308,640000,800000,2027-06-30,Active,160000,CF,2026-06-15,1,0,/player/antoine-rabillard-34964/,12308,EUR
+Paris Brunner,Monaco,F,20,Germany,10962,570000,740000,2028-06-30,Active,170000,CF,2024-08-16,1,0,/player/paris-brunner-38763/,10962,EUR
+Xavier Mandza,Nice,M,17,France,10577,550000,690000,2029-06-30,Active,140000,DM,2026-07-06,1,0,/player/xavier-mandza-39909/,10577,EUR
+Mikayil Faye,Rennes,D,21,Senegal,10577,550000,710000,2028-06-30,Inactive,160000,CB,2024-08-25,1,0,/player/mikayil-faye-38182/,10577,EUR
+Omari Kellyman,Strasbourg,F,20,England,10577,550000,690000,2031-06-30,Active,140000,AM,2026-08-25,1,0,/player/omari-kellyman-38610/,10577,EUR
+Mahamadou Nagida,Rennes,D,21,Cameroon,10577,550000,710000,2029-06-30,Active,160000,LB,2025-09-29,1,0,/player/mahamadou-nagida-38531/,10577,EUR
+Mohamed Ouédraogo,Lyon,D,23,Burkina Faso,10577,550000,690000,2031-06-30,Active,140000,LB,2026-07-03,1,0,/player/mohamed-ouedraogo-37623/,10577,EUR
+Lucas Maronnier,Troyes,D,26,France,10577,550000,710000,2027-06-30,Active,160000,RB,2025-07-01,1,0,/player/lucas-maronnier-36594/,10577,EUR
+Julien Duranville,Lyon,F,20,Belgium,10577,550000,690000,2031-06-30,Active,140000,LW,2026-07-02,1,0,/player/julien-duranville-38842/,10577,EUR
+Everton,Nice,M,19,France,10577,550000,690000,2029-06-30,Active,140000,DM,2026-03-16,1,0,/player/everton-39184/,10577,EUR
+Tochukwu Nnadi,Marseille,M,23,Nigeria,10577,550000,690000,2030-06-30,Active,140000,DM,2026-02-02,1,0,/player/tochukwu-nnadi-37802/,10577,EUR
+Ibrahima Baldé,Lorient,F,23,France,10577,550000,710000,2027-06-30,Loan,160000,CF,2026-09-01,1,0,/player/ibrahima-balde-37638/,10577,EUR
+Gabin Bernardeau,Lorient,F,20,France,10577,550000,710000,2030-06-30,Active,160000,AM,2026-07-09,1,0,/player/gabin-bernardeau-38741/,10577,EUR
+Dembo Sylla,Lorient,D,23,Guinea,10577,550000,710000,2028-06-30,Active,160000,RB,2023-07-17,1,0,/player/dembo-sylla-37570/,10577,EUR
+Bandiougou Fadiga,Lorient,F,25,France,10577,550000,710000,2028-06-30,Active,160000,AM,2024-08-14,1,0,/player/bandiougou-fadiga-36906/,10577,EUR
+Tiago Morais,Lille,F,23,Portugal,10577,550000,710000,2028-06-30,Active,160000,LW,2024-01-30,1,0,/player/tiago-morais-37867/,10577,EUR
+Soriba Diaoune,Lille,F,19,France,10577,550000,710000,2028-06-30,Active,160000,LW,2025-07-23,1,0,/player/soriba-diaoune-39308/,10577,EUR
+Souleymane Sagnan,Lens,D,21,Mali,10577,550000,710000,2030-06-30,Active,160000,CB,2026-07-16,1,0,/player/souleymane-sagnan-38478/,10577,EUR
+Dermane Karim,Troyes,F,22,Togo,10577,550000,710000,2029-06-30,Active,160000,AM,2026-08-21,1,0,/player/dermane-karim-37981/,10577,EUR
+Junior Kadile,Lens,F,23,France,10577,550000,710000,2027-06-30,Loan,160000,LW,2026-08-31,1,0,/player/junior-kadile-37606/,10577,EUR
+Hervé Koffi,Lens,GK,30,Burkina Faso,10577,550000,710000,2028-06-30,Inactive,160000,GK,2024-07-01,1,0,/player/herve-koffi-35354/,10577,EUR
+Yvann Titi,Troyes,D,20,France,10577,550000,710000,2029-06-30,Active,160000,RB,2026-08-24,1,0,/player/yvann-titi-38842/,10577,EUR
+Théo Eyoum,Le Mans,D,24,France,10577,550000,690000,2028-06-30,Active,140000,CB,2025-06-25,1,0,/player/theo-eyoum-37263/,10577,EUR
+Raúl Torrente,Le Mans,D,24,Spain,10577,550000,690000,2027-06-30,Loan,140000,CB,2026-08-19,1,0,/player/raul-torrente-37145/,10577,EUR
+Lucas Bretelle,Le Mans,M,24,France,10577,550000,690000,2029-06-30,Active,140000,DM,2026-06-29,1,0,/player/lucas-bretelle-37363/,10577,EUR
+Jean Vercruysse,Le Mans,M,26,France,10577,550000,690000,2028-06-30,Active,140000,CM,2026-07-17,1,0,/player/jean-vercruysse-36710/,10577,EUR
+Billal Brahimi,Le Mans,F,26,Algeria,10577,550000,690000,2028-06-30,Active,140000,RW,2026-07-06,1,0,/player/billal-brahimi-36599/,10577,EUR
+Jacen Russell-Rowe,Toulouse,F,23,Canada,10577,550000,690000,2029-06-30,Active,140000,CF,2026-02-02,1,0,/player/jacen-russell-rowe-37512/,10577,EUR
+Aristide Zossou,Auxerre,F,21,Cote d'Ivoire,10577,550000,690000,2030-06-30,Active,140000,LW,2026-07-22,1,0,/player/aristide-zossou-38517/,10577,EUR
+Kaito Mizuta,Le Havre,F,26,Japan,10577,550000,690000,2029-06-30,Active,140000,AM,2026-07-07,1,0,/player/kaito-mizuta-36624/,10577,EUR
+Arthur Piedfort,Auxerre,M,21,Belgium,10577,550000,690000,2030-06-30,Active,140000,DM,2026-07-01,1,0,/player/arthur-piedfort-38384/,10577,EUR
+Christ Tapé,Toulouse,D,20,Cote d'Ivoire,10577,550000,690000,2030-06-30,Active,140000,LB,2026-07-09,1,0,/player/christ-tape-38778/,10577,EUR
+Gonçalo Oliveira,Rennes,D,20,Portugal,10577,550000,710000,2031-06-30,Active,160000,CB,2026-07-01,1,0,/player/goncalo-oliveira-38902/,10577,EUR
+Ousmane Camara,Angers,D,23,Mali,8654,450000,560000,2029-06-30,Active,110000,CB,2025-10-03,1,0,/player/ousmane-camara-37686/,8654,EUR
+Rafik Messali,Toulouse,D,23,Algeria,8654,450000,560000,2028-06-30,Active,110000,RB,2025-06-13,1,0,/player/rafik-messali-37739/,8654,EUR
+Enzo Koffi,Le Havre,D,20,France,8654,450000,560000,2027-06-30,Active,110000,LB,2023-02-01,1,0,/player/enzo-koffi-38780/,8654,EUR
+Felix Mambimbi,Le Havre,F,25,Switzerland,8654,450000,560000,2027-06-30,Active,110000,LW,2025-07-11,1,0,/player/felix-mambimbi-36909/,8654,EUR
+Hillel Konaté,Troyes,GK,31,Burkina Faso,8654,450000,590000,2028-06-30,Active,140000,GK,2026-08-20,1,0,/player/hillel-konate-34696/,8654,EUR
+Mouhamed Diop,Troyes,M,25,Senegal,8654,450000,590000,2028-06-30,Active,140000,CM,2023-07-25,1,0,/player/mouhamed-diop-36799/,8654,EUR
+Joseph Kalulu,Angers,D,21,France,8654,450000,560000,2030-06-30,Active,110000,LB,2026-08-19,1,0,/player/joseph-kalulu-38320/,8654,EUR
+Mathys de Carvalho,Lyon,M,21,Portugal,8654,450000,560000,2028-06-30,Active,110000,DM,2025-07-11,1,0,/player/mathys-de-carvalho-38473/,8654,EUR
+Genesis Antwi,Strasbourg,D,19,Sweden,8654,450000,560000,2027-06-30,Active,110000,RB,2026-08-03,1,0,/player/genesis-antwi-39213/,8654,EUR
+Daouda Traoré,Le Mans,M,20,France,8654,450000,560000,2027-06-30,Loan,110000,CM,2026-08-06,1,0,/player/daouda-traore-38920/,8654,EUR
+Dame Gueye,Le Mans,F,31,Senegal,8654,450000,560000,2027-06-30,Active,110000,CF,2023-07-11,1,0,/player/dame-gueye-34923/,8654,EUR
+Elikya Legros,Auxerre,D,18,France,8654,450000,560000,2030-06-30,Active,110000,CB,2026-08-21,1,0,/player/elikya-legros-39605/,8654,EUR
+Mamady Diambou,Brest,M,23,Mali,8654,450000,560000,2028-06-30,Active,110000,DM,2026-08-13,1,0,/player/mamady-diambou-37571/,8654,EUR
+Sékou Fofana,Auxerre,D,23,France,8654,450000,560000,2030-06-30,Active,110000,LB,2026-07-08,1,0,/player/sekou-fofana-37705/,8654,EUR
+Rémy Labeau Lascary,Auxerre,F,23,France,8654,450000,560000,2027-06-30,Loan,110000,CF,2026-07-27,1,0,/player/remy-labeau-lascary-37683/,8654,EUR
+Alexandre Lauray,Le Mans,M,29,France,8654,450000,560000,2027-06-30,Active,110000,DM,2025-06-19,1,0,/player/alexandre-lauray-35507/,8654,EUR
+Bryan Okoh,Auxerre,D,23,Switzerland,8654,450000,560000,2029-06-30,Active,110000,CB,2026-01-29,1,0,/player/bryan-okoh-37757/,8654,EUR
+Yoan Koré,Paris FC,D,21,France,8654,450000,560000,2027-06-30,Active,110000,CB,2023-09-22,1,0,/player/yoan-kore-38307/,8654,EUR
+Mezian Mesloub,Lens,M,16,Portugal,8654,450000,590000,2027-06-30,Active,140000,CM,2026-07-01,1,0,/player/mezian-mesloub-40125/,8654,EUR
+Paolo Gozzi,Troyes,D,25,Italy,8654,450000,590000,2027-06-30,Active,140000,CB,2024-08-30,1,0,/player/paolo-gozzi-37006/,8654,EUR
+Régis Gurtner,Lens,GK,39,France,8654,450000,590000,2027-06-30,Active,140000,GK,2026-07-13,1,0,/player/regis-gurtner-31754/,8654,EUR
+Ayanda Sishuba,Rennes,F,21,Belgium,8654,450000,590000,2029-06-30,Active,140000,AM,2025-02-03,1,0,/player/ayanda-sishuba-38385/,8654,EUR
+Sion Oppong,Toulouse,F,18,Sweden,8654,450000,560000,2030-06-30,Active,110000,LW,2026-08-07,1,0,/player/sion-oppong-39350/,8654,EUR
+Ismaïl Diallo,Toulouse,D,23,France,8654,450000,560000,2030-06-30,Active,110000,RB,2026-07-01,1,0,/player/ismail-diallo-37856/,8654,EUR
+Sota Nakamura,Le Havre,F,23,Japan,8654,450000,560000,2027-06-30,Active,110000,CF,2026-07-17,1,0,/player/sota-nakamura-37544/,8654,EUR
+William Harhouz,Le Mans,F,26,France,8654,450000,560000,2028-06-30,Active,110000,CF,2025-07-16,1,0,/player/william-harhouz-36524/,8654,EUR
+Christ Makosso,Auxerre,D,22,Congo,8654,450000,560000,2030-06-30,Active,110000,CB,2026-07-15,1,0,/player/christ-makosso-38116/,8654,EUR
+Amine El Ouazzani,Angers,F,25,Morocco,8654,450000,560000,2027-06-30,Loan,110000,CF,2026-07-20,1,0,/player/amine-el-ouazzani-37087/,8654,EUR
+Anthony Bermont,Angers,F,21,France,8654,450000,560000,2027-06-30,Loan,110000,LW,2026-07-01,1,0,/player/anthony-bermont-38393/,8654,EUR
+Isaac Cossier,Lille,D,19,France,8654,450000,590000,2030-06-30,Active,140000,CB,2026-07-17,1,0,/player/isaac-cossier-39051/,8654,EUR
+Loun Srdanovic,Lille,D,20,Switzerland,8654,450000,590000,2030-06-30,Active,140000,RB,2026-07-06,1,0,/player/loun-srdanovic-38933/,8654,EUR
+Théo Vermot,Marseille,GK,29,France,6923,360000,450000,2027-06-30,Active,90000,GK,2026-07-01,1,0,/player/theo-vermot-35457/,6923,EUR
+Tadjidine Mmadi,Marseille,F,19,France,6923,360000,450000,2029-06-30,Active,90000,LW,2026-01-26,1,0,/player/tadjidine-mmadi-39144/,6923,EUR
+Steeve Kango,Lyon,D,19,France,6923,360000,450000,2029-06-30,Active,90000,RB,2026-07-07,1,0,/player/steeve-kango-39060/,6923,EUR
+Noham Kamara,Lyon,D,19,France,6923,360000,450000,2030-06-30,Active,90000,CB,2026-07-01,1,0,/player/noham-kamara-39104/,6923,EUR
+Teddy Boulhendi,Nice,GK,25,Algeria,6923,360000,450000,2027-06-30,Active,90000,GK,2025-08-08,1,0,/player/teddy-boulhendi-36990/,6923,EUR
+Zoumana Diallo,Nice,F,21,France,6923,360000,450000,2027-06-30,Active,90000,CF,2026-06-09,1,0,/player/zoumana-diallo-38385/,6923,EUR
+Alejandro Gomes Rodríguez,Lyon,F,18,England,6923,360000,450000,2028-06-30,Active,90000,CF,2025-07-01,1,0,/player/alejandro-gomes-rodriguez-39518/,6923,EUR
+Nosa Edward Obaretin,Lorient,D,23,Italy,6923,360000,470000,2027-06-30,Loan,110000,CB,2026-08-25,1,0,/player/nosa-edward-obaretin-37647/,6923,EUR
+Mathieu Gorgelin,Lens,GK,36,France,6923,360000,470000,2027-06-30,Active,110000,GK,2026-07-13,1,0,/player/mathieu-gorgelin-33090/,6923,EUR
+Rayan Bamba,Le Mans,D,22,France,6923,360000,450000,2027-06-30,Loan,90000,RB,2026-07-30,1,0,/player/rayan-bamba-38121/,6923,EUR
+Ewan Hatfout,Le Mans,GK,26,France,6923,360000,450000,2029-06-30,Active,90000,GK,2026-06-25,1,0,/player/ewan-hatfout-36617/,6923,EUR
+Renato Marin,PSG,GK,20,Italy,6923,360000,540000,2030-06-30,Inactive,180000,GK,2025-07-17,1,0,/player/renato-marin-38908/,6923,EUR
+Edwin Quarshie,Le Mans,M,30,France,6923,360000,450000,2027-06-30,Active,90000,CM,2022-07-01,1,0,/player/edwin-quarshie-34997/,6923,EUR
+Kilian Belazzoug,Rennes,GK,20,Algeria,6923,360000,470000,2030-06-30,Active,110000,GK,2026-12-02,1,0,/player/kilian-belazzoug-38916/,6923,EUR
+Benjamin Brantlind,Strasbourg,F,18,Sweden,6923,360000,450000,2031-06-30,Active,90000,AM,2026-07-04,1,0,/player/benjamin-brantlind-39675/,6923,EUR
+Ilyas Azizi,Toulouse,F,18,France,6923,360000,450000,2029-06-30,Active,90000,LW,2026-05-22,1,0,/player/ilyas-azizi-39551/,6923,EUR
+Julián Vignolo,Toulouse,F,19,Argentina,6923,360000,450000,2029-06-30,Active,90000,CF,2025-08-20,1,0,/player/julian-vignolo-39058/,6923,EUR
+Mathys Niflore,Toulouse,GK,19,France,6923,360000,450000,2029-06-30,Active,90000,GK,2025-07-01,1,0,/player/mathys-niflore-39143/,6923,EUR
+Usman Simbakoli,Angers,F,24,Central African Republic,6923,360000,450000,2029-06-30,Active,90000,CF,2026-07-03,1,0,/player/usman-simbakoli-37237/,6923,EUR
+Zacharie Boucher,Troyes,GK,34,France,6923,360000,470000,2027-06-30,Active,110000,GK,2024-07-01,1,0,/player/zacharie-boucher-33670/,6923,EUR
+Kandet Diawara,Troyes,F,26,Guinea,6923,360000,470000,2027-06-30,Active,110000,LW,2026-02-02,1,0,/player/kandet-diawara-36566/,6923,EUR
+Harouna Djibirin,Angers,F,19,Cameroon,6923,360000,450000,2028-06-30,Active,90000,RW,2026-03-02,1,0,/player/harouna-djibirin-39026/,6923,EUR
+Fredrik Oppegård,Auxerre,D,24,Norway,6346,330000,410000,2028-06-30,Active,80000,LB,2025-01-29,1,0,/player/fredrik-oppegard-37475/,6346,EUR
+Lucas Calodat,Le Mans,D,24,France,6346,330000,410000,2028-06-30,Active,80000,LB,2024-07-18,1,0,/player/lucas-calodat-37293/,6346,EUR
+Milosz Piekutowski,Strasbourg,GK,20,Poland,6346,330000,410000,2031-06-30,Active,80000,GK,2026-07-06,1,0,/player/milosz-piekutowski-38845/,6346,EUR
+Samuel Nibombe,Monaco,D,19,Belgium,5577,290000,380000,2027-06-30,Active,90000,CB,2025-03-18,1,0,/player/samuel-nibombe-39309/,5577,EUR
+Melvin Zinga,Angers,GK,24,France,5192,270000,338000,2027-06-30,Active,68000,GK,2024-09-23,1,0,/player/melvin-zinga-37331/,5192,EUR
+Stephan Zagadou,Le Havre,D,17,France,5192,270000,338000,2027-06-30,Active,68000,CB,2025-07-01,1,0,/player/stephan-zagadou-39745/,5192,EUR
+Omar Sissoko,Paris FC,F,20,France,5192,270000,338000,2027-06-30,Active,68000,CF,2024-07-01,1,0,/player/omar-sissoko-38947/,5192,EUR
+Jelle Van Neck,Marseille,GK,22,Belgium,5192,270000,338000,2027-06-30,Active,68000,GK,2026-07-01,1,0,/player/jelle-van-neck-38053/,5192,EUR
+Martin Rossignol,Le Mans,M,22,France,5192,270000,338000,2027-06-30,Active,68000,CM,2025-05-28,1,0,/player/martin-rossignol-37928/,5192,EUR
+Anis Ouzenadji,Troyes,D,19,France,5192,270000,350000,2027-06-30,Active,80000,LB,2025-08-01,1,0,/player/anis-ouzenadji-39025/,5192,EUR
+Tom Akpakoun,Troyes,D,21,France,5192,270000,350000,2027-06-30,Active,80000,CB,2025-07-01,1,0,/player/tom-akpakoun-38464/,5192,EUR
+Justin Bourgault,Brest,D,20,France,5192,270000,338000,2029-06-30,Active,68000,LB,2025-01-24,1,0,/player/justin-bourgault-38609/,5192,EUR
+Issiaga Camara,Nice,M,21,Guinea,5192,270000,338000,2027-06-30,Active,68000,CM,2024-08-29,1,0,/player/issiaga-camara-38385/,5192,EUR
+Xiangxin Wei,Auxerre,F,18,China,5192,270000,338000,2031-06-30,Active,68000,CF,2026-07-09,1,0,/player/xiangxin-wei-39512/,5192,EUR
+Eros Maddy,Auxerre,F,25,Netherlands,5192,270000,338000,2027-06-30,Active,68000,RW,2023-07-25,1,0,/player/eros-maddy-36927/,5192,EUR
+Hamza Koutoune,Nice,D,19,Morocco,5192,270000,338000,2028-06-30,Active,68000,RB,2025-07-01,1,0,/player/hamza-koutoune-38977/,5192,EUR
+Ismaïl Bouneb,Le Havre,F,20,France,5192,270000,338000,2028-06-30,Active,68000,AM,2024-07-03,1,0,/player/ismail-bouneb-38875/,5192,EUR
+Romain Cagnon,Brest,GK,29,France,5192,270000,338000,2027-06-30,Active,68000,GK,2026-08-19,1,0,/player/romain-cagnon-35562/,5192,EUR
+Rayan Mandengue,Auxerre,F,20,Cameroon,5192,270000,338000,2028-06-30,Active,68000,LW,2026-07-01,1,0,/player/rayan-mandengue-38723/,5192,EUR
+Elías Legendre Quiñónez,Rennes,F,18,Ecuador,5192,270000,350000,2029-06-30,Active,80000,RW,2025-12-03,1,0,/player/elias-legendre-quinonez-39560/,5192,EUR
+Lassine Diarra,Lyon,GK,23,Mali,5192,270000,338000,2028-06-30,Active,68000,GK,2025-11-21,1,0,/player/lassine-diarra-37571/,5192,EUR
+Hermann Malonga,Strasbourg,D,18,France,4231,220000,275000,2031-06-30,Active,55000,CB,2026-08-12,1,0,/player/hermann-malonga-39455/,4231,EUR
+Enzo Vagner,Le Mans,F,20,Brazil,4231,220000,275000,2027-06-30,Active,55000,CF,2026-08-19,1,0,/player/enzo-vagner-38926/,4231,EUR
+Kyllian Antonio,Lens,D,18,France,4231,220000,285000,2028-06-30,Active,65000,CB,2025-07-01,1,0,/player/kyllian-antonio-39451/,4231,EUR
+Djibril Ouziad,Le Havre,D,17,France,4231,220000,275000,2030-06-30,Active,55000,RB,2026-07-01,1,0,/player/djibril-ouziad-39930/,4231,EUR
+Roman Murcy,Troyes,M,20,France,4231,220000,285000,2029-06-30,Active,65000,DM,2026-05-14,1,0,/player/roman-murcy-38771/,4231,EUR
+Telli Siwe,Auxerre,D,21,France,4231,220000,275000,2029-06-30,Active,55000,CB,2025-08-16,1,0,/player/telli-siwe-38335/,4231,EUR
+Amadou Diakité,Troyes,F,21,France,4231,220000,285000,2027-06-30,Active,65000,RW,2025-07-01,1,0,/player/amadou-diakite-38503/,4231,EUR
+Elysée Logbo,Le Havre,F,22,France,4231,220000,275000,2027-06-30,Active,55000,CF,2025-03-07,1,0,/player/elysee-logbo-38113/,4231,EUR
+Ibrahim Traoré,Troyes,F,20,France,4231,220000,285000,2027-06-30,Active,65000,CF,2025-07-01,1,0,/player/ibrahim-traore-38788/,4231,EUR
+Bané Diatta,Angers,F,18,France,4231,220000,275000,2030-06-30,Active,55000,AM,2026-08-14,1,0,/player/bane-diatta-39626/,4231,EUR
+Noah Donkor,Troyes,D,19,France,4231,220000,285000,2029-06-30,Active,65000,RB,2026-05-14,1,0,/player/noah-donkor-39046/,4231,EUR
+Martin Ponsot,Nice,GK,17,France,3462,180000,225000,2027-06-30,Active,45000,GK,2026-07-01,1,0,/player/martin-ponsot-39843/,3462,EUR
+Lamfia Dioubaté,Auxerre,M,19,France,3462,180000,225000,2029-06-30,Active,45000,DM,2026-07-01,1,0,/player/lamfia-dioubate-39283/,3462,EUR
+Francisco Sierralta,Auxerre,D,29,Chile,3462,180000,225000,2029-06-30,Inactive,45000,CB,2025-07-01,1,0,/player/francisco-sierralta-35556/,3462,EUR
+Yaya Diémé,Strasbourg,F,18,Senegal,3462,180000,225000,2030-06-30,Active,45000,RW,2026-01-05,1,0,/player/yaya-dieme-39371/,3462,EUR
+Aymen Amaaouch,Toulouse,M,16,France,3462,180000,225000,2029-07-01,Active,45000,CM,2026-07-01,1,0,/player/aymen-amaaouch-40086/,3462,EUR
+Joan Tincrès,Le Havre,F,20,France,3462,180000,225000,2030-06-30,Active,45000,CF,2026-07-30,1,0,/player/joan-tincres-38885/,3462,EUR
+Nassim Laarej,Nice,M,17,France,3462,180000,225000,2027-06-30,Active,45000,CM,2026-07-01,1,0,/player/nassim-laarej-39894/,3462,EUR
+Noa Boissé,Le Mans,D,20,France,3462,180000,225000,2029-06-30,Active,45000,CB,2026-06-04,1,0,/player/noa-boisse-38737/,3462,EUR
+Goduine Koyalipou,Lens,F,26,Central African Republic,3462,180000,235000,2028-06-30,Inactive,55000,CF,2025-01-09,1,0,/player/goduine-koyalipou-36571/,3462,EUR
+Marius Courcoul,Angers,M,19,France,3462,180000,225000,2027-06-30,Inactive,45000,DM,2020-07-01,1,0,/player/marius-courcoul-39083/,3462,EUR
+Christ Batola,Troyes,F,17,France,3462,180000,235000,2029-06-30,Active,55000,CF,2026-06-20,1,0,/player/christ-batola-39967/,3462,EUR
+Justin Bengui,Lyon,GK,21,France,3462,180000,225000,2028-06-30,Active,45000,GK,2025-01-20,1,0,/player/justin-bengui-38542/,3462,EUR
+Emmanuel Mbemba,Paris FC,D,18,France,3462,180000,225000,2030-06-30,Active,45000,LB,2026-07-16,1,0,/player/emmanuel-mbemba-39527/,3462,EUR
+Djibril Coulibaly,Nice,M,17,France,3462,180000,225000,2028-06-30,Active,45000,CM,2025-07-01,1,0,/player/djibril-coulibaly-39770/,3462,EUR
+Hamidou Makalou,Brest,M,20,Mali,3462,180000,225000,2029-06-30,Active,45000,DM,2025-03-15,1,0,/player/hamidou-makalou-38913/,3462,EUR
+Djylian N'Guessan,Brest,F,18,France,3462,180000,225000,2026-12-31,Loan,45000,CF,2026-09-01,1,0,/player/djylian-n-guessan-39690/,3462,EUR
+Ryan Rodin,Auxerre,F,20,France,3077,160000,201000,2028-06-30,Active,41000,CF,2025-01-01,1,0,/player/ryan-rodin-38778/,3077,EUR
+Adil Bourabaa,Le Mans,M,21,Algeria,3077,160000,201000,2029-06-30,Active,41000,CM,2026-02-01,1,0,/player/adil-bourabaa-38420/,3077,EUR
+Louis Mezerette,Auxerre,GK,20,France,3077,160000,201000,2028-06-30,Active,41000,GK,2025-07-01,1,0,/player/louis-mezerette-38959/,3077,EUR
+Alvin Petit Dol,Auxerre,D,19,France,3077,160000,201000,2027-06-30,Active,41000,CB,2025-07-01,1,0,/player/alvin-petit-dol-39028/,3077,EUR
+Tidiane Devernois,Auxerre,M,18,France,3077,160000,201000,2030-06-30,Active,41000,CM,2026-07-01,1,0,/player/tidiane-devernois-39373/,3077,EUR
+Raphaël Le Guen,Brest,D,20,France,3077,160000,201000,2029-06-30,Active,41000,CB,2026-01-21,1,0,/player/raphael-le-guen-38961/,3077,EUR
+Paul Argney,Le Havre,GK,20,France,3077,160000,201000,2027-06-30,Active,41000,GK,2024-07-01,1,0,/player/paul-argney-38860/,3077,EUR
+Guy-Noël Zohouri,Le Havre,M,19,Cote d'Ivoire,3077,160000,201000,2027-06-30,Active,41000,CM,2025-07-01,1,0,/player/guy-noel-zohouri-39114/,3077,EUR
+Noé Poillion,Brest,GK,19,France,3077,160000,201000,2029-06-30,Active,41000,GK,2026-07-02,1,0,/player/noe-poillion-39285/,3077,EUR
+Oumar Pona,Angers,GK,20,Mali,3077,160000,201000,2027-06-30,Active,41000,GK,2025-07-01,1,0,/player/oumar-pona-38889/,3077,EUR
+Ilan Jourdren,Lens,GK,18,France,3077,160000,209000,2029-06-30,Active,49000,GK,2025-07-01,1,0,/player/ilan-jourdren-39646/,3077,EUR
+Augustin Delbecque,Le Mans,GK,24,France,3077,160000,201000,2027-06-30,Active,41000,GK,2023-07-01,1,0,/player/augustin-delbecque-37290/,3077,EUR
+Ackah-Tidiane Zoukrou,Auxerre,D,17,France,2885,150000,186000,2029-06-30,Active,36000,LB,2026-07-21,1,0,/player/ackah-tidiane-zoukrou-39704/,2885,EUR
+Marius Louër,Angers,D,19,France,2885,150000,186000,2028-06-30,Active,36000,RB,2025-07-01,1,0,/player/marius-louer-39152/,2885,EUR
+Lanroy Machine,Angers,F,20,France,,,,2028-06-30,Inactive,,CF,2025-07-01,1,1,/player/lanroy-machine-38638/,,EUR
+Kevin Carlos,Nice,F,25,Spain,,,,2030-06-30,Inactive,,CF,2025-08-18,1,1,/player/kevin-carlos-36991/,,EUR
+Matt Turner,Lyon,GK,32,United States,,,,2028-06-30,Inactive,,GK,2025-08-01,1,1,/player/matt-turner-34509/,,EUR
+Lasso Coulibaly,Auxerre,F,23,Cote d'Ivoire,,,,2028-06-30,Inactive,,RW,2024-07-01,1,1,/player/lasso-coulibaly-37548/,,EUR
+Orel Mangala,Lyon,M,28,Belgium,,,,2028-06-30,Inactive,,DM,2024-07-02,1,1,/player/orel-mangala-35872/,,EUR
+Josué Casimir,Auxerre,F,24,Haiti,,,,2028-06-30,Inactive,,RW,2025-07-01,1,1,/player/josue-casimir-37158/,,EUR
+Leonardo Balerdi,Marseille,D,27,Argentina,,,,2028-06-30,Inactive,,CB,2024-08-16,1,1,/player/leonardo-balerdi-36186/,,EUR

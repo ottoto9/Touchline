@@ -1,0 +1,524 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Hans Vanaken,Club Brugges,F,34,Belgium,,,,2028-06-30,Active,,AM,2026-04-30,1,1,/player/hans-vanaken-33840/,,EUR
+Arthur Vermeeren,Royal Antwerp,M,21,Belgium,,,,2027-06-30,Loan,,DM,2026-09-03,1,1,/player/arthur-vermeeren-38390/,,EUR
+Yann Sommer,Club Brugges,GK,37,Switzerland,,,,2029-06-30,Active,,GK,2026-07-14,1,1,/player/yann-sommer-32494/,,EUR
+Michael Frey,Royal Antwerp,F,32,Switzerland,,,,2028-06-30,Active,,CF,2026-07-30,1,1,/player/michael-frey-34534/,,EUR
+Carlos Forbs,Club Brugges,F,22,Portugal,,,,2029-06-30,Active,,RW,2025-07-17,1,1,/player/carlos-forbs-38065/,,EUR
+Nicolò Tresoldi,Club Brugges,F,22,Germany,,,,2029-06-30,Active,,CF,2025-07-01,1,1,/player/nicolo-tresoldi-38219/,,EUR
+Junya Ito,Genk,F,33,Japan,,,,2028-06-30,Active,,RW,2025-08-09,1,1,/player/junya-ito-34037/,,EUR
+Rafiu Durosinmi,Genk,F,23,Nigeria,,,,2030-06-30,Active,,CF,2026-07-23,1,1,/player/rafiu-durosinmi-37622/,,EUR
+Freddie Potts,Club Brugges,M,22,England,,,,2030-06-30,Active,,DM,2026-08-04,1,1,/player/freddie-potts-37876/,,EUR
+Brandon Mechele,Club Brugges,D,33,Belgium,,,,2028-06-30,Active,,CB,2026-04-30,1,1,/player/brandon-mechele-33997/,,EUR
+Hendrik Van Crombrugge,Genk,GK,33,Belgium,,,,2027-06-30,Active,,GK,2024-12-03,1,1,/player/hendrik-van-crombrugge-34089/,,EUR
+Hugo Vetlesen,Club Brugges,M,26,Norway,,,,2029-06-30,Active,,CM,2026-07-11,1,1,/player/hugo-vetlesen-36585/,,EUR
+Han-beom Lee,Club Brugges,D,24,South Korea,,,,2029-06-30,Active,,CB,2026-08-03,1,1,/player/han-beom-lee-37424/,,EUR
+Joel Ordóñez,Club Brugges,D,22,Ecuador,,,,2029-06-30,Active,,CB,2025-09-16,1,1,/player/joel-ordonez-38098/,,EUR
+Bryan Heynen,Genk,M,29,Belgium,,,,2029-06-30,Active,,CM,2025-03-11,1,1,/player/bryan-heynen-35467/,,EUR
+Jeppe Erenbjerg,Genk,F,26,Denmark,,,,2029-06-30,Active,,AM,2026-07-01,1,1,/player/jeppe-erenbjerg-36645/,,EUR
+Ludwig Augustinsson,Anderlecht,D,32,Sweden,,,,2027-06-30,Active,,LB,2024-08-06,1,1,/player/ludwig-augustinsson-34445/,,EUR
+Félix Lemaréchal,Club Brugges,F,23,France,,,,2029-06-30,Active,,AM,2026-01-24,1,1,/player/felix-lemarechal-37840/,,EUR
+Joaquin Seys,Club Brugges,D,21,Belgium,,,,2029-06-30,Active,,LB,2025-09-22,1,1,/player/joaquin-seys-38439/,,EUR
+Matteo Dams,Club Brugges,D,22,Belgium,,,,2030-06-30,Active,,LB,2026-08-22,1,1,/player/matteo-dams-38055/,,EUR
+Andrew Omobamidele,Anderlecht,D,24,Ireland,,,,2027-06-30,Loan,,CB,2026-09-02,1,1,/player/andrew-omobamidele-37430/,,EUR
+Giulian Biancone,Anderlecht,D,26,France,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/giulian-biancone-36616/,,EUR
+Christopher Scott,Royal Antwerp,M,24,Germany,,,,2028-06-30,Active,,CM,2026-07-03,1,1,/player/christopher-scott-37414/,,EUR
+Oliver Antman,Anderlecht,F,25,Finland,,,,2030-06-30,Active,,RW,2026-07-29,1,1,/player/oliver-antman-37118/,,EUR
+Tawfik Bentayeb,Anderlecht,F,24,Morocco,,,,2030-06-30,Active,,CF,2026-08-21,1,1,/player/tawfik-bentayeb-37270/,,EUR
+Thibo Somers,Royal Antwerp,M,27,Belgium,,,,2028-06-30,Active,,RM,2025-07-18,1,1,/player/thibo-somers-36235/,,EUR
+Maxime Busi,Royal Antwerp,D,26,Belgium,,,,2029-06-30,Active,,RB,2026-07-29,1,1,/player/maxime-busi-36447/,,EUR
+Kyriani Sabbe,Club Brugges,D,21,Belgium,,,,2030-06-30,Active,,RB,2026-09-15,1,1,/player/kyriani-sabbe-38378/,,EUR
+Oleg Reabciuk,Anderlecht,D,28,Moldova,,,,2029-06-30,Active,,LB,2026-09-01,1,1,/player/oleg-reabciuk-35811/,,EUR
+Tobe Leysen,Genk,GK,24,Belgium,,,,2031-06-30,Active,,GK,2026-09-03,1,1,/player/tobe-leysen-37324/,,EUR
+Ibrahim Salah,Royal Antwerp,F,25,Morocco,,,,2027-06-30,Loan,,LW,2026-08-04,1,1,/player/ibrahim-salah-37133/,,EUR
+Matte Smets,Genk,D,22,Belgium,,,,2030-06-30,Active,,CB,2026-07-10,1,1,/player/matte-smets-37990/,,EUR
+Yuto Tsunashima,Royal Antwerp,D,26,Japan,,,,2028-06-30,Active,,CB,2025-08-06,1,1,/player/yuto-tsunashima-36753/,,EUR
+Léo Pétrot,Anderlecht,D,29,France,,,,2028-06-30,Active,,CB,2026-07-02,1,1,/player/leo-petrot-35535/,,EUR
+Tobias Lawal,Genk,GK,26,Austria,,,,2029-06-30,Active,,GK,2025-07-09,1,1,/player/tobias-lawal-36684/,,EUR
+Ilias Koutsoupias,Anderlecht,M,25,Greece,,,,2028-06-30,Active,,CM,2026-09-03,1,1,/player/ilias-koutsoupias-37021/,,EUR
+Mauricio Benítez,Royal Antwerp,M,22,Argentina,,,,2030-06-30,Active,,DM,2026-08-27,1,1,/player/mauricio-benitez-38020/,,EUR
+Daam Foulon,Royal Antwerp,D,27,Belgium,,,,2028-06-30,Active,,LB,2025-07-01,1,1,/player/daam-foulon-36242/,,EUR
+Daan Heymans,Genk,F,27,Belgium,,,,2029-06-30,Active,,AM,2025-07-01,1,1,/player/daan-heymans-36326/,,EUR
+Marlon Fossey,Standard Liege,D,27,United States,,,,2027-06-30,Active,,RB,2023-05-23,1,1,/player/marlon-fossey-36047/,,EUR
+Pieter Gerkens,Gent,F,31,Belgium,,,,2027-06-30,Active,,AM,2023-07-01,1,1,/player/pieter-gerkens-34747/,,EUR
+Benjamin Tahirović,Genk,M,23,Bosnia-Herzegovina,,,,2027-06-30,Loan,,CM,2026-08-30,1,1,/player/benjamin-tahirovic-37683/,,EUR
+Danylo Sikan,Anderlecht,F,25,Ukraine,,,,2030-06-30,Active,,CF,2026-01-21,1,1,/player/danylo-sikan-36997/,,EUR
+Álvaro Cortés,Royal Antwerp,D,21,Spain,,,,2030-06-30,Active,,CB,2026-09-01,1,1,/player/alvaro-cortes-38428/,,EUR
+Adrián Palacios,Genk,D,22,Venezuela,,,,2028-06-30,Active,,CB,2024-07-01,1,1,/player/adrian-palacios-38145/,,EUR
+Casper Nielsen,Standard Liege,M,32,Denmark,,,,2028-06-30,Active,,CM,2025-07-02,1,1,/player/casper-nielsen-34453/,,EUR
+Mamadou Diakhon,Club Brugges,F,20,Senegal,,,,2029-06-30,Active,,LW,2025-08-18,1,1,/player/mamadou-diakhon-38617/,,EUR
+László Bénes,Gent,M,28,Slovakia,,,,2030-06-30,Active,,CM,2026-07-01,1,1,/player/laszlo-benes-35682/,,EUR
+Siebe Van der Heyden,Gent,D,28,Belgium,,,,2028-06-30,Active,,CB,2025-07-25,1,1,/player/siebe-van-der-heyden-35945/,,EUR
+Christian Burgess,Gent,D,34,England,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/christian-burgess-33518/,,EUR
+Dante Vanzeir,Cercle Brugges,F,28,Belgium,,,,2027-06-30,Loan,,CF,2026-01-06,1,1,/player/dante-vanzeir-35901/,,EUR
+Dennis Praet,Mechelen,M,32,Belgium,,,,2028-06-30,Active,,CM,2026-07-16,1,1,/player/dennis-praet-34468/,,EUR
+Hugo Siquet,Club Brugges,D,24,Belgium,,,,2028-06-30,Active,,RB,2024-07-23,1,1,/player/hugo-siquet-37446/,,EUR
+Wisdom Mike,Club Brugges,F,17,Germany,,,,2029-06-30,Active,,LW,2026-08-27,1,1,/player/wisdom-mike-39715/,,EUR
+Michel-Ange Balikwisha,Gent,F,25,Democratic Republic of the Congo,,,,2027-06-30,Loan,,LW,2026-08-29,1,1,/player/michel-ange-balikwisha-37021/,,EUR
+Brecht Dejaegere,Kortrijk,M,35,Belgium,,,,2027-06-30,Active,,CM,2026-05-07,1,1,/player/brecht-dejaegere-33387/,,EUR
+Dimitri Lavalée,Standard Liege,D,29,Belgium,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/dimitri-lavalee-35443/,,EUR
+Colin Coosemans,Anderlecht,GK,34,Belgium,,,,2028-06-30,Active,,GK,2026-04-17,1,1,/player/colin-coosemans-33819/,,EUR
+Lucca Brughmans,Genk,GK,18,Belgium,,,,2027-06-30,Loan,,GK,2026-09-01,1,1,/player/lucca-brughmans-39626/,,EUR
+Mo El Hankouri,Standard Liege,F,29,Morocco,,,,2027-06-30,Active,,AM,2025-08-01,1,1,/player/mo-el-hankouri-35612/,,EUR
+Kayembe,Genk,D,32,Democratic Republic of the Congo,,,,2027-06-30,Active,,LB,2026-04-02,1,1,/player/kayembe-34554/,,EUR
+Kevin Mac Allister,Union SG,D,28,Argentina,,,,2031-06-30,Active,,CB,2026-08-28,1,1,/player/kevin-mac-allister-35741/,,EUR
+Jan Virgili,Club Brugges,F,20,Spain,,,,2031-06-30,Active,,LW,2026-08-08,1,1,/player/jan-virgili-38924/,,EUR
+Lukas Ambros,Anderlecht,F,22,Czech Republic,,,,2030-06-30,Active,,AM,2026-07-10,1,1,/player/lukas-ambros-38143/,,EUR
+Mouhamed Ngom,Gent,D,26,Senegal,,,,2031-06-30,Active,,CB,2026-07-13,1,1,/player/mouhamed-ngom-36658/,,EUR
+Cheveyo Tsawa,Club Brugges,M,19,Switzerland,,,,2030-06-30,Active,,CM,2026-07-10,1,1,/player/cheveyo-tsawa-39060/,,EUR
+Adem Zorgane,Union SG,M,26,Algeria,,,,2031-06-30,Active,,CM,2026-10-31,1,1,/player/adem-zorgane-36531/,,EUR
+Aurélien Scheidler,Charleroi,F,28,France,,,,2028-06-30,Active,,CF,2025-08-19,1,1,/player/aurelien-scheidler-35950/,,EUR
+Adriano Bertaccini,Anderlecht,F,26,Belgium,,,,2029-06-30,Active,,CF,2025-08-01,1,1,/player/adriano-bertaccini-36751/,,EUR
+Rob Schoofs,Union SG,M,32,Belgium,,,,2028-06-30,Active,,CM,2025-09-01,1,1,/player/rob-schoofs-34416/,,EUR
+Marco Ilaimaharitra,Standard Liege,M,31,Madagascar,,,,2027-06-30,Active,,DM,2025-07-01,1,1,/player/marco-ilaimaharitra-34906/,,EUR
+Marten Winkler,Anderlecht,F,23,Germany,,,,2030-06-30,Active,,RW,2026-08-17,1,1,/player/marten-winkler-37560/,,EUR
+Taishi Brandon Nozawa,Royal Antwerp,GK,23,Japan,,,,2029-06-30,Active,,GK,2025-07-01,1,1,/player/taishi-brandon-nozawa-37615/,,EUR
+Romeo Vermant,Club Brugges,F,22,Belgium,,,,2028-06-30,Active,,CF,2025-06-19,1,1,/player/romeo-vermant-38010/,,EUR
+Romeo Amane,Anderlecht,M,23,Cote d'Ivoire,,,,2030-06-30,Active,,CM,2026-09-02,1,1,/player/romeo-amane-37672/,,EUR
+Louis Patris,Union SG,D,25,Belgium,,,,2029-06-30,Active,,RB,2025-09-02,1,1,/player/louis-patris-37049/,,EUR
+Hervé Koffi,Union SG,GK,29,Burkina Faso,,,,2027-06-30,Loan,,GK,2026-08-01,1,1,/player/herve-koffi-35354/,,EUR
+Jorne Spileers,Club Brugges,D,21,Belgium,,,,2028-06-30,Active,,CB,2025-07-30,1,1,/player/jorne-spileers-38373/,,EUR
+Mathias Delorge,Gent,M,22,Belgium,,,,2028-06-30,Active,,CM,2024-07-24,1,1,/player/mathias-delorge-38199/,,EUR
+Bruny Nsimba,Standard Liege,F,26,Belgium,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/bruny-nsimba-36621/,,EUR
+Dennis Eckert,Standard Liege,F,29,Iran,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/dennis-eckert-35439/,,EUR
+Tobias Mohr,Standard Liege,M,31,Germany,,,,2028-06-30,Active,,LM,2025-07-01,1,1,/player/tobias-mohr-34935/,,EUR
+Thelo Aasgaard,Anderlecht,F,24,Norway,,,,2027-06-30,Loan,,AM,2026-09-02,1,1,/player/thelo-aasgaard-37378/,,EUR
+Gaëtan Coucke,Cercle Brugges,GK,27,Belgium,,,,2029-06-30,Active,,GK,2026-07-10,1,1,/player/gaetan-coucke-36102/,,EUR
+Botond Balogh,Westerlo,D,24,Hungary,,,,2030-06-30,Active,,CB,2026-09-01,1,1,/player/botond-balogh-37413/,,EUR
+Marco Kana,Anderlecht,M,24,Belgium,,,,2028-06-30,Active,,DM,2026-01-21,1,1,/player/marco-kana-37476/,,EUR
+Noah Adedeji-Sternberg,Genk,F,21,Belgium,,,,2028-06-30,Active,,LW,2025-08-26,1,1,/player/noah-adedeji-sternberg-38522/,,EUR
+Lucas Hey,Anderlecht,D,23,Denmark,,,,2029-06-30,Active,,CB,2025-01-21,1,1,/player/lucas-hey-37724/,,EUR
+Nikolas Sattlberger,Genk,M,22,Austria,,,,2029-06-30,Active,,DM,2024-08-05,1,1,/player/nikolas-sattlberger-38004/,,EUR
+Check Keita,Charleroi,D,23,Mali,,,,2027-06-30,Active,,CB,2024-07-04,1,1,/player/check-keita-37713/,,EUR
+Enric Llansana,Anderlecht,M,25,Netherlands,,,,2029-06-30,Active,,DM,2025-07-01,1,1,/player/enric-llansana-36993/,,EUR
+Kevin Amaro,Genk,D,22,Uruguay,,,,2031-06-30,Active,,RB,2026-08-18,1,1,/player/kevin-amaro-38049/,,EUR
+Andi Zeqiri,Standard Liege,F,27,Switzerland,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/andi-zeqiri-36333/,,EUR
+Kevin Van Den Kerkhof,Charleroi,D,30,Algeria,,,,2029-06-30,Active,,RB,2026-10-14,1,1,/player/kevin-van-den-kerkhof-35138/,,EUR
+Josué Kongolo,Genk,D,20,Belgium,,,,2030-06-30,Active,,CB,2026-10-12,1,1,/player/josue-kongolo-38820/,,EUR
+Ibrahima Sory Bangoura,Genk,M,22,Guinea,,,,2030-06-30,Active,,DM,2026-10-15,1,1,/player/ibrahima-sory-bangoura-37991/,,EUR
+Christiaan Ravych,Genk,D,24,Belgium,,,,2030-06-30,Active,,CB,2026-09-01,1,1,/player/christiaan-ravych-37467/,,EUR
+Arbnor Muja,Sint-Truidense,F,27,Albania,,,,2027-06-30,Active,,RW,2026-08-14,1,1,/player/arbnor-muja-36128/,,EUR
+Shawn Adewoye,Lommel,D,26,Belgium,,,,2028-06-30,Active,,CB,2026-08-03,1,1,/player/shawn-adewoye-36706/,,EUR
+Patrick Pflücke,Charleroi,M,29,Germany,,,,2027-06-30,Active,,RM,2025-09-02,1,1,/player/patrick-pflucke-35399/,,EUR
+Joey Pelupessy,Lommel,M,33,Indonesia,,,,2027-06-30,Active,,DM,2025-01-19,1,1,/player/joey-pelupessy-34104/,,EUR
+Leonardo da Silva Lopes,Gent,M,27,Portugal,,,,2028-06-30,Active,,CM,2024-12-13,1,1,/player/leonardo-da-silva-lopes-36129/,,EUR
+Ryan Fosso,Standard Liege,M,24,Cameroon,,,,2029-06-30,Active,,DM,2026-08-14,1,1,/player/ryan-fosso-37424/,,EUR
+Anosike Ementa,Zulte Waregem,F,24,Denmark,,,,2028-06-30,Active,,CF,2025-08-07,1,1,/player/anosike-ementa-37379/,,EUR
+Jean Thierry Lazare Amani,Cercle Brugges,M,28,Cote d'Ivoire,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/jean-thierry-lazare-amani-35861/,,EUR
+Davy Roef,Gent,GK,32,Belgium,,,,2029-06-30,Active,,GK,2024-12-17,1,1,/player/davy-roef-34371/,,EUR
+Dries Wouters,Lommel,D,29,Belgium,,,,2027-06-30,Active,,CB,2023-07-01,1,1,/player/dries-wouters-35458/,,EUR
+Aiham Ousou,Charleroi,D,26,Syria,,,,2028-06-30,Active,,CB,2025-01-07,1,1,/player/aiham-ousou-36534/,,EUR
+Sverre Nypan,Lommel,M,19,Norway,,,,2027-06-30,Loan,,CM,2026-07-11,1,1,/player/sverre-nypan-39070/,,EUR
+Rein Van Helden,Royal Antwerp,D,24,Belgium,,,,2030-06-30,Active,,CB,2026-01-23,1,1,/player/rein-van-helden-37461/,,EUR
+Abdelkahar Kadri,Gent,F,26,Algeria,,,,2029-06-30,Active,,AM,2025-07-30,1,1,/player/abdelkahar-kadri-36701/,,EUR
+Alexis Trouillet,Standard Liege,M,25,France,,,,2028-06-30,Active,,CM,2026-07-11,1,1,/player/alexis-trouillet-36883/,,EUR
+Nikola Storm,Westerlo,F,31,Belgium,,,,2028-06-30,Active,,LW,2026-09-03,1,1,/player/nikola-storm-34607/,,EUR
+Goduine Koyalipou,Kortrijk,F,26,Central African Republic,,,,2027-06-30,Loan,,CF,2026-07-16,1,1,/player/goduine-koyalipou-36571/,,EUR
+Ondrej Kricfalusi,Union SG,M,22,Czech Republic,,,,2030-06-30,Active,,DM,2026-07-01,1,1,/player/ondrej-kricfalusi-38055/,,EUR
+Josué Homawoo,Standard Liege,D,28,Togo,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/josue-homawoo-35746/,,EUR
+Mike Eerdhuijzen,Mechelen,D,26,Netherlands,,,,2030-06-30,Active,,CB,2026-08-22,1,1,/player/mike-eerdhuijzen-36720/,,EUR
+Ilay Camara,Anderlecht,D,23,Senegal,,,,2030-06-30,Active,,RB,2025-07-05,1,1,/player/ilay-camara-37639/,,EUR
+Justin Heekeren,Anderlecht,GK,25,Germany,,,,2029-06-30,Active,,GK,2026-01-20,1,1,/player/justin-heekeren-36857/,,EUR
+Anton Tanghe,Zulte Waregem,D,27,Belgium,,,,2027-06-30,Active,,CB,2024-01-06,1,1,/player/anton-tanghe-36188/,,EUR
+Rayan Touzghar,Standard Liege,M,22,Morocco,,,,2029-06-30,Active,,CM,2026-07-17,1,1,/player/rayan-touzghar-37921/,,EUR
+Killian Sardella,Anderlecht,D,24,Belgium,,,,2028-06-30,Active,,RB,2024-08-01,1,1,/player/killian-sardella-37378/,,EUR
+Tom Reyners,Lommel,F,26,Belgium,,,,2028-06-30,Active,,RW,2025-07-01,1,1,/player/tom-reyners-36636/,,EUR
+Serhii Sydorchuk,Westerlo,M,35,Ukraine,,,,2027-06-30,Active,,DM,2026-06-26,1,1,/player/serhii-sydorchuk-33360/,,EUR
+Ilias Sebaoui,Sint-Truidense,F,24,Morocco,,,,2028-06-30,Active,,LW,2025-07-01,1,1,/player/ilias-sebaoui-37168/,,EUR
+Ralf Seuntjens,Lommel,F,37,Netherlands,,,,2027-06-30,Active,,CF,2026-05-27,1,1,/player/ralf-seuntjens-32615/,,EUR
+Andrej Vasovic,Club Brugges,F,18,Switzerland,,,,2030-06-30,Active,,CF,2026-07-15,1,1,/player/andrej-vasovic-39369/,,EUR
+Ibrahim Karamoko,Standard Liege,D,25,France,,,,2030-06-30,Active,,CB,2025-11-17,1,1,/player/ibrahim-karamoko-37095/,,EUR
+Patrik Gunnarsson,Kortrijk,GK,25,Iceland,,,,2028-06-30,Active,,GK,2024-07-16,1,1,/player/patrik-gunnarsson-36845/,,EUR
+Ibe Hautekiet,Standard Liege,D,24,Belgium,,,,2029-06-30,Active,,CB,2026-04-23,1,1,/player/ibe-hautekiet-37359/,,EUR
+Aaron Bibout,Genk,F,22,Cameroon,,,,2030-06-30,Active,,CF,2026-10-22,1,1,/player/aaron-bibout-38239/,,EUR
+Kota Takai,Sint-Truidense,D,22,Japan,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/kota-takai-38234/,,EUR
+Darius Olaru,Union SG,F,28,Romania,,,,2030-06-30,Active,,AM,2026-07-01,1,1,/player/darius-olaru-35857/,,EUR
+Nathanaël Mbuku,Sint-Truidense,F,24,Democratic Republic of the Congo,,,,2027-06-30,Loan,,LW,2026-09-03,1,1,/player/nathanael-mbuku-37331/,,EUR
+Ken Nkuba,Genk,D,24,Belgium,,,,2028-06-30,Active,,RB,2024-01-30,1,1,/player/ken-nkuba-37277/,,EUR
+Mario Stroeykens,Anderlecht,F,21,Democratic Republic of the Congo,,,,2028-06-30,Active,,AM,2025-10-07,1,1,/player/mario-stroeykens-38259/,,EUR
+Sylvester Jasper,Standard Liege,F,24,Bulgaria,,,,2029-06-30,Active,,LW,2026-07-31,1,1,/player/sylvester-jasper-37147/,,EUR
+Josué Vergara,Gent,F,19,Panama,,,,2031-06-30,Active,,CF,2026-07-01,1,1,/player/josue-vergara-39288/,,EUR
+Matisse Samoise,Gent,M,24,Belgium,,,,2028-06-30,Active,,RM,2025-02-18,1,1,/player/matisse-samoise-37216/,,EUR
+Momodou Lamin Sonko,Gent,F,21,Sweden,,,,2028-06-30,Active,,LW,2024-01-29,1,1,/player/momodou-lamin-sonko-38383/,,EUR
+Tiago Araújo,Gent,D,25,Portugal,,,,2028-06-30,Active,,LB,2024-08-24,1,1,/player/tiago-araujo-36977/,,EUR
+Anouar Ait El Hadj,Union SG,F,24,Belgium,,,,2028-06-30,Active,,AM,2024-07-13,1,1,/player/anouar-ait-el-hadj-37366/,,EUR
+Andreas Jungdal,Westerlo,GK,24,Denmark,,,,2028-06-30,Active,,GK,2025-07-01,1,1,/player/andreas-jungdal-37309/,,EUR
+Doğucan Haspolat,Westerlo,M,26,Turkey,,,,2027-06-30,Active,,DM,2023-09-06,1,1,/player/dogucan-haspolat-36567/,,EUR
+Axl De Corte,Club Brugges,GK,20,Belgium,,,,2028-06-30,Active,,GK,2025-07-01,1,1,/player/axl-de-corte-38800/,,EUR
+Argus Vanden Driessche,Club Brugges,GK,19,Belgium,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/argus-vanden-driessche-39194/,,EUR
+Ayumu Yokoyama,Genk,F,23,Japan,,,,2029-06-30,Active,,LW,2025-07-01,1,1,/player/ayumu-yokoyama-37684/,,EUR
+Yassine Khalifi,Charleroi,M,21,Morocco,,,,2029-06-30,Active,,CM,2026-10-09,1,1,/player/yassine-khalifi-38573/,,EUR
+Óscar Gil,Leuven,D,28,Spain,,,,2027-06-30,Active,,RB,2024-08-01,1,1,/player/oscar-gil-35911/,,EUR
+Salieu Drammeh,Standard Liege,F,23,The Gambia,,,,2029-06-30,Active,,LW,2026-07-15,1,1,/player/salieu-drammeh-37708/,,EUR
+Cheick Condé,Beveren,M,26,Guinea,,,,2028-06-30,Active,,DM,2026-07-29,1,1,/player/cheick-conde-36733/,,EUR
+Pape Diong,Westerlo,M,20,Senegal,,,,2030-06-30,Active,,DM,2026-08-27,1,1,/player/pape-diong-38883/,,EUR
+Nicolas Rommens,Lommel,M,31,Belgium,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/nicolas-rommens-34685/,,EUR
+Leo Kokubo,Sint-Truidense,GK,25,Japan,,,,2030-06-30,Active,,GK,2026-11-23,1,1,/player/leo-kokubo-36914/,,EUR
+Mohamed Koné,Charleroi,GK,24,Cote d'Ivoire,,,,2027-06-30,Active,,GK,2024-07-02,1,1,/player/mohamed-kone-37322/,,EUR
+Cameron Congreve,Westerlo,F,22,Wales,,,,2030-06-30,Active,,RW,2026-08-03,1,1,/player/cameron-congreve-38010/,,EUR
+Samed Bazdar,Sint-Truidense,F,22,Bosnia-Herzegovina,,,,2027-06-30,Active,,CF,2026-08-07,1,1,/player/samed-bazdar-38017/,,EUR
+Henry Lawrence,Standard Liege,D,24,England,,,,2029-06-30,Active,,RB,2024-12-09,1,1,/player/henry-lawrence-37155/,,EUR
+Mardochée Nzita,Charleroi,D,26,Belgium,,,,2028-06-30,Active,,LB,2024-07-01,1,1,/player/mardochee-nzita-36580/,,EUR
+Kamiel Van de Perre,Union SG,M,22,Belgium,,,,2030-06-30,Active,,CM,2026-08-19,1,1,/player/kamiel-van-de-perre-38029/,,EUR
+Jakob Napoleon Romsaas,Charleroi,F,22,Norway,,,,2027-06-30,Active,,AM,2025-07-01,1,1,/player/jakob-napoleon-romsaas-38123/,,EUR
+Tibe De Vlieger,Gent,M,20,Belgium,,,,2030-06-30,Active,,CM,2026-01-28,1,1,/player/tibe-de-vlieger-38661/,,EUR
+Birger Verstraete,Leuven,M,32,Belgium,,,,2027-06-30,Active,,DM,2024-07-10,1,1,/player/birger-verstraete-34440/,,EUR
+Stredair Appuah,Lommel,F,22,France,,,,2027-06-30,Loan,,RW,2026-07-29,1,1,/player/stredair-appuah-38165/,,EUR
+Eran Tuypens,Royal Antwerp,D,20,Belgium,,,,2029-06-30,Active,,LB,2026-07-01,1,1,/player/eran-tuypens-38693/,,EUR
+Antoine Colassin,Charleroi,F,25,Belgium,,,,2028-06-30,Active,,CF,2025-07-08,1,1,/player/antoine-colassin-36948/,,EUR
+Milan Roganovic,Genk,D,20,Montenegro,,,,2031-06-30,Active,,RB,2026-09-03,1,1,/player/milan-roganovic-38653/,,EUR
+Antoine Bernier,Charleroi,F,28,Belgium,,,,2028-06-30,Active,,RW,2025-08-13,1,1,/player/antoine-bernier-35683/,,EUR
+Timothy Eyoma,Lommel,D,26,England,,,,2027-06-30,Active,,CB,2025-07-18,1,1,/player/timothy-eyoma-36554/,,EUR
+Ibrahim Fofana,Westerlo,M,22,Cote d'Ivoire,,,,2030-06-30,Active,,DM,2026-07-22,1,1,/player/ibrahim-fofana-37896/,,EUR
+Abdoulaye Sissako,Sint-Truidense,M,28,France,,,,2028-06-30,Active,,DM,2025-07-01,1,1,/player/abdoulaye-sissako-35941/,,EUR
+Tristan Gooijer,Lommel,D,22,Netherlands,,,,2028-06-30,Active,,RB,2026-08-27,1,1,/player/tristan-gooijer-38232/,,EUR
+Ousseynou Niang,Zulte Waregem,M,24,Senegal,,,,2028-06-30,Active,,LM,2026-09-03,1,1,/player/ousseynou-niang-37176/,,EUR
+Yaimar Medina,Genk,D,21,Ecuador,,,,2029-06-30,Active,,LB,2025-01-09,1,1,/player/yaimar-medina-38296/,,EUR
+Luis Narh,Royal Antwerp,F,18,Ghana,,,,2030-06-30,Active,,CF,2026-07-01,1,1,/player/luis-narh-39441/,,EUR
+Noë Dussenne,Leuven,D,34,Belgium,,,,2028-06-30,Active,,CB,2025-08-19,1,1,/player/noe-dussenne-33701/,,EUR
+Lynnt Audoor,Club Brugges,M,22,Belgium,,,,2029-06-30,Active,,DM,2025-08-22,1,1,/player/lynnt-audoor-37907/,,EUR
+Gianluca Okon-Engstler,Club Brugges,M,17,Italy,,,,2029-06-30,Active,,DM,2026-05-07,1,1,/player/gianluca-okon-engstler-39837/,,EUR
+Marko Ilic,Kortrijk,GK,28,Serbia,,,,2029-06-30,Active,,GK,2026-01-22,1,1,/player/marko-ilic-35829/,,EUR
+Nordin Jackers,Club Brugges,GK,29,Belgium,,,,2029-06-30,Active,,GK,2025-06-21,1,1,/player/nordin-jackers-35678/,,EUR
+Suf Podgoreanu,Kortrijk,F,24,Israel,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/suf-podgoreanu-37276/,,EUR
+Kevin Rodríguez,Union SG,F,26,Ecuador,,,,2029-06-30,Active,,CF,2026-08-28,1,1,/player/kevin-rodriguez-36589/,,EUR
+Joedrick Pupe,Sint-Truidense,D,29,Belgium,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/joedrick-pupe-35585/,,EUR
+Raul Florucz,Union SG,F,25,Austria,,,,2029-06-30,Active,,CF,2025-07-01,1,1,/player/raul-florucz-37052/,,EUR
+Matthieu Epolo,Standard Liege,GK,21,Democratic Republic of the Congo,,,,2029-06-30,Active,,GK,2025-10-16,1,1,/player/matthieu-epolo-38367/,,EUR
+José Marsà,Mechelen,D,24,Spain,,,,2027-06-30,Active,,CB,2024-07-13,1,1,/player/jose-marsa-37319/,,EUR
+Victor Olatunji,Beveren,F,27,Nigeria,,,,2027-06-30,Loan,,CF,2026-09-03,1,1,/player/victor-olatunji-36408/,,EUR
+Lucas Schoofs,Lommel,M,29,Belgium,,,,2027-06-30,Active,,CM,2023-07-01,1,1,/player/lucas-schoofs-35433/,,EUR
+Lucas Pirard,Standard Liege,GK,31,Belgium,,,,2028-06-30,Active,,GK,2025-07-01,1,1,/player/lucas-pirard-34768/,,EUR
+Semm Renders,Royal Antwerp,D,18,Belgium,,,,2029-06-30,Active,,RB,2026-08-28,1,1,/player/semm-renders-39433/,,EUR
+Enrique Lofolomo,Zulte Waregem,M,26,Germany,,,,2027-06-30,Active,,DM,2025-07-01,1,1,/player/enrique-lofolomo-36630/,,EUR
+Siebe Schrijvers,Leuven,M,30,Belgium,,,,2027-06-30,Active,,CM,2022-12-18,1,1,/player/siebe-schrijvers-35264/,,EUR
+Marley Aké,Zulte Waregem,F,25,France,,,,2028-06-30,Active,,LW,2026-07-01,1,1,/player/marley-ake-36896/,,EUR
+Jason van Duiven,Lommel,D,21,Netherlands,,,,2029-06-30,Active,,RB,2024-08-12,1,1,/player/jason-van-duiven-38407/,,EUR
+Adnane Abid,Standard Liege,F,23,Belgium,,,,2029-06-30,Active,,RW,2025-07-01,1,1,/player/adnane-abid-37856/,,EUR
+Daan Dierckx,Standard Liege,D,23,Belgium,,,,2028-06-30,Active,,CB,2025-05-08,1,1,/player/daan-dierckx-37676/,,EUR
+Bernard Nguene,Standard Liege,F,20,Cameroon,,,,2029-06-30,Active,,CF,2026-09-16,1,1,/player/bernard-nguene-38933/,,EUR
+Don-Angelo Konadu,Lommel,F,20,Netherlands,,,,2027-06-30,Loan,,CF,2026-08-21,1,1,/player/don-angelo-konadu-38840/,,EUR
+Bruno Godeau,Beveren,D,34,Belgium,,,,2027-06-30,Active,,CB,2026-05-04,1,1,/player/bruno-godeau-33734/,,EUR
+Matties Volckaert,Gent,D,23,Belgium,,,,2029-06-30,Active,,CB,2026-04-09,1,1,/player/matties-volckaert-37541/,,EUR
+Massiré Sylla,Union SG,D,21,Senegal,,,,2031-06-30,Active,,CB,2026-11-05,1,1,/player/massire-sylla-38359/,,EUR
+William Balikwisha,Leuven,F,27,Democratic Republic of the Congo,,,,2028-06-30,Active,,AM,2024-07-20,1,1,/player/william-balikwisha-36292/,,EUR
+Shogo Taniguchi,Sint-Truidense,D,35,Japan,,,,2027-06-30,Active,,CB,2024-07-19,1,1,/player/shogo-taniguchi-33434/,,EUR
+Taiga Hata,Sint-Truidense,D,24,Japan,,,,2028-06-30,Active,,LB,2025-07-04,1,1,/player/taiga-hata-37276/,,EUR
+Carlos Mejia,Royal Antwerp,F,19,Ecuador,,,,2030-06-30,Active,,RW,2026-07-01,1,1,/player/carlos-mejia-39287/,,EUR
+Gary Magnée,Cercle Brugges,D,26,Belgium,,,,2028-06-30,Active,,RB,2024-08-17,1,1,/player/gary-magnee-36445/,,EUR
+Fabio Ferraro,Westerlo,D,24,Belgium,,,,2029-06-30,Active,,LB,2026-07-21,1,1,/player/fabio-ferraro-37502/,,EUR
+Jamie Lawrence,Leuven,D,23,Germany,,,,2029-06-30,Active,,CB,2026-07-20,1,1,/player/jamie-lawrence-37570/,,EUR
+Shin Yamada,Leuven,F,26,Japan,,,,2027-06-30,Loan,,CF,2026-07-14,1,1,/player/shin-yamada-36676/,,EUR
+Ortwin De Wolf,Mechelen,GK,29,Belgium,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/ortwin-de-wolf-35543/,,EUR
+Boris Lambert,Kortrijk,M,26,Belgium,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/boris-lambert-36626/,,EUR
+Max Dean,Gent,F,22,England,,,,2028-06-30,Active,,CF,2024-07-12,1,1,/player/max-dean-38038/,,EUR
+Mihajlo Cvetkovic,Anderlecht,F,19,Serbia,,,,2029-06-30,Active,,CF,2025-07-01,1,1,/player/mihajlo-cvetkovic-39092/,,EUR
+Luca Schelfhout,Royal Antwerp,D,18,Belgium,,,,2030-06-30,Active,,CB,2026-07-31,1,1,/player/luca-schelfhout-39342/,,EUR
+Modibo Fofana,Royal Antwerp,M,18,Cote d'Ivoire,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/modibo-fofana-39389/,,EUR
+Mukhammadali Urinboev,Royal Antwerp,F,21,Uzbekistan,,,,2029-06-30,Active,,RW,2025-07-07,1,1,/player/mukhammadali-urinboev-38466/,,EUR
+Snayder Porozo,Royal Antwerp,F,19,Ecuador,,,,2030-06-30,Active,,CF,2026-08-05,1,1,/player/snayder-porozo-39214/,,EUR
+Xander Dierckx,Royal Antwerp,M,17,Belgium,,,,2028-06-30,Active,,CM,2026-09-02,1,1,/player/xander-dierckx-39871/,,EUR
+Yannick Thoelen,Royal Antwerp,GK,36,Belgium,,,,2027-06-30,Active,,GK,2026-07-07,1,1,/player/yannick-thoelen-33072/,,EUR
+Youssef Hamdaoui,Royal Antwerp,M,18,Morocco,,,,2029-06-30,Active,,CM,2026-09-21,1,1,/player/youssef-hamdaoui-39527/,,EUR
+Kaito Matsuzawa,Sint-Truidense,F,25,Japan,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/kaito-matsuzawa-36927/,,EUR
+Robert-Jan Vanwesemael,Sint-Truidense,D,24,Belgium,,,,2030-06-30,Active,,RB,2026-06-04,1,1,/player/robert-jan-vanwesemael-37341/,,EUR
+Gustav Mortensen,Standard Liege,D,22,Denmark,,,,2030-06-30,Active,,LB,2026-01-15,1,1,/player/gustav-mortensen-38065/,,EUR
+Visar Musliu,Sint-Truidense,D,31,North Macedonia,,,,2027-06-30,Active,,CB,2025-02-03,1,1,/player/visar-musliu-34651/,,EUR
+Wolke Janssens,Sint-Truidense,D,31,Belgium,,,,2028-06-30,Active,,CB,2026-04-30,1,1,/player/wolke-janssens-34710/,,EUR
+Brent Gabriël,Zulte Waregem,GK,27,Belgium,,,,2028-06-30,Active,,GK,2025-07-01,1,1,/player/brent-gabriel-36187/,,EUR
+Geoffrey Kondo,Cercle Brugges,D,24,France,,,,2029-06-30,Active,,CB,2026-01-27,1,1,/player/geoffrey-kondo-37378/,,EUR
+Hannes Van Der Bruggen,Cercle Brugges,M,33,Belgium,,,,2027-06-30,Active,,DM,2026-03-27,1,1,/player/hannes-van-der-bruggen-34060/,,EUR
+Lukas Mondele,Cercle Brugges,M,22,Belgium,,,,2029-06-30,Active,,DM,2026-07-29,1,1,/player/lukas-mondele-38075/,,EUR
+Tayo Adaramola,Cercle Brugges,D,22,Ireland,,,,2030-06-30,Active,,LB,2026-08-17,1,1,/player/tayo-adaramola-37939/,,EUR
+Tunde Akinsola,Cercle Brugges,F,23,Nigeria,,,,2030-06-30,Active,,LW,2026-09-03,1,1,/player/tunde-akinsola-37690/,,EUR
+Arthur Cremer,Charleroi,GK,26,Belgium,,,,2027-06-30,Active,,GK,2026-07-12,1,1,/player/arthur-cremer-36756/,,EUR
+Seiji Kimura,Westerlo,D,25,Japan,,,,2029-06-30,Active,,CB,2025-08-08,1,1,/player/seiji-kimura-37127/,,EUR
+Freddy Mbemba,Charleroi,F,23,France,,,,2028-06-30,Active,,LW,2025-07-04,1,1,/player/freddy-mbemba-37606/,,EUR
+Reno Münz,Westerlo,D,20,Germany,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/reno-munz-38627/,,EUR
+Gustaf Nilsson,Club Brugges,F,29,Sweden,,,,2028-06-30,Inactive,,CF,2024-07-12,1,1,/player/gustaf-nilsson-35573/,,EUR
+Samba Coulibaly,Club Brugges,D,18,France,,,,2030-06-30,Active,,CB,2026-07-02,1,1,/player/samba-coulibaly-39542/,,EUR
+Tian Nai Koren,Club Brugges,F,17,Slovenia,,,,2029-06-30,Active,,AM,2026-06-29,1,1,/player/tian-nai-koren-40025/,,EUR
+August De Wannemacker,Genk,M,17,Belgium,,,,2028-06-30,Active,,CM,2025-12-16,1,1,/player/august-de-wannemacker-39807/,,EUR
+Christian Akpan,Genk,D,21,Nigeria,,,,2030-06-30,Active,,LB,2026-07-09,1,1,/player/christian-akpan-38381/,,EUR
+Emile Doucouré,Genk,GK,18,Belgium,,,,2030-06-30,Active,,GK,2026-02-02,1,1,/player/emile-doucoure-39353/,,EUR
+Jerry Afriyie,Genk,F,19,Ghana,,,,2031-06-30,Active,,CF,2026-08-18,1,1,/player/jerry-afriyie-39061/,,EUR
+Kenan Haroun,Genk,M,20,Belgium,,,,2029-06-30,Active,,CM,2025-12-05,1,1,/player/kenan-haroun-38903/,,EUR
+Kjell Peersman,Gent,GK,22,Belgium,,,,2030-06-30,Active,,GK,2026-10-17,1,1,/player/kjell-peersman-38128/,,EUR
+Ali Maamar,Anderlecht,D,21,Morocco,,,,2028-06-30,Active,,RB,2025-01-16,1,1,/player/ali-maamar-38434/,,EUR
+Lasse Flø,Westerlo,D,20,Denmark,,,,2030-06-30,Active,,RB,2026-07-25,1,1,/player/lasse-flo-38640/,,EUR
+Gilles Dewaele,Kortrijk,D,30,Belgium,,,,2027-06-30,Active,,RB,2024-07-01,1,1,/player/gilles-dewaele-35108/,,EUR
+Gilles Ruyssen,Kortrijk,D,32,Belgium,,,,2028-06-30,Active,,CB,2026-05-18,1,1,/player/gilles-ruyssen-34503/,,EUR
+Jellert Van Landschoot,Kortrijk,F,29,Belgium,,,,2028-06-30,Active,,LW,2025-07-01,1,1,/player/jellert-van-landschoot-35669/,,EUR
+Ken Masui,Kortrijk,M,25,Japan,,,,2027-06-30,Loan,,LM,2026-07-01,1,1,/player/ken-masui-36985/,,EUR
+Lennard Hens,Kortrijk,F,30,Belgium,,,,2028-06-30,Active,,AM,2025-07-01,1,1,/player/lennard-hens-35103/,,EUR
+Nayel Mehssatou,Kortrijk,M,24,Chile,,,,2029-06-30,Active,,CM,2026-07-16,1,1,/player/nayel-mehssatou-37357/,,EUR
+Rudy Kohon,Kortrijk,D,22,France,,,,2029-06-30,Active,,CB,2025-08-28,1,1,/player/rudy-kohon-38130/,,EUR
+Thierry Ambrose,Kortrijk,F,29,Guadeloupe,,,,2027-06-30,Active,,CF,2023-08-15,1,1,/player/thierry-ambrose-35517/,,EUR
+Cisse Sandra,Westerlo,F,22,Belgium,,,,2030-06-30,Active,,AM,2026-08-04,1,1,/player/cisse-sandra-37971/,,EUR
+Bill Lathouwers,Westerlo,GK,26,Belgium,,,,2030-06-30,Active,,GK,2026-07-01,1,1,/player/bill-lathouwers-36421/,,EUR
+Relebohile Mofokeng,Union SG,F,21,South Africa,,,,2030-06-30,Active,,LW,2026-07-02,1,1,/player/relebohile-mofokeng-38283/,,EUR
+Nikki Havenaar,Union SG,D,31,Japan,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/nikki-havenaar-34746/,,EUR
+Chukwubuikem Ikwuemesi,Leuven,F,25,Nigeria,,,,2028-06-30,Active,,CF,2024-07-24,1,1,/player/chukwubuikem-ikwuemesi-37108/,,EUR
+Dani van den Heuvel,Leuven,GK,23,Netherlands,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/dani-van-den-heuvel-37769/,,EUR
+Ewoud Pletinckx,Leuven,D,25,Belgium,,,,2029-06-30,Active,,CB,2025-08-01,1,1,/player/ewoud-pletinckx-36809/,,EUR
+Henok Teklab,Leuven,F,27,Germany,,,,2027-06-30,Active,,LW,2025-09-05,1,1,/player/henok-teklab-36115/,,EUR
+Lukasz Lakomy,Leuven,M,25,Poland,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/lukasz-lakomy-36909/,,EUR
+Guilherme Smith,Union SG,F,23,Brazil,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/guilherme-smith-37783/,,EUR
+Denzel De Roeve,Union SG,D,22,Belgium,,,,2031-06-30,Active,,RB,2026-08-29,1,1,/player/denzel-de-roeve-38209/,,EUR
+Besfort Zeneli,Union SG,M,23,Sweden,,,,2030-06-30,Active,,CM,2026-01-13,1,1,/player/besfort-zeneli-37581/,,EUR
+Takuya Ogiwara,Leuven,D,26,Japan,,,,2027-06-30,Loan,,LB,2026-07-16,1,1,/player/takuya-ogiwara-36487/,,EUR
+Thibaud Verlinden,Leuven,F,27,Belgium,,,,2028-06-30,Active,,LW,2025-02-03,1,1,/player/thibaud-verlinden-36350/,,EUR
+Wouter George,Leuven,M,24,Belgium,,,,2030-06-30,Active,,CM,2026-09-17,1,1,/player/wouter-george-37318/,,EUR
+Jesper Tolinsson,Lommel,D,23,Sweden,,,,2028-06-30,Active,,CB,2026-07-20,1,1,/player/jesper-tolinsson-37680/,,EUR
+Salim Diakité,Zulte Waregem,D,26,Mali,,,,2027-06-30,Loan,,RB,2026-08-17,1,1,/player/salim-diakite-36680/,,EUR
+Matthias Pieklak,Lommel,GK,19,Belgium,,,,2029-06-30,Active,,GK,2025-07-30,1,1,/player/matthias-pieklak-38974/,,EUR
+Benito Raman,Mechelen,F,31,Belgium,,,,2027-06-30,Active,,CF,2025-08-28,1,1,/player/benito-raman-34645/,,EUR
+Bill Antonio,Mechelen,F,24,Zimbabwe,,,,2027-06-30,Active,,RW,2024-02-23,1,1,/player/bill-antonio-37502/,,EUR
+Bouke Boersma,Mechelen,F,21,Netherlands,,,,2029-06-30,Active,,CF,2026-01-28,1,1,/player/bouke-boersma-38526/,,EUR
+Dikeni Salifou,Mechelen,M,23,Germany,,,,2028-06-30,Active,,CM,2025-09-07,1,1,/player/dikeni-salifou-37780/,,EUR
+Fredrik Hammar,Mechelen,M,25,Sweden,,,,2028-06-30,Active,,DM,2025-01-07,1,1,/player/fredrik-hammar-36948/,,EUR
+Gora Diouf,Mechelen,D,22,Senegal,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/gora-diouf-37884/,,EUR
+Leo Fuhr Hjelde,Mechelen,D,23,Norway,,,,2029-06-30,Active,,CB,2026-08-11,1,1,/player/leo-fuhr-hjelde-37859/,,EUR
+Myron van Brederode,Mechelen,F,23,Netherlands,,,,2029-06-30,Active,,LW,2025-09-06,1,1,/player/myron-van-brederode-37808/,,EUR
+Nacho Miras,Mechelen,GK,29,Spain,,,,2029-06-30,Active,,GK,2026-02-04,1,1,/player/nacho-miras-35630/,,EUR
+Tommy St Jago,Mechelen,D,26,Curacao,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/tommy-st-jago-36528/,,EUR
+Christian Brüls,Beveren,F,37,Belgium,,,,2027-06-30,Active,,AM,2026-06-26,1,1,/player/christian-bruls-32416/,,EUR
+Tom Vandenberghe,Gent,GK,34,Belgium,,,,2027-06-30,Active,,GK,2025-01-07,1,1,/player/tom-vandenberghe-33833/,,EUR
+Henry Oware,Lommel,D,22,Ghana,,,,2028-06-30,Active,,CB,2024-01-12,1,1,/player/henry-oware-38078/,,EUR
+Serxho Ujka,Zulte Waregem,F,28,Albania,,,,2027-06-30,Active,,AM,2025-07-18,1,1,/player/serxho-ujka-36034/,,EUR
+Kaïs Barry,Anderlecht,D,20,Belgium,,,,2027-06-30,Active,,CB,2026-08-05,1,1,/player/kais-barry-38756/,,EUR
+Ibrahim Diakité,Cercle Brugges,D,22,Guinea,,,,2028-06-30,Active,,RB,2024-07-03,1,1,/player/ibrahim-diakite-37925/,,EUR
+Arno Verschueren,Beveren,F,29,Belgium,,,,2029-06-30,Active,,AM,2026-09-01,1,1,/player/arno-verschueren-35528/,,EUR
+Joel Ndala,Cercle Brugges,F,20,England,,,,2030-06-30,Active,,LW,2026-07-29,1,1,/player/joel-ndala-38868/,,EUR
+Thérence Koudou,Mechelen,D,21,France,,,,2029-06-30,Active,,RB,2025-07-23,1,1,/player/therence-koudou-38334/,,EUR
+Dylan Aquino,Union SG,F,21,Argentina,,,,2030-06-30,Active,,LW,2026-09-02,1,1,/player/dylan-aquino-38507/,,EUR
+Viggo Martens,Cercle Brugges,F,19,Belgium,,,,2029-06-30,Active,,AM,2026-10-06,1,1,/player/viggo-martens-39086/,,EUR
+Lars Cooman,Gent,D,23,Belgium,,,,2029-06-30,Active,,LB,2026-07-01,1,1,/player/lars-cooman-37756/,,EUR
+Filip Krastev,Lommel,F,25,Bulgaria,,,,2027-06-30,Inactive,,AM,2020-07-01,1,1,/player/filip-krastev-37179/,,EUR
+Kyrell Wilson,Gent,F,21,England,,,,2030-06-30,Active,,RW,2026-08-05,1,1,/player/kyrell-wilson-38322/,,EUR
+Belmin Dizdarevic,Standard Liege,GK,25,Bosnia-Herzegovina,,,,2027-06-30,Active,,GK,2026-06-26,1,1,/player/belmin-dizdarevic-37112/,,EUR
+Ryotaro Araki,Sint-Truidense,F,24,Japan,,,,2027-06-30,Active,,AM,2026-07-20,1,1,/player/ryotaro-araki-37285/,,EUR
+Yannick Cappelle,Zulte Waregem,D,23,Belgium,,,,2028-06-30,Active,,LB,2026-09-16,1,1,/player/yannick-cappelle-37809/,,EUR
+Hyllarion Goore,Gent,F,21,Cote d'Ivoire,,,,2029-06-30,Active,,CF,2026-04-16,1,1,/player/hyllarion-goore-38588/,,EUR
+Min-hyeok Yang,Westerlo,F,20,South Korea,,,,2027-06-30,Loan,,RW,2026-08-12,1,1,/player/min-hyeok-yang-38823/,,EUR
+Bahmed Deuff,Royal Antwerp,M,20,Mauritania,,,,2027-06-30,Loan,,DM,2026-09-03,1,1,/player/bahmed-deuff-38786/,,EUR
+Elie Mbavu,Genk,D,16,Belgium,,,,2028-06-30,Active,,CB,2024-10-31,1,1,/player/elie-mbavu-40106/,,EUR
+Noah Solheid,Charleroi,D,23,Belgium,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/noah-solheid-37810/,,EUR
+Nikola Ivezic,Lommel,GK,23,Montenegro,,,,2027-06-30,Active,,GK,2022-07-01,1,1,/player/nikola-ivezic-37712/,,EUR
+Norman Bassette,Westerlo,F,21,Belgium,,,,2027-06-30,Loan,,CF,2026-07-22,1,1,/player/norman-bassette-38300/,,EUR
+Rik Vercauteren,Lommel,GK,25,Belgium,,,,2027-06-30,Active,,GK,2025-06-13,1,1,/player/rik-vercauteren-37050/,,EUR
+Sam de Grand,Lommel,D,21,Netherlands,,,,2027-06-30,Loan,,LB,2026-09-03,1,1,/player/sam-de-grand-38265/,,EUR
+Martin Delavallée,Charleroi,GK,22,Belgium,,,,2027-06-30,Active,,GK,2024-12-11,1,1,/player/martin-delavallee-38064/,,EUR
+Gaku Nawata,Charleroi,F,20,Japan,,,,2027-06-30,Loan,,SS,2026-09-03,1,1,/player/gaku-nawata-38927/,,EUR
+Amine Boukamir,Charleroi,M,20,Morocco,,,,2030-06-30,Active,,DM,2026-09-29,1,1,/player/amine-boukamir-39013/,,EUR
+Yann Lienard,Cercle Brugges,GK,23,France,,,,2027-06-30,Loan,,GK,2026-09-03,1,1,/player/yann-lienard-37696/,,EUR
+Zoumana Keita,Anderlecht,D,20,Germany,,,,2029-06-30,Active,,CB,2026-08-05,1,1,/player/zoumana-keita-38672/,,EUR
+Jamie Roche,Kortrijk,M,25,Sweden,,,,2029-06-30,Active,,DM,2026-09-02,1,1,/player/jamie-roche-36986/,,EUR
+Noa Ojea,Anderlecht,F,17,Belgium,,,,2029-06-30,Active,,LW,2026-08-08,1,1,/player/noa-ojea-40035/,,EUR
+Laurent Jans,Beveren,D,34,Luxembourg,,,,2027-06-30,Active,,RB,2026-07-07,1,1,/player/laurent-jans-33821/,,EUR
+Thibault Vlietinck,Leuven,D,29,Belgium,,,,2028-06-30,Active,,RB,2025-07-17,1,1,/player/thibault-vlietinck-35661/,,EUR
+Michiel Haentjens,Anderlecht,GK,20,Belgium,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/michiel-haentjens-38799/,,EUR
+Niels Devalckeneer,Royal Antwerp,GK,22,Belgium,,,,2028-06-30,Active,,GK,2026-01-09,1,1,/player/niels-devalckeneer-38124/,,EUR
+Christophe Janssens,Beveren,D,28,Belgium,,,,2027-06-30,Active,,LB,2025-07-01,1,1,/player/christophe-janssens-35863/,,EUR
+Dominic Thompson,Beveren,D,26,England,,,,2028-06-30,Active,,LB,2026-07-26,1,1,/player/dominic-thompson-36733/,,EUR
+Mamadou Diallo,Gent,D,19,Senegal,,,,2029-06-30,Active,,CB,2026-10-05,1,1,/player/mamadou-diallo-39134/,,EUR
+Maksim Paskotsi,Gent,D,23,Estonia,,,,2029-06-30,Active,,CB,2025-08-04,1,1,/player/maksim-paskotsi-37640/,,EUR
+Lucas Michal,Cercle Brugges,F,21,France,,,,2027-06-30,Loan,,LW,2026-07-30,1,1,/player/lucas-michal-38525/,,EUR
+Nelson Ishiwatari,Sint-Truidense,M,21,Japan,,,,2027-06-30,Active,,CM,2026-07-17,1,1,/player/nelson-ishiwatari-38482/,,EUR
+Heriberto Jurado,Cercle Brugges,F,21,Mexico,,,,2028-06-30,Active,,LW,2025-02-03,1,1,/player/heriberto-jurado-38355/,,EUR
+Laurent Lemoine,Zulte Waregem,D,28,Belgium,,,,2027-06-30,Active,,CB,2024-09-05,1,1,/player/laurent-lemoine-35909/,,EUR
+Farouck Adekami,Royal Antwerp,F,20,Cote d'Ivoire,,,,2027-06-30,Active,,AM,2025-01-01,1,1,/player/farouck-adekami-38936/,,EUR
+Charles Herrmann,Cercle Brugges,F,20,Germany,,,,2029-06-30,Active,,RW,2026-02-01,1,1,/player/charles-herrmann-38738/,,EUR
+Joshua Nga Kana,Anderlecht,F,17,Belgium,,,,2029-06-30,Active,,LW,2026-07-01,1,1,/player/joshua-nga-kana-39977/,,EUR
+Jayden Onia Seke,Anderlecht,F,17,Belgium,,,,2029-06-30,Active,,LW,2026-08-22,1,1,/player/jayden-onia-seke-39941/,,EUR
+Nikola Mituljikic,Zulte Waregem,F,23,Serbia,,,,2028-06-30,Active,,RW,2025-08-14,1,1,/player/nikola-mituljikic-37641/,,EUR
+Luc Marijnissen,Mechelen,D,23,Netherlands,,,,2030-06-30,Active,,CB,2026-08-15,1,1,/player/luc-marijnissen-37630/,,EUR
+Yoni Gomis,Beveren,D,20,France,,,,2027-06-30,Loan,,CB,2025-07-14,1,1,/player/yoni-gomis-38618/,,EUR
+Sieben Dewaele,Beveren,M,27,Belgium,,,,2028-06-30,Active,,DM,2026-06-12,1,1,/player/sieben-dewaele-36193/,,EUR
+Patrick Nkoa,La Louviere,D,27,Germany,,,,2028-06-30,Active,,CB,2026-07-08,1,1,/player/patrick-nkoa-36352/,,EUR
+Tristan Degreef,Anderlecht,F,21,Belgium,,,,2028-06-30,Active,,RW,2024-12-31,1,1,/player/tristan-degreef-38371/,,EUR
+Keo Boets,Union SG,GK,22,Belgium,,,,2027-06-30,Active,,GK,2026-07-23,1,1,/player/keo-boets-37976/,,EUR
+Ross Sykes,Union SG,D,27,England,,,,2027-06-30,Active,,CB,2024-10-22,1,1,/player/ross-sykes-36245/,,EUR
+Alessandro Fontanarosa,Leuven,D,23,Italy,,,,2027-06-30,Loan,,CB,2026-09-03,1,1,/player/alessandro-fontanarosa-37659/,,EUR
+Marcos Peano,La Louviere,GK,27,Argentina,,,,2029-06-30,Active,,GK,2026-09-01,1,1,/player/marcos-peano-36083/,,EUR
+Laurens Goemaere,Standard Liege,M,20,Belgium,,,,2030-06-30,Active,,DM,2026-07-01,1,1,/player/laurens-goemaere-38814/,,EUR
+Ismaila Coulibaly,La Louviere,M,25,Mali,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/ismaila-coulibaly-36885/,,EUR
+Jakob Kiilerich,Zulte Waregem,D,26,Denmark,,,,2027-06-30,Active,,CB,2025-08-03,1,1,/player/jakob-kiilerich-36656/,,EUR
+Shandre Campbell,Kortrijk,F,21,South Africa,,,,2030-06-30,Active,,LW,2026-07-20,1,1,/player/shandre-campbell-38548/,,EUR
+Lennart Mertens,Beveren,F,34,Belgium,,,,2027-06-30,Active,,CF,2026-05-03,1,1,/player/lennart-mertens-33830/,,EUR
+Thomas Van den Keybus,Westerlo,M,25,Belgium,,,,2027-06-30,Active,,CM,2026-06-26,1,1,/player/thomas-van-den-keybus-37006/,,EUR
+El Hadji Seck,Gent,F,19,Senegal,,,,2030-06-30,Active,,LW,2026-04-22,1,1,/player/el-hadji-seck-39096/,,EUR
+Shunsuke Saito,Westerlo,F,21,Japan,,,,2029-06-30,Active,,LW,2026-01-14,1,1,/player/shunsuke-saito-38468/,,EUR
+Lenn De Smet,Kortrijk,F,22,Belgium,,,,2028-06-30,Active,,LW,2025-07-01,1,1,/player/lenn-de-smet-38089/,,EUR
+Ryan Teague,Mechelen,M,24,Australia,,,,2028-06-30,Active,,DM,2025-07-01,1,1,/player/ryan-teague-37280/,,EUR
+Axel Drouhin,Kortrijk,D,26,France,,,,2029-06-30,Active,,CB,2026-09-03,1,1,/player/axel-drouhin-36603/,,EUR
+Ryan Merlen,Sint-Truidense,M,24,France,,,,2029-06-30,Active,,CM,2025-07-01,1,1,/player/ryan-merlen-37387/,,EUR
+Isa Sakamoto,Westerlo,F,23,Japan,,,,2028-06-30,Active,,AM,2025-07-01,1,1,/player/isa-sakamoto-37859/,,EUR
+Oumar Diouf,Sint-Truidense,F,23,Senegal,,,,2029-06-30,Active,,CF,2026-01-20,1,1,/player/oumar-diouf-37756/,,EUR
+Davis Opoku,Leuven,D,18,Belgium,,,,2028-06-30,Active,,RB,2025-11-01,1,1,/player/davis-opoku-39384/,,EUR
+Kyan Vaesen,Leuven,F,25,Belgium,,,,2029-06-30,Active,,CF,2026-02-02,1,1,/player/kyan-vaesen-36994/,,EUR
+Simion Michez,Mechelen,M,24,Cameroon,,,,2029-06-30,Active,,RM,2026-08-27,1,1,/player/simion-michez-37296/,,EUR
+Malick Mbaye,Zulte Waregem,F,22,Senegal,,,,2029-06-30,Active,,RW,2026-02-02,1,1,/player/malick-mbaye-38083/,,EUR
+Liam De Smet,Kortrijk,M,22,Belgium,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/liam-de-smet-38089/,,EUR
+Ahmad Abu Rasen,Sint-Truidense,GK,22,Saudi Arabia,,,,2027-06-30,Active,,GK,2026-08-17,1,1,/player/ahmad-abu-rasen-37927/,,EUR
+Koki Ando,Royal Antwerp,F,18,Japan,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/koki-ando-39347/,,EUR
+Emmanuel Tsimba,Westerlo,F,20,Switzerland,,,,2030-06-30,Active,,CF,2026-08-17,1,1,/player/emmanuel-tsimba-38890/,,EUR
+Wilguens Paugain,Zulte Waregem,D,25,Haiti,,,,2028-06-30,Active,,RB,2025-07-01,1,1,/player/wilguens-paugain-37127/,,EUR
+Vic Chambaere,Union SG,GK,23,Belgium,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/vic-chambaere-37631/,,EUR
+Kobe Corbanie,Mechelen,D,21,Belgium,,,,2029-06-30,Active,,RB,2026-07-01,1,1,/player/kobe-corbanie-38482/,,EUR
+Jeff Godelaine,Royal Antwerp,F,19,Belgium,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/jeff-godelaine-39198/,,EUR
+Ivan Pavlic,Union SG,M,24,Belgium,,,,2029-06-30,Active,,CM,2025-09-03,1,1,/player/ivan-pavlic-37205/,,EUR
+Kiany Vroman,Leuven,GK,22,Belgium,,,,2029-06-30,Active,,GK,2026-09-03,1,1,/player/kiany-vroman-38007/,,EUR
+Hemsley Akpa-Chukwu,Zulte Waregem,F,21,Belgium,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/hemsley-akpa-chukwu-38547/,,EUR
+Yllan Okou,La Louviere,D,23,France,,,,2028-06-30,Active,,CB,2026-10-22,1,1,/player/yllan-okou-37613/,,EUR
+Noah Kalonji,Anderlecht,M,17,Belgium,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/noah-kalonji-39925/,,EUR
+Chris Lokesa,Beveren,F,21,Belgium,,,,2028-06-30,Active,,LW,2026-01-20,1,1,/player/chris-lokesa-38298/,,EUR
+Guillaume De Schryver,Beveren,F,29,Belgium,,,,2027-06-30,Active,,AM,2026-05-06,1,1,/player/guillaume-de-schryver-35373/,,EUR
+Jannik Robatsch,Beveren,D,21,Austria,,,,2027-06-30,Loan,,CB,2026-08-21,1,1,/player/jannik-robatsch-38349/,,EUR
+Kurt Abrahams,Beveren,F,29,South Africa,,,,2027-06-30,Active,,RW,2026-05-05,1,1,/player/kurt-abrahams-35429/,,EUR
+Léandre Kuavita,Beveren,M,22,Belgium,,,,2028-06-30,Active,,CM,2026-07-20,1,1,/player/leandre-kuavita-38138/,,EUR
+Stephane Keller,Beveren,D,25,Cameroon,,,,2027-06-30,Loan,,CB,2026-09-03,1,1,/player/stephane-keller-37123/,,EUR
+Viktor Boone,Beveren,D,28,Belgium,,,,2027-06-30,Active,,CB,2025-07-01,1,1,/player/viktor-boone-35820/,,EUR
+Abdoulie Manneh,Cercle Brugges,F,21,The Gambia,,,,2027-06-30,Loan,,LW,2026-08-12,1,1,/player/abdoulie-manneh-38259/,,EUR
+Abdoul Kader Ouattara,Cercle Brugges,F,21,Burkina Faso,,,,2028-06-30,Active,,CF,2024-08-16,1,1,/player/abdoul-kader-ouattara-38498/,,EUR
+Bas Langenbick,Cercle Brugges,GK,23,Belgium,,,,2028-06-30,Active,,GK,2026-03-09,1,1,/player/bas-langenbick-37788/,,EUR
+Emmanuel Kakou,Cercle Brugges,D,21,Cote d'Ivoire,,,,2027-06-30,Active,,CB,2025-07-09,1,1,/player/emmanuel-kakou-38533/,,EUR
+Royer Caicedo,Cercle Brugges,D,20,Colombia,,,,2029-06-30,Active,,CB,2026-02-02,1,1,/player/royer-caicedo-38842/,,EUR
+Valy Konaté,Cercle Brugges,D,19,Cote d'Ivoire,,,,2027-06-30,Loan,,LB,2025-07-01,1,1,/player/valy-konate-39035/,,EUR
+Adama Bojang,Charleroi,F,22,The Gambia,,,,2027-06-30,Loan,,CF,2026-07-18,1,1,/player/adama-bojang-38135/,,EUR
+Massamba Sow,Charleroi,D,22,France,,,,2027-06-30,Active,,CB,2026-05-21,1,1,/player/massamba-sow-38151/,,EUR
+Triston Rowe,Charleroi,D,19,England,,,,2027-06-30,Loan,,RB,2026-09-01,1,1,/player/triston-rowe-38992/,,EUR
+Robin Mirisola,Genk,F,19,Belgium,,,,2030-06-30,Inactive,,CF,2022-07-01,1,1,/player/robin-mirisola-39059/,,EUR
+Abubakar Abdullahi,Gent,F,20,Nigeria,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/abubakar-abdullahi-38744/,,EUR
+Aimé Omgba,Gent,F,23,Netherlands,,,,2029-06-30,Active,,AM,2024-09-04,1,1,/player/aime-omgba-37551/,,EUR
+Ibrahima Cissé,Gent,F,18,Senegal,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/ibrahima-cisse-39349/,,EUR
+Mohammed El Âdfaoui,Gent,M,18,Belgium,,,,2028-06-30,Active,,CM,2025-07-05,1,1,/player/mohammed-el-adfaoui-39506/,,EUR
+Victor De Coninck,Gent,GK,20,Belgium,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/victor-de-coninck-38756/,,EUR
+Abdoul Diop,Kortrijk,F,21,Senegal,,,,2028-06-30,Active,,CF,2025-01-30,1,1,/player/abdoul-diop-38462/,,EUR
+Basile Vroninks,Kortrijk,D,19,Belgium,,,,2029-06-30,Active,,RB,2026-09-03,1,1,/player/basile-vroninks-39041/,,EUR
+Harrison Murray-Campbell,Kortrijk,D,20,England,,,,2027-06-30,Loan,,CB,2026-07-10,1,1,/player/harrison-murray-campbell-38933/,,EUR
+Matthew Anderson,Kortrijk,D,22,Scotland,,,,2028-06-30,Active,,LB,2025-07-01,1,1,/player/matthew-anderson-38011/,,EUR
+Sixtus Ogbuehi,Kortrijk,F,23,Nigeria,,,,2028-06-30,Active,,CF,2025-07-24,1,1,/player/sixtus-ogbuehi-37695/,,EUR
+Bryan Soumaré,La Louviere,F,27,France,,,,2027-06-30,Active,,AM,2026-01-23,1,1,/player/bryan-soumare-36202/,,EUR
+Marius Courcoul,La Louviere,M,19,France,,,,2027-06-30,Loan,,DM,2026-08-14,1,1,/player/marius-courcoul-39083/,,EUR
+Mustapha Isah,La Louviere,F,22,Nigeria,,,,2029-06-30,Active,,CF,2026-07-27,1,1,/player/mustapha-isah-38191/,,EUR
+Shaquil Delos,La Louviere,D,27,France,,,,2028-06-30,Active,,RB,2026-07-01,1,1,/player/shaquil-delos-36327/,,EUR
+Thierry Lutonda,La Louviere,D,25,Belgium,,,,2027-06-30,Active,,LB,2025-08-07,1,1,/player/thierry-lutonda-36826/,,EUR
+Tiago Pereira Cardoso,La Louviere,GK,20,Luxembourg,,,,2027-06-30,Loan,,GK,2026-07-01,1,1,/player/tiago-pereira-cardoso-38814/,,EUR
+Abdoul Karim Traoré,Leuven,F,19,Guinea,,,,2029-06-30,Active,,CF,2026-10-13,1,1,/player/abdoul-karim-traore-39094/,,EUR
+Bryang Kayo,Leuven,M,24,United States,,,,2028-06-30,Active,,CM,2025-07-02,1,1,/player/bryang-kayo-37464/,,EUR
+Emmanuel Addai,Leuven,F,25,Ghana,,,,2029-06-30,Active,,LW,2026-07-27,1,1,/player/emmanuel-addai-37104/,,EUR
+Robin Mirisola,Leuven,F,19,Belgium,,,,2027-06-30,Loan,,CF,2026-09-03,1,1,/player/robin-mirisola-39059/,,EUR
+Alexander Reumers,Lommel,F,19,Belgium,,,,2028-06-30,Active,,CF,2025-07-10,1,1,/player/alexander-reumers-39199/,,EUR
+Djordje Gordic,Lommel,M,21,Serbia,,,,2027-06-30,Active,,CM,2023-01-03,1,1,/player/djordje-gordic-38296/,,EUR
+Isaiah Dada-Mascoll,Lommel,M,20,England,,,,2027-06-30,Loan,,DM,2026-08-01,1,1,/player/isaiah-dada-mascoll-38861/,,EUR
+Jhon Banguera,Lommel,D,22,Colombia,,,,2028-06-30,Active,,CB,2023-07-26,1,1,/player/jhon-banguera-38080/,,EUR
+Juho Talvitie,Lommel,F,21,Finland,,,,2028-06-30,Active,,RW,2024-07-19,1,1,/player/juho-talvitie-38436/,,EUR
+Bilal Bafdili,Mechelen,F,22,Belgium,,,,2027-06-30,Active,,AM,2024-06-13,1,1,/player/bilal-bafdili-38202/,,EUR
+Cedric Van Meirvenne,Mechelen,F,21,Belgium,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/cedric-van-meirvenne-38460/,,EUR
+Keano Vanrafelghem,Mechelen,F,23,Belgium,,,,2029-06-30,Active,,CF,2025-01-16,1,1,/player/keano-vanrafelghem-37835/,,EUR
+Massimo Decoene,Mechelen,M,22,Belgium,,,,2027-06-30,Active,,DM,2026-06-30,1,1,/player/massimo-decoene-38028/,,EUR
+Louie Van Gelder,Royal Antwerp,M,17,Belgium,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/louie-van-gelder-39843/,,EUR
+Alouis Diriken,Sint-Truidense,M,22,Belgium,,,,2029-06-30,Active,,DM,2025-10-28,1,1,/player/alouis-diriken-38078/,,EUR
+Frédéric Soèllé Soèllé,Sint-Truidense,F,20,Belgium,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/frederic-soelle-soelle-38710/,,EUR
+Ilan Hurtevent,Union SG,F,21,Belgium,,,,2030-06-30,Active,,RW,2026-07-01,1,1,/player/ilan-hurtevent-38497/,,EUR
+Nohim Chibani,Union SG,D,22,France,,,,2030-06-30,Active,,CB,2026-07-01,1,1,/player/nohim-chibani-37900/,,EUR
+Dylan Ourega,Westerlo,D,21,France,,,,2030-06-30,Active,,LB,2026-01-21,1,1,/player/dylan-ourega-38266/,,EUR
+Lucas Mbamba,Westerlo,D,20,Belgium,,,,2029-06-30,Active,,RB,2025-07-29,1,1,/player/lucas-mbamba-38941/,,EUR
+Reda Laalaoui,Westerlo,M,21,Morocco,,,,2029-06-30,Active,,CM,2025-09-08,1,1,/player/reda-laalaoui-38483/,,EUR
+Benoit De Jaegere,Zulte Waregem,D,22,Belgium,,,,2029-06-30,Active,,CB,2026-03-26,1,1,/player/benoit-de-jaegere-38089/,,EUR
+Dirk Asare,Zulte Waregem,M,22,Belgium,,,,2029-06-30,Active,,CM,2026-02-02,1,1,/player/dirk-asare-38172/,,EUR
+Thomas Claes,Zulte Waregem,M,22,Belgium,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/thomas-claes-38072/,,EUR
+Tobias Hedl,Zulte Waregem,F,23,Austria,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/tobias-hedl-37636/,,EUR
+Youssoupha Mbodji,Zulte Waregem,D,22,Senegal,,,,2027-06-30,Loan,,LB,2026-08-17,1,1,/player/youssoupha-mbodji-37995/,,EUR
+Steve Ngoura,Cercle Brugges,F,21,France,,,,2028-06-30,Active,,CF,2025-01-07,1,1,/player/steve-ngoura-38405/,,EUR
+Johannes Schenk,Beveren,GK,23,Germany,,,,2027-06-30,Loan,,GK,2026-08-05,1,1,/player/johannes-schenk-37634/,,EUR
+Zalán Átrok,Zulte Waregem,F,20,Hungary,,,,2029-06-30,Active,,LW,2026-07-23,1,1,/player/zalan-atrok-38692/,,EUR
+Rok Storman,Kortrijk,F,22,Slovenia,,,,2027-06-30,Loan,,AM,2026-09-01,1,1,/player/rok-storman-38234/,,EUR
+Noah Sy,Standard Liege,D,19,Belgium,,,,2027-06-30,Active,,CB,2026-08-06,1,1,/player/noah-sy-39166/,,EUR
+Jearl Margaritha,Beveren,F,26,Curacao,,,,2028-06-30,Active,,LW,2025-08-05,1,1,/player/jearl-margaritha-36626/,,EUR
+Michée Ndembi,Westerlo,D,19,Belgium,,,,2029-06-30,Active,,CB,2026-02-02,1,1,/player/michee-ndembi-39267/,,EUR
+Anas Tajaouart,La Louviere,M,21,Morocco,,,,2027-06-30,Loan,,CM,2026-07-17,1,1,/player/anas-tajaouart-38602/,,EUR
+Mattis Seghers,Anderlecht,GK,17,Belgium,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/mattis-seghers-39832/,,EUR
+Bas Evers,Gent,GK,17,Belgium,,,,2028-06-30,Active,,GK,2026-01-01,1,1,/player/bas-evers-39784/,,EUR
+Naël Piron,Charleroi,D,17,Belgium,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/nael-piron-39719/,,EUR
+Mory Kera,Charleroi,M,18,Belgium,,,,2028-06-30,Active,,DM,2026-09-16,1,1,/player/mory-kera-39625/,,EUR
+Wagane Faye,La Louviere,D,32,Senegal,,,,2027-06-30,Active,,CB,2026-04-17,1,1,/player/wagane-faye-34293/,,EUR
+Cheick Oumar Konaté,Beveren,D,22,Mali,,,,2028-06-30,Active,,RB,2026-09-03,1,1,/player/cheick-oumar-konate-38079/,,EUR
+Erick Nunes,Cercle Brugges,M,22,Brazil,,,,2029-06-30,Active,,RM,2025-07-01,1,1,/player/erick-nunes-38046/,,EUR
+Adeshina Ayodele,Mechelen,F,20,Nigeria,,,,2029-06-30,Active,,CF,2026-08-06,1,1,/player/adeshina-ayodele-38890/,,EUR
+Krys Kouassi,Cercle Brugges,F,19,France,,,,2030-06-30,Active,,CF,2025-07-10,1,1,/player/krys-kouassi-39149/,,EUR
+Mehdi Boukamir,La Louviere,D,22,Morocco,,,,2027-06-30,Loan,,CB,2026-07-01,1,1,/player/mehdi-boukamir-38012/,,EUR
+Boubakar Dembaga,Charleroi,M,20,France,,,,2027-06-30,Active,,DM,2026-07-15,1,1,/player/boubakar-dembaga-38875/,,EUR
+Isaac Cissé,Charleroi,M,19,Cote d'Ivoire,,,,2027-06-30,Active,,DM,2026-07-29,1,1,/player/isaac-cisse-39000/,,EUR
+Maksim Kireev,Mechelen,F,22,Belarus,,,,2029-06-30,Active,,AM,2025-08-25,1,1,/player/maksim-kireev-38177/,,EUR
+Elias Filet,La Louviere,F,24,France,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/elias-filet-37321/,,EUR
+Gilles De Meyer,Gent,D,19,Belgium,,,,2028-06-30,Active,,RB,2024-11-26,1,1,/player/gilles-de-meyer-38977/,,EUR
+Ilyes Najim,Beveren,F,23,France,,,,2027-06-30,Active,,LW,2025-07-01,1,1,/player/ilyes-najim-37509/,,EUR
+Amando Lapage,Westerlo,D,21,Belgium,,,,2029-06-30,Active,,CB,2025-02-03,1,1,/player/amando-lapage-38299/,,EUR
+Ebbe De Vlaeminck,Kortrijk,GK,20,Belgium,,,,2028-06-30,Active,,GK,2023-07-01,1,1,/player/ebbe-de-vlaeminck-38660/,,EUR
+Elijah Odede,Lommel,F,19,Nigeria,,,,2027-06-30,Loan,,LW,2026-09-03,1,1,/player/elijah-odede-39094/,,EUR
+Matt Lendfers,Sint-Truidense,GK,20,Belgium,,,,2029-06-30,Active,,GK,2026-07-24,1,1,/player/matt-lendfers-38786/,,EUR
+Dino Delic,Westerlo,F,17,Austria,,,,2028-06-30,Active,,RW,2026-09-01,1,1,/player/dino-delic-39699/,,EUR
+Naoufal Bohamdi-Kamoni,Westerlo,F,19,Morocco,,,,2029-06-30,Active,,LW,2026-01-04,1,1,/player/naoufal-bohamdi-kamoni-39314/,,EUR
+Jeremy Mbambi,Sint-Truidense,D,18,Belgium,,,,2027-06-30,Loan,,CB,2026-09-03,1,1,/player/jeremy-mbambi-39572/,,EUR
+Louis Bostyn,Zulte Waregem,GK,32,Belgium,,,,2027-06-30,Active,,GK,2026-06-17,1,1,/player/louis-bostyn-34246/,,EUR
+Maxim Deman,Beveren,GK,24,Belgium,,,,2027-06-30,Active,,GK,2025-06-06,1,1,/player/maxim-deman-37187/,,EUR
+Chike Van De Ven,Leuven,F,19,Belgium,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/chike-van-de-ven-39230/,,EUR
+Zsombor Gruber,La Louviere,F,22,Hungary,,,,2029-06-30,Active,,CF,2026-08-14,1,1,/player/zsombor-gruber-38237/,,EUR
+Giorgi Kavlashvili,Union SG,GK,19,Georgia,,,,2028-06-30,Active,,GK,2025-03-21,1,1,/player/giorgi-kavlashvili-39106/,,EUR
+Maxime Delanghe,Cercle Brugges,GK,25,Belgium,,,,2028-06-30,Inactive,,GK,2023-07-01,1,1,/player/maxime-delanghe-37034/,,EUR
+Viktor Damjanic,Leuven,D,20,Croatia,,,,2028-06-30,Active,,CB,2025-07-23,1,1,/player/viktor-damjanic-38659/,,EUR
+Mateo Biondic,Union SG,F,23,Germany,,,,2030-06-30,Active,,CF,2026-01-03,1,1,/player/mateo-biondic-37826/,,EUR
+Quentin Benaets,La Louviere,F,23,Belgium,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/quentin-benaets-37859/,,EUR
+Niek Corthouts,Lommel,F,20,Belgium,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/niek-corthouts-38839/,,EUR
+Josias Lama,Lommel,D,21,Belgium,,,,2027-06-30,Active,,CB,2025-06-19,1,1,/player/josias-lama-38416/,,EUR
+Ian Struyf,Mechelen,D,19,Belgium,,,,2028-06-30,Active,,CB,2025-07-28,1,1,/player/ian-struyf-39316/,,EUR
+Axel Willockx,Mechelen,GK,19,Belgium,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/axel-willockx-39120/,,EUR
+Amine Ouahabi,Mechelen,M,18,Morocco,,,,2028-06-30,Active,,CM,2025-03-20,1,1,/player/amine-ouahabi-39633/,,EUR
+Matteo Heremans,Leuven,F,20,Belgium,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/matteo-heremans-38725/,,EUR
+Siad Gourville,La Louviere,D,26,France,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/siad-gourville-36671/,,EUR
+Ferre Slegers,Beveren,F,21,Belgium,,,,2028-06-30,Active,,AM,2025-09-08,1,1,/player/ferre-slegers-38322/,,EUR
+Nolan Gillot,La Louviere,D,23,France,,,,2028-06-30,Active,,LB,2026-06-12,1,1,/player/nolan-gillot-37560/,,EUR
+Mouhamed Belkheir,La Louviere,F,27,Algeria,,,,2028-06-30,Active,,CF,2025-09-28,1,1,/player/mouhamed-belkheir-36162/,,EUR
+Abdoulaye Koné,Westerlo,F,20,Cote d'Ivoire,,,,2030-06-30,Active,,CF,2026-09-02,1,1,/player/abdoulaye-kone-38749/,,EUR
+Joël Ito,La Louviere,F,28,Belgium,,,,2028-06-30,Active,,AM,2025-09-06,1,1,/player/joel-ito-35881/,,EUR
+Djibril Lamego,La Louviere,D,23,France,,,,2027-06-30,Active,,CB,2024-12-30,1,1,/player/djibril-lamego-37677/,,EUR
+David Amegnaglo,Westerlo,F,21,France,,,,2030-06-30,Active,,RW,2026-07-01,1,1,/player/david-amegnaglo-38380/,,EUR
+Mohamed Fofana,Kortrijk,D,20,Cote d'Ivoire,,,,2028-06-30,Active,,RB,2025-01-30,1,1,/player/mohamed-fofana-38715/,,EUR
+James Ndjeungoue,Kortrijk,D,23,Cameroon,,,,2028-06-30,Active,,CB,2025-01-29,1,1,/player/james-ndjeungoue-37715/,,EUR
+Guust Lamerand,Kortrijk,D,18,Belgium,,,,2029-06-30,Active,,LB,2026-08-07,1,1,/player/guust-lamerand-39528/,,EUR
+Jahnilo Wiegel-Triebel,Westerlo,GK,21,Suriname,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/jahnilo-wiegel-triebel-38424/,,EUR
+Philippe Bibout,Westerlo,M,18,Cameroon,,,,2027-06-30,Active,,CM,2026-08-05,1,1,/player/philippe-bibout-39600/,,EUR
+Yago Lincoln,Cercle Brugges,D,23,Brazil,,,,2030-06-30,Active,,CB,2026-09-02,1,1,/player/yago-lincoln-37651/,,EUR
+Arnaud Dobbels,Zulte Waregem,GK,21,Belgium,,,,2027-06-30,Active,,GK,2023-07-01,1,1,/player/arnaud-dobbels-38385/,,EUR
+Tristan Panduro,Zulte Waregem,M,18,Denmark,,,,2028-06-30,Active,,CM,2026-01-10,1,1,/player/tristan-panduro-39457/,,EUR
+Noah Mawete,Beveren,M,20,Democratic Republic of the Congo,,,,2028-06-30,Active,,DM,2025-07-02,1,1,/player/noah-mawete-38642/,,EUR
+Maliq Musa,Zulte Waregem,F,18,Nigeria,,,,2027-06-30,Active,,LW,2026-08-18,1,1,/player/maliq-musa-39677/,,EUR
+Mouhamadou Sall,Zulte Waregem,D,18,Senegal,,,,2028-06-30,Active,,CB,2026-01-27,1,1,/player/mouhamadou-sall-39376/,,EUR
+Niko Horvat,Zulte Waregem,F,18,Croatia,,,,2027-06-30,Loan,,AM,2026-08-27,1,1,/player/niko-horvat-39644/,,EUR
+Shion Shinkawa,Sint-Truidense,F,19,Japan,,,,2029-06-30,Active,,CF,2026-01-16,1,1,/player/shion-shinkawa-39300/,,EUR
+Rune Verheyden,Sint-Truidense,D,19,Belgium,,,,2030-06-30,Active,,LB,2026-08-04,1,1,/player/rune-verheyden-39190/,,EUR
+Illyès Benachour,Sint-Truidense,F,19,Morocco,,,,2029-06-30,Active,,AM,2025-07-01,1,1,/player/illyes-benachour-39091/,,EUR
+Tijn Van Ingelgom,Mechelen,GK,19,Belgium,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/tijn-van-ingelgom-39146/,,EUR
+Marco Decherf,Mechelen,M,19,France,,,,2030-06-30,Active,,CM,2026-09-03,1,1,/player/marco-decherf-39013/,,EUR
+Malcolm Lohunanu-Mbasi,Mechelen,F,18,Belgium,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/malcolm-lohunanu-mbasi-39579/,,EUR
+Halil Özdemir,Mechelen,F,21,Turkey,,,,2027-06-30,Active,,SS,2025-07-24,1,1,/player/halil-ozdemir-38582/,,EUR
+Manuel Osifo,Leuven,M,23,Belgium,,,,2027-06-30,Active,,DM,2024-02-01,1,1,/player/manuel-osifo-37833/,,EUR
+Owen Jochmans,Leuven,GK,23,Belgium,,,,2027-06-30,Active,,GK,2026-06-15,1,1,/player/owen-jochmans-37649/,,EUR
+Hasan Bulut,Leuven,F,19,Turkey,,,,2027-06-30,Active,,AM,2026-07-01,1,1,/player/hasan-bulut-39220/,,EUR
+Sebastian Murru,Leuven,M,19,Belgium,,,,2028-06-30,Active,,CM,2024-07-01,1,1,/player/sebastian-murru-39157/,,EUR
+Marcel Van Dijck,Leuven,GK,18,Belgium,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/marcel-van-dijck-39457/,,EUR
+Léandro Rousseau,La Louviere,F,23,Belgium,,,,2028-06-30,Active,,CF,2026-08-13,1,1,/player/leandro-rousseau-37809/,,EUR
+Mátyás Kovács,La Louviere,M,23,Hungary,,,,2028-06-30,Active,,RM,2026-07-01,1,1,/player/matyas-kovacs-37809/,,EUR
+Théo Radelet,La Louviere,GK,18,Belgium,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/theo-radelet-39401/,,EUR
+Christ Souanga,Leuven,D,19,Belgium,,,,2027-06-30,Active,,CB,2024-07-01,1,1,/player/christ-souanga-39013/,,EUR
+Junior Diouf,Beveren,F,19,Senegal,,,,2028-06-30,Active,,CF,2026-02-26,1,1,/player/junior-diouf-39310/,,EUR
+Josua Lusamba,Beveren,GK,21,Democratic Republic of the Congo,,,,2028-06-30,Active,,GK,2026-09-17,1,1,/player/josua-lusamba-38334/,,EUR
+Roggerio Nyakossi,Leuven,D,22,Switzerland,,,,2028-06-30,Active,,CB,2025-01-27,1,1,/player/roggerio-nyakossi-37999/,,EUR
+Elohim Kaboré,Beveren,F,19,Burkina Faso,,,,2027-06-30,Loan,,CF,2026-08-12,1,1,/player/elohim-kabore-39071/,,EUR
+Tibe S'Jongers,Beveren,M,19,Belgium,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/tibe-s-jongers-39174/,,EUR
+Milan De Schutter,Beveren,GK,22,Belgium,,,,2028-06-30,Active,,GK,2026-07-31,1,1,/player/milan-de-schutter-37917/,,EUR
+Lucas Monteiro,La Louviere,GK,21,Portugal,,,,2027-06-30,Active,,GK,2025-11-19,1,1,/player/lucas-monteiro-38568/,,EUR
+Timéo Kerckhofs,La Louviere,F,17,Belgium,,,,2028-06-30,Active,,AM,2026-08-01,1,1,/player/timeo-kerckhofs-39791/,,EUR
+Noah Makembo-Ntemo,La Louviere,F,19,Belgium,,,,2027-06-30,Active,,AM,2025-07-01,1,1,/player/noah-makembo-ntemo-39155/,,EUR
+Mame Wade,La Louviere,M,23,Senegal,,,,2028-06-30,Active,,CM,2026-07-02,1,1,/player/mame-wade-37539/,,EUR

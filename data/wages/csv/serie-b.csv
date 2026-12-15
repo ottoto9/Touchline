@@ -1,0 +1,573 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Mattia Perin,Palermo,GK,33,Italy,,,,2029-06-30,Active,,GK,2026-08-26,1,1,/player/mattia-perin-33918/,,EUR
+Gabriel Strefezza,Palermo,F,29,Brazil,,,,2029-06-30,Active,,RW,2026-08-06,1,1,/player/gabriel-strefezza-35538/,,EUR
+Stefano Moreo,Pisa,F,33,Italy,,,,2028-06-30,Active,,CF,2026-09-02,1,1,/player/stefano-moreo-34150/,,EUR
+Joel Pohjanpalo,Palermo,F,31,Finland,,,,2029-06-30,Active,,CF,2025-02-03,1,1,/player/joel-pohjanpalo-34590/,,EUR
+Sebastiano Luperto,Cremonese,D,29,Italy,,,,2030-06-30,Active,,CB,2026-02-02,1,1,/player/sebastiano-luperto-35314/,,EUR
+Federico Bonazzoli,Cremonese,F,29,Italy,,,,2028-06-30,Active,,CF,2024-08-06,1,1,/player/federico-bonazzoli-35571/,,EUR
+Federico Baschirotto,Cremonese,D,29,Italy,,,,2028-06-30,Active,,CB,2025-07-29,1,1,/player/federico-baschirotto-35328/,,EUR
+Liam Henderson,Sampdoria,M,30,Scotland,,,,2027-06-30,Active,,CM,2025-08-07,1,1,/player/liam-henderson-35180/,,EUR
+Domagoj Bradarić,Hellas Verona,D,26,Croatia,,,,2028-06-30,Active,,LB,2025-08-03,1,1,/player/domagoj-bradaric-36504/,,EUR
+Tobias Lauritsen,Sampdoria,F,29,Norway,,,,2029-06-30,Active,,CF,2026-07-17,1,1,/player/tobias-lauritsen-35672/,,EUR
+Giangiacomo Magnani,Palermo,D,30,Italy,,,,2028-06-30,Active,,CB,2025-01-28,1,1,/player/giangiacomo-magnani-34976/,,EUR
+Hernani,Palermo,M,32,Brazil,,,,2028-06-30,Active,,CM,2026-07-06,1,1,/player/hernani-34420/,,EUR
+Mattia Bani,Palermo,D,32,Italy,,,,2028-06-30,Active,,CB,2025-07-27,1,1,/player/mattia-bani-34313/,,EUR
+Amin Sarr,Hellas Verona,F,25,Sweden,,,,2029-06-30,Active,,CF,2025-07-01,1,1,/player/amin-sarr-36961/,,EUR
+Alessandro Vogliacco,Cremonese,D,27,Italy,,,,2029-06-30,Active,,CB,2026-08-06,1,1,/player/alessandro-vogliacco-36052/,,EUR
+Suat Serdar,Hellas Verona,M,29,Germany,,,,2028-06-30,Active,,CM,2024-07-01,1,1,/player/suat-serdar-35531/,,EUR
+Gennaro Tutino,Sampdoria,F,30,Italy,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/gennaro-tutino-35297/,,EUR
+Mehdi Léris,Pisa,F,28,Algeria,,,,2028-06-30,Active,,RW,2024-08-13,1,1,/player/mehdi-leris-35938/,,EUR
+Salvatore Esposito,Sampdoria,M,25,Italy,,,,2031-06-30,Active,,DM,2026-07-01,1,1,/player/salvatore-esposito-36806/,,EUR
+Danel Sinani,Sampdoria,F,29,Luxembourg,,,,2028-06-30,Active,,AM,2026-07-10,1,1,/player/danel-sinani-35525/,,EUR
+Fabio Depaoli,Sampdoria,D,29,Italy,,,,2028-06-30,Active,,RB,2023-08-21,1,1,/player/fabio-depaoli-35544/,,EUR
+Luca Ravanelli,Sampdoria,D,29,Italy,,,,2029-06-30,Active,,CB,2026-07-18,1,1,/player/luca-ravanelli-35436/,,EUR
+Salvatore Elia,Cremonese,M,27,Italy,,,,2027-06-30,Active,,RM,2026-08-13,1,1,/player/salvatore-elia-36341/,,EUR
+Filippo Pittarello,Pisa,F,29,Italy,,,,2028-06-30,Active,,CF,2026-08-30,1,1,/player/filippo-pittarello-35347/,,EUR
+Yari Verschaeren,Sampdoria,F,25,Belgium,,,,2029-06-30,Active,,AM,2026-08-14,1,1,/player/yari-verschaeren-37084/,,EUR
+Antoine Bernede,Hellas Verona,M,27,France,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/antoine-bernede-36306/,,EUR
+Tommaso Berti,Cremonese,F,22,Italy,,,,2030-06-30,Active,,AM,2026-07-01,1,1,/player/tommaso-berti-38053/,,EUR
+Jesse Joronen,Palermo,GK,33,Finland,,,,2027-06-30,Active,,GK,2026-06-26,1,1,/player/jesse-joronen-34049/,,EUR
+Emmanuel Gyasi,Palermo,M,32,Ghana,,,,2027-06-30,Active,,RM,2026-07-01,1,1,/player/emmanuel-gyasi-34345/,,EUR
+Caleb Ekuban,Hellas Verona,F,32,Ghana,,,,2028-06-30,Active,,CF,2026-09-01,1,1,/player/caleb-ekuban-34416/,,EUR
+Dennis Johnsen,Palermo,F,28,Norway,,,,2029-06-30,Active,,LW,2026-02-02,1,1,/player/dennis-johnsen-35843/,,EUR
+Felipe Loyola,Pisa,M,25,Chile,,,,2030-06-30,Active,,CM,2026-07-01,1,1,/player/felipe-loyola-36839/,,EUR
+Mattia Viti,Sampdoria,D,24,Italy,,,,2030-06-30,Active,,CB,2026-07-31,1,1,/player/mattia-viti-37280/,,EUR
+Edoardo Iannoni,Hellas Verona,M,25,Italy,,,,2030-06-30,Active,,CM,2026-09-01,1,1,/player/edoardo-iannoni-36992/,,EUR
+Armando Izzo,Avellino,D,34,Italy,,,,2028-06-30,Active,,CB,2026-01-23,1,1,/player/armando-izzo-33665/,,EUR
+Gerard Yepes,Empoli,M,24,Spain,,,,2027-06-30,Active,,DM,2025-08-08,1,1,/player/gerard-yepes-37493/,,EUR
+Alberto Grassi,Cremonese,M,31,Italy,,,,2027-06-30,Active,,DM,2025-07-19,1,1,/player/alberto-grassi-34765/,,EUR
+Antoine Makoumbou,Sampdoria,M,28,Congo,,,,2027-06-30,Loan,,DM,2026-08-27,1,1,/player/antoine-makoumbou-35994/,,EUR
+Bjorn Meijer,Sampdoria,D,23,Netherlands,,,,2030-06-30,Active,,LB,2026-08-12,1,1,/player/bjorn-meijer-37698/,,EUR
+Fabio Gerli,Cremonese,M,29,Italy,,,,2028-06-30,Active,,DM,2026-07-14,1,1,/player/fabio-gerli-35422/,,EUR
+Giuseppe Pezzella,Cremonese,D,28,Italy,,,,2028-06-30,Active,,LB,2025-07-25,1,1,/player/giuseppe-pezzella-35763/,,EUR
+Jari Vandeputte,Cremonese,M,30,Belgium,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/jari-vandeputte-35109/,,EUR
+Kevin Mbabu,Sampdoria,D,31,Switzerland,,,,2028-06-30,Active,,RB,2026-08-31,1,1,/player/kevin-mbabu-34808/,,EUR
+Lorenzo Insigne,Sampdoria,F,35,Italy,,,,2027-06-30,Active,,LW,2026-07-08,1,1,/player/lorenzo-insigne-33393/,,EUR
+Morten Thorsby,Cremonese,M,30,Norway,,,,2028-06-30,Active,,CM,2026-02-02,1,1,/player/morten-thorsby-35190/,,EUR
+Peter Vindahl Jensen,Sampdoria,GK,28,Denmark,,,,2027-06-30,Loan,,GK,2026-08-11,1,1,/player/peter-vindahl-jensen-35842/,,EUR
+Simone Pontisso,Cremonese,M,29,Italy,,,,2029-06-30,Active,,CM,2026-07-25,1,1,/player/simone-pontisso-35509/,,EUR
+Manuel Cicconi,Sampdoria,D,29,Italy,,,,2029-06-30,Active,,LB,2026-07-01,1,1,/player/manuel-cicconi-35608/,,EUR
+Giuseppe Caso,Modena,F,27,Italy,,,,2029-06-30,Active,,AM,2026-07-14,1,1,/player/giuseppe-caso-36138/,,EUR
+Francesco Zampano,Modena,M,32,Italy,,,,2028-06-30,Active,,RM,2026-08-06,1,1,/player/francesco-zampano-34242/,,EUR
+Adin Licina,Cremonese,F,19,Germany,,,,2027-06-30,Loan,,RW,2026-08-30,1,1,/player/adin-licina-39088/,,EUR
+Stefan Gartenmann,Sampdoria,D,29,Switzerland,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/stefan-gartenmann-35463/,,EUR
+Oliver Abildgaard,Sampdoria,M,30,Denmark,,,,2027-06-30,Active,,DM,2025-08-19,1,1,/player/oliver-abildgaard-35226/,,EUR
+Antonio Palumbo,Palermo,F,30,Italy,,,,2028-06-30,Active,,AM,2025-07-23,1,1,/player/antonio-palumbo-35283/,,EUR
+Emanuel Vignato,Pisa,F,26,Italy,,,,2027-06-30,Active,,RW,2023-09-01,1,1,/player/emanuel-vignato-36762/,,EUR
+Simone Verdi,Benevento,F,34,Italy,,,,2027-06-30,Active,,AM,2026-07-31,1,1,/player/simone-verdi-33797/,,EUR
+Filippo Ranocchia,Palermo,M,25,Italy,,,,2028-06-30,Active,,CM,2024-01-18,1,1,/player/filippo-ranocchia-37025/,,EUR
+Simone Scuffet,Pisa,GK,30,Italy,,,,2028-06-30,Active,,GK,2025-07-23,1,1,/player/simone-scuffet-35216/,,EUR
+Rosen Bozhinov,Pisa,D,21,Bulgaria,,,,2030-06-30,Active,,CB,2026-01-14,1,1,/player/rosen-bozhinov-38375/,,EUR
+Nicola Leali,Hellas Verona,GK,33,Italy,,,,2028-06-30,Active,,GK,2026-07-11,1,1,/player/nicola-leali-34017/,,EUR
+Massimiliano Mangraviti,Cesena,D,28,Italy,,,,2029-06-30,Active,,CB,2026-09-08,1,1,/player/massimiliano-mangraviti-35819/,,EUR
+Tjas Begic,Sampdoria,F,23,Slovenia,,,,2030-06-30,Active,,LW,2026-07-01,1,1,/player/tjas-begic-37802/,,EUR
+Grigoris Kastanos,Hellas Verona,M,28,Cyprus,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/grigoris-kastanos-35825/,,EUR
+Tommaso Biasci,Avellino,F,31,Italy,,,,2027-06-30,Active,,SS,2025-09-01,1,1,/player/tommaso-biasci-34648/,,EUR
+Walid Cheddira,Avellino,F,28,Morocco,,,,2030-06-30,Active,,CF,2026-08-28,1,1,/player/walid-cheddira-35817/,,EUR
+Nunzio Lella,Hellas Verona,M,26,Italy,,,,2028-06-30,Active,,CM,2026-08-18,1,1,/player/nunzio-lella-36735/,,EUR
+Gastón Brugman,Modena,M,33,Uruguay,,,,2027-06-30,Active,,DM,2026-07-13,1,1,/player/gaston-brugman-33854/,,EUR
+Paweł Dawidowicz,Hellas Verona,D,31,Poland,,,,2027-06-30,Active,,CB,2026-08-18,1,1,/player/pawel-dawidowicz-34839/,,EUR
+Artur Ioniță,Arezzo,M,36,Moldova,,,,2028-06-30,Active,,CM,2026-08-17,1,1,/player/artur-ionita-33102/,,EUR
+Luca Caldirola,Benevento,D,35,Italy,,,,2027-06-30,Active,,CB,2026-07-09,1,1,/player/luca-caldirola-33270/,,EUR
+Alex Ferrari,Sampdoria,D,32,Italy,,,,2027-06-30,Active,,CB,2024-07-29,1,1,/player/alex-ferrari-34516/,,EUR
+Samuele Mulattieri,Hellas Verona,F,25,Italy,,,,2027-06-30,Loan,,CF,2026-07-31,1,1,/player/samuele-mulattieri-36806/,,EUR
+Ichem Ferrah,Pisa,F,20,France,,,,2030-06-30,Active,,RW,2026-08-07,1,1,/player/ichem-ferrah-38618/,,EUR
+Giuseppe Leone,Pisa,M,25,Italy,,,,2030-06-30,Active,,DM,2026-07-15,1,1,/player/giuseppe-leone-37016/,,EUR
+Pietro Ceccaroni,Palermo,D,30,Italy,,,,2027-06-30,Active,,CB,2023-07-07,1,1,/player/pietro-ceccaroni-35054/,,EUR
+Federico Di Francesco,Catanzaro,F,32,Italy,,,,2027-06-30,Active,,LW,2026-07-01,1,1,/player/federico-di-francesco-34499/,,EUR
+Jacopo Petriccione,Catanzaro,M,31,Italy,,,,2028-06-30,Active,,DM,2026-08-11,1,1,/player/jacopo-petriccione-34752/,,EUR
+Jacopo Segre,Palermo,M,29,Italy,,,,2027-06-30,Active,,CM,2024-07-08,1,1,/player/jacopo-segre-35478/,,EUR
+Leandro Chichizola,Modena,GK,36,Argentina,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/leandro-chichizola-32959/,,EUR
+Milan Djuric,Cremonese,F,36,Bosnia-Herzegovina,,,,2027-06-30,Active,,CF,2026-01-27,1,1,/player/milan-djuric-33015/,,EUR
+Abdou Harroui,Hellas Verona,M,28,Morocco,,,,2028-06-30,Active,,CM,2024-07-09,1,1,/player/abdou-harroui-35808/,,EUR
+Matteo Bianchetti,Cremonese,D,33,Italy,,,,2027-06-30,Active,,CB,2026-05-25,1,1,/player/matteo-bianchetti-34045/,,EUR
+Marco Nasti,Cremonese,F,22,Italy,,,,2028-06-30,Active,,CF,2024-08-20,1,1,/player/marco-nasti-37881/,,EUR
+Tommaso Barbieri,Cremonese,D,24,Italy,,,,2028-06-30,Active,,RB,2024-08-06,1,1,/player/tommaso-barbieri-37494/,,EUR
+Stiven Shpendi,Empoli,F,23,Albania,,,,2029-06-30,Active,,CF,2026-03-11,1,1,/player/stiven-shpendi-37760/,,EUR
+Francesco Folino,Modena,D,24,Italy,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/francesco-folino-37279/,,EUR
+Kacper Sezonienko,Hellas Verona,F,23,Poland,,,,2029-06-30,Active,,LW,2026-07-31,1,1,/player/kacper-sezonienko-37703/,,EUR
+Gabriele Zappa,Hellas Verona,D,26,Italy,,,,2027-06-30,Loan,,RB,2026-08-28,1,1,/player/gabriele-zappa-36516/,,EUR
+Francesco Bardi,Mantova,GK,34,Italy,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/francesco-bardi-33621/,,EUR
+Paulo Azzi,Modena,M,32,Brazil,,,,2028-06-30,Active,,LM,2026-07-11,1,1,/player/paulo-azzi-34530/,,EUR
+Simone Santoro,Modena,M,26,Italy,,,,2029-06-30,Active,,CM,2026-08-30,1,1,/player/simone-santoro-36423/,,EUR
+Matteo Brunori,Palermo,F,31,Italy,,,,2028-06-30,Inactive,,CF,2023-06-06,1,1,/player/matteo-brunori-34639/,,EUR
+Manuel De Luca,Cremonese,F,28,Italy,,,,2028-06-30,Active,,CF,2024-07-19,1,1,/player/manuel-de-luca-35993/,,EUR
+Davide Adorni,Modena,D,34,Italy,,,,2027-06-30,Active,,CB,2025-07-09,1,1,/player/davide-adorni-33825/,,EUR
+Nahuel Estévez,Palermo,M,30,Argentina,,,,2028-06-30,Active,,DM,2026-07-01,1,1,/player/nahuel-estevez-35017/,,EUR
+Tommaso Augello,Palermo,D,32,Italy,,,,2027-06-30,Active,,LB,2025-07-08,1,1,/player/tommaso-augello-34576/,,EUR
+Antonio Candela,Catanzaro,D,26,Italy,,,,2027-06-30,Loan,,RB,2026-07-24,1,1,/player/antonio-candela-36643/,,EUR
+Ettore Gliozzi,Mantova,F,30,Italy,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/ettore-gliozzi-34965/,,EUR
+Tommaso Cassandro,Palermo,D,26,Italy,,,,2030-06-30,Active,,CB,2026-07-04,1,1,/player/tommaso-cassandro-36534/,,EUR
+Andrea Belotti,Modena,F,32,Italy,,,,2027-06-30,Active,,CF,2026-09-08,1,1,/player/andrea-belotti-34323/,,EUR
+Gabriele Piccinini,Pisa,M,25,Italy,,,,2028-06-30,Active,,CM,2021-07-15,1,1,/player/gabriele-piccinini-36987/,,EUR
+Marco Tumminello,Benevento,F,27,Italy,,,,2028-06-30,Active,,CF,2025-09-01,1,1,/player/marco-tumminello-36105/,,EUR
+Matteo Ricci,Ascoli,M,32,Italy,,,,2028-06-30,Active,,DM,2026-08-19,1,1,/player/matteo-ricci-34481/,,EUR
+Federico Barba,Palermo,D,33,Italy,,,,2027-06-30,Active,,CB,2026-07-29,1,1,/player/federico-barba-34213/,,EUR
+Matteo Tramoni,Pisa,F,26,France,,,,2030-06-30,Active,,AM,2025-06-27,1,1,/player/matteo-tramoni-36545/,,EUR
+Matteo Lovato,Padova,D,26,Italy,,,,2029-06-30,Active,,CB,2026-07-22,1,1,/player/matteo-lovato-36570/,,EUR
+Omar Correia,Pisa,M,26,France,,,,2029-06-30,Active,,DM,2026-08-21,1,1,/player/omar-correia-36626/,,EUR
+Riccardo Marchizza,Vicenza,D,28,Italy,,,,2028-06-30,Active,,CB,2026-07-08,1,1,/player/riccardo-marchizza-35880/,,EUR
+Leonardo Mancuso,Arezzo,F,34,Italy,,,,2027-06-30,Active,,CF,2026-09-01,1,1,/player/leonardo-mancuso-33750/,,EUR
+Gianluca Caprari,Padova,F,33,Italy,,,,2027-06-30,Active,,SS,2026-05-01,1,1,/player/gianluca-caprari-34180/,,EUR
+Simone Zanon,Pisa,D,25,Italy,,,,2027-06-30,Loan,,RB,2026-08-01,1,1,/player/simone-zanon-37133/,,EUR
+Filippo Bandinelli,Empoli,M,31,Italy,,,,2028-06-30,Active,,CM,2026-09-01,1,1,/player/filippo-bandinelli-34787/,,EUR
+Stefano Scognamillo,Benevento,D,32,Italy,,,,2028-06-30,Active,,CB,2025-07-17,1,1,/player/stefano-scognamillo-34458/,,EUR
+Giuseppe Ambrosino,Modena,F,22,Italy,,,,2027-06-30,Loan,,CF,2026-07-24,1,1,/player/giuseppe-ambrosino-37874/,,EUR
+Salvatore Molina,Sudtirol,M,34,Italy,,,,2028-06-30,Active,,RM,2026-10-01,1,1,/player/salvatore-molina-33604/,,EUR
+Michele Collocolo,Cremonese,M,26,Italy,,,,2029-06-30,Active,,CM,2026-05-29,1,1,/player/michele-collocolo-36472/,,EUR
+David Okereke,Benevento,F,29,Nigeria,,,,2028-06-30,Active,,CF,2026-08-10,1,1,/player/david-okereke-35671/,,EUR
+Tommaso Cancellotti,Avellino,D,34,Italy,,,,2028-06-30,Active,,RB,2026-07-29,1,1,/player/tommaso-cancellotti-33746/,,EUR
+Tommaso Marras,Pisa,F,22,Italy,,,,2030-06-30,Active,,RW,2026-07-11,1,1,/player/tommaso-marras-38040/,,EUR
+Kevin Lasagna,Padova,F,34,Italy,,,,2027-06-30,Active,,CF,2025-08-21,1,1,/player/kevin-lasagna-33826/,,EUR
+Giacomo Olzer,Modena,F,25,Italy,,,,2029-06-30,Active,,AM,2026-07-09,1,1,/player/giacomo-olzer-36995/,,EUR
+Tomás Esteves,Pisa,M,24,Portugal,,,,2027-06-30,Active,,RM,2023-08-01,1,1,/player/tomas-esteves-37349/,,EUR
+Nicholas Bonfanti,Pisa,F,24,Italy,,,,2027-06-30,Inactive,,CF,2024-01-12,1,1,/player/nicholas-bonfanti-37343/,,EUR
+Marco Pompetti,Padova,M,26,Italy,,,,2029-06-30,Active,,DM,2026-08-07,1,1,/player/marco-pompetti-36668/,,EUR
+Francesco Forte,Virtus Entella,F,33,Italy,,,,2027-06-30,Active,,CF,2026-07-02,1,1,/player/francesco-forte-34090/,,EUR
+Daniel Tonoli,Modena,D,24,Italy,,,,2029-06-30,Active,,CB,2026-09-10,1,1,/player/daniel-tonoli-37490/,,EUR
+Luca Magnino,Empoli,M,29,Italy,,,,2028-06-30,Active,,CM,2026-02-02,1,1,/player/luca-magnino-35655/,,EUR
+Andrea Favilli,Avellino,F,29,Italy,,,,2027-06-30,Active,,CF,2025-07-03,1,1,/player/andrea-favilli-35567/,,EUR
+Papu Gómez,Padova,F,38,Argentina,,,,2027-06-30,Active,,LW,2025-07-11,1,1,/player/papu-gomez-32188/,,EUR
+Moustapha Cissé,Carrarese,F,22,Guinea,,,,2027-06-30,Active,,CF,2026-07-13,1,1,/player/moustapha-cisse-37878/,,EUR
+Louis Buffon,Pisa,F,18,Czech Republic,,,,2027-06-30,Active,,CF,2025-07-01,1,1,/player/louis-buffon-39444/,,EUR
+Nicholas Bonfanti,Carrarese,F,24,Italy,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/nicholas-bonfanti-37343/,,EUR
+Marco Festa,Cremonese,GK,34,Italy,,,,2027-06-30,Active,,GK,2026-07-24,1,1,/player/marco-festa-33761/,,EUR
+Daniel Fila,Avellino,F,24,Czech Republic,,,,2027-06-30,Loan,,CF,2026-07-21,1,1,/player/daniel-fila-37489/,,EUR
+Julián Illanes,Arezzo,D,29,Argentina,,,,2029-06-30,Active,,CB,2026-07-07,1,1,/player/julian-illanes-35499/,,EUR
+Michael Venturi,Avellino,D,27,Italy,,,,2027-06-30,Loan,,CB,2026-08-11,1,1,/player/michael-venturi-36183/,,EUR
+Antonio Barreca,Padova,D,31,Italy,,,,2027-06-30,Active,,LB,2025-07-31,1,1,/player/antonio-barreca-34776/,,EUR
+Alberto Cerri,Arezzo,F,30,Italy,,,,2029-06-30,Active,,CF,2026-07-10,1,1,/player/alberto-cerri-35171/,,EUR
+Vanja Vlahović,Mantova,F,22,Serbia,,,,2027-06-30,Loan,,CF,2026-08-21,1,1,/player/vanja-vlahovic-38069/,,EUR
+Tommaso Martinelli,Avellino,GK,20,Italy,,,,2027-06-30,Loan,,GK,2026-07-10,1,1,/player/tommaso-martinelli-38723/,,EUR
+İsak Vural,Pisa,M,20,Turkey,,,,2028-06-30,Active,,CM,2025-07-01,1,1,/player/isak-vural-38865/,,EUR
+Andrea Meroni,Mantova,D,29,Italy,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/andrea-meroni-35439/,,EUR
+Fabian Tait,Sudtirol,M,33,Italy,,,,2027-06-30,Active,,CM,2023-05-11,1,1,/player/fabian-tait-34010/,,EUR
+Francesco Di Mariano,Padova,F,30,Italy,,,,2028-06-30,Active,,LW,2026-01-31,1,1,/player/francesco-di-mariano-35175/,,EUR
+Emanuele Adamo,Avellino,M,28,Italy,,,,2027-06-30,Loan,,RM,2026-09-01,1,1,/player/emanuele-adamo-35995/,,EUR
+Daniel Mosquera,Hellas Verona,F,26,Colombia,,,,2028-06-30,Active,,CF,2024-07-04,1,1,/player/daniel-mosquera-36453/,,EUR
+Emanuele Rao,Pisa,F,20,Italy,,,,2027-06-30,Loan,,LW,2026-07-31,1,1,/player/emanuele-rao-38804/,,EUR
+Alessandro Confente,Pisa,GK,28,Italy,,,,2029-06-30,Active,,GK,2026-08-21,1,1,/player/alessandro-confente-35953/,,EUR
+Rachid Kouda,Mantova,M,24,Burkina Faso,,,,2027-06-30,Loan,,CM,2026-08-28,1,1,/player/rachid-kouda-37462/,,EUR
+Federico Agazzi,Cremonese,GK,21,Italy,,,,2029-06-30,Active,,GK,2026-07-03,1,1,/player/federico-agazzi-38304/,,EUR
+Leonardo Sernicola,Benevento,D,29,Italy,,,,2029-06-30,Active,,LB,2026-07-14,1,1,/player/leonardo-sernicola-35641/,,EUR
+Andrea Ciofi,Cesena,D,27,Italy,,,,2028-06-30,Active,,CB,2025-01-22,1,1,/player/andrea-ciofi-36339/,,EUR
+Emanuele Zuelli,Padova,M,24,Italy,,,,2030-06-30,Active,,CM,2026-07-27,1,1,/player/emanuele-zuelli-37217/,,EUR
+Lorenzo Ignacchiti,Mantova,M,22,Italy,,,,2030-06-30,Active,,CM,2026-07-14,1,1,/player/lorenzo-ignacchiti-38102/,,EUR
+Gianmarco Vannucchi,Benevento,GK,31,Italy,,,,2028-06-30,Active,,GK,2026-04-06,1,1,/player/gianmarco-vannucchi-34910/,,EUR
+Pietro Iemmello,Catanzaro,F,34,Italy,,,,2027-06-30,Active,,CF,2025-09-12,1,1,/player/pietro-iemmello-33669/,,EUR
+Francesco Salvemini,Benevento,F,29,Italy,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/francesco-salvemini-35333/,,EUR
+Filippo Delli Carri,Sampdoria,D,27,Italy,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/filippo-delli-carri-36283/,,EUR
+Cristian Căuz,Empoli,D,30,Italy,,,,2028-06-30,Active,,CB,2026-08-13,1,1,/player/cristian-cauz-35292/,,EUR
+Giacomo Faticanti,Avellino,M,22,Italy,,,,2027-06-30,Loan,,DM,2026-07-10,1,1,/player/giacomo-faticanti-38199/,,EUR
+Andrea Oliveri,Ascoli,M,23,Italy,,,,2027-06-30,Loan,,RM,2026-07-22,1,1,/player/andrea-oliveri-37635/,,EUR
+Alessandro Bianco,Modena,M,23,Italy,,,,2029-06-30,Active,,CM,2026-07-21,1,1,/player/alessandro-bianco-37530/,,EUR
+Tommaso Milanese,Ascoli,M,24,Italy,,,,2029-06-30,Active,,CM,2026-02-02,1,1,/player/tommaso-milanese-37468/,,EUR
+Christian Kouan,Benevento,M,26,Cote d'Ivoire,,,,2028-06-30,Active,,CM,2026-02-02,1,1,/player/christian-kouan-36514/,,EUR
+Cristian Shpendi,Cesena,F,23,Albania,,,,2028-06-30,Active,,CF,2024-12-04,1,1,/player/cristian-shpendi-37760/,,EUR
+Antonio Di Nardo,Juve Stabia,F,27,Italy,,,,2029-06-30,Active,,CF,2026-08-27,1,1,/player/antonio-di-nardo-36068/,,EUR
+Emil Bohinen,Cesena,M,27,Norway,,,,2027-06-30,Loan,,DM,2026-08-30,1,1,/player/emil-bohinen-36231/,,EUR
+Claudio Gomes,Palermo,M,26,France,,,,2027-06-30,Active,,DM,2023-06-07,1,1,/player/claudio-gomes-36730/,,EUR
+Arturo Calabresi,Pisa,D,30,Italy,,,,2027-06-30,Active,,CB,2025-02-13,1,1,/player/arturo-calabresi-35141/,,EUR
+Kevin Zeroli,Sudtirol,M,21,Italy,,,,2027-06-30,Loan,,CM,2026-09-01,1,1,/player/kevin-zeroli-38363/,,EUR
+Tomas Suslov,Hellas Verona,F,24,Slovakia,,,,2028-06-30,Active,,AM,2024-01-31,1,1,/player/tomas-suslov-37414/,,EUR
+Mirko Pigliacelli,Catanzaro,GK,33,Italy,,,,2027-06-30,Active,,GK,2025-09-12,1,1,/player/mirko-pigliacelli-34150/,,EUR
+Samuele Massolo,Sampdoria,GK,30,Italy,,,,2028-06-30,Active,,GK,2026-09-01,1,1,/player/samuele-massolo-35189/,,EUR
+Giuseppe Cuomo,Vicenza,D,28,Italy,,,,2028-06-30,Active,,CB,2026-06-17,1,1,/player/giuseppe-cuomo-35828/,,EUR
+Simone Romagnoli,Empoli,D,36,Italy,,,,2027-06-30,Active,,CB,2026-08-04,1,1,/player/simone-romagnoli-32913/,,EUR
+Andrias Edmundsson,Hellas Verona,D,25,Faroe Islands,,,,2029-06-30,Active,,CB,2026-02-02,1,1,/player/andrias-edmundsson-36878/,,EUR
+Dailon Livramento,Hellas Verona,F,25,Cape Verde,,,,2028-06-30,Active,,CF,2024-07-24,1,1,/player/dailon-livramento-37015/,,EUR
+Alessandro Sersanti,Modena,M,24,Italy,,,,2029-06-30,Active,,CM,2026-07-01,1,1,/player/alessandro-sersanti-37303/,,EUR
+Leorat Bega,Hellas Verona,M,23,Switzerland,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/leorat-bega-37820/,,EUR
+Martin Frese,Hellas Verona,D,28,Denmark,,,,2027-06-30,Active,,LB,2024-07-10,1,1,/player/martin-frese-35799/,,EUR
+Simone Trimboli,Mantova,M,24,Italy,,,,2029-06-30,Active,,CM,2026-09-30,1,1,/player/simone-trimboli-37365/,,EUR
+Rareș Ilie,Mantova,F,23,Romania,,,,2029-06-30,Active,,AM,2026-07-28,1,1,/player/rares-ilie-37730/,,EUR
+Simone Perilli,Hellas Verona,GK,31,Italy,,,,2027-06-30,Active,,GK,2024-06-11,1,1,/player/simone-perilli-34706/,,EUR
+Fahem Benaïssa,Mantova,D,24,France,,,,2030-06-30,Active,,LB,2026-07-01,1,1,/player/fahem-benaissa-37375/,,EUR
+Davide Bettella,Juve Stabia,D,26,Italy,,,,2028-06-30,Active,,CB,2026-08-14,1,1,/player/davide-bettella-36623/,,EUR
+Alessio Castellini,Mantova,D,23,Italy,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/alessio-castellini-37712/,,EUR
+Pietro Boer,Juve Stabia,GK,24,Italy,,,,2028-06-30,Active,,GK,2026-09-11,1,1,/player/pietro-boer-37388/,,EUR
+Nicola Pietrangeli,Juve Stabia,D,26,Italy,,,,2029-06-30,Active,,CB,2026-08-20,1,1,/player/nicola-pietrangeli-36726/,,EUR
+Nermin Karić,Juve Stabia,M,27,Sweden,,,,2029-06-30,Active,,CM,2026-08-19,1,1,/player/nermin-karic-36364/,,EUR
+Marco Bellich,Juve Stabia,D,27,Italy,,,,2029-06-30,Active,,CB,2026-08-07,1,1,/player/marco-bellich-36285/,,EUR
+Leonardo Candellone,Juve Stabia,F,28,Italy,,,,2027-06-30,Active,,CF,2025-07-10,1,1,/player/leonardo-candellone-35688/,,EUR
+Gabriele Moncini,Vicenza,F,30,Italy,,,,2028-06-30,Active,,CF,2026-07-03,1,1,/player/gabriele-moncini-35181/,,EUR
+Dimitrios Sounas,Avellino,M,32,Greece,,,,2028-06-30,Active,,DM,2024-07-18,1,1,/player/dimitrios-sounas-34558/,,EUR
+Filippo Missori,Avellino,D,22,Italy,,,,2027-06-30,Loan,,RB,2026-08-31,1,1,/player/filippo-missori-38070/,,EUR
+Lorenco Simic,Avellino,D,30,Croatia,,,,2027-06-30,Active,,CB,2025-07-14,1,1,/player/lorenco-simic-35261/,,EUR
+Andrea Papetti,Vicenza,D,24,Italy,,,,2027-06-30,Active,,CB,2026-09-01,1,1,/player/andrea-papetti-37440/,,EUR
+Alessandro Bellemo,Vicenza,M,31,Italy,,,,2027-06-30,Active,,CM,2026-09-01,1,1,/player/alessandro-bellemo-34918/,,EUR
+Vasco Lopes,Sudtirol,F,27,Cape Verde,,,,2029-09-30,Active,,RW,2026-07-15,1,1,/player/vasco-lopes-36405/,,EUR
+Marco Sala,Avellino,D,27,Italy,,,,2028-06-30,Active,,LB,2026-01-02,1,1,/player/marco-sala-36315/,,EUR
+Michele Besaggio,Avellino,M,24,Italy,,,,2028-06-30,Active,,CM,2025-07-18,1,1,/player/michele-besaggio-37374/,,EUR
+Patrick Enrici,Avellino,D,25,Italy,,,,2029-06-30,Active,,CB,2026-07-07,1,1,/player/patrick-enrici-37013/,,EUR
+Raffaele Russo,Avellino,F,27,Italy,,,,2030-06-30,Active,,LW,2026-07-09,1,1,/player/raffaele-russo-36216/,,EUR
+Luca Vignali,Virtus Entella,M,30,Italy,,,,2028-06-30,Active,,RM,2026-08-24,1,1,/player/luca-vignali-35075/,,EUR
+Antonis Siatounis,Benevento,M,24,Greece,,,,2029-06-30,Active,,CM,2026-07-03,1,1,/player/antonis-siatounis-37494/,,EUR
+Simone Tronchin,Sudtirol,M,23,Italy,,,,2028-06-30,Active,,CM,2025-07-16,1,1,/player/simone-tronchin-37546/,,EUR
+Giacomo Ricci,Benevento,D,30,Italy,,,,2028-06-30,Active,,LB,2025-07-25,1,1,/player/giacomo-ricci-35310/,,EUR
+Luigi Cherubini,Benevento,F,22,Italy,,,,2027-06-30,Loan,,LW,2026-08-18,1,1,/player/luigi-cherubini-38001/,,EUR
+Alessandro Di Pardo,Sampdoria,D,27,Italy,,,,2029-06-30,Active,,RB,2026-01-29,1,1,/player/alessandro-di-pardo-36359/,,EUR
+Simone Davi,Sudtirol,D,26,Italy,,,,2027-06-30,Active,,LB,2024-08-13,1,1,/player/simone-davi-36419/,,EUR
+Jonas Rouhi,Carrarese,D,22,Sweden,,,,2027-06-30,Loan,,LB,2026-07-30,1,1,/player/jonas-rouhi-37993/,,EUR
+Mateus Lusuardi,Pisa,D,22,Brazil,,,,2029-06-30,Active,,CB,2025-07-01,1,1,/player/mateus-lusuardi-37994/,,EUR
+Matthias Braunöder,Carrarese,M,24,Austria,,,,2028-06-30,Active,,CM,2026-09-01,1,1,/player/matthias-braunoder-37342/,,EUR
+Leonardo Loria,Pisa,GK,27,Italy,,,,2027-06-30,Active,,GK,2020-09-01,1,1,/player/leonardo-loria-36247/,,EUR
+Pietro Cianci,Arezzo,F,30,Italy,,,,2028-06-30,Active,,CF,2025-08-04,1,1,/player/pietro-cianci-35097/,,EUR
+Marco Varnier,Sudtirol,D,28,Italy,,,,2027-06-30,Active,,CB,2026-07-02,1,1,/player/marco-varnier-35954/,,EUR
+Marco D'Alessandro,Catanzaro,F,35,Italy,,,,2028-06-30,Active,,RW,2025-07-30,1,1,/player/marco-d-alessandro-33286/,,EUR
+Andrea Franzoni,Virtus Entella,F,29,Italy,,,,2029-06-30,Active,,AM,2026-09-08,1,1,/player/andrea-franzoni-35513/,,EUR
+Mehdi Dorval,Catanzaro,D,25,Algeria,,,,2029-06-30,Active,,LB,2026-08-13,1,1,/player/mehdi-dorval-36931/,,EUR
+Leonardo Benedetti,Virtus Entella,M,26,Italy,,,,2028-06-30,Active,,CM,2026-01-29,1,1,/player/leonardo-benedetti-36683/,,EUR
+Gabriele Gori,Ascoli,F,27,Italy,,,,2029-06-30,Active,,CF,2026-02-02,1,1,/player/gabriele-gori-36204/,,EUR
+Alessandro Arena,Arezzo,F,26,Italy,,,,2027-06-30,Active,,RW,2026-07-01,1,1,/player/alessandro-arena-36741/,,EUR
+Andrea Giorgini,Sudtirol,D,24,Italy,,,,2030-06-30,Active,,CB,2026-08-16,1,1,/player/andrea-giorgini-37368/,,EUR
+Dominic Vavassori,Palermo,F,20,Italy,,,,2027-06-30,Loan,,SS,2026-08-01,1,1,/player/dominic-vavassori-38695/,,EUR
+Gianluca Frabotta,Cesena,D,27,Italy,,,,2029-06-30,Active,,LB,2025-11-21,1,1,/player/gianluca-frabotta-36335/,,EUR
+Alvin Okoro,Sudtirol,F,21,Italy,,,,2027-06-30,Loan,,CF,2026-08-29,1,1,/player/alvin-okoro-38437/,,EUR
+Jonathan Klinsmann,Cesena,GK,29,United States,,,,2028-06-30,Active,,GK,2026-01-15,1,1,/player/jonathan-klinsmann-35528/,,EUR
+Luca D'Andrea,Cesena,F,21,Italy,,,,2027-06-30,Loan,,RW,2026-08-18,1,1,/player/luca-d-andrea-38236/,,EUR
+Alessandro Gabrielloni,Palermo,F,32,Italy,,,,2027-06-30,Loan,,CF,2026-08-29,1,1,/player/alessandro-gabrielloni-34525/,,EUR
+Filippo De Col,Arezzo,D,32,Italy,,,,2027-06-30,Active,,RB,2025-07-15,1,1,/player/filippo-de-col-34270/,,EUR
+Mattia Bortolussi,Padova,F,30,Italy,,,,2028-06-30,Active,,CF,2023-01-26,1,1,/player/mattia-bortolussi-35187/,,EUR
+Alessandro Plizzari,Sudtirol,GK,26,Italy,,,,2027-06-30,Loan,,GK,2026-07-10,1,1,/player/alessandro-plizzari-36597/,,EUR
+Luca Zanimacchia,Padova,F,28,Italy,,,,2029-06-30,Active,,RW,2026-07-07,1,1,/player/luca-zanimacchia-35995/,,EUR
+Luca Moro,Padova,F,25,Italy,,,,2029-06-30,Active,,CF,2026-08-21,1,1,/player/luca-moro-36916/,,EUR
+Riccardo Pagano,Cesena,M,21,Italy,,,,2029-06-30,Active,,CM,2026-07-29,1,1,/player/riccardo-pagano-38319/,,EUR
+Andrea Fulignati,Cremonese,GK,31,Italy,,,,2028-06-30,Active,,GK,2026-07-10,1,1,/player/andrea-fulignati-34638/,,EUR
+Matteo Brunori,Ascoli,F,31,Italy,,,,2027-06-30,Loan,,CF,2026-08-26,1,1,/player/matteo-brunori-34639/,,EUR
+Alessandro Capelli,Padova,M,29,Italy,,,,2029-06-30,Active,,RM,2026-07-10,1,1,/player/alessandro-capelli-35540/,,EUR
+Filippo Distefano,Empoli,F,23,Italy,,,,2029-06-30,Active,,SS,2026-07-21,1,1,/player/filippo-distefano-37861/,,EUR
+Pietro Saio,Benevento,D,23,Italy,,,,2028-06-30,Active,,CB,2025-07-03,1,1,/player/pietro-saio-37837/,,EUR
+Mattia Maita,Benevento,M,32,Italy,,,,2029-06-30,Active,,CM,2026-04-06,1,1,/player/mattia-maita-34544/,,EUR
+Christian Dalle Mura,Benevento,D,24,Italy,,,,2029-06-30,Active,,CB,2026-07-24,1,1,/player/christian-dalle-mura-37289/,,EUR
+Simone Canestrelli,Pisa,D,25,Italy,,,,2028-06-30,Active,,CB,2025-02-13,1,1,/player/simone-canestrelli-36780/,,EUR
+Samuele Perisan,Empoli,GK,29,Italy,,,,2027-06-30,Active,,GK,2022-07-01,1,1,/player/samuele-perisan-35663/,,EUR
+Raffaele Celia,Benevento,D,27,Italy,,,,2027-06-30,Active,,LB,2026-02-02,1,1,/player/raffaele-celia-36223/,,EUR
+Simone D'Uffizi,Ascoli,F,21,Italy,,,,2030-06-30,Active,,LW,2026-07-21,1,1,/player/simone-d-uffizi-38245/,,EUR
+Lorenzo Carissoni,Padova,D,29,Italy,,,,2029-06-30,Active,,RB,2026-07-27,1,1,/player/lorenzo-carissoni-35468/,,EUR
+Mattia Finotto,Carrarese,F,33,Italy,,,,2027-06-30,Active,,CF,2025-07-23,1,1,/player/mattia-finotto-33966/,,EUR
+Gonçalo Esteves,Carrarese,D,22,Portugal,,,,2027-06-30,Loan,,RB,2026-08-28,1,1,/player/goncalo-esteves-38044/,,EUR
+Filippo Oliana,Carrarese,D,27,Italy,,,,2029-06-30,Active,,CB,2026-08-14,1,1,/player/filippo-oliana-36341/,,EUR
+Bjarki Steinn Bjarkason,Sudtirol,M,26,Iceland,,,,2029-06-30,Active,,LM,2026-08-07,1,1,/player/bjarki-steinn-bjarkason-36657/,,EUR
+Bryant Nieling,Modena,D,23,Netherlands,,,,2028-06-30,Active,,CB,2025-07-07,1,1,/player/bryant-nieling-37560/,,EUR
+Alessandro Nunziante,Arezzo,GK,19,Italy,,,,2027-06-30,Loan,,GK,2026-07-01,1,1,/player/alessandro-nunziante-39155/,,EUR
+Andrea Cagnano,Arezzo,D,28,Italy,,,,2028-06-30,Active,,LB,2026-07-29,1,1,/player/andrea-cagnano-35963/,,EUR
+Andrea Seculin,Arezzo,GK,36,Italy,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/andrea-seculin-33068/,,EUR
+Eklu Shaka Mawuli,Arezzo,M,28,Ghana,,,,2028-06-30,Active,,CM,2025-09-24,1,1,/player/eklu-shaka-mawuli-35931/,,EUR
+Emiliano Pattarello,Arezzo,F,27,Italy,,,,2029-06-30,Active,,RW,2025-07-22,1,1,/player/emiliano-pattarello-36371/,,EUR
+Marco Olivieri,Arezzo,F,27,Italy,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/marco-olivieri-36341/,,EUR
+Matteo Gilli,Arezzo,D,29,Italy,,,,2029-06-30,Active,,CB,2026-08-17,1,1,/player/matteo-gilli-35492/,,EUR
+Mauro Coppolaro,Arezzo,D,29,Italy,,,,2028-06-30,Active,,CB,2026-09-28,1,1,/player/mauro-coppolaro-35499/,,EUR
+Abdoul Guiebre,Ascoli,D,29,Burkina Faso,,,,2028-06-30,Active,,LB,2025-07-15,1,1,/player/abdoul-guiebre-35628/,,EUR
+Federico Gattoni,Ascoli,D,27,Argentina,,,,2027-06-30,Active,,CB,2026-08-12,1,1,/player/federico-gattoni-36207/,,EUR
+Gennaro Acampora,Ascoli,M,32,Italy,,,,2028-06-30,Active,,CM,2026-07-13,1,1,/player/gennaro-acampora-34422/,,EUR
+Giovanni Corradini,Ascoli,M,23,Italy,,,,2027-06-30,Active,,DM,2025-08-28,1,1,/player/giovanni-corradini-37572/,,EUR
+Marcos Curado,Ascoli,D,31,Argentina,,,,2027-06-30,Active,,CB,2025-07-04,1,1,/player/marcos-curado-34828/,,EUR
+Samuele Damiani,Ascoli,M,28,Italy,,,,2028-06-30,Active,,DM,2026-08-06,1,1,/player/samuele-damiani-35825/,,EUR
+Sergiu Perciun,Ascoli,F,20,Moldova,,,,2027-06-30,Loan,,AM,2026-07-09,1,1,/player/sergiu-perciun-38830/,,EUR
+Antony Iannarilli,Avellino,GK,35,Italy,,,,2028-06-30,Active,,GK,2026-07-10,1,1,/player/antony-iannarilli-33225/,,EUR
+Brando Moruzzi,Avellino,D,22,Italy,,,,2027-06-30,Loan,,LB,2026-07-10,1,1,/player/brando-moruzzi-38188/,,EUR
+Luca Di Maggio,Avellino,M,21,Italy,,,,2030-06-30,Active,,CM,2026-07-14,1,1,/player/luca-di-maggio-38442/,,EUR
+Luca Palmiero,Avellino,M,30,Italy,,,,2028-06-30,Active,,DM,2025-07-08,1,1,/player/luca-palmiero-35186/,,EUR
+Luca Pandolfi,Avellino,F,28,Italy,,,,2029-06-30,Active,,CF,2026-02-02,1,1,/player/luca-pandolfi-35868/,,EUR
+Thomas Berenbruch,Avellino,M,21,Italy,,,,2027-06-30,Loan,,CM,2026-08-17,1,1,/player/thomas-berenbruch-38503/,,EUR
+Davide Lamesta,Benevento,F,26,Italy,,,,2027-06-30,Active,,RW,2024-07-06,1,1,/player/davide-lamesta-36635/,,EUR
+Edoardo Pierozzi,Benevento,D,24,Italy,,,,2028-06-30,Active,,RB,2025-07-03,1,1,/player/edoardo-pierozzi-37146/,,EUR
+Fabio Abiuso,Carrarese,F,23,Italy,,,,2029-06-30,Active,,CF,2025-08-14,1,1,/player/fabio-abiuso-37654/,,EUR
+Fabio Andrea Ruggeri,Carrarese,D,21,Italy,,,,2028-06-30,Active,,CB,2025-08-13,1,1,/player/fabio-andrea-ruggeri-38334/,,EUR
+Jacopo Martini,Carrarese,M,21,Italy,,,,2029-06-30,Active,,CM,2026-08-27,1,1,/player/jacopo-martini-38349/,,EUR
+Emanuele Pecorino,Catanzaro,F,25,Italy,,,,2030-06-30,Active,,CF,2026-08-20,1,1,/player/emanuele-pecorino-37087/,,EUR
+Gabriele Alesi,Catanzaro,F,22,Italy,,,,2028-06-30,Active,,AM,2025-07-03,1,1,/player/gabriele-alesi-38014/,,EUR
+Marco Imperiale,Catanzaro,D,27,Italy,,,,2029-06-30,Active,,CB,2026-08-28,1,1,/player/marco-imperiale-36281/,,EUR
+Marco Ruggero,Catanzaro,D,26,Italy,,,,2027-06-30,Loan,,CB,2026-08-01,1,1,/player/marco-ruggero-36678/,,EUR
+Matias Antonini,Catanzaro,D,28,Brazil,,,,2027-06-30,Active,,CB,2024-01-21,1,1,/player/matias-antonini-35894/,,EUR
+Nicola Mosti,Catanzaro,F,28,Italy,,,,2029-06-30,Active,,AM,2026-08-12,1,1,/player/nicola-mosti-35833/,,EUR
+Samuel Giovane,Catanzaro,M,23,Italy,,,,2029-06-30,Active,,CM,2026-08-20,1,1,/player/samuel-giovane-37708/,,EUR
+Simone Pafundi,Catanzaro,F,20,Italy,,,,2027-06-30,Loan,,AM,2026-07-31,1,1,/player/simone-pafundi-38790/,,EUR
+Alessandro Debenedetti,Cesena,F,22,Italy,,,,2027-06-30,Loan,,CF,2026-08-04,1,1,/player/alessandro-debenedetti-37887/,,EUR
+Alessandro Siano,Cesena,GK,25,Italy,,,,2029-06-30,Active,,GK,2026-09-04,1,1,/player/alessandro-siano-37009/,,EUR
+Dimitri Bisoli,Cesena,M,32,Italy,,,,2028-06-30,Active,,CM,2025-07-09,1,1,/player/dimitri-bisoli-34418/,,EUR
+Jacopo Gelli,Cesena,D,25,Italy,,,,2027-06-30,Loan,,CB,2026-08-20,1,1,/player/jacopo-gelli-37022/,,EUR
+Mark Natta,Cesena,D,23,Australia,,,,2028-06-30,Active,,CB,2026-07-11,1,1,/player/mark-natta-37588/,,EUR
+Matteo Guidi,Cesena,M,23,Italy,,,,2030-06-30,Active,,DM,2026-10-28,1,1,/player/matteo-guidi-37805/,,EUR
+Mihajlo Ilić,Cesena,D,23,Serbia,,,,2027-06-30,Loan,,CB,2026-08-14,1,1,/player/mihajlo-ilic-37776/,,EUR
+Xavello Druiventak,Cesena,F,22,Netherlands,,,,2028-06-30,Active,,RW,2026-07-24,1,1,/player/xavello-druiventak-38110/,,EUR
+Adrian Lickūnas,Cremonese,F,20,Lithuania,,,,2031-06-30,Active,,RW,2026-10-29,1,1,/player/adrian-lickunas-38804/,,EUR
+David Stückler,Cremonese,F,21,Denmark,,,,2030-06-30,Active,,CF,2026-07-13,1,1,/player/david-stuckler-38267/,,EUR
+Duccio Degli Innocenti,Empoli,M,23,Italy,,,,2028-06-30,Active,,DM,2025-09-03,1,1,/player/duccio-degli-innocenti-37739/,,EUR
+Edoardo Saporiti,Empoli,F,24,Italy,,,,2028-06-30,Active,,AM,2025-07-01,1,1,/player/edoardo-saporiti-37151/,,EUR
+Joseph Ceesay,Empoli,M,28,The Gambia,,,,2027-06-30,Active,,RM,2025-07-16,1,1,/player/joseph-ceesay-35949/,,EUR
+Luca Belardinelli,Empoli,M,25,Italy,,,,2027-06-30,Active,,CM,2021-07-01,1,1,/player/luca-belardinelli-36964/,,EUR
+Marco Curto,Empoli,D,27,Italy,,,,2028-06-30,Active,,CB,2025-07-25,1,1,/player/marco-curto-36165/,,EUR
+Niccolò Corrado,Empoli,D,26,Italy,,,,2027-06-30,Loan,,LB,2026-08-26,1,1,/player/niccolo-corrado-36604/,,EUR
+Mattia Compagnon,Hellas Verona,M,24,Italy,,,,2027-06-30,Loan,,RM,2026-07-29,1,1,/player/mattia-compagnon-37201/,,EUR
+Seid Korac,Hellas Verona,D,24,Luxembourg,,,,2027-06-30,Loan,,CB,2026-07-11,1,1,/player/seid-korac-37184/,,EUR
+Tobias Slotsager,Hellas Verona,D,20,Denmark,,,,2028-06-30,Active,,CB,2025-02-03,1,1,/player/tobias-slotsager-38718/,,EUR
+Fabio Maistro,Juve Stabia,M,28,Italy,,,,2028-06-30,Active,,CM,2026-08-18,1,1,/player/fabio-maistro-35890/,,EUR
+Giuseppe Sibilli,Juve Stabia,F,30,Italy,,,,2029-06-30,Active,,AM,2026-08-31,1,1,/player/giuseppe-sibilli-35284/,,EUR
+Kevin Piscopo,Juve Stabia,F,28,Italy,,,,2027-06-30,Active,,AM,2024-12-12,1,1,/player/kevin-piscopo-35832/,,EUR
+Tommaso Maggioni,Juve Stabia,D,25,Italy,,,,2028-06-30,Active,,RB,2026-08-04,1,1,/player/tommaso-maggioni-37125/,,EUR
+Flavio Paoletti,Mantova,M,23,Italy,,,,2028-06-30,Active,,CM,2025-01-26,1,1,/player/flavio-paoletti-37637/,,EUR
+Francesco Ruocco,Mantova,F,25,Italy,,,,2029-06-30,Active,,AM,2026-10-03,1,1,/player/francesco-ruocco-36973/,,EUR
+Luca Gemello,Mantova,GK,26,Italy,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/luca-gemello-36710/,,EUR
+Matteo Spinaccè,Mantova,F,20,Italy,,,,2027-06-30,Loan,,CF,2026-07-13,1,1,/player/matteo-spinacce-38911/,,EUR
+Stefano Cella,Mantova,D,25,Italy,,,,2029-06-30,Active,,CB,2026-05-27,1,1,/player/stefano-cella-37000/,,EUR
+Daniele Montevago,Modena,F,23,Italy,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/daniele-montevago-37698/,,EUR
+Alessandro Dellavalle,Padova,D,22,Italy,,,,2027-06-30,Loan,,CB,2026-07-30,1,1,/player/alessandro-dellavalle-38118/,,EUR
+Alessandro Sorrentino,Padova,GK,24,Italy,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/alessandro-sorrentino-37349/,,EUR
+Christian Pastina,Padova,D,25,Italy,,,,2029-06-30,Active,,CB,2026-08-12,1,1,/player/christian-pastina-36937/,,EUR
+Cristian Buonaiuto,Padova,F,33,Italy,,,,2027-06-30,Active,,LW,2025-02-01,1,1,/player/cristian-buonaiuto-33967/,,EUR
+Filippo Sgarbi,Padova,D,28,Italy,,,,2027-06-30,Active,,CB,2025-08-19,1,1,/player/filippo-sgarbi-35793/,,EUR
+Gabriele Artistico,Padova,F,24,Italy,,,,2030-06-30,Active,,CF,2026-08-27,1,1,/player/gabriele-artistico-37451/,,EUR
+Nicolas Galazzi,Padova,F,25,Italy,,,,2027-06-30,Loan,,AM,2026-09-01,1,1,/player/nicolas-galazzi-36878/,,EUR
+Pietro Fusi,Padova,M,28,Italy,,,,2029-06-30,Active,,CM,2026-08-12,1,1,/player/pietro-fusi-35816/,,EUR
+Mattia Fortin,Palermo,GK,23,Italy,,,,2027-06-30,Loan,,GK,2026-07-18,1,1,/player/mattia-fortin-37810/,,EUR
+Niccolò Pierozzi,Palermo,D,24,Italy,,,,2028-06-30,Active,,RB,2024-07-25,1,1,/player/niccolo-pierozzi-37146/,,EUR
+Andrea Primasso,Pisa,D,20,Italy,,,,2027-06-30,Active,,CB,2024-07-08,1,1,/player/andrea-primasso-38635/,,EUR
+Antonio Caracciolo,Pisa,D,36,Italy,,,,2027-06-30,Active,,CB,2026-06-29,1,1,/player/antonio-caracciolo-33054/,,EUR
+Daniel Denoon,Pisa,D,22,Switzerland,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/daniel-denoon-38014/,,EUR
+Elia Giani,Pisa,F,25,Italy,,,,2027-06-30,Active,,CF,2019-07-31,1,1,/player/elia-giani-36880/,,EUR
+Francesco Coppola,Pisa,D,21,Italy,,,,2029-06-30,Active,,CB,2025-06-27,1,1,/player/francesco-coppola-38453/,,EUR
+Samuele Angori,Pisa,M,22,Italy,,,,2027-06-30,Active,,LM,2024-08-02,1,1,/player/samuele-angori-37901/,,EUR
+Francesco Conti,Sampdoria,M,21,Italy,,,,2030-06-30,Active,,CM,2026-01-28,1,1,/player/francesco-conti-38283/,,EUR
+Nikola Sekulov,Sampdoria,F,24,Italy,,,,2028-06-30,Active,,AM,2025-07-01,1,1,/player/nikola-sekulov-37305/,,EUR
+Niklas Pyyhtiä,Sudtirol,M,22,Finland,,,,2027-06-30,Loan,,CM,2026-07-16,1,1,/player/niklas-pyyhtia-37889/,,EUR
+Rareș Burnete,Sudtirol,F,22,Romania,,,,2027-06-30,Loan,,CF,2026-07-30,1,1,/player/rares-burnete-38017/,,EUR
+Riccardo Stivanello,Sudtirol,D,22,Italy,,,,2027-06-30,Loan,,CB,2026-07-16,1,1,/player/riccardo-stivanello-38101/,,EUR
+Alessandro Pietrelli,Vicenza,M,23,Italy,,,,2027-06-30,Loan,,RM,2026-07-08,1,1,/player/alessandro-pietrelli-37626/,,EUR
+Claudio Morra,Vicenza,F,31,Italy,,,,2028-06-30,Active,,CF,2026-06-09,1,1,/player/claudio-morra-34721/,,EUR
+Filippo Costa,Vicenza,D,31,Italy,,,,2028-06-30,Active,,LB,2026-06-12,1,1,/player/filippo-costa-34840/,,EUR
+Frank Tsadjout,Vicenza,F,27,Italy,,,,2028-06-30,Active,,CF,2026-07-15,1,1,/player/frank-tsadjout-36369/,,EUR
+Mattia Valoti,Vicenza,M,32,Italy,,,,2028-06-30,Active,,CM,2026-07-23,1,1,/player/mattia-valoti-34218/,,EUR
+Maxime Leverbe,Vicenza,D,29,France,,,,2027-06-30,Active,,CB,2024-08-20,1,1,/player/maxime-leverbe-35476/,,EUR
+Nicolò Brighenti,Vicenza,D,37,Italy,,,,2028-06-30,Active,,CB,2026-07-11,1,1,/player/nicolo-brighenti-32721/,,EUR
+Riccardo Gagno,Vicenza,GK,29,Italy,,,,2028-06-30,Active,,GK,2026-07-04,1,1,/player/riccardo-gagno-35637/,,EUR
+Silvio Merkaj,Vicenza,F,28,Albania,,,,2029-06-30,Active,,CF,2026-09-01,1,1,/player/silvio-merkaj-35768/,,EUR
+Giacomo Corona,Virtus Entella,F,22,Italy,,,,2027-06-30,Loan,,CF,2026-07-14,1,1,/player/giacomo-corona-38041/,,EUR
+Ivan Marconi,Virtus Entella,D,36,Italy,,,,2028-06-30,Active,,CB,2026-06-24,1,1,/player/ivan-marconi-32806/,,EUR
+Luca Parodi,Virtus Entella,D,31,Italy,,,,2028-06-30,Active,,CB,2026-06-12,1,1,/player/luca-parodi-34795/,,EUR
+Luigi Cuppone,Virtus Entella,F,29,Italy,,,,2027-06-30,Active,,CF,2026-01-13,1,1,/player/luigi-cuppone-35648/,,EUR
+Niccolò Squizzato,Virtus Entella,M,24,Italy,,,,2027-06-30,Active,,DM,2026-01-06,1,1,/player/niccolo-squizzato-37263/,,EUR
+Stefano Di Mario,Virtus Entella,M,21,Italy,,,,2030-06-30,Active,,LM,2026-08-25,1,1,/player/stefano-di-mario-38277/,,EUR
+Nicolás Schiavi,Carrarese,M,31,Argentina,,,,2027-06-30,Active,,DM,2024-07-12,1,1,/player/nicolas-schiavi-34731/,,EUR
+Nicolò Buso,Catanzaro,F,26,Italy,,,,2028-06-30,Active,,SS,2025-07-01,1,1,/player/nicolo-buso-36557/,,EUR
+Jean-Pierre Longonda,Mantova,M,24,Belgium,,,,2027-06-30,Loan,,DM,2026-08-12,1,1,/player/jean-pierre-longonda-37296/,,EUR
+Stênio,Modena,F,23,Brazil,,,,2029-06-30,Active,,RW,2026-07-14,1,1,/player/stenio-37716/,,EUR
+Matteo Francesconi,Cesena,M,22,Italy,,,,2028-06-30,Active,,CM,2025-02-26,1,1,/player/matteo-francesconi-38028/,,EUR
+Yuri Rocchetti,Cremonese,D,23,Italy,,,,2027-06-30,Active,,LB,2023-09-01,1,1,/player/yuri-rocchetti-37787/,,EUR
+Lorenzo Caferri,Vicenza,D,27,Italy,,,,2028-06-30,Active,,RB,2026-05-27,1,1,/player/lorenzo-caferri-36276/,,EUR
+Federico Artioli,Juve Stabia,M,25,Italy,,,,2029-06-30,Active,,DM,2026-08-13,1,1,/player/federico-artioli-37054/,,EUR
+Justin Kumi,Juve Stabia,M,22,Italy,,,,2027-06-30,Loan,,CM,2026-08-11,1,1,/player/justin-kumi-38184/,,EUR
+Manuel Ricciardi,Juve Stabia,D,26,Italy,,,,2028-06-30,Active,,RB,2026-07-01,1,1,/player/manuel-ricciardi-36633/,,EUR
+Elia Tantalocchi,Vicenza,GK,22,Italy,,,,2028-06-30,Active,,GK,2026-08-28,1,1,/player/elia-tantalocchi-38168/,,EUR
+Riccardo Turicchia,Virtus Entella,M,23,Italy,,,,2027-06-30,Active,,LM,2026-01-13,1,1,/player/riccardo-turicchia-37657/,,EUR
+Semuel Pizzignacco,Carrarese,GK,25,Italy,,,,2027-06-30,Loan,,GK,2026-08-28,1,1,/player/semuel-pizzignacco-37135/,,EUR
+Marco Carraro,Vicenza,M,28,Italy,,,,2028-06-30,Active,,DM,2026-06-16,1,1,/player/marco-carraro-35804/,,EUR
+Karim Zedadka,Empoli,M,26,Algeria,,,,2027-06-30,Loan,,LM,2026-08-14,1,1,/player/karim-zedadka-36686/,,EUR
+Manuel Gasparini,Mantova,GK,24,Italy,,,,2027-06-30,Active,,GK,2026-08-06,1,1,/player/manuel-gasparini-37395/,,EUR
+Mattia Viviani,Arezzo,M,25,Italy,,,,2028-06-30,Active,,DM,2026-02-23,1,1,/player/mattia-viviani-36773/,,EUR
+Hamza El Kaouakibi,Sudtirol,D,28,Morocco,,,,2028-06-30,Active,,RB,2025-12-04,1,1,/player/hamza-el-kaouakibi-35937/,,EUR
+Davide Veroli,Sudtirol,D,23,Italy,,,,2027-06-30,Loan,,CB,2026-07-31,1,1,/player/davide-veroli-37650/,,EUR
+Aljosa Vasic,Sudtirol,M,24,Serbia,,,,2027-06-30,Loan,,CM,2026-07-27,1,1,/player/aljosa-vasic-37367/,,EUR
+Jonathan Silva,Mantova,F,22,Brazil,,,,2027-06-30,Loan,,AM,2026-07-01,1,1,/player/jonathan-silva-38101/,,EUR
+Pietro Beruatto,Benevento,D,27,Italy,,,,2029-06-30,Active,,LB,2026-07-10,1,1,/player/pietro-beruatto-36150/,,EUR
+Camillo Tavernelli,Arezzo,F,27,Italy,,,,2028-06-30,Active,,LW,2025-05-22,1,1,/player/camillo-tavernelli-36351/,,EUR
+Sambaly Keïta,Mantova,M,25,France,,,,2029-06-30,Active,,CM,2026-07-08,1,1,/player/sambaly-keita-37130/,,EUR
+Nicolò Calabrese,Hellas Verona,D,21,Italy,,,,2027-06-30,Active,,CB,2025-08-11,1,1,/player/nicolo-calabrese-38307/,,EUR
+Matteo Egan,Empoli,M,18,Ireland,,,,2027-06-30,Active,,RM,2026-07-01,1,1,/player/matteo-egan-39405/,,EUR
+Lapo Deli,Empoli,M,20,Italy,,,,2027-06-30,Loan,,DM,2026-08-05,1,1,/player/lapo-deli-38832/,,EUR
+Jacopo Seghetti,Empoli,GK,21,Italy,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/jacopo-seghetti-38400/,,EUR
+Edoardo Biondini,Empoli,M,17,Italy,,,,2029-06-30,Active,,CM,2026-10-02,1,1,/player/edoardo-biondini-39814/,,EUR
+Bogdan Popov,Empoli,F,19,Ukraine,,,,2028-06-30,Active,,CF,2025-09-11,1,1,/player/bogdan-popov-39176/,,EUR
+Carlo Faedo,Padova,D,27,Italy,,,,2027-06-30,Active,,CB,2024-01-25,1,1,/player/carlo-faedo-36298/,,EUR
+Marco Dalla Vecchia,Cesena,M,21,Italy,,,,2027-06-30,Loan,,CM,2026-08-25,1,1,/player/marco-dalla-vecchia-38396/,,EUR
+Maat Daniel Caprini,Cesena,F,20,Italy,,,,2027-06-30,Loan,,LW,2026-07-14,1,1,/player/maat-daniel-caprini-38759/,,EUR
+Andrea Bozzolan,Palermo,D,22,Italy,,,,2027-06-30,Loan,,LB,2026-07-24,1,1,/player/andrea-bozzolan-38040/,,EUR
+Tommaso Corazza,Vicenza,M,22,Italy,,,,2027-06-30,Loan,,LM,2026-07-01,1,1,/player/tommaso-corazza-38167/,,EUR
+Andrea Tiritiello,Virtus Entella,D,31,Italy,,,,2028-06-30,Active,,CB,2026-07-16,1,1,/player/andrea-tiritiello-34786/,,EUR
+Bernat Guiu,Virtus Entella,F,25,Spain,,,,2028-06-30,Active,,CF,2025-01-16,1,1,/player/bernat-guiu-36789/,,EUR
+Tommaso Rubino,Carrarese,F,19,Italy,,,,2027-06-30,Loan,,AM,2026-07-10,1,1,/player/tommaso-rubino-39031/,,EUR
+Nicola Ravaglia,Carrarese,GK,37,Italy,,,,2027-06-30,Active,,GK,2026-09-01,1,1,/player/nicola-ravaglia-32489/,,EUR
+Niccolò Belloni,Carrarese,M,32,Italy,,,,2027-06-30,Active,,LM,2026-06-13,1,1,/player/niccolo-belloni-34525/,,EUR
+David Vujevic,Carrarese,D,19,Croatia,,,,2030-06-30,Active,,CB,2026-08-14,1,1,/player/david-vujevic-39010/,,EUR
+Mattia Mannini,Benevento,D,20,Italy,,,,2027-06-30,Loan,,RB,2026-09-01,1,1,/player/mattia-mannini-38906/,,EUR
+Karim Diop,Sampdoria,D,17,Italy,,,,2028-06-30,Active,,CB,2026-02-12,1,1,/player/karim-diop-40015/,,EUR
+Martin Palumbo,Avellino,F,24,Norway,,,,2028-06-30,Active,,AM,2025-07-01,1,1,/player/martin-palumbo-37320/,,EUR
+Dhirar Brik,Sudtirol,M,19,Tunisia,,,,2030-06-30,Active,,DM,2026-11-16,1,1,/player/dhirar-brik-39368/,,EUR
+Federico Davi,Sudtirol,D,24,Italy,,,,2028-06-30,Active,,RB,2025-10-10,1,1,/player/federico-davi-37348/,,EUR
+Paolo Vismara,Juve Stabia,GK,23,Italy,,,,2029-06-30,Active,,GK,2026-09-01,1,1,/player/paolo-vismara-37708/,,EUR
+Saná Fernandes,Juve Stabia,F,20,Portugal,,,,2027-06-30,Loan,,LW,2026-08-13,1,1,/player/sana-fernandes-38786/,,EUR
+Thomas Battistella,Juve Stabia,M,25,Italy,,,,2028-06-30,Active,,CM,2025-09-11,1,1,/player/thomas-battistella-37101/,,EUR
+Davide Buglio,Juve Stabia,M,28,Italy,,,,2027-06-30,Active,,CM,2024-07-03,1,1,/player/davide-buglio-35852/,,EUR
+Christian Pierobon,Juve Stabia,M,24,Italy,,,,2027-06-30,Active,,CM,2026-06-30,1,1,/player/christian-pierobon-37341/,,EUR
+Loris Zonta,Vicenza,M,29,Italy,,,,2028-06-30,Active,,CM,2026-06-25,1,1,/player/loris-zonta-35572/,,EUR
+Tommaso Del Lungo,Mantova,D,22,Italy,,,,2027-06-30,Active,,CB,2026-09-01,1,1,/player/tommaso-del-lungo-37946/,,EUR
+Davide De Battisti,Hellas Verona,D,20,Italy,,,,2027-06-30,Active,,LB,2026-07-01,1,1,/player/davide-de-battisti-38797/,,EUR
+Alessandro Seghetti,Padova,F,22,Italy,,,,2028-06-30,Active,,SS,2025-07-11,1,1,/player/alessandro-seghetti-37997/,,EUR
+Jacopo Frosali,Pisa,M,19,Italy,,,,2027-06-30,Active,,DM,2023-07-01,1,1,/player/jacopo-frosali-38989/,,EUR
+Lorenzo Romani,Carrarese,D,21,Italy,,,,2027-06-30,Loan,,CB,2026-07-10,1,1,/player/lorenzo-romani-38411/,,EUR
+Ismael Cajazzo,Mantova,F,22,Canada,,,,2029-06-30,Active,,RW,2026-07-13,1,1,/player/ismael-cajazzo-38017/,,EUR
+Noe Mael Tagne,Hellas Verona,D,18,France,,,,2027-06-30,Active,,CB,2026-07-01,1,1,/player/noe-mael-tagne-39668/,,EUR
+Federico Chinetti,Mantova,F,20,Italy,,,,2027-06-30,Loan,,RW,2026-07-04,1,1,/player/federico-chinetti-38660/,,EUR
+Bodin Tomasevic,Mantova,D,20,Montenegro,,,,2027-06-30,Loan,,CB,2026-07-01,1,1,/player/bodin-tomasevic-38849/,,EUR
+Kevin Varas,Padova,M,33,Ecuador,,,,2027-06-30,Active,,CM,2025-07-03,1,1,/player/kevin-varas-34115/,,EUR
+Diego Ronco,Modena,D,21,Italy,,,,2029-06-30,Active,,CB,2026-07-01,1,1,/player/diego-ronco-38281/,,EUR
+Eman Košpo,Mantova,D,19,Bosnia-Herzegovina,,,,2027-06-30,Loan,,CB,2026-08-30,1,1,/player/eman-kospo-39219/,,EUR
+Gabriele Indragoli,Empoli,D,22,Italy,,,,2027-06-30,Active,,CB,2020-09-01,1,1,/player/gabriele-indragoli-38037/,,EUR
+Samuele Righetti,Arezzo,D,24,Italy,,,,2028-06-30,Active,,LB,2025-05-29,1,1,/player/samuele-righetti-37174/,,EUR
+Filippo Vesentini,Mantova,M,23,Italy,,,,2029-06-30,Active,,CM,2026-07-14,1,1,/player/filippo-vesentini-37529/,,EUR
+Joris Manquant,Modena,F,20,France,,,,2029-06-30,Active,,CF,2026-07-01,1,1,/player/joris-manquant-38645/,,EUR
+Gian Marco Crespi,Ascoli,GK,25,Italy,,,,2027-06-30,Active,,GK,2026-07-23,1,1,/player/gian-marco-crespi-37070/,,EUR
+Kleis Bozhanaj,Modena,F,25,Albania,,,,2027-06-30,Active,,AM,2023-01-25,1,1,/player/kleis-bozhanaj-36951/,,EUR
+Alessandro Di Bitonto,Avellino,D,20,Italy,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/alessandro-di-bitonto-38633/,,EUR
+Jacopo Sassi,Avellino,GK,23,Italy,,,,2029-06-30,Active,,GK,2026-07-01,1,1,/player/jacopo-sassi-37826/,,EUR
+Sebastiano Di Paolo,Avellino,F,19,Italy,,,,2027-06-30,Loan,,RW,2026-08-26,1,1,/player/sebastiano-di-paolo-38999/,,EUR
+Angelo Talia,Benevento,M,23,Italy,,,,2027-06-30,Active,,CM,2023-07-11,1,1,/player/angelo-talia-37690/,,EUR
+Fellipe Jack,Cremonese,D,20,Italy,,,,2027-06-30,Loan,,CB,2026-07-14,1,1,/player/fellipe-jack-38729/,,EUR
+Matteo Piacentini,Cesena,D,27,Italy,,,,2027-06-30,Active,,CB,2025-11-06,1,1,/player/matteo-piacentini-36270/,,EUR
+Matteo Vescovi,Vicenza,D,21,Italy,,,,2029-06-30,Active,,CB,2026-11-03,1,1,/player/matteo-vescovi-38441/,,EUR
+Leonardo Consiglio,Modena,GK,20,Italy,,,,2029-06-30,Active,,GK,2026-07-02,1,1,/player/leonardo-consiglio-38935/,,EUR
+Thomas Sandon,Vicenza,D,23,Italy,,,,2029-06-30,Active,,CB,2026-07-04,1,1,/player/thomas-sandon-37813/,,EUR
+Ante Vukovic,Juve Stabia,GK,22,Croatia,,,,2027-06-30,Loan,,GK,2026-08-21,1,1,/player/ante-vukovic-38209/,,EUR
+Luca Bacchin,Modena,F,22,Italy,,,,2029-06-30,Active,,SS,2026-07-01,1,1,/player/luca-bacchin-37923/,,EUR
+Daniel Perin,Juve Stabia,M,19,Italy,,,,2029-06-30,Active,,CM,2026-09-22,1,1,/player/daniel-perin-39377/,,EUR
+Davide Bariti,Virtus Entella,M,34,Italy,,,,2028-06-30,Active,,RM,2026-06-26,1,1,/player/davide-bariti-33488/,,EUR
+Federico Del Frate,Virtus Entella,GK,30,Italy,,,,2028-06-30,Active,,GK,2026-07-03,1,1,/player/federico-del-frate-35054/,,EUR
+Luka Topalović,Carrarese,M,20,Slovenia,,,,2027-06-30,Active,,CM,2026-08-27,1,1,/player/luka-topalovic-38771/,,EUR
+Nicola Rauti,Vicenza,F,26,Italy,,,,2027-06-30,Active,,SS,2026-07-01,1,1,/player/nicola-rauti-36633/,,EUR
+Patryk Peda,Palermo,D,24,Poland,,,,2028-06-30,Active,,CB,2023-08-31,1,1,/player/patryk-peda-37362/,,EUR
+Mattia Alborghetti,Virtus Entella,D,27,Italy,,,,2027-06-30,Active,,RB,2026-01-03,1,1,/player/mattia-alborghetti-36069/,,EUR
+Wisdom Acquah,Modena,M,19,Italy,,,,2027-06-30,Loan,,DM,2026-08-18,1,1,/player/wisdom-acquah-39120/,,EUR
+Francesco Mezzoni,Virtus Entella,M,26,Italy,,,,2027-06-30,Active,,RM,2025-07-01,1,1,/player/francesco-mezzoni-36673/,,EUR
+Terrence Douglas,Juve Stabia,D,24,Netherlands,,,,2029-06-30,Active,,LB,2026-07-16,1,1,/player/terrence-douglas-37148/,,EUR
+Andrey Krastev,Sampdoria,GK,18,Bulgaria,,,,2030-06-30,Active,,GK,2026-07-01,1,1,/player/andrey-krastev-39664/,,EUR
+Nicola Patanè,Juve Stabia,F,22,Italy,,,,2028-06-30,Active,,RW,2026-07-14,1,1,/player/nicola-patane-38071/,,EUR
+Giulio Scuderi,Juve Stabia,D,20,Italy,,,,2027-06-30,Loan,,LB,2026-07-24,1,1,/player/giulio-scuderi-38695/,,EUR
+Matteo Baldi,Juve Stabia,D,24,Italy,,,,2028-06-30,Active,,RB,2023-07-28,1,1,/player/matteo-baldi-37321/,,EUR
+Luigi Caccavo,Juve Stabia,F,22,Italy,,,,2027-06-30,Loan,,CF,2026-07-17,1,1,/player/luigi-caccavo-38020/,,EUR
+Pietro Arnaboldi,Modena,M,18,Italy,,,,2027-06-30,Active,,DM,2026-07-01,1,1,/player/pietro-arnaboldi-39497/,,EUR
+Lucas Felippe,Virtus Entella,M,26,Brazil,,,,2027-06-30,Loan,,DM,2026-08-14,1,1,/player/lucas-felippe-36649/,,EUR
+Tommaso Guercio,Carrarese,M,21,Poland,,,,2027-06-30,Active,,RM,2026-02-02,1,1,/player/tommaso-guercio-38504/,,EUR
+Antonio Fiori,Cesena,F,23,Italy,,,,2027-06-30,Loan,,LW,2026-08-04,1,1,/player/antonio-fiori-37673/,,EUR
+N'Dri Philippe Koffi,Catanzaro,F,24,Cote d'Ivoire,,,,2027-06-30,Active,,CF,2026-02-02,1,1,/player/n-dri-philippe-koffi-37324/,,EUR
+Manfredi Nespola,Palermo,GK,21,Italy,,,,2028-06-30,Active,,GK,2023-09-18,1,1,/player/manfredi-nespola-38399/,,EUR
+Davide Mancini,Arezzo,D,21,Italy,,,,2028-06-30,Active,,CB,2026-08-26,1,1,/player/davide-mancini-38474/,,EUR
+Yanis Khafi,Carrarese,M,20,Morocco,,,,2030-06-30,Active,,CM,2026-07-01,1,1,/player/yanis-khafi-38830/,,EUR
+Pietro Pinelli,Carrarese,M,20,Italy,,,,2027-06-30,Loan,,DM,2026-07-09,1,1,/player/pietro-pinelli-38766/,,EUR
+Nicolò Cudrig,Carrarese,F,24,Italy,,,,2027-06-30,Loan,,CF,2026-09-01,1,1,/player/nicolo-cudrig-37475/,,EUR
+Gabriele Parlanti,Carrarese,M,22,Italy,,,,2028-06-30,Active,,CM,2025-07-16,1,1,/player/gabriele-parlanti-38014/,,EUR
+Fallou Cham,Hellas Verona,D,20,The Gambia,,,,2027-06-30,Active,,RB,2025-07-01,1,1,/player/fallou-cham-38762/,,EUR
+Guglielmo Mignani,Benevento,F,24,Italy,,,,2028-06-30,Active,,CF,2025-07-29,1,1,/player/guglielmo-mignani-37483/,,EUR
+Emanuele Schimmenti,Benevento,F,24,Italy,,,,2029-06-30,Active,,RW,2026-07-01,1,1,/player/emanuele-schimmenti-37349/,,EUR
+Giacomo Toniolo,Hellas Verona,GK,22,Italy,,,,2027-06-30,Active,,GK,2024-07-01,1,1,/player/giacomo-toniolo-38078/,,EUR
+Marco Chiosa,Arezzo,D,32,Italy,,,,2027-06-30,Active,,CB,2025-01-03,1,1,/player/marco-chiosa-34292/,,EUR
+Marwane Kritta,Virtus Entella,D,24,Italy,,,,2027-06-30,Loan,,LB,2026-09-01,1,1,/player/marwane-kritta-37295/,,EUR
+Nicolò Radaelli,Mantova,D,23,Italy,,,,2027-06-30,Active,,RB,2024-06-05,1,1,/player/nicolo-radaelli-37645/,,EUR
+Arthur Borghi,Hellas Verona,GK,19,Brazil,,,,2029-06-30,Active,,GK,2026-01-03,1,1,/player/arthur-borghi-39290/,,EUR
+Salvatore Cerbone,Hellas Verona,F,18,Italy,,,,2030-06-30,Active,,LW,2026-07-11,1,1,/player/salvatore-cerbone-39377/,,EUR
+Ruben Akalé,Hellas Verona,F,19,France,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/ruben-akale-39230/,,EUR
+Simone Lottici Tessadri,Cremonese,M,20,Italy,,,,2029-06-30,Active,,DM,2026-07-01,1,1,/player/simone-lottici-tessadri-38898/,,EUR
+Dachi Lordkipanidze,Cremonese,M,21,Georgia,,,,2027-06-30,Active,,CM,2025-07-01,1,1,/player/dachi-lordkipanidze-38419/,,EUR
+Vittorio Magni,Cesena,D,20,Italy,,,,2030-06-30,Active,,RB,2026-01-19,1,1,/player/vittorio-magni-38869/,,EUR
+Giovanni Giunti,Padova,M,21,Italy,,,,2029-06-30,Active,,CM,2026-02-02,1,1,/player/giovanni-giunti-38422/,,EUR
+Kenny Mixtur,Sudtirol,F,22,Guadeloupe,,,,2029-06-30,Active,,CF,2026-07-09,1,1,/player/kenny-mixtur-37903/,,EUR
+Kevin Leone,Arezzo,M,21,Italy,,,,2027-06-30,Loan,,CM,2026-08-05,1,1,/player/kevin-leone-38439/,,EUR
+Lorenzo Anghelè,Sudtirol,F,21,Italy,,,,2027-06-30,Loan,,SS,2026-09-01,1,1,/player/lorenzo-anghele-38409/,,EUR
+Danilo Busiello,Empoli,F,18,Italy,,,,2027-06-30,Active,,AM,2025-07-01,1,1,/player/danilo-busiello-39621/,,EUR
+Martino Odero,Modena,D,19,Italy,,,,2029-06-30,Active,,RB,2026-07-02,1,1,/player/martino-odero-39235/,,EUR
+Simone Colombi,Virtus Entella,GK,35,Italy,,,,2027-06-30,Active,,GK,2025-07-07,1,1,/player/simone-colombi-33420/,,EUR
+Salvatore Monaco,Empoli,F,19,Italy,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/salvatore-monaco-39086/,,EUR
+Alessandro Renzi,Arezzo,D,22,Italy,,,,2028-06-30,Active,,RB,2024-07-24,1,1,/player/alessandro-renzi-38013/,,EUR
+Steven Nador,Modena,D,24,Togo,,,,2028-06-30,Active,,CB,2025-07-03,1,1,/player/steven-nador-37430/,,EUR
+Andrej Pogacar,Catanzaro,F,24,Slovenia,,,,2027-06-30,Active,,AM,2026-09-01,1,1,/player/andrej-pogacar-37488/,,EUR
+Niccolò Postiglione,Catanzaro,D,21,Italy,,,,2030-06-30,Active,,CB,2026-07-14,1,1,/player/niccolo-postiglione-38458/,,EUR
+Luca Chierico,Arezzo,M,24,Italy,,,,2028-06-30,Active,,CM,2025-09-29,1,1,/player/luca-chierico-37160/,,EUR
+Gabriel Arditi,Catanzaro,F,19,Italy,,,,2028-06-30,Active,,CF,2025-07-01,1,1,/player/gabriel-arditi-39003/,,EUR
+Filippo Reale,Carrarese,D,20,Italy,,,,2027-06-30,Loan,,CB,2026-08-19,1,1,/player/filippo-reale-38772/,,EUR
+Giovanni Garofani,Carrarese,GK,23,Italy,,,,2027-06-30,Active,,GK,2025-07-28,1,1,/player/giovanni-garofani-37549/,,EUR
+Bruno Verrengia,Catanzaro,D,22,Italy,,,,2028-06-30,Active,,CB,2025-02-02,1,1,/player/bruno-verrengia-37886/,,EUR
+Enrico Silletti,Padova,D,28,Italy,,,,2029-06-30,Active,,CB,2026-02-01,1,1,/player/enrico-silletti-35766/,,EUR
+Giacomo Fedel,Mantova,M,24,Italy,,,,2027-06-30,Active,,CM,2024-06-04,1,1,/player/giacomo-fedel-37473/,,EUR
+Nicholas Rizzo,Ascoli,D,26,Italy,,,,2028-06-30,Active,,CB,2026-09-03,1,1,/player/nicholas-rizzo-36596/,,EUR
+Antonio Imputato,Modena,M,22,Italy,,,,2028-06-30,Active,,RM,2026-02-02,1,1,/player/antonio-imputato-38232/,,EUR
+Luca Ferretti,Cesena,GK,22,Italy,,,,2027-06-30,Active,,GK,2026-08-31,1,1,/player/luca-ferretti-37978/,,EUR
+Edoardo Lonardo,Juve Stabia,F,21,Italy,,,,2029-06-30,Active,,CF,2026-09-01,1,1,/player/edoardo-lonardo-38534/,,EUR
+Francesco Gallea,Juve Stabia,D,21,Mali,,,,2027-06-30,Loan,,CB,2026-07-25,1,1,/player/francesco-gallea-38440/,,EUR
+Antonio David,Cesena,D,22,Romania,,,,2027-06-30,Active,,LB,2023-07-12,1,1,/player/antonio-david-37994/,,EUR
+Ruggero Frosinini,Catanzaro,D,25,Italy,,,,2028-06-30,Active,,RB,2025-07-04,1,1,/player/ruggero-frosinini-36938/,,EUR
+Pier Luigi Simonetti,Benevento,M,25,Italy,,,,2027-06-30,Active,,LM,2023-09-01,1,1,/player/pier-luigi-simonetti-36895/,,EUR
+Giacomo De Pieri,Ascoli,F,19,Italy,,,,2027-06-30,Loan,,RW,2026-07-06,1,1,/player/giacomo-de-pieri-39080/,,EUR
+Alessandro Signorini,Juve Stabia,GK,27,Italy,,,,2027-06-30,Active,,GK,2026-08-14,1,1,/player/alessandro-signorini-36388/,,EUR
+Raffaele Romano,Benevento,D,21,Italy,,,,2028-06-30,Active,,CB,2025-07-01,1,1,/player/raffaele-romano-38463/,,EUR
+Mattia Tirelli,Virtus Entella,F,24,Italy,,,,2027-06-30,Active,,CF,2026-02-02,1,1,/player/mattia-tirelli-37437/,,EUR
+Andréa Le Borgne,Hellas Verona,M,20,France,,,,2027-06-30,Loan,,DM,2026-08-14,1,1,/player/andrea-le-borgne-38925/,,EUR
+Fabio Rispoli,Sudtirol,M,19,Italy,,,,2027-06-30,Loan,,CM,2026-08-18,1,1,/player/fabio-rispoli-38988/,,EUR
+Abdullah Laidani,Modena,GK,23,Switzerland,,,,2028-06-30,Active,,GK,2026-01-05,1,1,/player/abdullah-laidani-37737/,,EUR
+Giacomo Stabile,Sudtirol,D,21,Italy,,,,2027-06-30,Loan,,CB,2026-07-09,1,1,/player/giacomo-stabile-38454/,,EUR
+Emiliano Filippis,Empoli,GK,22,Italy,,,,2028-06-30,Active,,GK,2020-09-01,1,1,/player/emiliano-filippis-38164/,,EUR
+Christian Marietta,Catanzaro,GK,24,Italy,,,,2028-06-30,Active,,GK,2025-07-03,1,1,/player/christian-marietta-37360/,,EUR
+Manuel Esposito,Benevento,GK,21,Italy,,,,2028-06-30,Active,,GK,2023-07-01,1,1,/player/manuel-esposito-38405/,,EUR
+Antonio Prisco,Benevento,M,22,Italy,,,,2028-06-30,Active,,DM,2025-10-22,1,1,/player/antonio-prisco-38085/,,EUR
+Alejo Garnica,Catanzaro,F,22,Argentina,,,,2029-06-30,Active,,RW,2026-07-18,1,1,/player/alejo-garnica-38077/,,EUR
+Samuele Vitale,Ascoli,GK,24,Italy,,,,2028-06-30,Active,,GK,2026-07-08,1,1,/player/samuele-vitale-37478/,,EUR
+Mohammed Amine Chakir,Ascoli,F,25,Italy,,,,2029-06-30,Active,,CF,2026-07-15,1,1,/player/mohammed-amine-chakir-36828/,,EUR
+Edoardo Borrelli,Catanzaro,GK,22,Italy,,,,2027-06-30,Active,,GK,2023-07-14,1,1,/player/edoardo-borrelli-38191/,,EUR
+Don Bolsius,Ascoli,F,27,Netherlands,,,,2028-06-30,Active,,RW,2026-08-05,1,1,/player/don-bolsius-36128/,,EUR
+Federico Cassa,Catanzaro,F,20,Italy,,,,2027-06-30,Active,,AM,2026-09-01,1,1,/player/federico-cassa-38749/,,EUR
+Francesco Reita,Catanzaro,F,17,Italy,,,,2029-06-30,Active,,SS,2026-07-22,1,1,/player/francesco-reita-39744/,,EUR
+Mattia Pellini,Sudtirol,D,19,Italy,,,,2027-06-30,Loan,,CB,2026-09-01,1,1,/player/mattia-pellini-39136/,,EUR
+Rok Vadjunec,Sudtirol,GK,19,Slovenia,,,,2030-06-30,Active,,GK,2026-08-05,1,1,/player/rok-vadjunec-38980/,,EUR
+Franky Tchaouna,Catanzaro,M,20,Chad,,,,2029-06-30,Active,,CM,2026-07-24,1,1,/player/franky-tchaouna-38614/,,EUR
+Armand Rada,Vicenza,M,27,Albania,,,,2027-06-30,Active,,DM,2025-07-11,1,1,/player/armand-rada-36170/,,EUR
+Raul Tassoni,Catanzaro,D,19,Italy,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/raul-tassoni-39137/,,EUR
+Solomon Loubao,Catanzaro,F,20,France,,,,2027-06-30,Active,,CF,2026-09-01,1,1,/player/solomon-loubao-38689/,,EUR
+Romeo Sandrucci,Juve Stabia,F,19,Italy,,,,2027-06-30,Loan,,RW,2026-07-23,1,1,/player/romeo-sandrucci-39316/,,EUR
+Giulio Pellizzari,Vicenza,M,22,Italy,,,,2029-06-30,Active,,CM,2026-05-11,1,1,/player/giulio-pellizzari-38072/,,EUR
+Yassin Banna,Mantova,M,19,Italy,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/yassin-banna-39092/,,EUR
+Cristian Marai,Mantova,D,17,Italy,,,,2028-06-30,Active,,CB,2026-07-01,1,1,/player/cristian-marai-39707/,,EUR
+Davide Bragantini,Mantova,F,23,Italy,,,,2029-06-30,Active,,RW,2024-07-24,1,1,/player/davide-bragantini-37850/,,EUR
+David Wieser,Mantova,M,24,Italy,,,,2027-06-30,Active,,CM,2024-05-27,1,1,/player/david-wieser-37300/,,EUR
+Luca Schirone,Cesena,M,23,Italy,,,,2027-06-30,Loan,,CM,2026-07-16,1,1,/player/luca-schirone-37676/,,EUR
+Mattia Motolese,Virtus Entella,D,22,Italy,,,,2027-06-30,Active,,CB,2026-07-15,1,1,/player/mattia-motolese-38090/,,EUR
+Tommaso Macchioni,Carrarese,D,20,Italy,,,,2027-06-30,Active,,CB,2026-08-31,1,1,/player/tommaso-macchioni-38811/,,EUR
+Raul Talarico,Vicenza,M,24,Italy,,,,2027-06-30,Active,,CM,2026-07-03,1,1,/player/raul-talarico-37407/,,EUR
+Enea Casadei,Cesena,M,18,Italy,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/enea-casadei-39481/,,EUR
+Gabriele Costa,Virtus Entella,M,21,Italy,,,,2027-06-30,Active,,CM,2020-09-01,1,1,/player/gabriele-costa-38331/,,EUR
+Giacomo Marconi,Carrarese,F,21,Italy,,,,2027-06-30,Active,,CF,2026-07-10,1,1,/player/giacomo-marconi-38565/,,EUR
+Matteo Cocchi,Padova,D,19,Italy,,,,2027-06-30,Loan,,LB,2026-07-22,1,1,/player/matteo-cocchi-39114/,,EUR
+Edoardo Torrielli,Virtus Entella,GK,20,Italy,,,,2027-06-30,Active,,GK,2025-08-11,1,1,/player/edoardo-torrielli-38937/,,EUR
+Louis Mouquet,Padova,GK,22,Portugal,,,,2028-06-30,Active,,GK,2025-08-14,1,1,/player/louis-mouquet-38189/,,EUR
+Manuel Nicoletti,Ascoli,D,27,Italy,,,,2027-06-30,Active,,CB,2025-07-14,1,1,/player/manuel-nicoletti-36138/,,EUR
+Damiano Menna,Ascoli,D,31,Italy,,,,2027-06-30,Active,,CB,2025-03-20,1,1,/player/damiano-menna-34816/,,EUR
+Stefano Mazzini,Carrarese,GK,27,Italy,,,,2027-06-30,Active,,GK,2024-07-13,1,1,/player/stefano-mazzini-36135/,,EUR
+Nicolas Previtali,Virtus Entella,D,21,Italy,,,,2029-06-30,Active,,RB,2026-07-02,1,1,/player/nicolas-previtali-38311/,,EUR
+Filippo Alessio,Vicenza,F,21,Italy,,,,2028-06-30,Active,,SS,2025-08-23,1,1,/player/filippo-alessio-38345/,,EUR
+Filippo Bertaccini,Cesena,F,19,Italy,,,,2028-06-30,Active,,AM,2026-07-01,1,1,/player/filippo-bertaccini-39145/,,EUR
+Tommaso Annoni,Virtus Entella,M,18,Italy,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/tommaso-annoni-39433/,,EUR
+Andrea Silipo,Ascoli,F,25,Italy,,,,2028-06-30,Active,,RW,2026-07-10,1,1,/player/andrea-silipo-36998/,,EUR
+Manuel Alagna,Ascoli,D,24,Italy,,,,2029-06-30,Active,,RB,2026-07-10,1,1,/player/manuel-alagna-37338/,,EUR
+Niccolò Fontana,Cesena,GK,18,Italy,,,,2027-06-30,Active,,GK,2025-07-01,1,1,/player/niccolo-fontana-39370/,,EUR
+Maurizio Rossetti,Cesena,F,19,Italy,,,,2027-06-30,Active,,CF,2026-07-01,1,1,/player/maurizio-rossetti-39142/,,EUR
+Matteo Raffaelli,Ascoli,GK,21,Italy,,,,2029-06-30,Active,,GK,2025-01-08,1,1,/player/matteo-raffaelli-38361/,,EUR
+Vincenzo Battista,Benevento,F,18,Italy,,,,2028-06-30,Active,,RW,2025-07-01,1,1,/player/vincenzo-battista-39473/,,EUR
+Tommaso Mazzi,Cesena,GK,17,Italy,,,,2029-06-30,Active,,GK,2026-08-03,1,1,/player/tommaso-mazzi-39960/,,EUR
+Mattia Valori,Virtus Entella,M,21,Italy,,,,2028-06-30,Active,,CM,2024-01-26,1,1,/player/mattia-valori-38426/,,EUR
+Simone Gianfanti,Cesena,GK,19,Italy,,,,2027-06-30,Active,,GK,2026-07-01,1,1,/player/simone-gianfanti-39196/,,EUR
+Matteo Casadei,Cesena,M,17,Italy,,,,2027-06-30,Active,,CM,2026-07-01,1,1,/player/matteo-casadei-39860/,,EUR
+Gennaro Iaccarino,Arezzo,M,23,Italy,,,,2029-06-30,Active,,CM,2026-08-12,1,1,/player/gennaro-iaccarino-37803/,,EUR
+Francesco Șerban,Arezzo,GK,18,Romania,,,,2028-06-30,Active,,GK,2026-07-01,1,1,/player/francesco-serban-39632/,,EUR
+Marco Giugliano,Benevento,F,17,Italy,,,,2028-06-30,Active,,CF,2026-07-01,1,1,/player/marco-giugliano-39715/,,EUR
+Alioune Sylla,Benevento,GK,22,Senegal,,,,2028-06-30,Active,,GK,2026-07-08,1,1,/player/alioune-sylla-37885/,,EUR
+Luca Lo Scalzo,Ascoli,M,19,Italy,,,,2029-06-30,Active,,CM,2026-07-08,1,1,/player/luca-lo-scalzo-39115/,,EUR
+Logan,Benevento,F,20,Brazil,,,,2029-06-30,Active,,LW,2026-07-06,1,1,/player/logan-38946/,,EUR
+Edoardo Caporello,Padova,M,20,Italy,,,,2027-06-30,Active,,CM,2023-07-01,1,1,/player/edoardo-caporello-38922/,,EUR
+Matteo Donatiello,Benevento,M,20,Italy,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/matteo-donatiello-38777/,,EUR
+Matteo Del Gaudio,Benevento,M,18,Italy,,,,2028-06-30,Active,,CM,2026-07-01,1,1,/player/matteo-del-gaudio-39475/,,EUR
+Simone Scaglia,Padova,GK,22,Italy,,,,2027-06-30,Active,,GK,2026-08-10,1,1,/player/simone-scaglia-38180/,,EUR
+Rok Bržan,Ascoli,GK,22,Slovenia,,,,2027-06-30,Active,,GK,2025-09-11,1,1,/player/rok-brzan-37948/,,EUR
+Diego Marcolini,Padova,M,21,Italy,,,,2029-06-30,Active,,DM,2026-02-01,1,1,/player/diego-marcolini-38362/,,EUR
+Luca Trombini,Arezzo,GK,25,Italy,,,,2027-06-30,Active,,GK,2025-01-15,1,1,/player/luca-trombini-36926/,,EUR
+Marlon Mena Martinez,Arezzo,D,19,Dominican Republic,,,,2027-06-30,Loan,,RB,2026-07-06,1,1,/player/marlon-mena-martinez-38995/,,EUR
+Mattia Sala,Arezzo,M,21,Italy,,,,2029-06-30,Active,,CM,2026-07-13,1,1,/player/mattia-sala-38436/,,EUR
+Aleandro Manes,Arezzo,F,20,Italy,,,,2028-06-30,Active,,AM,2026-07-17,1,1,/player/aleandro-manes-38852/,,EUR
+Alessandro Fontanarosa,Avellino,D,23,Italy,,,,2028-06-30,Inactive,,CB,2025-08-20,1,1,/player/alessandro-fontanarosa-37659/,,EUR

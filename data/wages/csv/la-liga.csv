@@ -1,0 +1,532 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Vinicius Junior,Real Madrid,F,26,Brazil,600962,31250000,50000000,2032-06-30,Active,18750000,LW,2026-08-06,1,0,/player/vinicius-junior-36719/,600962,EUR
+Kylian Mbappé,Real Madrid,F,27,France,600962,31250000,71670000,2029-06-30,Active,40420000,CF,2024-07-01,1,0,/player/kylian-mbappe-36149/,600962,EUR
+Rodri,Barcelona,M,30,Spain,520769,27080000,35210000,2030-06-30,Active,8130000,DM,2026-08-18,1,0,/player/rodri-35238/,520769,EUR
+Jude Bellingham,Real Madrid,F,23,England,440769,22920000,31250000,2029-06-30,Active,8330000,AM,2023-07-01,1,0,/player/jude-bellingham-37801/,440769,EUR
+Lamine Yamal,Barcelona,F,19,Spain,440769,22920000,33340000,2031-06-30,Active,10420000,RW,2025-05-27,1,0,/player/lamine-yamal-39276/,440769,EUR
+Jan Oblak,Atletico Madrid,GK,33,Slovenia,400577,20830000,27080000,2028-06-30,Active,6250000,GK,2022-07-20,1,0,/player/jan-oblak-33976/,400577,EUR
+Federico Valverde,Real Madrid,M,28,Uruguay,400577,20830000,26040000,2031-06-30,Active,5210000,CM,2026-12-04,1,0,/player/federico-valverde-35998/,400577,EUR
+Aurélien Tchouaméni,Real Madrid,M,26,France,360577,18750000,27080000,2032-06-30,Active,8330000,DM,2026-11-19,1,0,/player/aurelien-tchouameni-36552/,360577,EUR
+Nico Williams,Athletic Club,F,24,Spain,330577,17190000,21360000,2035-06-30,Active,4170000,LW,2025-07-04,1,0,/player/nico-williams-37449/,330577,EUR
+Trent Alexander-Arnold,Real Madrid,D,27,England,320577,16670000,31670000,2031-06-30,Active,15000000,RB,2025-06-01,1,0,/player/trent-alexander-arnold-36075/,320577,EUR
+Rodrygo,Real Madrid,F,25,Brazil,320577,16670000,20840000,2028-06-30,Active,4170000,RW,2023-11-02,1,0,/player/rodrygo-36900/,320577,EUR
+Ibrahima Konaté,Real Madrid,D,27,France,320577,16670000,20840000,2030-06-30,Active,4170000,CB,2026-07-01,1,0,/player/ibrahima-konate-36305/,320577,EUR
+Raphinha,Barcelona,F,29,Brazil,320577,16670000,21670000,2030-06-30,Active,5000000,LW,2026-11-05,1,0,/player/raphinha-35413/,320577,EUR
+Bernardo Silva,Real Madrid,F,32,Portugal,308462,16040000,24170000,2028-06-30,Active,8130000,AM,2026-07-01,1,0,/player/bernardo-silva-34556/,308462,EUR
+Jules Koundé,Barcelona,D,27,France,300577,15630000,20320000,2030-06-30,Active,4690000,RB,2025-08-15,1,0,/player/jules-kounde-36111/,300577,EUR
+Dani Olmo,Barcelona,F,28,Spain,300577,15630000,20320000,2030-06-30,Active,4690000,AM,2024-08-09,1,0,/player/dani-olmo-35922/,300577,EUR
+Thibaut Courtois,Real Madrid,GK,34,Belgium,288462,15000000,18750000,2027-06-30,Active,3750000,GK,2025-06-19,1,0,/player/thibaut-courtois-33735/,288462,EUR
+Éder Militão,Real Madrid,D,28,Brazil,280385,14580000,18230000,2028-06-30,Active,3650000,CB,2024-01-23,1,0,/player/eder-militao-35813/,280385,EUR
+Julián Alvarez,Atletico Madrid,F,26,Argentina,280385,14580000,18960000,2030-06-30,Active,4380000,CF,2024-08-12,1,0,/player/julian-alvarez-36556/,280385,EUR
+Marc Cucurella,Real Madrid,D,28,Spain,280385,14580000,18230000,2032-06-30,Active,3650000,LB,2026-07-01,1,0,/player/marc-cucurella-35998/,280385,EUR
+Antonio Rüdiger,Real Madrid,D,33,Germany,280385,14580000,18750000,2027-06-30,Active,4170000,CB,2026-06-16,1,0,/player/antonio-rudiger-34031/,280385,EUR
+Marc-André ter Stegen,Barcelona,GK,34,Germany,280385,14580000,18960000,2028-06-30,Inactive,4380000,GK,2023-08-25,1,0,/player/marc-andre-ter-stegen-33724/,280385,EUR
+Frenkie de Jong,Barcelona,M,29,Netherlands,250385,13020000,18020000,2029-06-30,Active,5000000,CM,2025-10-15,1,0,/player/frenkie-de-jong-35562/,250385,EUR
+Cristian Romero,Atletico Madrid,D,28,Argentina,240385,12500000,16250000,2031-06-30,Active,3750000,CB,2026-08-15,1,0,/player/cristian-romero-35912/,240385,EUR
+Karim Adeyemi,Barcelona,F,24,Germany,240385,12500000,16250000,2031-06-30,Active,3750000,RW,2026-07-23,1,0,/player/karim-adeyemi-37274/,240385,EUR
+Ademola Lookman,Atletico Madrid,F,28,Nigeria,240385,12500000,16250000,2030-06-30,Active,3750000,LW,2026-02-02,1,0,/player/ademola-lookman-35723/,240385,EUR
+Pedri,Barcelona,M,23,Spain,240385,12500000,16250000,2030-06-30,Active,3750000,CM,2025-01-30,1,0,/player/pedri-37585/,240385,EUR
+Eduardo Camavinga,Real Madrid,M,23,France,240385,12500000,15630000,2029-06-30,Active,3130000,CM,2023-11-07,1,0,/player/eduardo-camavinga-37570/,240385,EUR
+Gabriel Jesus,Barcelona,F,29,Brazil,232308,12080000,15710000,2029-06-30,Active,3630000,CF,2026-09-01,1,0,/player/gabriel-jesus-35523/,232308,EUR
+Anthony Gordon,Barcelona,F,25,England,232308,12080000,15710000,2031-06-30,Active,3630000,LW,2026-07-01,1,0,/player/anthony-gordon-36946/,232308,EUR
+Iñaki Williams,Athletic Club,F,32,Ghana,219231,11400000,14250000,2028-06-30,Active,2850000,RW,2019-08-12,1,0,/player/inaki-williams-34500/,219231,EUR
+Yan Diomande,Real Madrid,F,19,Cote d'Ivoire,200385,10420000,13020000,2033-06-30,Active,2600000,RW,2026-08-06,1,0,/player/yan-diomande-39035/,200385,EUR
+Brahim Díaz,Real Madrid,F,27,Morocco,200385,10420000,13020000,2031-06-30,Active,2600000,RW,2026-11-27,1,0,/player/brahim-diaz-36375/,200385,EUR
+Ferland Mendy,Real Madrid,D,31,France,200385,10420000,13020000,2028-06-30,Active,2600000,LB,2019-07-01,1,0,/player/ferland-mendy-34858/,200385,EUR
+Aymeric Laporte,Athletic Club,D,32,Spain,200385,10420000,13020000,2028-06-30,Active,2600000,CB,2025-09-01,1,0,/player/aymeric-laporte-34481/,200385,EUR
+Denzel Dumfries,Real Madrid,D,30,Netherlands,200385,10420000,13020000,2030-06-30,Active,2600000,RB,2026-07-05,1,0,/player/denzel-dumfries-35173/,200385,EUR
+Fermín López,Barcelona,F,23,Spain,200385,10420000,13550000,2031-06-30,Active,3130000,AM,2026-01-30,1,0,/player/fermin-lopez-37752/,200385,EUR
+Arda Güler,Real Madrid,F,21,Turkey,200385,10420000,13020000,2032-06-30,Active,2600000,AM,2026-11-18,1,0,/player/arda-guler-38408/,200385,EUR
+João Cancelo,Barcelona,D,32,Portugal,180385,9380000,12190000,2029-06-30,Active,2810000,RB,2026-08-20,1,0,/player/joao-cancelo-34481/,180385,EUR
+Dean Huijsen,Real Madrid,D,21,Spain,180385,9380000,11730000,2030-06-30,Active,2350000,CB,2025-06-01,1,0,/player/dean-huijsen-38456/,180385,EUR
+Gavi,Barcelona,M,22,Spain,180385,9380000,12190000,2030-06-30,Active,2810000,CM,2025-01-31,1,0,/player/gavi-38204/,180385,EUR
+Álvaro Carreras,Real Madrid,D,23,Spain,172308,8960000,11210000,2031-06-30,Active,2250000,LB,2025-07-14,1,0,/player/alvaro-carreras-37703/,172308,EUR
+Jonathan David,Atletico Madrid,F,26,Canada,160192,8330000,10830000,2027-06-30,Loan,2500000,CF,2026-09-01,1,0,/player/jonathan-david-36539/,160192,EUR
+Morten Hjulmand,Atletico Madrid,M,27,Denmark,160192,8330000,10830000,2031-06-30,Active,2500000,DM,2026-07-11,1,0,/player/morten-hjulmand-36336/,160192,EUR
+Alejandro Grimaldo,Atletico Madrid,D,30,Spain,160192,8330000,10830000,2030-06-30,Active,2500000,LB,2026-07-01,1,0,/player/alejandro-grimaldo-34962/,160192,EUR
+Unai Simón,Athletic Club,GK,29,Spain,160192,8330000,10410000,2029-06-30,Active,2080000,GK,2024-05-24,1,0,/player/unai-simon-35592/,160192,EUR
+Marcos Llorente,Atletico Madrid,D,31,Spain,160192,8330000,10830000,2027-06-30,Active,2500000,RB,2021-08-18,1,0,/player/marcos-llorente-34729/,160192,EUR
+Álex Baena,Atletico Madrid,F,25,Spain,160192,8330000,10830000,2030-06-30,Active,2500000,LW,2025-07-02,1,0,/player/alex-baena-37092/,160192,EUR
+Eric García,Barcelona,D,25,Spain,154231,8020000,10430000,2031-06-30,Active,2410000,CB,2025-12-05,1,0,/player/eric-garcia-36900/,154231,EUR
+Kang-in Lee,Atletico Madrid,F,25,South Korea,140192,7290000,9480000,2031-06-30,Active,2190000,AM,2026-07-25,1,0,/player/kang-in-lee-36941/,140192,EUR
+Joan García,Barcelona,GK,25,Spain,140192,7290000,9480000,2031-06-30,Active,2190000,GK,2025-07-01,1,0,/player/joan-garcia-37015/,140192,EUR
+Alexander Sörloth,Atletico Madrid,F,30,Norway,140192,7290000,9480000,2028-06-30,Active,2190000,CF,2024-08-03,1,0,/player/alexander-sorloth-35038/,140192,EUR
+Dávid Hancko,Atletico Madrid,D,28,Slovakia,128269,6670000,8670000,2030-06-30,Active,2000000,CB,2025-07-24,1,0,/player/david-hancko-35777/,128269,EUR
+Koke,Atletico Madrid,M,34,Spain,128269,6670000,8670000,2027-06-30,Active,2000000,CM,2026-07-01,1,0,/player/koke-33611/,128269,EUR
+Pablo Barrios,Atletico Madrid,M,23,Spain,120192,6250000,8130000,2030-06-30,Active,1880000,CM,2025-05-22,1,0,/player/pablo-barrios-37787/,120192,EUR
+Robin Le Normand,Atletico Madrid,D,29,Spain,120192,6250000,8130000,2029-06-30,Active,1880000,CB,2024-07-27,1,0,/player/robin-le-normand-35380/,120192,EUR
+Raúl Asencio,Real Madrid,D,23,Spain,120192,6250000,7810000,2031-06-30,Active,1560000,CB,2025-06-14,1,0,/player/raul-asencio-37665/,120192,EUR
+Antony,Real Betis,F,26,Brazil,120192,6250000,8130000,2030-06-30,Active,1880000,RW,2025-09-01,1,0,/player/antony-36580/,120192,EUR
+Isco,Real Betis,F,34,Spain,120192,6250000,8130000,2028-06-30,Active,1880000,AM,2025-11-23,1,0,/player/isco-33715/,120192,EUR
+Mikel Oyarzabal,Real Sociedad,F,29,Spain,120192,6250000,8130000,2028-06-30,Active,1880000,CF,2023-02-10,1,0,/player/mikel-oyarzabal-35541/,120192,EUR
+Georges Mikautadze,Villarreal,F,25,Georgia,120192,6250000,8130000,2031-06-30,Active,1880000,CF,2025-09-01,1,0,/player/georges-mikautadze-36830/,120192,EUR
+Takefusa Kubo,Real Sociedad,F,25,Japan,104231,5420000,7050000,2029-06-30,Active,1630000,RW,2024-02-12,1,0,/player/takefusa-kubo-37046/,104231,EUR
+Gerard Moreno,Villarreal,F,34,Spain,100192,5210000,6770000,2027-06-30,Active,1560000,CF,2021-08-09,1,0,/player/gerard-moreno-33701/,100192,EUR
+Juan Foyth,Villarreal,D,28,Argentina,100192,5210000,6770000,2029-06-30,Active,1560000,CB,2025-08-10,1,0,/player/juan-foyth-35807/,100192,EUR
+Giovani Lo Celso,Real Betis,F,30,Argentina,100192,5210000,6770000,2028-06-30,Active,1560000,AM,2024-08-30,1,0,/player/giovani-lo-celso-35164/,100192,EUR
+Pau Cubarsí,Barcelona,D,19,Spain,100192,5210000,6770000,2029-06-30,Active,1560000,CB,2025-02-13,1,0,/player/pau-cubarsi-39104/,100192,EUR
+Pape Gueye,Villarreal,M,27,Senegal,100192,5210000,6770000,2028-06-30,Active,1560000,CM,2024-07-05,1,0,/player/pape-gueye-36184/,100192,EUR
+Endrick,Real Madrid,F,20,Brazil,100192,5210000,6520000,2030-06-30,Active,1310000,CF,2024-07-21,1,0,/player/endrick-38919/,100192,EUR
+Dominik Livakovic,Barcelona,GK,31,Croatia,100192,5210000,6770000,2030-06-30,Active,1560000,GK,2026-08-27,1,0,/player/dominik-livakovic-34708/,100192,EUR
+Andreas Christensen,Barcelona,D,30,Denmark,100192,5210000,9210000,2028-06-30,Active,4000000,CB,2026-07-01,1,0,/player/andreas-christensen-35165/,100192,EUR
+Dani Ceballos,Real Betis,M,30,Spain,92115,4790000,6230000,2029-06-30,Active,1440000,CM,2026-09-01,1,0,/player/dani-ceballos-35284/,92115,EUR
+José Gayà,Valencia,D,31,Spain,88077,4580000,5830000,2027-06-30,Active,1250000,LB,2022-10-19,1,0,/player/jose-gaya-34844/,88077,EUR
+Nicolas Pépé,Villarreal,F,31,Cote d'Ivoire,88077,4580000,5960000,2028-06-30,Active,1380000,RW,2025-07-16,1,0,/player/nicolas-pepe-34848/,88077,EUR
+Andriy Lunin,Real Madrid,GK,27,Ukraine,88077,4580000,5730000,2030-06-30,Active,1150000,GK,2024-09-13,1,0,/player/andriy-lunin-36202/,88077,EUR
+Yuri Berchiche,Athletic Club,D,36,Spain,82115,4270000,5330000,2027-06-30,Active,1060000,LB,2026-06-19,1,0,/player/yuri-berchiche-32914/,82115,EUR
+Cucho Hernández,Real Betis,F,27,Colombia,80192,4170000,5420000,2030-06-30,Active,1250000,CF,2025-02-03,1,0,/player/cucho-hernandez-36272/,80192,EUR
+Yangel Herrera,Real Sociedad,M,28,Venezuela,80192,4170000,5420000,2030-06-30,Active,1250000,CM,2025-09-01,1,0,/player/yangel-herrera-35802/,80192,EUR
+Fran García,Real Betis,D,27,Spain,80192,4170000,5420000,2030-06-30,Active,1250000,LB,2026-07-08,1,0,/player/fran-garcia-36386/,80192,EUR
+Tajon Buchanan,Villarreal,F,27,Canada,80192,4170000,5420000,2030-06-30,Active,1250000,RW,2025-07-29,1,0,/player/tajon-buchanan-36199/,80192,EUR
+Oihan Sancet,Athletic Club,F,26,Spain,80192,4170000,5210000,2032-06-30,Active,1040000,AM,2023-04-01,1,0,/player/oihan-sancet-36641/,80192,EUR
+Carlos Romero,Villarreal,D,24,Spain,80192,4170000,5420000,2031-06-30,Active,1250000,LB,2024-07-01,1,0,/player/carlos-romero-37193/,80192,EUR
+Johnny,Atletico Madrid,M,24,United States,80192,4170000,5420000,2030-06-30,Active,1250000,CM,2025-07-16,1,0,/player/johnny-37154/,80192,EUR
+José Giménez,Atletico Madrid,D,31,Uruguay,80192,4170000,5420000,2028-06-30,Inactive,1250000,CB,2023-10-06,1,0,/player/jose-gimenez-34719/,80192,EUR
+Carlos Espí,Real Madrid,F,21,Spain,80192,4170000,5210000,2031-06-30,Active,1040000,CF,2026-07-30,1,0,/player/carlos-espi-38557/,80192,EUR
+Marcos Alonso,Celta Vigo,D,35,Spain,80192,4170000,5420000,2028-06-30,Active,1250000,CB,2026-07-08,1,0,/player/marcos-alonso-33235/,80192,EUR
+Álex Remiro,Real Sociedad,GK,31,Spain,80192,4170000,5420000,2027-06-30,Active,1250000,GK,2022-06-29,1,0,/player/alex-remiro-34782/,80192,EUR
+Renato Veiga,Villarreal,D,23,Portugal,80192,4170000,5420000,2032-06-30,Active,1250000,CB,2025-08-22,1,0,/player/renato-veiga-37831/,80192,EUR
+Hugo Duro,Valencia,F,26,Spain,80192,4170000,5210000,2028-06-30,Active,1040000,CF,2024-07-04,1,0,/player/hugo-duro-36474/,80192,EUR
+Harvey Elliott,Valencia,F,23,England,80192,4170000,5210000,2027-06-30,Loan,1040000,AM,2026-09-01,1,0,/player/harvey-elliott-37715/,80192,EUR
+Borja Mayoral,Getafe,F,29,Spain,80192,4170000,5210000,2027-06-30,Active,1040000,CF,2022-08-01,1,0,/player/borja-mayoral-35525/,80192,EUR
+Carlos Soler,Real Sociedad,M,29,Spain,80192,4170000,5420000,2029-06-30,Active,1250000,CM,2025-09-01,1,0,/player/carlos-soler-35432/,80192,EUR
+Gonçalo Guedes,Real Sociedad,F,29,Portugal,80192,4170000,5420000,2028-06-30,Active,1250000,LW,2025-08-04,1,0,/player/goncalo-guedes-35398/,80192,EUR
+Gabriel Suazo,Sevilla,D,29,Chile,76923,4000000,5000000,2028-06-30,Active,1000000,LB,2025-07-12,1,0,/player/gabriel-suazo-35651/,76923,EUR
+Ayoze Pérez,Villarreal,F,33,Spain,76154,3960000,5150000,2028-06-30,Active,1190000,CF,2024-08-13,1,0,/player/ayoze-perez-34179/,76154,EUR
+Mouctar Diakhaby,Valencia,D,29,Guinea,76154,3960000,4960000,2027-06-30,Active,1000000,CB,2023-01-16,1,0,/player/mouctar-diakhaby-35418/,76154,EUR
+Junior Firpo,Real Betis,D,30,Dominican Republic,72115,3750000,4880000,2028-06-30,Active,1130000,LB,2025-07-17,1,0,/player/junior-firpo-35299/,72115,EUR
+Orel Mangala,Getafe,M,28,Belgium,72115,3750000,4690000,2027-06-30,Loan,940000,DM,2026-08-06,1,0,/player/orel-mangala-35872/,72115,EUR
+Giuliano Simeone,Atletico Madrid,F,23,Argentina,72115,3750000,4880000,2030-06-30,Active,1130000,RW,2026-01-15,1,0,/player/giuliano-simeone-37608/,72115,EUR
+Logan Costa,Villarreal,D,25,Cape Verde,72115,3750000,4880000,2030-06-30,Active,1130000,CB,2024-08-22,1,0,/player/logan-costa-36982/,72115,EUR
+Franco Mastantuono,Real Madrid,F,18,Argentina,70192,3650000,4570000,2031-06-30,Inactive,920000,RW,2025-08-14,1,0,/player/franco-mastantuono-39308/,70192,EUR
+Dani Vivian,Athletic Club,D,27,Spain,70192,3650000,4570000,2032-06-30,Active,920000,CB,2024-06-01,1,0,/player/dani-vivian-36346/,70192,EUR
+Alberto Moleiro,Villarreal,F,22,Spain,68077,3540000,4600000,2030-06-30,Active,1060000,LW,2025-07-01,1,0,/player/alberto-moleiro-37894/,68077,EUR
+Natan,Real Betis,D,25,Brazil,64038,3330000,4330000,2030-06-30,Active,1000000,CB,2025-07-01,1,0,/player/natan-36928/,64038,EUR
+Ander Barrenetxea,Real Sociedad,F,24,Spain,64038,3330000,4330000,2030-06-30,Active,1000000,LW,2024-01-28,1,0,/player/ander-barrenetxea-37252/,64038,EUR
+Juan Musso,Atletico Madrid,GK,32,Argentina,64038,3330000,4330000,2028-06-30,Active,1000000,GK,2025-06-10,1,0,/player/juan-musso-34460/,64038,EUR
+Odysseas Vlachodimos,Sevilla,GK,32,Greece,60192,3130000,3920000,2027-06-30,Loan,790000,GK,2026-07-01,1,0,/player/odysseas-vlachodimos-34450/,60192,EUR
+Yeray Álvarez,Athletic Club,D,31,Spain,60192,3130000,3920000,2028-06-30,Active,790000,CB,2026-05-06,1,0,/player/yeray-alvarez-34723/,60192,EUR
+Marcão,Sevilla,D,30,Brazil,60192,3130000,3920000,2028-06-30,Active,790000,CB,2025-09-01,1,0,/player/marcao-35221/,60192,EUR
+Rubén Vargas,Sevilla,F,28,Switzerland,60192,3130000,3920000,2029-06-30,Active,790000,LW,2025-01-10,1,0,/player/ruben-vargas-36012/,60192,EUR
+Bryan Zaragoza,Espanyol,F,24,Spain,60192,3130000,4170000,2027-06-30,Loan,1040000,LW,2026-08-27,1,0,/player/bryan-zaragoza-37143/,60192,EUR
+Santi Comesaña,Villarreal,M,29,Spain,60192,3130000,4070000,2028-06-30,Active,940000,CM,2025-02-11,1,0,/player/santi-comesana-35343/,60192,EUR
+Diego Llorente,Real Betis,D,33,Spain,60192,3130000,4070000,2028-06-30,Active,940000,CB,2024-07-09,1,0,/player/diego-llorente-34197/,60192,EUR
+Igor Zubeldia,Real Sociedad,D,29,Spain,60192,3130000,4070000,2029-06-30,Active,940000,CB,2023-05-17,1,0,/player/igor-zubeldia-35519/,60192,EUR
+Gerard Martín,Barcelona,D,24,Spain,60192,3130000,4070000,2028-06-30,Active,940000,CB,2025-01-23,1,0,/player/gerard-martin-37313/,60192,EUR
+Rodrigo Riquelme,Real Betis,F,26,Spain,60192,3130000,4070000,2030-06-30,Active,940000,LW,2025-07-04,1,0,/player/rodrigo-riquelme-36618/,60192,EUR
+Clément Lenglet,Atletico Madrid,D,31,France,60192,3130000,4070000,2028-06-30,Inactive,940000,CB,2024-08-26,1,0,/player/clement-lenglet-34867/,60192,EUR
+Ante Budimir,Osasuna,F,35,Croatia,60192,3130000,3900000,2027-06-30,Active,770000,CF,2023-10-09,1,0,/player/ante-budimir-33441/,60192,EUR
+Álex Berenguer,Athletic Club,F,31,Spain,60192,3130000,3900000,2027-06-30,Active,770000,LW,2024-07-07,1,0,/player/alex-berenguer-34884/,60192,EUR
+Pablo Fornals,Real Betis,M,30,Spain,60192,3130000,4070000,2029-06-30,Active,940000,CM,2024-02-01,1,0,/player/pablo-fornals-35117/,60192,EUR
+Youssouf Fofana,Sevilla,M,27,France,60192,3130000,3920000,2027-06-30,Loan,790000,DM,2026-09-01,1,0,/player/youssouf-fofana-36170/,60192,EUR
+Guido Rodríguez,Valencia,M,32,Argentina,60192,3130000,3920000,2028-06-30,Active,790000,DM,2026-07-03,1,0,/player/guido-rodriguez-34436/,60192,EUR
+Yeremay Hernández,Deportivo,F,23,Spain,60192,3130000,3920000,2030-06-30,Active,790000,LW,2025-06-16,1,0,/player/yeremay-hernandez-37600/,60192,EUR
+Héctor Bellerín,Real Betis,D,31,Spain,60192,3130000,4070000,2028-06-30,Active,940000,RB,2023-07-18,1,0,/player/hector-bellerin-34777/,60192,EUR
+Quilindschy Hartman,Espanyol,D,24,Netherlands,60192,3130000,3920000,2027-06-30,Loan,790000,LB,2026-07-07,1,0,/player/quilindschy-hartman-37209/,60192,EUR
+Pierre-Emerick Aubameyang,Deportivo,F,37,Gabon,60192,3130000,3920000,2028-06-30,Active,790000,CF,2026-07-17,1,0,/player/pierre-emerick-aubameyang-32677/,60192,EUR
+Wojciech Szczesny,Barcelona,GK,36,Poland,57692,3000000,3900000,2027-06-30,Active,900000,GK,2025-07-07,1,0,/player/wojciech-szczesny-32981/,57692,EUR
+Borja Iglesias,Celta Vigo,F,33,Spain,56154,2920000,3800000,2027-06-30,Active,880000,CF,2025-08-12,1,0,/player/borja-iglesias-33986/,56154,EUR
+Álvaro Fidalgo,Real Betis,M,29,Mexico,52115,2710000,3520000,2030-06-30,Active,810000,CM,2026-02-01,1,0,/player/alvaro-fidalgo-35529/,52115,EUR
+Djené,Getafe,D,34,Togo,52115,2710000,3390000,2027-06-30,Active,680000,CB,2026-06-30,1,0,/player/djene-33603/,52115,EUR
+Troy Parrott,Real Betis,F,24,Ireland,52115,2710000,3520000,2031-06-30,Active,810000,CF,2026-08-20,1,0,/player/troy-parrott-37291/,52115,EUR
+Sergio Gómez,Real Sociedad,D,25,Spain,52115,2710000,3520000,2030-06-30,Active,810000,LB,2024-07-12,1,0,/player/sergio-gomez-36773/,52115,EUR
+Vanja Drkusic,Espanyol,D,26,Slovenia,52115,2710000,3130000,2027-06-30,Loan,420000,CB,2026-08-14,1,0,/player/vanja-drkusic-36463/,52115,EUR
+Tani Oluwaseyi,Villarreal,F,26,Canada,52115,2710000,3520000,2030-06-30,Active,810000,CF,2025-08-29,1,0,/player/tani-oluwaseyi-36661/,52115,EUR
+David Soria,Getafe,GK,33,Spain,52115,2710000,3390000,2030-06-30,Active,680000,GK,2026-06-02,1,0,/player/david-soria-34063/,52115,EUR
+Álvaro Odriozola,Real Sociedad,D,30,Spain,52115,2710000,3520000,2029-06-30,Active,810000,RB,2023-09-01,1,0,/player/alvaro-odriozola-35047/,52115,EUR
+Marc Roca,Real Betis,M,29,Spain,48077,2500000,3250000,2029-06-30,Active,750000,DM,2024-07-01,1,0,/player/marc-roca-35395/,48077,EUR
+Jon Martín,Real Sociedad,D,20,Spain,48077,2500000,3250000,2032-06-30,Active,750000,CB,2026-07-23,1,0,/player/jon-martin-38830/,48077,EUR
+Marc Bartra,Real Betis,D,35,Spain,48077,2500000,3250000,2027-06-30,Active,750000,CB,2025-04-23,1,0,/player/marc-bartra-33253/,48077,EUR
+Ezequiel Ponce,Elche,F,29,Argentina,48077,2500000,3130000,2027-06-30,Active,630000,CF,2026-08-14,1,0,/player/ezequiel-ponce-35518/,48077,EUR
+Xavi Espart,Barcelona,D,19,Spain,48077,2500000,3250000,2030-06-30,Active,750000,RB,2026-11-20,1,0,/player/xavi-espart-39223/,48077,EUR
+José Ángel Carmona,Sevilla,D,24,Spain,48077,2500000,3130000,2028-06-30,Active,630000,RB,2024-11-28,1,0,/player/jose-angel-carmona-37285/,48077,EUR
+Raúl de Tomás,Rayo Vallecano,F,31,Spain,48077,2500000,3130000,2027-06-30,Active,630000,CF,2022-09-13,1,0,/player/raul-de-tomas-34624/,48077,EUR
+Romain Del Castillo,Osasuna,F,30,France,48077,2500000,3130000,2028-06-30,Active,630000,RW,2026-09-01,1,0,/player/romain-del-castillo-35153/,48077,EUR
+Abdel Abqar,Getafe,D,27,Morocco,48077,2500000,3130000,2028-06-30,Active,630000,CB,2025-07-29,1,0,/player/abdel-abqar-36229/,48077,EUR
+Alejandro Balde,Barcelona,D,22,Spain,48077,2500000,3250000,2028-06-30,Active,750000,LB,2023-09-20,1,0,/player/alejandro-balde-37912/,48077,EUR
+Sergi Cardona,Villarreal,D,27,Spain,48077,2500000,3250000,2027-06-30,Active,750000,LB,2024-07-18,1,0,/player/sergi-cardona-36349/,48077,EUR
+Luiz Júnior,Villarreal,GK,25,Brazil,48077,2500000,3250000,2030-06-30,Active,750000,GK,2024-08-20,1,0,/player/luiz-junior-36905/,48077,EUR
+Umar Sadiq,Valencia,F,29,Nigeria,44038,2290000,2870000,2028-06-30,Active,580000,CF,2026-01-08,1,0,/player/umar-sadiq-35463/,44038,EUR
+Florian Lejeune,Rayo Vallecano,D,35,France,44038,2290000,2870000,2028-06-30,Active,580000,CB,2026-05-04,1,0,/player/florian-lejeune-33378/,44038,EUR
+Lucien Agoume,Sevilla,M,24,France,44038,2290000,2870000,2028-06-30,Active,580000,DM,2024-08-06,1,0,/player/lucien-agoume-37296/,44038,EUR
+Mamadou Sarr,Real Sociedad,D,21,Senegal,44038,2290000,2980000,2027-06-30,Loan,690000,CB,2026-08-28,1,0,/player/mamadou-sarr-38593/,44038,EUR
+Aïssa Mandi,Levante,D,34,Algeria,44038,2290000,2870000,2028-06-30,Active,580000,CB,2026-07-16,1,0,/player/aissa-mandi-33533/,44038,EUR
+Isaac Romero,Sevilla,F,26,Spain,44038,2290000,2870000,2028-06-30,Active,580000,CF,2024-05-24,1,0,/player/isaac-romero-36664/,44038,EUR
+Nelson Deossa,Real Betis,M,26,Colombia,44038,2290000,2980000,2030-06-30,Active,690000,CM,2025-08-04,1,0,/player/nelson-deossa-36562/,44038,EUR
+Ferran Jutglà,Celta Vigo,F,27,Spain,44038,2290000,2980000,2029-06-30,Active,690000,RW,2025-07-01,1,0,/player/ferran-jutgla-36192/,44038,EUR
+Jon Aramburu,Real Sociedad,D,24,Venezuela,44038,2290000,2980000,2030-06-30,Active,690000,RB,2025-01-03,1,0,/player/jon-aramburu-37460/,44038,EUR
+Altay Bayındır,Celta Vigo,GK,28,Turkey,42115,2190000,2850000,2027-06-30,Loan,660000,GK,2026-08-07,1,0,/player/altay-bayindir-35899/,42115,EUR
+Mikel Jauregizar,Athletic Club,M,22,Spain,40000,2080000,2600000,2031-06-30,Active,520000,CM,2025-05-30,1,0,/player/mikel-jauregizar-37938/,40000,EUR
+Álvaro García,Rayo Vallecano,F,33,Spain,40000,2080000,2600000,2028-06-30,Active,520000,LW,2025-02-11,1,0,/player/alvaro-garcia-33904/,40000,EUR
+Augusto Batalla,Rayo Vallecano,GK,30,Argentina,40000,2080000,2600000,2030-06-30,Active,520000,GK,2025-07-01,1,0,/player/augusto-batalla-35185/,40000,EUR
+Álvaro Valles,Real Betis,GK,29,Spain,40000,2080000,2710000,2030-06-30,Active,630000,GK,2025-07-01,1,0,/player/alvaro-valles-35575/,40000,EUR
+Isi Palazón,Rayo Vallecano,F,31,Spain,40000,2080000,2600000,2028-06-30,Active,520000,SS,2023-05-08,1,0,/player/isi-palazon-34695/,40000,EUR
+Luiz Felipe,Rayo Vallecano,D,29,Italy,40000,2080000,2600000,2027-06-30,Active,520000,CB,2026-07-09,1,0,/player/luiz-felipe-35511/,40000,EUR
+Marash Kumbulla,Rayo Vallecano,D,26,Albania,40000,2080000,2600000,2027-06-30,Loan,520000,CB,2026-08-07,1,0,/player/marash-kumbulla-36564/,40000,EUR
+Aitor Paredes,Athletic Club,D,26,Spain,40000,2080000,2600000,2029-06-30,Active,520000,CB,2024-03-21,1,0,/player/aitor-paredes-36645/,40000,EUR
+Gorka Guruzeta,Athletic Club,F,29,Spain,40000,2080000,2600000,2028-06-30,Active,520000,CF,2024-02-20,1,0,/player/gorka-guruzeta-35320/,40000,EUR
+Jesús Areso,Athletic Club,D,27,Spain,40000,2080000,2600000,2031-06-30,Active,520000,RB,2025-07-22,1,0,/player/jesus-areso-36343/,40000,EUR
+Iago Aspas,Celta Vigo,F,39,Spain,40000,2080000,2710000,2027-06-30,Active,630000,CF,2026-05-21,1,0,/player/iago-aspas-31990/,40000,EUR
+Javi Guerra,Valencia,M,23,Spain,40000,2080000,2600000,2029-06-30,Active,520000,CM,2025-08-09,1,0,/player/javi-guerra-37754/,40000,EUR
+Adama Traoré,Deportivo,F,30,Spain,40000,2080000,2600000,2028-06-30,Active,520000,RW,2026-08-26,1,0,/player/adama-traore-35089/,40000,EUR
+Angeliño,Deportivo,D,29,Spain,40000,2080000,2600000,2027-06-30,Loan,520000,LB,2026-08-05,1,0,/player/angelino-35434/,40000,EUR
+Antonio Sivera,Alaves,GK,30,Spain,40000,2080000,2600000,2030-06-30,Active,520000,GK,2026-08-24,1,0,/player/antonio-sivera-35288/,40000,EUR
+José Giménez,Deportivo,D,31,Uruguay,40000,2080000,2600000,2027-06-30,Loan,520000,CB,2026-09-01,1,0,/player/jose-gimenez-34719/,40000,EUR
+Kike Salas,Sevilla,D,24,Spain,40000,2080000,2600000,2029-06-30,Active,520000,CB,2024-12-26,1,0,/player/kike-salas-37369/,40000,EUR
+Juan Iglesias,Sevilla,D,28,Spain,40000,2080000,2600000,2030-06-30,Active,520000,RB,2026-07-01,1,0,/player/juan-iglesias-35979/,40000,EUR
+Santiago Mouriño,Villarreal,D,24,Uruguay,40000,2080000,2710000,2030-06-30,Active,630000,RB,2025-08-01,1,0,/player/santiago-mourino-37300/,40000,EUR
+Fábio Cardoso,Sevilla,D,32,Portugal,40000,2080000,2600000,2028-06-30,Active,520000,CB,2025-09-01,1,0,/player/fabio-cardoso-34443/,40000,EUR
+Javi Puado,Espanyol,F,28,Spain,40000,2080000,2600000,2030-06-30,Active,520000,LW,2025-07-04,1,0,/player/javi-puado-35940/,40000,EUR
+Daniel Carvajal,Getafe,D,34,Spain,40000,2080000,2600000,2027-06-30,Active,520000,RB,2026-10-13,1,0,/player/daniel-carvajal-33614/,40000,EUR
+Juanmi,Getafe,F,33,Spain,40000,2080000,2600000,2027-06-30,Active,520000,LW,2025-07-01,1,0,/player/juanmi-34109/,40000,EUR
+Nemanja Gudelj,Getafe,M,34,Serbia,40000,2080000,2600000,2027-06-30,Active,520000,DM,2026-08-30,1,0,/player/nemanja-gudelj-33558/,40000,EUR
+Lucas Boyé,Alaves,F,30,Argentina,40000,2080000,2600000,2029-06-30,Active,520000,CF,2025-08-22,1,0,/player/lucas-boye-35123/,40000,EUR
+Diego Rico,Osasuna,D,33,Spain,40000,2080000,2600000,2027-06-30,Active,520000,LB,2026-08-12,1,0,/player/diego-rico-34023/,40000,EUR
+Péter Gulácsi,Villarreal,GK,36,Hungary,40000,2080000,2710000,2028-06-30,Active,630000,GK,2026-08-03,1,0,/player/peter-gulacsi-32999/,40000,EUR
+Lucas Torró,Osasuna,M,32,Spain,40000,2080000,2600000,2027-06-30,Active,520000,DM,2022-06-09,1,0,/player/lucas-torro-34534/,40000,EUR
+Sergio Herrera,Osasuna,GK,33,Spain,40000,2080000,2600000,2028-06-30,Active,520000,GK,2025-07-28,1,0,/player/sergio-herrera-34125/,40000,EUR
+Aarón Martín,Racing Santander,D,29,Spain,40000,2080000,2600000,2027-06-30,Active,520000,LB,2026-09-01,1,0,/player/aaron-martin-35542/,40000,EUR
+Iván Martín,Racing Santander,M,27,Spain,40000,2080000,2600000,2030-06-30,Active,520000,CM,2026-08-20,1,0,/player/ivan-martin-36205/,40000,EUR
+Julen Agirrezabala,Racing Santander,GK,25,Spain,40000,2080000,2600000,2031-06-30,Active,520000,GK,2026-08-10,1,0,/player/julen-agirrezabala-36886/,40000,EUR
+Pau Navarro,Villarreal,D,21,Spain,40000,2080000,2710000,2031-06-30,Active,630000,CB,2026-07-14,1,0,/player/pau-navarro-38467/,40000,EUR
+Sergio Canales,Racing Santander,F,35,Spain,40000,2080000,2600000,2028-06-30,Active,520000,AM,2026-07-01,1,0,/player/sergio-canales-33285/,40000,EUR
+Jon Gorrotxategi,Real Sociedad,M,24,Spain,36154,1880000,2440000,2030-06-30,Active,560000,DM,2025-10-06,1,0,/player/jon-gorrotxategi-37289/,36154,EUR
+Álvaro Djaló,Athletic Club,F,27,Guinea-Bissau,36154,1880000,2360000,2029-06-30,Active,480000,LW,2024-07-01,1,0,/player/alvaro-djalo-36388/,36154,EUR
+Óscar Valentín,Rayo Vallecano,M,32,Spain,36154,1880000,2360000,2027-06-30,Active,480000,CM,2023-09-13,1,0,/player/oscar-valentin-34566/,36154,EUR
+Leo Román,Deportivo,GK,26,Spain,36154,1880000,2360000,2031-06-30,Active,480000,GK,2026-07-03,1,0,/player/leo-roman-36713/,36154,EUR
+Luis Rioja,Valencia,F,32,Spain,36154,1880000,2360000,2027-06-30,Active,480000,RW,2025-11-27,1,0,/player/luis-rioja-34258/,36154,EUR
+Andrei Rațiu,Rayo Vallecano,D,28,Romania,36154,1880000,2360000,2030-06-30,Active,480000,RB,2025-11-21,1,0,/player/andrei-ratiu-35966/,36154,EUR
+Giorgi Kochorashvili,Sevilla,M,27,Georgia,36154,1880000,2360000,2030-06-30,Active,480000,CM,2026-08-21,1,0,/player/giorgi-kochorashvili-36340/,36154,EUR
+Ionut Radu,Celta Vigo,GK,29,Romania,36154,1880000,2440000,2029-06-30,Active,560000,GK,2025-07-01,1,0,/player/ionut-radu-35578/,36154,EUR
+Jorge de Frutos,Rayo Vallecano,F,29,Spain,36154,1880000,2360000,2028-06-30,Active,480000,RW,2023-08-17,1,0,/player/jorge-de-frutos-35481/,36154,EUR
+Denis Suárez,Alaves,F,32,Spain,36154,1880000,2340000,2027-06-30,Active,460000,AM,2025-08-29,1,0,/player/denis-suarez-34340/,36154,EUR
+Aleix Febas,Celta Vigo,M,30,Spain,36154,1880000,2440000,2029-06-30,Active,560000,CM,2026-07-01,1,0,/player/aleix-febas-35117/,36154,EUR
+Emil Audero,Rayo Vallecano,GK,29,Indonesia,36154,1880000,2360000,2027-06-30,Loan,480000,GK,2026-09-01,1,0,/player/emil-audero-35448/,36154,EUR
+Filip Ugrinic,Valencia,M,27,Switzerland,36154,1880000,2360000,2029-06-30,Active,480000,CM,2025-08-08,1,0,/player/filip-ugrinic-36165/,36154,EUR
+Beñat Turrientes,Real Sociedad,M,24,Spain,36154,1880000,2440000,2030-06-30,Active,560000,CM,2024-11-29,1,0,/player/benat-turrientes-37287/,36154,EUR
+Enes Ünal,Getafe,F,29,Turkey,36154,1880000,2350000,2029-06-30,Active,470000,CF,2026-08-13,1,0,/player/enes-unal-35560/,36154,EUR
+Toni Martínez,Alaves,F,29,Spain,36154,1880000,2340000,2028-06-30,Active,460000,CF,2024-08-27,1,0,/player/toni-martinez-35611/,36154,EUR
+Edu Expósito,Espanyol,M,30,Spain,36154,1880000,2360000,2027-06-30,Active,480000,CM,2022-08-08,1,0,/player/edu-exposito-35278/,36154,EUR
+Arnaut Danjuma,Valencia,F,29,Netherlands,36154,1880000,2360000,2028-06-30,Active,480000,LW,2025-08-10,1,0,/player/arnaut-danjuma-35461/,36154,EUR
+Valentin Rosier,Osasuna,D,30,France,36154,1880000,2360000,2028-06-30,Active,480000,RB,2025-07-01,1,0,/player/valentin-rosier-35296/,36154,EUR
+Chidera Ejuke,Sevilla,F,28,Nigeria,36154,1880000,2360000,2027-06-30,Active,480000,LW,2024-07-01,1,0,/player/chidera-ejuke-35797/,36154,EUR
+Diego Conde,Real Betis,GK,27,Spain,36154,1880000,2440000,2027-06-30,Loan,560000,GK,2026-07-20,1,0,/player/diego-conde-36096/,36154,EUR
+Unai López,Rayo Vallecano,M,30,Spain,36154,1880000,2360000,2029-06-30,Active,480000,CM,2026-06-10,1,0,/player/unai-lopez-35002/,36154,EUR
+Sebastián Cáceres,Celta Vigo,D,27,Uruguay,34038,1770000,2300000,2030-06-30,Active,530000,CB,2026-09-01,1,0,/player/sebastian-caceres-36390/,34038,EUR
+Unai Núñez,Espanyol,D,29,Spain,32885,1710000,2150000,2027-06-30,Loan,440000,CB,2026-08-06,1,0,/player/unai-nunez-35460/,32885,EUR
+Roger Brugué,Levante,F,29,Spain,32115,1670000,2090000,2028-06-30,Active,420000,LW,2025-06-02,1,0,/player/roger-brugue-35373/,32115,EUR
+Pepelu,Valencia,M,28,Spain,32115,1670000,2090000,2028-06-30,Active,420000,DM,2023-07-08,1,0,/player/pepelu-36018/,32115,EUR
+Rodrigo Mendoza,Atletico Madrid,M,21,Spain,32115,1670000,2170000,2031-06-30,Active,500000,CM,2026-02-02,1,0,/player/rodrigo-mendoza-38426/,32115,EUR
+Stole Dimitrievski,Valencia,GK,32,North Macedonia,32115,1670000,2090000,2028-06-30,Active,420000,GK,2026-06-04,1,0,/player/stole-dimitrievski-34328/,32115,EUR
+Aimar Oroz,Osasuna,F,24,Spain,32115,1670000,2090000,2029-06-30,Active,420000,AM,2024-09-01,1,0,/player/aimar-oroz-37222/,32115,EUR
+Jens Cajuste,Malaga,M,27,Sweden,32115,1670000,1920000,2027-06-30,Loan,250000,DM,2026-09-01,1,0,/player/jens-cajuste-36382/,32115,EUR
+Arnau Martínez,Valencia,D,23,Spain,32115,1670000,2090000,2031-06-30,Active,420000,RB,2026-08-26,1,0,/player/arnau-martinez-37736/,32115,EUR
+Héctor Fort,Real Sociedad,D,20,Spain,32115,1670000,2170000,2031-06-30,Active,500000,RB,2026-08-29,1,0,/player/hector-fort-38931/,32115,EUR
+Luka Sucic,Real Sociedad,M,23,Croatia,32115,1670000,2170000,2029-06-30,Active,500000,CM,2024-08-02,1,0,/player/luka-sucic-37507/,32115,EUR
+Thomas Lemar,Elche,F,30,France,32115,1670000,2090000,2027-06-30,Loan,420000,AM,2026-09-01,1,0,/player/thomas-lemar-35015/,32115,EUR
+César Tárrega,Valencia,D,24,Spain,32115,1670000,2090000,2030-06-30,Active,420000,CB,2025-08-09,1,0,/player/cesar-tarrega-37313/,32115,EUR
+Diego López,Valencia,F,24,Spain,32115,1670000,2090000,2029-06-30,Active,420000,RW,2025-08-25,1,0,/player/diego-lopez-37389/,32115,EUR
+Dimitri Foulquier,Valencia,D,33,Guadeloupe,32115,1670000,2090000,2027-06-30,Active,420000,RB,2025-06-12,1,0,/player/dimitri-foulquier-34051/,32115,EUR
+Christantus Uche,Getafe,F,23,Nigeria,32115,1670000,2090000,2028-06-30,Active,420000,CF,2024-07-01,1,0,/player/christantus-uche-37760/,32115,EUR
+Aitor Ruibal,Real Betis,F,30,Spain,32115,1670000,2170000,2028-06-30,Active,500000,RW,2024-09-11,1,0,/player/aitor-ruibal-35146/,32115,EUR
+Nicolás Valentini,Alaves,D,25,Argentina,32115,1670000,2090000,2029-06-30,Active,420000,CB,2026-08-07,1,0,/player/nicolas-valentini-36987/,32115,EUR
+Johan Mojica,Getafe,D,34,Colombia,32115,1670000,2090000,2027-06-30,Active,420000,LB,2026-08-13,1,0,/player/johan-mojica-33837/,32115,EUR
+Jon Guridi,Sevilla,M,31,Spain,32115,1670000,2090000,2028-06-30,Active,420000,CM,2026-07-01,1,0,/player/jon-guridi-34758/,32115,EUR
+Jonny Otto,Alaves,D,32,Spain,32115,1670000,2090000,2027-06-30,Active,420000,RB,2025-07-02,1,0,/player/jonny-otto-34396/,32115,EUR
+Aihen Muñoz,Real Sociedad,D,29,Spain,32115,1670000,2170000,2027-06-30,Active,500000,LB,2023-11-03,1,0,/player/aihen-munoz-35658/,32115,EUR
+Javi Rodríguez,Celta Vigo,D,23,Spain,32115,1670000,2170000,2030-06-30,Active,500000,CB,2026-10-08,1,0,/player/javi-rodriguez-37799/,32115,EUR
+Javi Galán,Celta Vigo,D,31,Spain,32115,1670000,2170000,2028-06-30,Active,500000,LB,2026-07-01,1,0,/player/javi-galan-34657/,32115,EUR
+Jeremy Toljan,Levante,D,32,Germany,32115,1670000,2090000,2027-06-30,Active,420000,RB,2025-07-08,1,0,/player/jeremy-toljan-34554/,32115,EUR
+Mathew Ryan,Levante,GK,34,Australia,32115,1670000,2090000,2027-06-30,Active,420000,GK,2026-07-31,1,0,/player/mathew-ryan-33702/,32115,EUR
+Nathan-Dylan Saliba,Villarreal,M,22,Canada,32115,1670000,2170000,2031-06-30,Active,500000,CM,2026-08-25,1,0,/player/nathan-dylan-saliba-38024/,32115,EUR
+Alejandro Catena,Osasuna,D,31,Spain,32115,1670000,2090000,2028-06-30,Active,420000,CB,2023-07-01,1,0,/player/alejandro-catena-34635/,32115,EUR
+Thomas Lemar,Atletico Madrid,F,30,France,31346,1630000,2120000,2028-06-30,Inactive,490000,AM,2022-07-21,1,0,/player/thomas-lemar-35015/,31346,EUR
+Facundo Buonanotte,Elche,F,21,Argentina,30000,1560000,1960000,2027-06-30,Loan,400000,AM,2026-08-07,1,0,/player/facundo-buonanotte-38344/,30000,EUR
+Roony Bardghji,Barcelona,F,20,Sweden,30000,1560000,2030000,2029-06-30,Active,470000,RW,2025-07-14,1,0,/player/roony-bardghji-38671/,30000,EUR
+Adrià Pedrosa,Rayo Vallecano,D,28,Spain,30000,1560000,1960000,2027-06-30,Loan,400000,LB,2026-08-27,1,0,/player/adria-pedrosa-35928/,30000,EUR
+Mariano Díaz,Alaves,F,33,Dominican Republic,30000,1560000,1960000,2027-06-30,Active,400000,CF,2025-08-07,1,0,/player/mariano-diaz-34182/,30000,EUR
+Carl Starfelt,Celta Vigo,D,31,Sweden,30000,1560000,2030000,2027-06-30,Active,470000,CB,2023-08-10,1,0,/player/carl-starfelt-34851/,30000,EUR
+Pedro Díaz,Rayo Vallecano,M,28,Spain,30000,1560000,1960000,2028-06-30,Active,400000,CM,2024-08-05,1,0,/player/pedro-diaz-35951/,30000,EUR
+Andoni Gorosabel,Espanyol,D,30,Spain,30000,1560000,1960000,2027-06-30,Loan,400000,RB,2026-09-01,1,0,/player/andoni-gorosabel-35281/,30000,EUR
+Sergi Canós,Valencia,F,29,Spain,28846,1500000,1880000,2027-06-30,Active,380000,LW,2023-08-20,1,0,/player/sergi-canos-35463/,28846,EUR
+Facundo Bernal,Real Betis,M,23,Uruguay,28077,1460000,1900000,2031-06-30,Active,440000,DM,2026-07-06,1,0,/player/facundo-bernal-37854/,28077,EUR
+Moi Gómez,Osasuna,F,32,Spain,28077,1460000,1840000,2027-06-30,Active,380000,AM,2022-07-28,1,0,/player/moi-gomez-34508/,28077,EUR
+Tyrhys Dolan,Espanyol,F,24,England,28077,1460000,1840000,2028-06-30,Active,380000,RW,2025-07-25,1,0,/player/tyrhys-dolan-37253/,28077,EUR
+Álvaro Núñez,Celta Vigo,D,26,Spain,28077,1460000,1900000,2030-06-30,Active,440000,RB,2026-02-02,1,0,/player/alvaro-nunez-36714/,28077,EUR
+Iñigo Ruiz de Galarreta,Athletic Club,M,33,Spain,28077,1460000,1840000,2027-06-30,Active,380000,CM,2025-05-24,1,0,/player/inigo-ruiz-de-galarreta-34187/,28077,EUR
+Iván Romero,Levante,F,25,Spain,28077,1460000,1840000,2028-06-30,Active,380000,CF,2025-05-25,1,0,/player/ivan-romero-36991/,28077,EUR
+Jon Ander Olasagasti,Levante,M,26,Spain,28077,1460000,1840000,2028-06-30,Active,380000,CM,2025-07-16,1,0,/player/jon-ander-olasagasti-36754/,28077,EUR
+Raúl Moro,Osasuna,F,23,Spain,28077,1460000,1840000,2031-06-30,Active,380000,LW,2026-01-22,1,0,/player/raul-moro-37595/,28077,EUR
+Félix Correia,Sevilla,F,25,Portugal,28077,1460000,1840000,2027-06-30,Loan,380000,LW,2026-09-01,1,0,/player/felix-correia-36913/,28077,EUR
+Ander Guevara,Alaves,M,29,Spain,28077,1460000,1840000,2027-06-30,Active,380000,CM,2023-07-09,1,0,/player/ander-guevara-35618/,28077,EUR
+Orri Óskarsson,Real Sociedad,F,22,Iceland,28077,1460000,1900000,2030-06-30,Active,440000,CF,2024-08-30,1,0,/player/orri-oskarsson-38228/,28077,EUR
+Manu Sánchez,Levante,D,26,Spain,28077,1460000,1840000,2027-06-30,Active,380000,LB,2026-07-21,1,0,/player/manu-sanchez-36762/,28077,EUR
+Nahuel Tenaglia,Alaves,D,30,Argentina,28077,1460000,2090000,2029-06-30,Active,630000,RB,2025-12-03,1,0,/player/nahuel-tenaglia-35116/,28077,EUR
+Marc Pubill,Atletico Madrid,D,23,Spain,28077,1460000,1900000,2030-06-30,Active,440000,CB,2025-07-23,1,0,/player/marc-pubill-37792/,28077,EUR
+Couhaib Driouech,Celta Vigo,F,24,Morocco,28077,1460000,1900000,2030-06-30,Active,440000,LW,2026-08-25,1,0,/player/couhaib-driouech-37363/,28077,EUR
+Oriol Rey,Levante,M,28,Spain,28077,1460000,1840000,2027-06-30,Active,380000,DM,2025-07-02,1,0,/player/oriol-rey-35851/,28077,EUR
+Jon Moncayola,Osasuna,M,28,Spain,28077,1460000,1840000,2031-06-30,Active,380000,CM,2021-06-08,1,0,/player/jon-moncayola-35928/,28077,EUR
+Grady Diangana,Elche,F,28,Democratic Republic of the Congo,28077,1460000,1840000,2027-06-30,Active,380000,RW,2025-08-30,1,0,/player/grady-diangana-35904/,28077,EUR
+Petar Ratkov,Levante,F,23,Serbia,28077,1460000,1840000,2027-06-30,Loan,380000,CF,2026-09-01,1,0,/player/petar-ratkov-37851/,28077,EUR
+Pablo Maffeo,Valencia,D,29,Argentina,28077,1460000,1840000,2027-06-30,Loan,380000,RB,2026-08-20,1,0,/player/pablo-maffeo-35623/,28077,EUR
+Abde Ezzalzouli,Real Betis,F,24,Morocco,28077,1460000,1900000,2029-06-30,Active,440000,LW,2024-10-30,1,0,/player/abde-ezzalzouli-37242/,28077,EUR
+Fernando Calero,Malaga,D,30,Spain,28077,1460000,1840000,2027-06-30,Active,380000,CB,2026-07-14,1,0,/player/fernando-calero-34956/,28077,EUR
+Arsen Zakharyan,Real Sociedad,F,23,Russia,28077,1460000,1900000,2029-06-30,Active,440000,AM,2023-08-19,1,0,/player/arsen-zakharyan-37767/,28077,EUR
+Urko González de Zárate,Espanyol,M,25,Spain,28077,1460000,1840000,2030-06-30,Active,380000,DM,2025-08-28,1,0,/player/urko-gonzalez-de-zarate-36970/,28077,EUR
+Alexandre Alemão,Rayo Vallecano,F,28,Brazil,28077,1460000,1840000,2030-06-30,Active,380000,CF,2025-09-01,1,0,/player/alexandre-alemao-35886/,28077,EUR
+Beñat Prados,Athletic Club,M,25,Spain,28077,1460000,1840000,2031-06-30,Active,380000,CM,2024-06-27,1,0,/player/benat-prados-36930/,28077,EUR
+Rubén García,Osasuna,F,33,Spain,28077,1460000,1840000,2027-06-30,Active,380000,RW,2026-01-28,1,0,/player/ruben-garcia-34164/,28077,EUR
+Arouna Sangante,Sevilla,D,24,Senegal,28077,1460000,1840000,2031-06-30,Active,380000,CB,2026-07-01,1,0,/player/arouna-sangante-37358/,28077,EUR
+Ilaix Moriba,Celta Vigo,M,23,Guinea,25962,1350000,1760000,2029-06-30,Active,410000,CM,2025-07-01,1,0,/player/ilaix-moriba-37640/,25962,EUR
+Sergio Carreira,Celta Vigo,D,25,Spain,25962,1350000,1760000,2029-06-30,Active,410000,RB,2025-06-23,1,0,/player/sergio-carreira-36812/,25962,EUR
+Tete Morente,Elche,F,29,Spain,24038,1250000,1560000,2028-06-30,Active,310000,LW,2026-02-02,1,0,/player/tete-morente-35403/,24038,EUR
+Jon Pacheco,Real Sociedad,D,25,Spain,24038,1250000,1630000,2030-06-30,Active,380000,CB,2024-12-27,1,0,/player/jon-pacheco-36899/,24038,EUR
+Kike García,Espanyol,F,36,Spain,24038,1250000,1560000,2027-06-30,Active,310000,CF,2025-07-01,1,0,/player/kike-garcia-32837/,24038,EUR
+Marko Dmitrovic,Espanyol,GK,34,Serbia,24038,1250000,1560000,2028-06-30,Active,310000,GK,2025-07-01,1,0,/player/marko-dmitrovic-33627/,24038,EUR
+Pere Milla,Espanyol,F,33,Spain,24038,1250000,1560000,2027-06-30,Active,310000,LW,2023-08-15,1,0,/player/pere-milla-33870/,24038,EUR
+Roberto Fernández,Espanyol,F,24,Spain,24038,1250000,1560000,2031-06-30,Active,310000,CF,2025-07-01,1,0,/player/roberto-fernandez-37440/,24038,EUR
+Carles Aleñá,Alaves,M,28,Spain,24038,1250000,1560000,2029-06-30,Active,310000,CM,2025-07-24,1,0,/player/carles-alena-35800/,24038,EUR
+Daniel Raba,Valencia,F,30,Spain,24038,1250000,1560000,2027-06-30,Active,310000,SS,2025-07-01,1,0,/player/daniel-raba-35001/,24038,EUR
+Kiko Femenía,Getafe,D,35,Spain,24038,1250000,1560000,2027-06-30,Active,310000,RB,2025-07-01,1,0,/player/kiko-femenia-33271/,24038,EUR
+Adrián Dela,Levante,D,27,Spain,24038,1250000,1560000,2027-06-30,Active,310000,CB,2026-05-23,1,0,/player/adrian-dela-46079/,24038,EUR
+Karl Etta Eyong,Levante,F,22,Cameroon,24038,1250000,1500000,2029-06-30,Active,250000,CF,2025-09-01,1,0,/player/karl-etta-eyong-37908/,24038,EUR
+Justin de Haas,Valencia,D,26,Netherlands,24038,1250000,1560000,2030-06-30,Active,310000,CB,2026-07-01,1,0,/player/justin-de-haas-36557/,24038,EUR
+Marc Bernal,Barcelona,M,19,Spain,24038,1250000,1630000,2029-06-30,Active,380000,DM,2025-09-29,1,0,/player/marc-bernal-39228/,24038,EUR
+José Salinas,Malaga,D,25,Spain,24038,1250000,1560000,2027-06-30,Loan,310000,LB,2026-07-27,1,0,/player/jose-salinas-36799/,24038,EUR
+Juan Berrocal,Malaga,D,27,Spain,24038,1250000,1560000,2027-06-30,Active,310000,CB,2026-09-01,1,0,/player/juan-berrocal-36196/,24038,EUR
+Pablo Martínez,Malaga,M,28,Spain,24038,1250000,1560000,2027-06-30,Active,310000,CM,2026-08-21,1,0,/player/pablo-martinez-35848/,24038,EUR
+Valentín Gómez,Real Betis,D,23,Argentina,24038,1250000,1630000,2030-06-30,Active,380000,CB,2025-07-26,1,0,/player/valentin-gomez-37798/,24038,EUR
+Enzo Boyomo,Osasuna,D,24,Cameroon,24038,1250000,1560000,2029-06-30,Active,310000,CB,2024-08-29,1,0,/player/enzo-boyomo-37171/,24038,EUR
+Kike Barja,Osasuna,F,29,Spain,24038,1250000,1560000,2028-06-30,Active,310000,RW,2026-05-31,1,0,/player/kike-barja-35524/,24038,EUR
+Raúl García,Osasuna,F,25,Spain,24038,1250000,1560000,2031-06-30,Active,310000,CF,2026-06-05,1,0,/player/raul-garcia-36833/,24038,EUR
+Randy Nteka,Rayo Vallecano,F,28,Angola,24038,1250000,1560000,2028-06-30,Active,310000,AM,2025-02-13,1,0,/player/randy-nteka-35770/,24038,EUR
+Pablo Marín,Real Sociedad,F,23,Spain,24038,1250000,1630000,2029-06-30,Active,380000,AM,2026-01-30,1,0,/player/pablo-marin-37805/,24038,EUR
+Pol Lozano,Espanyol,M,26,Spain,22115,1150000,1440000,2027-06-30,Active,290000,CM,2023-09-01,1,0,/player/pol-lozano-36439/,22115,EUR
+Antonio Blanco,Alaves,M,26,Spain,22115,1150000,1440000,2027-06-30,Active,290000,DM,2023-07-25,1,0,/player/antonio-blanco-36730/,22115,EUR
+Williot Swedberg,Celta Vigo,F,22,Sweden,22115,1150000,1490000,2029-06-30,Active,340000,LW,2025-08-07,1,0,/player/williot-swedberg-38018/,22115,EUR
+Yassir Zabiri,Racing Santander,F,21,Morocco,22115,1150000,1440000,2027-06-30,Loan,290000,CF,2026-07-29,1,0,/player/yassir-zabiri-38406/,22115,EUR
+Víctor García,Levante,F,28,Spain,20000,1040000,1310000,2027-06-30,Active,270000,RW,2025-07-03,1,0,/player/victor-garcia-35689/,20000,EUR
+Iñigo Arguibide,Osasuna,D,21,Spain,20000,1040000,1310000,2030-06-30,Active,270000,RB,2026-10-02,1,0,/player/inigo-arguibide-38461/,20000,EUR
+Jonathan Dubasin,Osasuna,F,26,Spain,20000,1040000,1310000,2030-06-30,Active,270000,RW,2026-07-27,1,0,/player/jonathan-dubasin-36558/,20000,EUR
+Pablo Campos,Levante,GK,24,Spain,20000,1040000,1310000,2027-06-30,Active,270000,GK,2025-08-22,1,0,/player/pablo-campos-37374/,20000,EUR
+Enzo Bardeli,Levante,M,25,France,20000,1040000,1310000,2029-06-30,Active,270000,CM,2026-07-01,1,0,/player/enzo-bardeli-36992/,20000,EUR
+Iván Villar,Celta Vigo,GK,29,Spain,20000,1040000,1350000,2027-06-30,Active,310000,GK,2024-01-11,1,0,/player/ivan-villar-35620/,20000,EUR
+Gabriel Moscardo,Espanyol,M,20,Brazil,20000,1040000,1310000,2027-06-30,Loan,270000,DM,2026-07-08,1,0,/player/gabriel-moscardo-38623/,20000,EUR
+José Copete,Valencia,D,26,Spain,20000,1040000,1290000,2029-06-30,Active,250000,CB,2025-07-28,1,0,/player/jose-copete-36443/,20000,EUR
+Leandro Cabrera,Espanyol,D,35,Uruguay,20000,1040000,1290000,2027-06-30,Active,250000,CB,2026-05-27,1,0,/player/leandro-cabrera-33406/,20000,EUR
+Marc Casadó,Barcelona,M,22,Spain,20000,1040000,1350000,2028-06-30,Inactive,310000,DM,2025-07-01,1,0,/player/marc-casado-37878/,20000,EUR
+Adam Aznou,Malaga,D,20,Morocco,20000,1040000,1310000,2027-06-30,Loan,270000,LB,2026-08-31,1,0,/player/adam-aznou-38870/,20000,EUR
+Giorgi Tsitaishvili,Rayo Vallecano,F,25,Georgia,20000,1040000,1310000,2029-06-30,Active,270000,LW,2026-08-13,1,0,/player/giorgi-tsitaishvili-36848/,20000,EUR
+Iker Losada,Real Betis,F,25,Spain,20000,1040000,1350000,2029-06-30,Active,310000,SS,2024-07-06,1,0,/player/iker-losada-37104/,20000,EUR
+Andrés García,Getafe,D,23,Spain,20000,1040000,1300000,2027-06-30,Loan,260000,RB,2026-07-16,1,0,/player/andres-garcia-37659/,20000,EUR
+Pablo Ibáñez,Alaves,M,27,Spain,20000,1040000,1290000,2030-06-30,Active,250000,CM,2025-07-01,1,0,/player/pablo-ibanez-36058/,20000,EUR
+Chupe,Malaga,F,22,Spain,20000,1040000,1310000,2029-06-30,Active,270000,CF,2026-05-20,1,0,/player/chupe-38223/,20000,EUR
+Kevin Lomónaco,Elche,D,24,Argentina,20000,1040000,1310000,2030-06-30,Active,270000,CB,2026-09-01,1,0,/player/kevin-lomonaco-37264/,20000,EUR
+Jofre Carreras,Espanyol,F,25,Spain,20000,1040000,1310000,2029-06-30,Active,270000,RW,2024-11-14,1,0,/player/jofre-carreras-37059/,20000,EUR
+Carlos Protesoni,Alaves,M,28,Uruguay,20000,1040000,1310000,2028-06-30,Active,270000,DM,2026-06-10,1,0,/player/carlos-protesoni-35884/,20000,EUR
+Juan Cruz,Malaga,F,26,Spain,20000,1040000,1310000,2027-06-30,Loan,270000,LW,2026-07-19,1,0,/player/juan-cruz-36641/,20000,EUR
+Federico Redondo,Elche,M,23,Argentina,20000,1040000,1310000,2030-06-30,Active,270000,DM,2025-08-14,1,0,/player/federico-redondo-37639/,20000,EUR
+Ilias Akhomach,Villarreal,F,22,Morocco,20000,1040000,1350000,2028-06-30,Active,310000,RW,2023-07-03,1,0,/player/ilias-akhomach-38093/,20000,EUR
+Abel Bretones,Osasuna,D,26,Spain,20000,1040000,1290000,2029-06-30,Active,250000,LB,2024-07-05,1,0,/player/abel-bretones-36759/,20000,EUR
+Robert Navarro,Athletic Club,F,24,Spain,20000,1040000,1290000,2030-06-30,Active,250000,RW,2025-07-01,1,0,/player/robert-navarro-37358/,20000,EUR
+Álex Calatrava,Espanyol,F,26,Spain,20000,1040000,1310000,2031-06-30,Active,270000,AM,2026-07-02,1,0,/player/alex-calatrava-36699/,20000,EUR
+Zaid Romero,Getafe,D,26,Argentina,20000,1040000,1300000,2030-06-30,Active,260000,CB,2026-07-06,1,0,/player/zaid-romero-36509/,20000,EUR
+Jesús Vázquez,Valencia,D,23,Spain,20000,1040000,1290000,2028-06-30,Active,250000,LB,2025-07-18,1,0,/player/jesus-vazquez-37623/,20000,EUR
+André Almeida,Racing Santander,F,26,Portugal,20000,1040000,1310000,2027-06-30,Loan,270000,AM,2026-09-01,1,0,/player/andre-almeida-36676/,20000,EUR
+Pablo Durán,Celta Vigo,F,25,Spain,20000,1040000,1350000,2028-06-30,Active,310000,CF,2026-04-06,1,0,/player/pablo-duran-37036/,20000,EUR
+Jeanuël Belocian,Racing Santander,D,21,France,20000,1040000,1310000,2027-06-30,Loan,270000,CB,2026-09-01,1,0,/player/jeanuel-belocian-38400/,20000,EUR
+Adrián de la Fuente,Levante,D,27,Spain,18077,940000,1170000,2027-06-30,Active,230000,CB,2026-05-23,1,0,/player/adrian-de-la-fuente-36217/,18077,EUR
+Martim Neto,Elche,M,23,Portugal,18077,940000,1170000,2028-06-30,Active,230000,CM,2025-07-30,1,0,/player/martim-neto-37635/,18077,EUR
+Omar El Hilali,Espanyol,D,22,Morocco,18077,940000,1170000,2027-06-30,Active,230000,RB,2023-12-14,1,0,/player/omar-el-hilali-37876/,18077,EUR
+Pedro Bigas,Elche,D,36,Spain,18077,940000,1170000,2027-06-30,Active,230000,CB,2026-03-26,1,0,/player/pedro-bigas-33008/,18077,EUR
+Peio Canales,Athletic Club,F,21,Spain,18077,940000,1170000,2027-06-30,Active,230000,AM,2025-07-01,1,0,/player/peio-canales-38369/,18077,EUR
+Juan Carlos Arana,Racing Santander,F,26,Spain,18077,940000,1170000,2028-06-30,Active,230000,CF,2024-10-17,1,0,/player/juan-carlos-arana-36564/,18077,EUR
+Martín Satriano,Getafe,F,25,Uruguay,18077,940000,1170000,2030-06-30,Active,230000,CF,2026-07-01,1,0,/player/martin-satriano-36942/,18077,EUR
+Gonzalo Villar,Elche,M,28,Spain,18077,940000,1170000,2029-06-30,Active,230000,CM,2026-07-01,1,0,/player/gonzalo-villar-35877/,18077,EUR
+Alfonso Herrero,Malaga,GK,32,Spain,18077,940000,1170000,2028-06-30,Active,230000,GK,2025-02-04,1,0,/player/alfonso-herrero-34445/,18077,EUR
+Iván Balliu,Rayo Vallecano,D,34,Albania,18077,940000,1170000,2027-06-30,Active,230000,RB,2025-02-27,1,0,/player/ivan-balliu-33604/,18077,EUR
+Hugo Álvarez,Celta Vigo,F,23,Spain,18077,940000,1220000,2028-06-30,Active,280000,LW,2024-11-26,1,0,/player/hugo-alvarez-37804/,18077,EUR
+Facundo Garcés,Alaves,D,26,Malaysia,18077,940000,1170000,2028-06-30,Active,230000,CB,2025-01-01,1,0,/player/facundo-garces-36408/,18077,EUR
+Clemens Riedel,Espanyol,D,23,Germany,15962,830000,1040000,2029-06-30,Active,210000,CB,2025-08-25,1,0,/player/clemens-riedel-37821/,15962,EUR
+Miguel Rodríguez,Alaves,F,23,Spain,15962,830000,1040000,2031-06-30,Active,210000,RW,2026-07-27,1,0,/player/miguel-rodriguez-37740/,15962,EUR
+Maroan Sannadi,Athletic Club,F,25,Morocco,15962,830000,1040000,2029-06-30,Active,210000,CF,2025-02-01,1,0,/player/maroan-sannadi-36923/,15962,EUR
+Obed Vargas,Atletico Madrid,M,21,Mexico,15962,830000,1080000,2030-06-30,Active,250000,CM,2026-02-02,1,0,/player/obed-vargas-38569/,15962,EUR
+Abdoulaye Faye,Celta Vigo,D,21,Senegal,15962,830000,1080000,2027-06-30,Loan,250000,CB,2026-08-03,1,0,/player/abdoulaye-faye-38252/,15962,EUR
+Javi Rueda,Celta Vigo,D,24,Spain,15962,830000,1080000,2029-06-30,Active,250000,RB,2025-11-24,1,0,/player/javi-rueda-37384/,15962,EUR
+Álvaro Fernández,Deportivo,GK,28,Spain,15962,830000,1040000,2027-06-30,Active,210000,GK,2026-01-01,1,0,/player/alvaro-fernandez-35898/,15962,EUR
+Diego Villares,Deportivo,M,30,Spain,15962,830000,1040000,2028-06-30,Active,210000,CM,2026-06-10,1,0,/player/diego-villares-35233/,15962,EUR
+Jonathan Asp Jensen,Deportivo,F,20,Denmark,15962,830000,1040000,2031-06-30,Active,210000,AM,2026-07-13,1,0,/player/jonathan-asp-jensen-38731/,15962,EUR
+Bambo Diaby,Elche,D,28,Spain,15962,830000,1040000,2027-06-30,Active,210000,CB,2024-08-22,1,0,/player/bambo-diaby-35781/,15962,EUR
+Fer Niño,Elche,F,25,Spain,15962,830000,1040000,2030-06-30,Active,210000,CF,2026-07-29,1,0,/player/fer-nino-36823/,15962,EUR
+Germán Valera,Elche,F,24,Spain,15962,830000,1040000,2027-06-30,Active,210000,LW,2025-07-03,1,0,/player/german-valera-37331/,15962,EUR
+Víctor Chust,Elche,D,26,Spain,15962,830000,1040000,2029-06-30,Active,210000,CB,2026-07-01,1,0,/player/victor-chust-36590/,15962,EUR
+Francho Serrano,Getafe,M,24,Spain,15962,830000,1040000,2029-06-30,Active,210000,CM,2026-08-18,1,0,/player/francho-serrano-37181/,15962,EUR
+Ramón Terrats,Getafe,M,25,Spain,15962,830000,1040000,2029-06-30,Active,210000,CM,2026-07-08,1,0,/player/ramon-terrats-36817/,15962,EUR
+Saba Sazonov,Getafe,D,24,Georgia,15962,830000,1040000,2027-06-30,Active,210000,CB,2026-08-04,1,0,/player/saba-sazonov-37288/,15962,EUR
+Hugo Sotelo,Levante,M,22,Spain,15962,830000,1040000,2027-06-30,Loan,210000,CM,2026-07-20,1,0,/player/hugo-sotelo-37974/,15962,EUR
+Aitor Fernández,Osasuna,GK,35,Spain,15962,830000,1040000,2027-06-30,Active,210000,GK,2024-11-25,1,0,/player/aitor-fernandez-33361/,15962,EUR
+Iker Muñoz,Osasuna,M,23,Spain,15962,830000,1040000,2030-06-30,Active,210000,DM,2026-04-10,1,0,/player/iker-munoz-37504/,15962,EUR
+Jorge Herrando,Osasuna,D,25,Spain,15962,830000,1040000,2030-06-30,Active,210000,CB,2026-01-14,1,0,/player/jorge-herrando-36950/,15962,EUR
+Asier Villalibre,Racing Santander,F,28,Spain,15962,830000,1040000,2029-06-30,Active,210000,CF,2026-07-01,1,0,/player/asier-villalibre-35703/,15962,EUR
+Iñigo Vicente,Racing Santander,F,28,Spain,15962,830000,1040000,2030-06-30,Active,210000,LW,2024-12-25,1,0,/player/inigo-vicente-35801/,15962,EUR
+Pablo García,Racing Santander,F,20,Spain,15962,830000,1040000,2030-06-30,Active,210000,RW,2026-09-01,1,0,/player/pablo-garcia-38881/,15962,EUR
+Sergio Camello,Rayo Vallecano,F,25,Spain,15962,830000,1040000,2027-06-30,Active,210000,CF,2023-08-17,1,0,/player/sergio-camello-36932/,15962,EUR
+Thiago Pitarch,Real Madrid,M,19,Spain,15962,830000,1040000,2030-06-30,Active,210000,CM,2026-03-01,1,0,/player/thiago-pitarch-39297/,15962,EUR
+Job Ochieng,Real Sociedad,F,23,Kenya,15962,830000,1080000,2030-06-30,Active,250000,RW,2026-12-07,1,0,/player/job-ochieng-37638/,15962,EUR
+Alfon González,Sevilla,F,27,Spain,15962,830000,1040000,2028-06-30,Active,210000,LW,2025-07-01,1,0,/player/alfon-gonzalez-36284/,15962,EUR
+Lucas Stassin,Sevilla,F,21,Belgium,15962,830000,1040000,2027-06-30,Loan,210000,CF,2026-09-01,1,0,/player/lucas-stassin-38320/,15962,EUR
+Robbie Ure,Sevilla,F,22,Scotland,15962,830000,1040000,2031-06-30,Active,210000,CF,2026-08-11,1,0,/player/robbie-ure-38043/,15962,EUR
+André Almeida,Valencia,F,26,Portugal,15962,830000,1040000,2029-06-30,Inactive,210000,AM,2022-08-25,1,0,/player/andre-almeida-36676/,15962,EUR
+Alex Freeman,Villarreal,D,22,United States,15962,830000,1080000,2032-06-30,Active,250000,RB,2026-01-29,1,0,/player/alex-freeman-38208/,15962,EUR
+Fran Pérez,Rayo Vallecano,F,23,Spain,14038,730000,920000,2029-06-30,Active,190000,RW,2025-08-15,1,0,/player/fran-perez-37508/,14038,EUR
+Manu Hernando,Racing Santander,D,28,Spain,14038,730000,920000,2028-06-30,Active,190000,CB,2024-11-06,1,0,/player/manu-hernando-35995/,14038,EUR
+Julen Lobete,Malaga,F,25,Spain,14038,730000,920000,2027-06-30,Active,190000,LW,2024-08-02,1,0,/player/julen-lobete-36787/,14038,EUR
+Abde Rebbach,Alaves,F,28,Algeria,14038,730000,920000,2028-06-30,Active,190000,LW,2022-07-01,1,0,/player/abde-rebbach-36018/,14038,EUR
+Bright Ede,Deportivo,D,19,Poland,14038,730000,920000,2031-06-30,Active,190000,CB,2026-07-07,1,0,/player/bright-ede-39131/,14038,EUR
+Riki Rodríguez,Deportivo,M,28,Spain,14038,730000,920000,2029-06-30,Active,190000,CM,2026-02-02,1,0,/player/riki-rodriguez-35698/,14038,EUR
+Giorgi Guliashvili,Racing Santander,F,24,Georgia,14038,730000,920000,2029-06-30,Active,190000,LW,2026-01-09,1,0,/player/giorgi-guliashvili-37139/,14038,EUR
+Matteo Prati,Racing Santander,M,22,Italy,14038,730000,920000,2027-06-30,Loan,190000,DM,2026-08-26,1,0,/player/matteo-prati-37983/,14038,EUR
+Ryunosuke Sato,Valencia,F,19,Japan,14038,730000,920000,2031-06-30,Active,190000,LW,2026-07-07,1,0,/player/ryunosuke-sato-39006/,14038,EUR
+Marc Casadó,Deportivo,M,22,Spain,14038,730000,920000,2027-06-30,Loan,190000,DM,2026-09-01,1,0,/player/marc-casado-37878/,14038,EUR
+Andrés Martín,Racing Santander,F,27,Spain,14038,730000,920000,2028-06-30,Active,190000,RW,2024-08-02,1,0,/player/andres-martin-36352/,14038,EUR
+Horațiu Moldovan,Atletico Madrid,GK,28,Romania,14038,730000,950000,2027-06-30,Inactive,220000,GK,2024-01-24,1,0,/player/horatiu-moldovan-35815/,14038,EUR
+Arnau Tenas,Villarreal,GK,25,Spain,14038,730000,960000,2029-06-30,Inactive,230000,GK,2025-08-28,1,0,/player/arnau-tenas-37041/,14038,EUR
+Carlos Benavidez,Alaves,M,28,Uruguay,14038,730000,920000,2028-06-30,Active,190000,DM,2026-06-10,1,0,/player/carlos-benavidez-35884/,14038,EUR
+Marc Aguado,Elche,M,26,Spain,14038,730000,920000,2027-06-30,Active,190000,DM,2025-02-03,1,0,/player/marc-aguado-36578/,14038,EUR
+Roy Revivo,Elche,D,23,Israel,14038,730000,920000,2030-06-30,Active,190000,LB,2026-09-01,1,0,/player/roy-revivo-37763/,14038,EUR
+Mujaid Sadick,Rayo Vallecano,D,26,Spain,14038,730000,920000,2027-06-30,Loan,190000,CB,2026-09-01,1,0,/player/mujaid-sadick-36599/,14038,EUR
+Rubén Sánchez,Elche,D,25,Spain,14038,730000,920000,2029-06-30,Active,190000,RB,2026-09-01,1,0,/player/ruben-sanchez-36926/,14038,EUR
+Pathé Ciss,Rayo Vallecano,M,32,Senegal,12115,630000,800000,2027-06-30,Active,170000,CM,2021-07-28,1,0,/player/pathe-ciss-34409/,12115,EUR
+Buba Sangaré,Elche,D,19,Spain,12115,630000,800000,2031-06-30,Active,170000,RB,2026-07-01,1,0,/player/buba-sangare-39300/,12115,EUR
+Fran González,Sevilla,GK,21,Spain,12115,630000,800000,2031-06-30,Active,170000,GK,2026-08-02,1,0,/player/fran-gonzalez-38527/,12115,EUR
+Aliou Dieng,Valencia,M,28,Mali,12115,630000,800000,2028-06-30,Active,170000,DM,2026-07-07,1,0,/player/aliou-dieng-35719/,12115,EUR
+Alejandro Iturbe,Elche,GK,23,Spain,12115,630000,800000,2029-06-30,Active,170000,GK,2025-07-16,1,0,/player/alejandro-iturbe-37866/,12115,EUR
+Luismi Cruz,Deportivo,F,25,Spain,12115,630000,800000,2029-06-30,Active,170000,RW,2025-07-11,1,0,/player/luismi-cruz-37034/,12115,EUR
+Abiel Osorio,Elche,F,24,Argentina,12115,630000,800000,2029-06-30,Active,170000,CF,2026-01-10,1,0,/player/abiel-osorio-37420/,12115,EUR
+Dani Cárdenas,Rayo Vallecano,GK,29,Spain,12115,630000,800000,2027-06-30,Active,170000,GK,2023-08-18,1,0,/player/dani-cardenas-35517/,12115,EUR
+Peque Fernández,Sevilla,F,23,Spain,12115,630000,780000,2028-06-30,Active,150000,SS,2024-07-11,1,0,/player/peque-fernandez-37533/,12115,EUR
+Miguel Loureiro,Deportivo,D,29,Spain,12115,630000,800000,2028-06-30,Active,170000,RB,2025-08-01,1,0,/player/miguel-loureiro-35390/,12115,EUR
+Alejandro Rego,Athletic Club,M,23,Spain,12115,630000,800000,2030-06-30,Active,170000,CM,2026-06-20,1,0,/player/alejandro-rego-37783/,12115,EUR
+David Larrubia,Malaga,F,24,Spain,12115,630000,800000,2028-06-30,Active,170000,RW,2025-09-30,1,0,/player/david-larrubia-37366/,12115,EUR
+Dani Lorenzo,Malaga,F,23,Spain,12115,630000,800000,2029-06-30,Active,170000,AM,2026-03-04,1,0,/player/dani-lorenzo-37716/,12115,EUR
+Ángel Ortiz,Real Betis,D,22,Spain,12115,630000,820000,2029-06-30,Active,190000,RB,2025-06-13,1,0,/player/angel-ortiz-38193/,12115,EUR
+Pablo Ramón,Racing Santander,D,25,Spain,12115,630000,800000,2029-06-30,Active,170000,CB,2026-08-05,1,0,/player/pablo-ramon-37072/,12115,EUR
+Íñigo Sainz-Maza,Racing Santander,M,28,Spain,12115,630000,800000,2028-06-30,Active,170000,CM,2024-12-05,1,0,/player/inigo-sainz-maza-35962/,12115,EUR
+Jorge Cestero,Real Madrid,M,20,Spain,12115,630000,800000,2028-06-30,Active,170000,CM,2025-07-01,1,0,/player/jorge-cestero-38800/,12115,EUR
+Brian Fariñas,Barcelona,M,20,Spain,12115,630000,820000,2028-06-30,Active,190000,CM,2026-07-01,1,0,/player/brian-farinas-38757/,12115,EUR
+Axel Tape,Levante,D,19,France,12115,630000,800000,2027-06-30,Loan,170000,CB,2026-08-30,1,0,/player/axel-tape-39304/,12115,EUR
+Jiri Letacek,Getafe,GK,27,Czech Republic,12115,630000,790000,2028-06-30,Active,160000,GK,2024-07-13,1,0,/player/jiri-letacek-36169/,12115,EUR
+Kayne van Oevelen,Valencia,GK,23,Netherlands,12115,630000,800000,2027-06-30,Loan,170000,GK,2026-08-24,1,0,/player/kayne-van-oevelen-37840/,12115,EUR
+Adrià Altimira,Deportivo,D,25,Spain,12115,630000,800000,2029-06-30,Active,170000,RB,2026-06-08,1,0,/player/adria-altimira-36978/,12115,EUR
+Bil Nsongo,Deportivo,F,21,Cameroon,12115,630000,800000,2030-06-30,Active,170000,CF,2026-06-12,1,0,/player/bil-nsongo-38251/,12115,EUR
+David Otorbi,Valencia,F,18,Spain,12115,630000,800000,2031-06-30,Active,170000,RW,2026-10-27,1,0,/player/david-otorbi-39371/,12115,EUR
+Ángel Fortuño,Espanyol,GK,24,Spain,12115,630000,800000,2030-06-30,Active,170000,GK,2026-07-06,1,0,/player/angel-fortuno-37169/,12115,EUR
+Matías Dituro,Elche,GK,39,Argentina,12115,630000,800000,2027-06-30,Active,170000,GK,2026-03-19,1,0,/player/matias-dituro-31905/,12115,EUR
+Cristian Rivero,Valencia,GK,28,Spain,12115,630000,800000,2027-06-30,Active,170000,GK,2026-02-18,1,0,/player/cristian-rivero-35875/,12115,EUR
+Unai Marrero,Real Sociedad,GK,24,Spain,12115,630000,820000,2030-06-30,Active,190000,GK,2026-02-23,1,0,/player/unai-marrero-37173/,12115,EUR
+Lucas Cepeda,Elche,F,23,Chile,12115,630000,800000,2030-06-30,Active,170000,LW,2026-01-26,1,0,/player/lucas-cepeda-37560/,12115,EUR
+Giacomo Quagliata,Deportivo,D,26,Italy,12115,630000,800000,2028-06-30,Active,170000,LB,2025-07-30,1,0,/player/giacomo-quagliata-36575/,12115,EUR
+Facundo González,Racing Santander,D,23,Uruguay,12115,630000,800000,2029-06-30,Active,170000,CB,2026-07-01,1,0,/player/facundo-gonzalez-37778/,12115,EUR
+Lorenzo Amatucci,Deportivo,M,22,Italy,12115,630000,800000,2028-06-30,Active,170000,DM,2026-07-09,1,0,/player/lorenzo-amatucci-38022/,12115,EUR
+Julio Díaz,Sevilla,D,21,Spain,10000,520000,650000,2031-06-30,Active,130000,LB,2026-07-28,1,0,/player/julio-diaz-38362/,10000,EUR
+Germán Parreño,Deportivo,GK,33,Spain,10000,520000,650000,2028-06-30,Active,130000,GK,2026-06-07,1,0,/player/german-parreno-34016/,10000,EUR
+Iván Azón,Getafe,F,23,Spain,10000,520000,650000,2027-06-30,Loan,130000,CF,2026-09-01,1,0,/player/ivan-azon-37614/,10000,EUR
+Carlos Domínguez,Celta Vigo,D,25,Spain,10000,520000,680000,2028-06-30,Inactive,160000,CB,2025-08-10,1,0,/player/carlos-dominguez-36933/,10000,EUR
+Álex Sancris,Getafe,F,29,Spain,10000,520000,650000,2028-06-30,Inactive,130000,RW,2025-07-02,1,0,/player/alex-sancris-35448/,10000,EUR
+Jones El-Abdellaoui,Celta Vigo,F,20,Morocco,10000,520000,680000,2029-06-30,Active,160000,RW,2025-01-08,1,0,/player/jones-el-abdellaoui-38729/,10000,EUR
+Ramón Enríquez,Malaga,M,25,Spain,10000,520000,650000,2027-06-30,Active,130000,CM,2024-07-17,1,0,/player/ramon-enriquez-37000/,10000,EUR
+Carlos Dotor,Malaga,M,25,Spain,10000,520000,650000,2027-06-30,Active,130000,CM,2025-07-08,1,0,/player/carlos-dotor-36965/,10000,EUR
+Carlos Macià,Villarreal,M,18,Spain,10000,520000,690000,2031-06-30,Active,170000,CM,2026-07-01,1,0,/player/carlos-macia-39692/,10000,EUR
+Arnau Comas,Deportivo,D,26,Spain,10000,520000,650000,2028-06-30,Active,130000,CB,2025-07-04,1,0,/player/arnau-comas-36627/,10000,EUR
+Rubén Gómez,Villarreal,GK,24,Spain,10000,520000,690000,2027-06-30,Active,170000,GK,2026-07-01,1,0,/player/ruben-gomez-37280/,10000,EUR
+Arnau Ortiz,Atletico Madrid,F,24,Spain,10000,520000,680000,2028-06-30,Active,160000,LW,2026-07-01,1,0,/player/arnau-ortiz-37193/,10000,EUR
+Rockson Yeboah,Osasuna,D,22,Ghana,10000,520000,650000,2031-06-30,Active,130000,CB,2026-08-12,1,0,/player/rockson-yeboah-38201/,10000,EUR
+Izan Merino,Malaga,M,20,Spain,10000,520000,650000,2028-06-30,Active,130000,CM,2025-05-20,1,0,/player/izan-merino-38822/,10000,EUR
+Hugo Rincón,Athletic Club,D,23,Spain,10000,520000,650000,2028-06-30,Active,130000,RB,2024-07-01,1,0,/player/hugo-rincon-37648/,10000,EUR
+Álex Padilla,Athletic Club,GK,23,Mexico,10000,520000,650000,2029-06-30,Active,130000,GK,2025-01-03,1,0,/player/alex-padilla-37865/,10000,EUR
+Salvi Esquivel,Atletico Madrid,GK,20,Spain,10000,520000,680000,2029-06-30,Active,160000,GK,2026-09-01,1,0,/player/salvi-esquivel-38625/,10000,EUR
+Diego Murillo,Malaga,D,25,Spain,10000,520000,650000,2029-06-30,Active,130000,CB,2026-03-13,1,0,/player/diego-murillo-36964/,10000,EUR
+Einar Galilea,Malaga,D,32,Spain,10000,520000,650000,2027-06-30,Active,130000,CB,2026-07-08,1,0,/player/einar-galilea-34476/,10000,EUR
+Joaquín Muñoz,Malaga,F,27,Spain,10000,520000,650000,2027-06-30,Active,130000,LW,2025-07-01,1,0,/player/joaquin-munoz-36229/,10000,EUR
+Eneko Jauregi,Malaga,F,30,Spain,10000,520000,650000,2027-06-30,Active,130000,CF,2026-07-09,1,0,/player/eneko-jauregi-35259/,10000,EUR
+Hamza Abdelkarim,Barcelona,F,18,Egypt,10000,520000,680000,2030-06-30,Active,160000,CF,2026-09-11,1,0,/player/hamza-abdelkarim-39448/,10000,EUR
+Álvaro Mantilla,Racing Santander,D,26,Spain,10000,520000,650000,2028-06-30,Active,130000,RB,2024-04-11,1,0,/player/alvaro-mantilla-36655/,10000,EUR
+Jesse Bisiwu,Barcelona,F,18,Belgium,10000,520000,680000,2031-06-30,Active,160000,LW,2026-07-31,1,0,/player/jesse-bisiwu-39469/,10000,EUR
+Sebastián Boselli,Getafe,D,22,Uruguay,10000,520000,650000,2030-06-30,Active,130000,CB,2026-07-01,1,0,/player/sebastian-boselli-37959/,10000,EUR
+Mario Martín,Getafe,M,22,Spain,10000,520000,650000,2030-06-30,Active,130000,DM,2026-07-01,1,0,/player/mario-martin-38051/,10000,EUR
+Allen Obando,Alaves,F,20,Ecuador,8077,420000,520000,2027-06-30,Inactive,100000,CF,2026-02-01,1,0,/player/allen-obando-38881/,8077,EUR
+Simon Eriksson,Racing Santander,GK,20,Sweden,8077,420000,520000,2030-06-30,Active,100000,GK,2026-01-19,1,0,/player/simon-eriksson-38831/,8077,EUR
+Pedro Felipe,Racing Santander,D,22,Brazil,8077,420000,520000,2030-06-30,Active,100000,CB,2026-08-04,1,0,/player/pedro-felipe-38130/,8077,EUR
+Jorge Salinas,Racing Santander,D,19,Spain,8077,420000,520000,2029-06-30,Active,100000,LB,2025-07-01,1,0,/player/jorge-salinas-39175/,8077,EUR
+Iker Luque,Racing Santander,F,21,Spain,8077,420000,520000,2030-06-30,Active,100000,RW,2026-08-31,1,0,/player/iker-luque-38508/,8077,EUR
+Rafa Rodríguez,Malaga,F,23,Spain,8077,420000,520000,2028-06-30,Active,100000,AM,2025-07-01,1,0,/player/rafa-rodriguez-37812/,8077,EUR
+Álex Pastor,Malaga,D,26,Spain,8077,420000,520000,2028-06-30,Active,100000,CB,2026-01-07,1,0,/player/alex-pastor-36434/,8077,EUR
+Adrián Niño,Malaga,F,22,Spain,8077,420000,520000,2029-06-30,Active,100000,CF,2025-07-15,1,0,/player/adrian-nino-38157/,8077,EUR
+Yanis Musuayi,Levante,F,19,Belgium,8077,420000,520000,2030-06-30,Active,100000,CF,2026-08-02,1,0,/player/yanis-musuayi-39259/,8077,EUR
+Jorge Cabello,Levante,D,22,Spain,8077,420000,520000,2028-06-30,Active,100000,CB,2024-07-01,1,0,/player/jorge-cabello-38102/,8077,EUR
+Ifeanyi Ndukwe,Levante,D,18,Austria,8077,420000,520000,2027-06-30,Loan,100000,CB,2026-08-22,1,0,/player/ifeanyi-ndukwe-39510/,8077,EUR
+Josan,Elche,F,36,Spain,8077,420000,520000,2027-06-30,Active,100000,RW,2025-07-04,1,0,/player/josan-32845/,8077,EUR
+Javi Morcillo,Elche,M,20,Spain,8077,420000,520000,2030-06-30,Active,100000,CM,2026-08-06,1,0,/player/javi-morcillo-38791/,8077,EUR
+Ximo Navarro,Deportivo,D,36,Spain,8077,420000,520000,2027-06-30,Active,100000,RB,2026-07-01,1,0,/player/ximo-navarro-32896/,8077,EUR
+Miguel Sierra,Sevilla,F,22,Spain,8077,420000,520000,2029-06-30,Active,100000,RW,2026-04-16,1,0,/player/miguel-sierra-38182/,8077,EUR
+Aitor Mañas,Alaves,F,23,Spain,8077,420000,520000,2030-06-30,Active,100000,CF,2026-06-26,1,0,/player/aitor-manas-37626/,8077,EUR
+Lucas Noubi,Deportivo,D,21,Belgium,8077,420000,520000,2029-06-30,Active,100000,CB,2025-07-01,1,0,/player/lucas-noubi-38367/,8077,EUR
+Dani Barcia,Deportivo,D,23,Spain,8077,420000,520000,2028-06-30,Active,100000,CB,2025-02-13,1,0,/player/dani-barcia-37640/,8077,EUR
+Jorge Domínguez,Atletico Madrid,D,16,Spain,8077,420000,550000,2028-06-30,Active,130000,CB,2026-07-01,1,0,/player/jorge-dominguez-40168/,8077,EUR
+Dani Martinez,Atletico Madrid,D,22,Spain,8077,420000,550000,2030-06-30,Active,130000,CB,2026-09-01,1,0,/player/dani-martinez-38112/,8077,EUR
+Beñat Gerenabarrena,Athletic Club,M,23,Spain,8077,420000,520000,2027-06-30,Active,100000,CM,2025-07-01,1,0,/player/benat-gerenabarrena-37709/,8077,EUR
+Aingeru Olabarrieta,Athletic Club,F,21,Spain,8077,420000,520000,2029-06-30,Inactive,100000,RW,2021-07-01,1,0,/player/aingeru-olabarrieta-38670/,8077,EUR
+Youssef Enríquez,Alaves,D,20,Morocco,8077,420000,520000,2029-06-30,Active,100000,LB,2025-07-16,1,0,/player/youssef-enriquez-38632/,8077,EUR
+Mikel Rodriguez,Alaves,M,24,Spain,8077,420000,520000,2031-06-30,Active,100000,CM,2026-07-16,1,0,/player/mikel-rodriguez-37349/,8077,EUR
+Mario Soriano,Deportivo,F,24,Spain,7308,380000,480000,2028-06-30,Active,100000,AM,2024-06-28,1,0,/player/mario-soriano-37368/,7308,EUR
+Zakaria Eddahchouri,Deportivo,F,26,Netherlands,7308,380000,480000,2028-06-30,Active,100000,CF,2025-01-30,1,0,/player/zakaria-eddahchouri-36657/,7308,EUR
+Marcos Fernández,Espanyol,F,23,Spain,7308,380000,480000,2028-06-30,Active,100000,CF,2025-07-01,1,0,/player/marcos-fernandez-37758/,7308,EUR
+Carlos Puga,Malaga,D,25,Spain,7308,380000,480000,2029-06-30,Active,100000,RB,2026-01-23,1,0,/player/carlos-puga-36856/,7308,EUR
+Asier Osambela,Osasuna,M,21,Spain,7308,380000,550000,2029-06-30,Active,170000,CM,2025-10-20,1,0,/player/asier-osambela-38290/,7308,EUR
+Hugo Novoa,Alaves,D,23,Spain,6731,350000,430000,2029-06-30,Active,80000,RB,2024-07-22,1,0,/player/hugo-novoa-37645/,6731,EUR
+Thiago Fernández,Levante,F,22,Argentina,6346,330000,410000,2027-06-30,Loan,80000,LW,2026-08-11,1,0,/player/thiago-fernandez-38080/,6346,EUR
+Gnangoro Bouare,Rayo Vallecano,M,22,Spain,5962,310000,390000,2031-06-30,Active,80000,CM,2026-08-27,1,0,/player/gnangoro-bouare-38151/,5962,EUR
+John Donald,Elche,D,26,Spain,5962,310000,390000,2028-06-30,Inactive,80000,CB,2022-07-01,1,0,/player/john-donald-36794/,5962,EUR
+Matia Barzic,Elche,D,22,Croatia,5962,310000,390000,2030-06-30,Active,80000,CB,2026-08-14,1,0,/player/matia-barzic-38138/,5962,EUR
+Selu Diallo,Alaves,M,22,Guinea,5962,310000,390000,2028-06-30,Active,80000,CM,2025-07-01,1,0,/player/selu-diallo-37895/,5962,EUR
+Yoel Lago,Celta Vigo,D,22,Spain,5962,310000,400000,2029-06-30,Active,90000,CB,2025-07-01,1,0,/player/yoel-lago-38071/,5962,EUR
+Yago Santiago,Elche,F,23,Spain,5962,310000,390000,2027-06-30,Active,80000,LW,2024-07-30,1,0,/player/yago-santiago-37726/,5962,EUR
+Antoniu Roca,Espanyol,F,24,Spain,5962,310000,390000,2028-06-30,Inactive,80000,RW,2025-08-19,1,0,/player/antoniu-roca-37504/,5962,EUR
+Hugo González,Celta Vigo,F,23,Spain,5962,310000,400000,2028-06-30,Active,90000,RW,2026-07-01,1,0,/player/hugo-gonzalez-37659/,5962,EUR
+Davinchi,Getafe,D,18,Spain,5962,310000,388000,2028-06-30,Active,78000,LB,2025-07-03,1,0,/player/davinchi-39371/,5962,EUR
+David Mella,Deportivo,F,21,Spain,5962,310000,390000,2029-06-30,Active,80000,RW,2024-11-07,1,0,/player/david-mella-38495/,5962,EUR
+Ali Houary,Elche,F,21,Morocco,5962,310000,390000,2028-06-30,Active,80000,SS,2025-07-01,1,0,/player/ali-houary-38569/,5962,EUR
+Ángel Pérez,Alaves,F,24,Spain,5962,310000,390000,2030-06-30,Active,80000,RW,2026-01-28,1,0,/player/angel-perez-37415/,5962,EUR
+Noé Carrillo,Deportivo,M,19,Spain,5962,310000,390000,2029-06-30,Active,80000,CM,2026-05-01,1,0,/player/noe-carrillo-39079/,5962,EUR
+Nacho Pérez,Levante,D,18,Spain,5962,310000,390000,2028-06-30,Active,80000,RB,2026-07-01,1,0,/player/nacho-perez-39689/,5962,EUR
+Maguette Gueye,Racing Santander,M,23,Senegal,5962,310000,390000,2029-06-30,Active,80000,DM,2024-08-22,1,0,/player/maguette-gueye-37620/,5962,EUR
+Alassane Diatta,Villarreal,M,21,Senegal,5962,310000,410000,2030-06-30,Active,100000,CM,2026-07-01,1,0,/player/alassane-diatta-38486/,5962,EUR
+Aarón Ochoa,Malaga,F,19,Ireland,5962,310000,390000,2029-06-30,Active,80000,AM,2026-02-09,1,0,/player/aaron-ochoa-39190/,5962,EUR
+Unai Egiluz,Athletic Club,D,24,Spain,5962,310000,390000,2028-06-30,Active,80000,CB,2025-07-09,1,0,/player/unai-egiluz-37334/,5962,EUR
+Nico Serrano,Athletic Club,F,23,Spain,5962,310000,390000,2028-06-30,Active,80000,LW,2022-07-01,1,0,/player/nico-serrano-37685/,5962,EUR
+Aritz Aldasoro,Racing Santander,M,27,Spain,5962,310000,390000,2029-06-30,Inactive,80000,CM,2025-06-25,1,0,/player/aritz-aldasoro-36316/,5962,EUR
+Eder García,Athletic Club,M,22,Spain,5962,310000,390000,2029-06-30,Inactive,80000,CM,2025-07-05,1,0,/player/eder-garcia-37990/,5962,EUR
+Jozhua Vertrouwd,Rayo Vallecano,D,22,Netherlands,5962,310000,390000,2030-06-30,Active,80000,CB,2026-07-01,1,0,/player/jozhua-vertrouwd-38220/,5962,EUR
+Javi Hernández,Espanyol,F,22,Spain,5962,310000,390000,2028-06-30,Active,80000,AM,2024-07-01,1,0,/player/javi-hernandez-38016/,5962,EUR
+Manu Bueno,Sevilla,M,22,Spain,5962,310000,390000,2027-06-30,Active,80000,CM,2023-05-15,1,0,/player/manu-bueno-38195/,5962,EUR
+Ville Koski,Alaves,D,24,Finland,5000,260000,323000,2031-06-30,Active,63000,CB,2026-07-01,1,0,/player/ville-koski-37283/,5000,EUR
+Iker Córdoba,Valencia,D,20,Spain,4808,250000,313000,2028-06-30,Active,63000,CB,2025-07-01,1,0,/player/iker-cordoba-38667/,4808,EUR
+Andrés Castrín,Sevilla,D,23,Spain,4808,250000,313000,2027-06-30,Active,63000,CB,2026-01-01,1,0,/player/andres-castrin-37767/,4808,EUR
+José Gragera,Espanyol,M,26,Spain,4808,250000,313000,2028-06-30,Inactive,63000,CM,2023-01-31,1,0,/player/jose-gragera-36660/,4808,EUR
+Rafel Bauzà,Espanyol,M,21,Spain,4808,250000,313000,2028-06-30,Active,63000,CM,2025-07-01,1,0,/player/rafel-bauza-38382/,4808,EUR
+Miguel Román,Celta Vigo,M,23,Spain,4808,250000,325000,2028-06-30,Active,75000,CM,2025-08-15,1,0,/player/miguel-roman-37616/,4808,EUR
+Roger Hinojo,Espanyol,D,21,Spain,4808,250000,313000,2030-06-30,Active,63000,LB,2025-07-01,1,0,/player/roger-hinojo-38404/,4808,EUR
+Jean Ives Valou,Getafe,D,20,Cote d'Ivoire,4808,250000,313000,2027-06-30,Active,63000,CB,2026-07-07,1,0,/player/jean-ives-valou-38708/,4808,EUR
+Rafita Garrido,Malaga,D,21,Spain,4808,250000,313000,2029-06-30,Active,63000,RB,2025-11-27,1,0,/player/rafita-garrido-38300/,4808,EUR
+Haitam Abaida,Malaga,F,24,Morocco,4808,250000,313000,2027-06-30,Active,63000,RW,2023-12-13,1,0,/player/haitam-abaida-37408/,4808,EUR
+Nico Guillén,Sevilla,M,18,Spain,4808,250000,313000,2029-06-30,Active,63000,CM,2026-07-01,1,0,/player/nico-guillen-39477/,4808,EUR
+Carlos López,Malaga,GK,21,Spain,4038,210000,273000,2029-06-30,Active,63000,GK,2025-02-04,1,0,/player/carlos-lopez-38304/,4038,EUR
+Adam Boayar,Elche,F,20,Morocco,4038,210000,273000,2027-06-30,Active,63000,SS,2024-01-01,1,0,/player/adam-boayar-38638/,4038,EUR
+Ángel Recio,Malaga,D,23,Spain,4038,210000,273000,2029-06-30,Active,63000,CB,2026-02-26,1,0,/player/angel-recio-37626/,4038,EUR
+Pelayo Fernández,Rayo Vallecano,D,23,Spain,4038,210000,273000,2028-06-30,Active,63000,CB,2024-07-02,1,0,/player/pelayo-fernandez-37740/,4038,EUR
+Paco Cortés,Levante,F,19,Spain,4038,210000,273000,2028-06-30,Active,63000,LW,2025-07-01,1,0,/player/paco-cortes-39305/,4038,EUR
+Marc Santos,Levante,D,15,Spain,4038,210000,273000,2029-06-30,Active,63000,LB,2026-07-01,1,0,/player/marc-santos-40491/,4038,EUR
+Dani Requena,Levante,M,22,Spain,4038,210000,273000,2027-06-30,Loan,63000,CM,2026-07-17,1,0,/player/dani-requena-38029/,4038,EUR
+Álex Primo,Levante,GK,22,Spain,4038,210000,273000,2028-06-30,Active,63000,GK,2026-07-01,1,0,/player/alex-primo-38178/,4038,EUR
+Adrián Rodríguez,Alaves,GK,25,Argentina,3269,170000,212000,2028-06-30,Active,42000,GK,2024-07-01,1,0,/player/adrian-rodriguez-36872/,3269,EUR
+Ronald Araujo,Barcelona,D,27,Uruguay,,,,2031-06-30,Inactive,,CB,2025-01-23,1,1,/player/ronald-araujo-36226/,,EUR

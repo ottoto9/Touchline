@@ -1,0 +1,651 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Lautaro Martínez,Inter Milan,F,29,Argentina,320577,16670000,20370000,2029-06-30,Active,3700000,CF,2024-08-12,1,0,/player/lautaro-martinez-35664/,320577,EUR
+Nicolò Barella,Inter Milan,M,29,Italy,231538,12040000,12970000,2029-06-30,Active,930000,CM,2024-06-11,1,0,/player/nicolo-barella-35468/,231538,EUR
+Kenan Yıldız,Juventus,F,21,Turkey,213654,11110000,15370000,2030-06-30,Active,4260000,LW,2026-02-07,1,0,/player/kenan-yildiz-38476/,213654,EUR
+Hakan Çalhanoğlu,Inter Milan,M,32,Turkey,213654,11110000,12040000,2027-06-30,Active,930000,DM,2023-07-05,1,0,/player/hakan-calhanoglu-34373/,213654,EUR
+Kevin De Bruyne,Napoli,F,35,Belgium,213654,11110000,13890000,2027-06-30,Active,2780000,AM,2025-07-01,1,0,/player/kevin-de-bruyne-33417/,213654,EUR
+Alessandro Bastoni,Inter Milan,D,27,Italy,195962,10190000,12040000,2028-06-30,Active,1850000,CB,2023-07-05,1,0,/player/alessandro-bastoni-36263/,195962,EUR
+Randal Kolo Muani,Juventus,F,27,France,195962,10190000,12970000,2031-06-30,Active,2780000,CF,2026-08-02,1,0,/player/randal-kolo-muani-36134/,195962,EUR
+Rasmus Højlund,Napoli,F,23,Denmark,178077,9260000,11570000,2030-06-30,Active,2310000,CF,2026-07-01,1,0,/player/rasmus-hojlund-37656/,178077,EUR
+Bremer,Juventus,D,29,Brazil,178077,9260000,11110000,2029-06-30,Active,1850000,CB,2024-08-05,1,0,/player/bremer-35507/,178077,EUR
+Adrien Rabiot,AC Milan,M,31,France,178077,9260000,11570000,2028-06-30,Active,2310000,CM,2025-09-01,1,0,/player/adrien-rabiot-34792/,178077,EUR
+Douglas Luiz,Juventus,M,28,Brazil,160192,8330000,9260000,2029-06-30,Active,930000,CM,2024-07-01,1,0,/player/douglas-luiz-35924/,160192,EUR
+Piotr Zielinski,Inter Milan,M,32,Poland,160192,8330000,10180000,2028-06-30,Active,1850000,CM,2024-07-01,1,0,/player/piotr-zielinski-34474/,160192,EUR
+Nick Woltemade,Juventus,F,24,Germany,156731,8150000,10190000,2027-06-30,Loan,2040000,CF,2026-09-01,1,0,/player/nick-woltemade-37301/,156731,EUR
+Marcus Thuram,Inter Milan,F,29,France,147885,7690000,8330000,2028-06-30,Active,640000,CF,2023-07-01,1,0,/player/marcus-thuram-35648/,147885,EUR
+Federico Dimarco,Inter Milan,D,28,Italy,142500,7410000,8710000,2027-06-30,Active,1300000,LB,2023-12-30,1,0,/player/federico-dimarco-35744/,142500,EUR
+Manuel Locatelli,Juventus,M,28,Italy,142500,7410000,8340000,2030-06-30,Active,930000,DM,2026-04-17,1,0,/player/manuel-locatelli-35803/,142500,EUR
+Donyell Malen,Roma,F,27,Netherlands,142500,7410000,8520000,2030-06-30,Active,1110000,CF,2026-07-01,1,0,/player/donyell-malen-36179/,142500,EUR
+Gonçalo Ramos,AC Milan,F,25,Portugal,142500,7410000,9260000,2031-06-30,Active,1850000,CF,2026-06-30,1,0,/player/goncalo-ramos-37062/,142500,EUR
+Nico Paz,Como,F,21,Argentina,142500,7410000,9260000,2028-06-30,Active,1850000,AM,2024-08-25,1,0,/player/nico-paz-38238/,142500,EUR
+Álvaro Morata,Como,F,33,Spain,142500,7410000,8520000,2029-06-30,Inactive,1110000,CF,2026-07-01,1,0,/player/alvaro-morata-33900/,142500,EUR
+John Stones,Inter Milan,D,32,England,142500,7410000,9260000,2028-06-30,Active,1850000,CB,2026-07-30,1,0,/player/john-stones-34482/,142500,EUR
+Franck Kessié,Atalanta,M,29,Cote d'Ivoire,142500,7410000,9870000,2029-06-30,Active,2460000,CM,2026-08-29,1,0,/player/franck-kessie-35418/,142500,EUR
+Francisco Conceição,Juventus,F,23,Portugal,135385,7040000,8800000,2030-06-30,Active,1760000,RW,2025-07-22,1,0,/player/francisco-conceicao-37604/,135385,EUR
+Manuel Akanji,Inter Milan,D,31,Switzerland,133462,6940000,8210000,2028-06-30,Active,1270000,CB,2026-07-01,1,0,/player/manuel-akanji-34899/,133462,EUR
+Maxence Caqueret,Como,M,26,France,128269,6670000,8340000,2029-06-30,Active,1670000,CM,2025-01-12,1,0,/player/maxence-caqueret-36571/,128269,EUR
+Trevoh Chalobah,Como,D,27,England,128269,6670000,7670000,2031-06-30,Active,1000000,CB,2026-08-09,1,0,/player/trevoh-chalobah-36346/,128269,EUR
+Giacomo Raspadori,Atalanta,F,26,Italy,128269,6670000,7670000,2030-06-30,Active,1000000,SS,2026-01-15,1,0,/player/giacomo-raspadori-36574/,128269,EUR
+Curtis Jones,Inter Milan,M,25,England,124615,6480000,7450000,2031-06-30,Active,970000,CM,2026-08-21,1,0,/player/curtis-jones-36921/,124615,EUR
+Luka Modrić,AC Milan,M,40,Croatia,124615,6480000,8330000,2027-06-30,Active,1850000,CM,2026-07-23,1,0,/player/luka-modric-31299/,124615,EUR
+Giovanni Di Lorenzo,Napoli,D,33,Italy,124615,6480000,7410000,2030-06-30,Active,930000,RB,2026-09-02,1,0,/player/giovanni-di-lorenzo-34185/,124615,EUR
+Matteo Politano,Napoli,F,33,Italy,124615,6480000,8100000,2028-06-30,Active,1620000,RW,2025-09-23,1,0,/player/matteo-politano-34184/,124615,EUR
+Mario Hermoso,Roma,D,31,Spain,124615,6480000,8100000,2027-06-30,Active,1620000,CB,2026-05-26,1,0,/player/mario-hermoso-34868/,124615,EUR
+Moise Kean,Como,F,26,Italy,123269,6410000,7370000,2027-06-30,Loan,960000,CF,2026-09-01,1,0,/player/moise-kean-36584/,123269,EUR
+Mike Maignan,AC Milan,GK,31,France,123269,6410000,8010000,2031-06-30,Active,1600000,GK,2026-01-31,1,0,/player/mike-maignan-34883/,123269,EUR
+Christian Pulisic,AC Milan,F,27,United States,123269,6410000,8010000,2031-06-30,Active,1600000,RW,2026-10-30,1,0,/player/christian-pulisic-36056/,123269,EUR
+Benjamin Pavard,Inter Milan,D,30,France,123269,6410000,7370000,2028-06-30,Active,960000,CB,2023-08-30,1,0,/player/benjamin-pavard-35152/,123269,EUR
+Gianluca Mancini,Roma,D,30,Italy,121154,6300000,7870000,2029-06-30,Active,1570000,CB,2026-07-18,1,0,/player/gianluca-mancini-35172/,121154,EUR
+Gianluca Scamacca,Atalanta,F,27,Italy,114038,5930000,7410000,2028-06-30,Active,1480000,CF,2026-06-02,1,0,/player/gianluca-scamacca-36161/,114038,EUR
+Teun Koopmeiners,Juventus,M,28,Netherlands,110962,5770000,7210000,2029-06-30,Active,1440000,DM,2024-08-28,1,0,/player/teun-koopmeiners-35854/,110962,EUR
+Mario Gila,AC Milan,D,26,Spain,110962,5770000,7050000,2031-06-30,Active,1280000,CB,2026-07-10,1,0,/player/mario-gila-36767/,110962,EUR
+Federico Gatti,Juventus,D,28,Italy,110385,5740000,6480000,2030-06-30,Active,740000,CB,2025-07-23,1,0,/player/federico-gatti-35970/,110385,EUR
+Djed Spence,Inter Milan,D,26,England,106923,5560000,6390000,2031-06-30,Active,830000,RB,2026-08-15,1,0,/player/djed-spence-36747/,106923,EUR
+Diego Moreira,AC Milan,M,22,Belgium,106923,5560000,6390000,2031-06-30,Active,830000,LM,2026-08-19,1,0,/player/diego-moreira-38205/,106923,EUR
+Strahinja Pavlović,AC Milan,D,25,Serbia,106923,5560000,6950000,2031-06-30,Active,1390000,CB,2026-10-14,1,0,/player/strahinja-pavlovic-37035/,106923,EUR
+Eljif Elmas,Atalanta,F,26,North Macedonia,106923,5560000,6390000,2027-06-30,Loan,830000,AM,2026-08-22,1,0,/player/eljif-elmas-36427/,106923,EUR
+Domenico Berardi,Sassuolo,F,32,Italy,106923,5560000,6950000,2029-06-30,Active,1390000,RW,2025-08-21,1,0,/player/domenico-berardi-34547/,106923,EUR
+Bryan Cristante,Roma,M,31,Italy,106923,5560000,6490000,2028-06-30,Active,930000,DM,2026-07-18,1,0,/player/bryan-cristante-34761/,106923,EUR
+David de Gea,Fiorentina,GK,35,Spain,106923,5560000,6950000,2028-06-30,Active,1390000,GK,2025-05-30,1,0,/player/david-de-gea-33184/,106923,EUR
+Scott McTominay,Napoli,M,29,Scotland,106923,5560000,6950000,2028-06-30,Active,1390000,CM,2024-08-30,1,0,/player/scott-mctominay-35407/,106923,EUR
+David Neres,Napoli,F,29,Brazil,106923,5560000,6490000,2028-06-30,Active,930000,RW,2024-08-21,1,0,/player/david-neres-35492/,106923,EUR
+Mattia Zaccagni,Lazio,F,31,Italy,106923,5560000,6490000,2029-06-30,Active,930000,LW,2024-04-17,1,0,/player/mattia-zaccagni-34866/,106923,EUR
+Alessio Romagnoli,Lazio,D,31,Italy,106923,5560000,6300000,2027-06-30,Active,740000,CB,2022-07-12,1,0,/player/alessio-romagnoli-34711/,106923,EUR
+Kerim Alajbegovic,Juventus,F,18,Bosnia-Herzegovina,106923,5560000,6390000,2031-06-30,Active,830000,LW,2026-08-02,1,0,/player/kerim-alajbegovic-39346/,106923,EUR
+Pape Sarr,Juventus,M,23,Senegal,106923,5560000,6390000,2027-06-30,Loan,830000,CM,2026-09-01,1,0,/player/pape-sarr-37513/,106923,EUR
+Weston McKennie,Juventus,M,28,United States,103462,5380000,6190000,2030-06-30,Active,810000,CM,2026-03-02,1,0,/player/weston-mckennie-36035/,103462,EUR
+Anastasios Douvikas,Como,F,27,Greece,99808,5190000,6490000,2031-06-30,Active,1300000,CF,2026-10-26,1,0,/player/anastasios-douvikas-36374/,99808,EUR
+Giorgio Scalvini,Atalanta,D,22,Italy,99808,5190000,6490000,2031-06-30,Active,1300000,CB,2026-09-27,1,0,/player/giorgio-scalvini-37966/,99808,EUR
+Kouadio Koné,Roma,M,25,France,99808,5190000,6490000,2029-06-30,Active,1300000,CM,2024-08-30,1,0,/player/kouadio-kone-37028/,99808,EUR
+Davide Frattesi,Lazio,M,26,Italy,99808,5190000,6490000,2027-06-30,Loan,1300000,CM,2026-08-14,1,0,/player/davide-frattesi-36425/,99808,EUR
+Radu Drăgușin,Fiorentina,D,24,Romania,99808,5190000,5970000,2027-06-30,Loan,780000,CB,2026-07-08,1,0,/player/radu-dragusin-37290/,99808,EUR
+Benoît Badiashile,Napoli,D,25,France,99808,5190000,5970000,2027-06-30,Loan,780000,CB,2026-08-22,1,0,/player/benoit-badiashile-36976/,99808,EUR
+Evan N'Dicka,Roma,D,27,Cote d'Ivoire,98654,5130000,6410000,2028-06-30,Active,1280000,CB,2023-07-01,1,0,/player/evan-n-dicka-36392/,98654,EUR
+Ruben Loftus-Cheek,AC Milan,M,30,England,98654,5130000,6410000,2027-06-30,Active,1280000,CM,2023-07-01,1,0,/player/ruben-loftus-cheek-35087/,98654,EUR
+Samuel Chukwueze,AC Milan,F,27,Nigeria,98654,5130000,5900000,2028-06-30,Active,770000,RW,2023-07-27,1,0,/player/samuel-chukwueze-36302/,98654,EUR
+Éderson,Atalanta,M,27,Brazil,98654,5130000,5900000,2031-06-30,Active,770000,CM,2026-07-17,1,0,/player/ederson-36348/,98654,EUR
+Nicolás González,Juventus,F,28,Argentina,98654,5130000,5900000,2030-06-30,Active,770000,LW,2026-10-09,1,0,/player/nicolas-gonzalez-35891/,98654,EUR
+Youssouf Fofana,AC Milan,M,27,France,98269,5110000,6390000,2028-06-30,Inactive,1280000,DM,2024-08-17,1,0,/player/youssouf-fofana-36170/,98269,EUR
+Nahuel Molina,Roma,D,28,Argentina,97885,5090000,6480000,2030-06-30,Active,1390000,RB,2026-08-12,1,0,/player/nahuel-molina-35891/,97885,EUR
+Francesco Pio Esposito,Inter Milan,F,21,Italy,96154,5000000,5930000,2032-06-30,Active,930000,CF,2025-04-11,1,0,/player/francesco-pio-esposito-38531/,96154,EUR
+Jérémie Boga,Juventus,F,29,Cote d'Ivoire,89038,4630000,5320000,2029-06-30,Active,690000,LW,2026-07-01,1,0,/player/jeremie-boga-35433/,89038,EUR
+Paulo Dybala,Roma,F,32,Argentina,89038,4630000,12040000,2027-06-30,Active,7410000,SS,2026-07-13,1,0,/player/paulo-dybala-34288/,89038,EUR
+Guglielmo Vicario,Juventus,GK,29,Italy,89038,4630000,5320000,2027-06-30,Loan,690000,GK,2026-08-18,1,0,/player/guglielmo-vicario-35345/,89038,EUR
+Alex Meret,Napoli,GK,29,Italy,89038,4630000,5790000,2027-06-30,Active,1160000,GK,2025-06-27,1,0,/player/alex-meret-35511/,89038,EUR
+Edon Zhegrova,Juventus,F,27,Kosovo,89038,4630000,5790000,2030-06-30,Active,1160000,RW,2025-09-01,1,0,/player/edon-zhegrova-36250/,89038,EUR
+Alessandro Buongiorno,Napoli,D,27,Italy,89038,4630000,5790000,2029-06-30,Active,1160000,CB,2024-07-13,1,0,/player/alessandro-buongiorno-36317/,89038,EUR
+Christopher Nkunku,AC Milan,F,28,France,89038,4630000,5790000,2030-06-30,Inactive,1160000,CF,2025-08-30,1,0,/player/christopher-nkunku-35748/,89038,EUR
+Pervis Estupiñán,AC Milan,D,28,Ecuador,89038,4630000,5790000,2030-06-30,Active,1160000,LB,2025-07-24,1,0,/player/pervis-estupinan-35816/,89038,EUR
+Noa Lang,Napoli,F,27,Netherlands,89038,4630000,5320000,2030-06-30,Active,690000,LW,2025-07-17,1,0,/player/noa-lang-36328/,89038,EUR
+Ardon Jashari,AC Milan,M,24,Switzerland,89038,4630000,5790000,2030-06-30,Active,1160000,DM,2025-08-06,1,0,/player/ardon-jashari-37467/,89038,EUR
+Riccardo Orsolini,Bologna,F,29,Italy,89038,4630000,5190000,2031-06-30,Active,560000,RW,2026-08-20,1,0,/player/riccardo-orsolini-35454/,89038,EUR
+Lorenzo Pellegrini,Roma,F,30,Italy,89038,4630000,5320000,2027-06-30,Active,690000,AM,2026-08-08,1,0,/player/lorenzo-pellegrini-35235/,89038,EUR
+Vanja Milinković-Savić,Napoli,GK,29,Serbia,89038,4630000,5320000,2030-06-30,Active,690000,GK,2026-07-01,1,0,/player/vanja-milinkovic-savic-35481/,89038,EUR
+Samuele Ricci,Como,M,25,Italy,89038,4630000,5790000,2027-06-30,Loan,1160000,DM,2026-08-29,1,0,/player/samuele-ricci-37124/,89038,EUR
+Yan Couto,Como,D,24,Brazil,89038,4630000,5790000,2027-06-30,Loan,1160000,RB,2026-08-06,1,0,/player/yan-couto-37410/,89038,EUR
+Carlos Augusto,Inter Milan,D,27,Brazil,86346,4490000,5390000,2031-06-30,Active,900000,LB,2026-11-26,1,0,/player/carlos-augusto-36167/,86346,EUR
+Fikayo Tomori,AC Milan,D,28,England,86346,4490000,5610000,2027-06-30,Active,1120000,CB,2022-08-12,1,0,/player/fikayo-tomori-35783/,86346,EUR
+Andrea Cambiaso,Juventus,D,26,Italy,85385,4440000,5550000,2029-06-30,Active,1110000,LB,2024-05-24,1,0,/player/andrea-cambiaso-36576/,85385,EUR
+Nuno Tavares,Lazio,D,26,Portugal,85385,4440000,5110000,2029-06-30,Active,670000,LB,2025-07-01,1,0,/player/nuno-tavares-36551/,85385,EUR
+Leonardo Balerdi,Roma,D,27,Argentina,85385,4440000,5550000,2027-06-30,Loan,1110000,CB,2026-08-30,1,0,/player/leonardo-balerdi-36186/,85385,EUR
+Lloyd Kelly,Juventus,D,27,England,85385,4440000,5550000,2029-06-30,Active,1110000,CB,2025-07-01,1,0,/player/lloyd-kelly-36074/,85385,EUR
+Mile Svilar,Roma,GK,27,Serbia,83846,4360000,5130000,2030-06-30,Active,770000,GK,2025-07-11,1,0,/player/mile-svilar-36399/,83846,EUR
+Zeki Çelik,Juventus,D,29,Turkey,78846,4100000,5130000,2029-06-30,Active,1030000,RB,2026-07-16,1,0,/player/zeki-celik-35478/,78846,EUR
+Luis Henrique,Inter Milan,M,24,Brazil,78269,4070000,5180000,2030-06-30,Active,1110000,RM,2025-06-07,1,0,/player/luis-henrique-37239/,78269,EUR
+Santiago Castro,Roma,F,21,Argentina,78269,4070000,4680000,2031-06-30,Active,610000,CF,2026-07-30,1,0,/player/santiago-castro-38248/,78269,EUR
+Andrea Pinamonti,Lazio,F,27,Italy,74808,3890000,4860000,2031-06-30,Active,970000,CF,2026-08-27,1,0,/player/andrea-pinamonti-36299/,74808,EUR
+Alexis Saelemaekers,AC Milan,M,27,Belgium,74038,3850000,4490000,2031-06-30,Active,640000,RM,2025-12-15,1,0,/player/alexis-saelemaekers-36338/,74038,EUR
+Yann Aurel Bisseck,Inter Milan,D,25,Germany,74038,3850000,4430000,2031-06-30,Active,580000,CB,2026-07-29,1,0,/player/yann-aurel-bisseck-36859/,74038,EUR
+Lorenzo Lucca,Napoli,F,25,Italy,71154,3700000,4630000,2030-06-30,Active,930000,CF,2026-01-22,1,0,/player/lorenzo-lucca-36779/,71154,EUR
+Artem Dovbyk,Bologna,F,29,Ukraine,71154,3700000,4630000,2027-06-30,Loan,930000,CF,2026-07-30,1,0,/player/artem-dovbyk-35602/,71154,EUR
+Arthur Theate,Bologna,D,26,Belgium,71154,3700000,4630000,2027-06-30,Loan,930000,CB,2026-08-30,1,0,/player/arthur-theate-36671/,71154,EUR
+Federico Bernardeschi,Bologna,F,32,Italy,71154,3700000,4630000,2028-06-30,Active,930000,RW,2026-11-30,1,0,/player/federico-bernardeschi-34381/,71154,EUR
+Mario Pašalić,Atalanta,M,31,Croatia,71154,3700000,4630000,2028-06-30,Active,930000,CM,2025-07-01,1,0,/player/mario-pasalic-34739/,71154,EUR
+Ange-Yoan Bonny,Inter Milan,F,22,Cote d'Ivoire,71154,3700000,4630000,2030-06-30,Active,930000,CF,2025-07-05,1,0,/player/ange-yoan-bonny-37919/,71154,EUR
+Andy Diouf,Inter Milan,M,23,France,71154,3700000,4630000,2030-06-30,Active,930000,RM,2025-08-22,1,0,/player/andy-diouf-37758/,71154,EUR
+Adam Marusic,Lazio,D,33,Montenegro,71154,3700000,4630000,2028-06-30,Active,930000,RB,2026-01-08,1,0,/player/adam-marusic-33894/,71154,EUR
+Alfonso Pedraza,Lazio,D,30,Spain,71154,3700000,4630000,2029-06-30,Active,930000,LB,2026-07-03,1,0,/player/alfonso-pedraza-35164/,71154,EUR
+Nemanja Matić,Sassuolo,M,38,Serbia,71154,3700000,4630000,2027-06-30,Active,930000,DM,2025-08-26,1,0,/player/nemanja-matic-32356/,71154,EUR
+Jonathan David,Juventus,F,26,Canada,71154,3700000,5550000,2030-06-30,Inactive,1850000,CF,2025-07-04,1,0,/player/jonathan-david-36539/,71154,EUR
+Nicolò Rovella,Lazio,M,24,Italy,71154,3700000,4630000,2028-06-30,Active,930000,DM,2025-07-01,1,0,/player/nicolo-rovella-37229/,71154,EUR
+Wesley,Roma,D,22,Brazil,71154,3700000,4630000,2030-06-30,Active,930000,RB,2025-07-28,1,0,/player/wesley-37870/,71154,EUR
+Khéphren Thuram,Juventus,M,25,France,71154,3700000,4630000,2029-06-30,Active,930000,CM,2024-07-10,1,0,/player/khephren-thuram-36976/,71154,EUR
+Leonardo Spinazzola,Napoli,D,33,Italy,71154,3700000,4630000,2028-06-30,Active,930000,LB,2026-06-29,1,0,/player/leonardo-spinazzola-34053/,71154,EUR
+Matías Soulé,Roma,F,23,Argentina,71154,3700000,4630000,2029-06-30,Active,930000,RW,2024-07-30,1,0,/player/matias-soule-37726/,71154,EUR
+Robert Sánchez,Como,GK,28,Spain,71154,3700000,4630000,2027-06-30,Loan,930000,GK,2026-09-01,1,0,/player/robert-sanchez-35752/,71154,EUR
+Marten de Roon,Roma,M,35,Netherlands,71154,3700000,4630000,2028-06-30,Active,930000,DM,2026-08-30,1,0,/player/marten-de-roon-33326/,71154,EUR
+Konstantinos Koulierakis,Roma,D,22,Greece,71154,3700000,4260000,2031-06-30,Active,560000,CB,2026-08-01,1,0,/player/konstantinos-koulierakis-37953/,71154,EUR
+Luis Milla,Como,M,31,Spain,71154,3700000,4630000,2029-06-30,Active,930000,CM,2026-07-02,1,0,/player/luis-milla-34614/,71154,EUR
+Diego Carlos,Parma,D,33,Brazil,71154,3700000,4630000,2027-06-30,Loan,930000,CB,2026-09-01,1,0,/player/diego-carlos-34043/,71154,EUR
+João Mário,Fiorentina,D,26,Portugal,71154,3700000,4630000,2027-06-30,Loan,930000,RB,2026-08-03,1,0,/player/joao-mario-36528/,71154,EUR
+Beto,Fiorentina,F,28,Guinea-Bissau,71154,3700000,4630000,2030-06-30,Active,930000,CF,2026-09-01,1,0,/player/beto-35826/,71154,EUR
+Stanislav Lobotka,Napoli,M,31,Slovakia,69038,3590000,4230000,2027-06-30,Active,640000,DM,2023-03-15,1,0,/player/stanislav-lobotka-34663/,69038,EUR
+Niccolò Pisilli,Roma,M,21,Italy,67692,3520000,4050000,2029-06-30,Active,530000,CM,2025-02-23,1,0,/player/niccolo-pisilli-38253/,67692,EUR
+André Zambo Anguissa,Napoli,M,30,Cameroon,66538,3460000,3840000,2027-06-30,Active,380000,CM,2022-11-11,1,0,/player/andre-zambo-anguissa-35019/,66538,EUR
+Nicolò Zaniolo,Udinese,F,27,Italy,64038,3330000,3700000,2029-06-30,Active,370000,SS,2026-07-01,1,0,/player/nicolo-zaniolo-36343/,64038,EUR
+Raoul Bellanova,Atalanta,M,26,Italy,64038,3330000,4160000,2029-06-30,Active,830000,RM,2024-08-22,1,0,/player/raoul-bellanova-36663/,64038,EUR
+Matteo Gabbia,AC Milan,D,26,Italy,64038,3330000,4070000,2029-06-30,Active,740000,CB,2024-11-28,1,0,/player/matteo-gabbia-36454/,64038,EUR
+Ché Adams,Torino,F,30,Scotland,64038,3330000,4160000,2027-06-30,Active,830000,CF,2024-07-23,1,0,/player/che-adams-35259/,64038,EUR
+Billy Gilmour,Napoli,M,25,Scotland,64038,3330000,4160000,2029-06-30,Active,830000,DM,2024-08-30,1,0,/player/billy-gilmour-37053/,64038,EUR
+Vitinha,Genoa,F,26,Portugal,64038,3330000,4160000,2028-06-30,Active,830000,CF,2024-07-01,1,0,/player/vitinha-36600/,64038,EUR
+Akor Adams,Venezia,F,26,Nigeria,64038,3330000,4160000,2030-06-30,Active,830000,CF,2026-07-22,1,0,/player/akor-adams-36554/,64038,EUR
+Omari Hutchinson,AC Milan,F,22,England,64038,3330000,4160000,2027-06-30,Loan,830000,RW,2026-08-31,1,0,/player/omari-hutchinson-37924/,64038,EUR
+David Alaba,Udinese,D,34,Austria,64038,3330000,3700000,2027-06-30,Active,370000,CB,2026-09-24,1,0,/player/david-alaba-33779/,64038,EUR
+Daniele Rugani,Juventus,D,32,Italy,64038,3330000,4160000,2028-06-30,Active,830000,CB,2025-10-20,1,0,/player/daniele-rugani-34544/,64038,EUR
+Antonio Vergara,Napoli,F,23,Italy,64038,3330000,4160000,2031-06-30,Active,830000,AM,2026-07-25,1,0,/player/antonio-vergara-37637/,64038,EUR
+Nicolò Fagioli,Fiorentina,M,25,Italy,64038,3330000,4160000,2028-06-30,Active,830000,CM,2025-07-01,1,0,/player/nicolo-fagioli-36934/,64038,EUR
+Hamed Junior Traorè,Genoa,F,26,Cote d'Ivoire,64038,3330000,4160000,2027-06-30,Loan,830000,LW,2026-07-17,1,0,/player/hamed-junior-traore-36572/,64038,EUR
+Rodrigo Mora,Roma,F,19,Portugal,64038,3330000,3830000,2031-06-30,Active,500000,AM,2026-08-19,1,0,/player/rodrigo-mora-39207/,64038,EUR
+Franco Mastantuono,Fiorentina,F,19,Argentina,62308,3240000,4050000,2027-06-30,Loan,810000,RW,2026-08-07,1,0,/player/franco-mastantuono-39308/,62308,EUR
+Amir Rrahmani,Napoli,D,32,Kosovo,61731,3210000,4010000,2027-06-30,Active,800000,CB,2023-05-26,1,0,/player/amir-rrahmani-34389/,61731,EUR
+Jhon Lucumí,Juventus,D,28,Colombia,61731,3210000,3690000,2030-06-30,Active,480000,CB,2026-08-17,1,0,/player/jhon-lucumi-35972/,61731,EUR
+Charles De Ketelaere,Atalanta,F,25,Belgium,61731,3210000,4010000,2028-06-30,Active,800000,AM,2024-07-01,1,0,/player/charles-de-ketelaere-36960/,61731,EUR
+Sam Beukema,Napoli,D,27,Netherlands,61731,3210000,4010000,2030-06-30,Active,800000,CB,2025-07-20,1,0,/player/sam-beukema-36116/,61731,EUR
+Kamil Grabara,Juventus,GK,27,Poland,60577,3150000,3940000,2027-06-30,Loan,790000,GK,2026-08-25,1,0,/player/kamil-grabara-36168/,60577,EUR
+Fabiano Parisi,Fiorentina,D,25,Italy,60577,3150000,3710000,2029-06-30,Active,560000,LB,2025-09-12,1,0,/player/fabiano-parisi-36839/,60577,EUR
+Justin Bijlow,Genoa,GK,28,Netherlands,60577,3150000,3940000,2029-06-30,Active,790000,GK,2026-06-03,1,0,/player/justin-bijlow-35817/,60577,EUR
+Giovanni Simeone,Torino,F,31,Argentina,60577,3150000,3940000,2028-06-30,Active,790000,CF,2026-07-01,1,0,/player/giovanni-simeone-34885/,60577,EUR
+Danilho Doekhi,Lazio,D,28,Netherlands,60577,3150000,3620000,2029-06-30,Active,470000,CB,2026-07-14,1,0,/player/danilho-doekhi-35976/,60577,EUR
+Manuel Lazzari,Lazio,D,32,Italy,60577,3150000,3940000,2027-06-30,Active,790000,RB,2022-11-22,1,0,/player/manuel-lazzari-34302/,60577,EUR
+Sebastiano Esposito,Sassuolo,F,24,Italy,60577,3150000,3620000,2027-06-30,Loan,470000,SS,2026-08-29,1,0,/player/sebastiano-esposito-37439/,60577,EUR
+Kenneth Taylor,Lazio,M,24,Netherlands,60577,3150000,3940000,2030-06-30,Active,790000,CM,2026-01-09,1,0,/player/kenneth-taylor-37392/,60577,EUR
+Koni De Winter,AC Milan,D,24,Belgium,60577,3150000,3940000,2030-06-30,Active,790000,CB,2025-08-13,1,0,/player/koni-de-winter-37419/,60577,EUR
+Pierre Kalulu,Juventus,D,26,France,59231,3080000,3850000,2029-06-30,Active,770000,CB,2025-07-01,1,0,/player/pierre-kalulu-36682/,59231,EUR
+Nicola Zalewski,Atalanta,M,24,Poland,56923,2960000,3700000,2029-06-30,Active,740000,LM,2025-08-18,1,0,/player/nicola-zalewski-37279/,56923,EUR
+Rolando Mandragora,Torino,M,29,Italy,56923,2960000,3700000,2029-06-30,Active,740000,DM,2026-09-01,1,0,/player/rolando-mandragora-35610/,56923,EUR
+Roberto Piccoli,Bologna,F,25,Italy,56923,2960000,3700000,2027-06-30,Loan,740000,CF,2026-08-13,1,0,/player/roberto-piccoli-36918/,56923,EUR
+Giovanni Fabbian,Parma,F,23,Italy,56923,2960000,3400000,2027-06-30,Loan,440000,AM,2026-08-28,1,0,/player/giovanni-fabbian-37635/,56923,EUR
+Kamaldeen Sulemana,Atalanta,F,24,Ghana,56923,2960000,3700000,2029-06-30,Active,740000,LW,2025-07-02,1,0,/player/kamaldeen-sulemana-37302/,56923,EUR
+Albert Gudmundsson,Lazio,F,29,Iceland,54231,2820000,3530000,2027-06-30,Loan,710000,SS,2026-09-01,1,0,/player/albert-gudmundsson-35596/,54231,EUR
+Samuel Mbangula,Bologna,F,22,Belgium,53462,2780000,3200000,2027-06-30,Loan,420000,LW,2026-09-01,1,0,/player/samuel-mbangula-38002/,53462,EUR
+Djibril Sow,Genoa,M,29,Switzerland,53462,2780000,3470000,2030-06-30,Active,690000,CM,2026-08-06,1,0,/player/djibril-sow-35467/,53462,EUR
+Petar Sučić,Inter Milan,M,22,Croatia,53462,2780000,4030000,2030-06-30,Active,1250000,CM,2025-06-01,1,0,/player/petar-sucic-37919/,53462,EUR
+Cesare Casadei,Torino,M,23,Italy,53462,2780000,3470000,2029-06-30,Active,690000,CM,2025-02-02,1,0,/player/cesare-casadei-37631/,53462,EUR
+Duván Zapata,Torino,F,35,Colombia,53462,2780000,3340000,2028-06-30,Active,560000,CF,2026-07-08,1,0,/player/duvan-zapata-33329/,53462,EUR
+Josep Martínez,Inter Milan,GK,28,Spain,53462,2780000,3470000,2029-06-30,Active,690000,GK,2024-07-09,1,0,/player/josep-martinez-35942/,53462,EUR
+Danilo Cataldi,Lazio,M,32,Italy,53462,2780000,3710000,2027-06-30,Active,930000,DM,2023-08-24,1,0,/player/danilo-cataldi-34552/,53462,EUR
+Ivan Provedel,Inter Milan,GK,32,Italy,53462,2780000,3710000,2029-06-30,Active,930000,GK,2026-07-08,1,0,/player/ivan-provedel-34410/,53462,EUR
+Lucas Perri,Torino,GK,28,Brazil,53462,2780000,3200000,2027-06-30,Loan,420000,GK,2026-08-29,1,0,/player/lucas-perri-35774/,53462,EUR
+Luca Ranieri,Fiorentina,D,27,Italy,53462,2780000,3470000,2029-06-30,Active,690000,CB,2026-10-08,1,0,/player/luca-ranieri-36273/,53462,EUR
+Jonathan Rowe,Atalanta,F,23,England,53462,2780000,3470000,2027-06-30,Loan,690000,LW,2026-09-01,1,0,/player/jonathan-rowe-37741/,53462,EUR
+Mario Mitaj,Genoa,D,23,Albania,53462,2780000,3470000,2027-06-30,Loan,690000,LB,2026-07-31,1,0,/player/mario-mitaj-37839/,53462,EUR
+Pedro Gonçalves,Fiorentina,F,28,Portugal,53462,2780000,3470000,2027-06-30,Loan,690000,LW,2026-09-01,1,0,/player/pedro-goncalves-35974/,53462,EUR
+Marin Pongracic,Fiorentina,D,28,Croatia,51731,2690000,3360000,2029-06-30,Active,670000,CB,2024-07-19,1,0,/player/marin-pongracic-35684/,51731,EUR
+Juan Miranda,Bologna,D,26,Spain,49808,2590000,3240000,2028-06-30,Active,650000,LB,2026-05-29,1,0,/player/juan-miranda-36544/,49808,EUR
+Christ Inao Oulaï,Fiorentina,M,20,Cote d'Ivoire,49808,2590000,3240000,2027-06-30,Active,650000,CM,2026-07-19,1,0,/player/christ-inao-oulai-38813/,49808,EUR
+Kaiki,Como,D,23,Brazil,49808,2590000,3240000,2027-06-30,Loan,650000,LB,2026-07-02,1,0,/player/kaiki-37688/,49808,EUR
+Harry Winks,Cagliari,M,30,England,49808,2590000,3240000,2028-06-30,Active,650000,DM,2026-07-15,1,0,/player/harry-winks-35097/,49808,EUR
+Armand Laurienté,Sassuolo,F,27,France,49231,2560000,3200000,2029-06-30,Active,640000,LW,2026-05-15,1,0,/player/armand-lauriente-36133/,49231,EUR
+Lucas Da Cunha,Como,M,25,France,49231,2560000,3200000,2031-06-30,Active,640000,CM,2026-07-22,1,0,/player/lucas-da-cunha-37051/,49231,EUR
+Yunus Musah,AC Milan,M,23,United States,49231,2560000,2940000,2028-06-30,Active,380000,CM,2023-08-04,1,0,/player/yunus-musah-37589/,49231,EUR
+Nikola Vlašić,Torino,F,28,Croatia,49231,2560000,3200000,2028-06-30,Active,640000,AM,2026-12-09,1,0,/player/nikola-vlasic-35707/,49231,EUR
+Mathías Olivera,Napoli,D,28,Uruguay,49231,2560000,3200000,2030-06-30,Active,640000,LB,2025-03-04,1,0,/player/mathias-olivera-35734/,49231,EUR
+Sead Kolasinac,Atalanta,D,33,Bosnia-Herzegovina,49231,2560000,3200000,2027-06-30,Active,640000,CB,2023-07-06,1,0,/player/sead-kolasinac-34140/,49231,EUR
+Gianluca Busio,Venezia,M,24,United States,49231,2560000,2940000,2028-06-30,Active,380000,DM,2026-03-11,1,0,/player/gianluca-busio-37404/,49231,EUR
+Henrikh Mkhitaryan,Inter Milan,M,37,Armenia,49231,2560000,2940000,2027-06-30,Active,380000,CM,2026-07-01,1,0,/player/henrikh-mkhitaryan-32529/,49231,EUR
+Josip Sutalo,Lazio,D,26,Croatia,48077,2500000,3130000,2027-06-30,Loan,630000,CB,2026-08-22,1,0,/player/josip-sutalo-36584/,48077,EUR
+Mateo Pellegrino,Fiorentina,F,24,Argentina,46346,2410000,3010000,2031-06-30,Active,600000,CF,2026-08-13,1,0,/player/mateo-pellegrino-37186/,46346,EUR
+Enrico Del Prato,Parma,D,26,Italy,46346,2410000,3010000,2029-06-30,Active,600000,RB,2023-11-14,1,0,/player/enrico-del-prato-36474/,46346,EUR
+Jeff Ekhator,Juventus,F,19,Italy,46346,2410000,2770000,2031-06-30,Active,360000,CF,2026-07-01,1,0,/player/jeff-ekhator-39032/,46346,EUR
+Fisayo Dele-Bashiru,Lazio,M,25,Nigeria,46346,2410000,3010000,2028-06-30,Active,600000,CM,2025-07-01,1,0,/player/fisayo-dele-bashiru-36928/,46346,EUR
+Arthur Atta,Fiorentina,M,23,France,46346,2410000,3010000,2031-06-30,Active,600000,CM,2026-07-11,1,0,/player/arthur-atta-37635/,46346,EUR
+Luca Pellegrini,Lazio,D,27,Italy,46346,2410000,3010000,2027-06-30,Active,600000,LB,2025-07-01,1,0,/player/luca-pellegrini-36226/,46346,EUR
+Wilfried Gnonto,Fiorentina,F,22,Italy,46346,2410000,3010000,2027-06-30,Loan,600000,RW,2026-09-01,1,0,/player/wilfried-gnonto-37930/,46346,EUR
+Tijjani Noslin,Lazio,F,27,Netherlands,46346,2410000,3150000,2029-06-30,Active,740000,RW,2024-07-01,1,0,/player/tijjani-noslin-36348/,46346,EUR
+Yukinari Sugawara,Cagliari,D,26,Japan,44423,2310000,2890000,2027-06-30,Loan,580000,RB,2026-09-01,1,0,/player/yukinari-sugawara-36705/,44423,EUR
+Ben Godfrey,Atalanta,D,28,England,44423,2310000,2890000,2028-06-30,Inactive,580000,CB,2024-07-01,1,0,/player/ben-godfrey-35810/,44423,EUR
+Arkadiusz Milik,Juventus,F,32,Poland,43077,2240000,2800000,2027-06-30,Active,560000,CF,2025-04-30,1,0,/player/arkadiusz-milik-34393/,43077,EUR
+Romano Schmid,Frosinone,F,26,Austria,42692,2220000,2780000,2030-06-30,Active,560000,AM,2026-08-12,1,0,/player/romano-schmid-36552/,42692,EUR
+Juan Cabal,Juventus,D,25,Colombia,42692,2220000,2780000,2029-06-30,Active,560000,LB,2024-07-18,1,0,/player/juan-cabal-36899/,42692,EUR
+Ardian Ismajli,Torino,D,29,Albania,42692,2220000,2780000,2027-06-30,Active,560000,CB,2025-07-08,1,0,/player/ardian-ismajli-35338/,42692,EUR
+Leo Østigård,Genoa,D,26,Norway,42692,2220000,2780000,2030-06-30,Active,560000,CB,2026-01-31,1,0,/player/leo-ostigard-36492/,42692,EUR
+Daniel Maldini,Cagliari,F,24,Italy,42692,2220000,2780000,2027-06-30,Loan,560000,AM,2026-08-09,1,0,/player/daniel-maldini-37175/,42692,EUR
+Devyne Rensch,Roma,D,23,Netherlands,42692,2220000,2780000,2029-06-30,Active,560000,RB,2025-01-23,1,0,/player/devyne-rensch-37639/,42692,EUR
+Jean Butez,Como,GK,31,France,42692,2220000,2780000,2030-06-30,Active,560000,GK,2026-06-11,1,0,/player/jean-butez-34858/,42692,EUR
+Rafa Marín,Napoli,D,24,Spain,42692,2220000,2780000,2029-06-30,Active,560000,CB,2024-07-10,1,0,/player/rafa-marin-37395/,42692,EUR
+Albion Rrahmani,Venezia,F,26,Kosovo,42692,2220000,2780000,2029-06-30,Active,560000,CF,2026-07-09,1,0,/player/albion-rrahmani-36769/,42692,EUR
+Gianluca Gaetano,Atalanta,M,26,Italy,42692,2220000,2780000,2031-06-30,Active,560000,DM,2026-07-09,1,0,/player/gianluca-gaetano-36651/,42692,EUR
+Alfred Duncan,Venezia,M,33,Ghana,42692,2220000,2780000,2027-06-30,Active,560000,CM,2026-05-01,1,0,/player/alfred-duncan-34038/,42692,EUR
+Giovane,Napoli,F,22,Brazil,42692,2220000,2550000,2030-06-30,Active,330000,CF,2026-01-24,1,0,/player/giovane-37949/,42692,EUR
+Farès Ghedjemis,Frosinone,F,23,Algeria,42692,2220000,2780000,2030-06-30,Active,560000,RW,2026-10-08,1,0,/player/fares-ghedjemis-37505/,42692,EUR
+Lukasz Skorupski,Bologna,GK,35,Poland,42692,2220000,2780000,2027-06-30,Active,560000,GK,2025-10-16,1,0,/player/lukasz-skorupski-33363/,42692,EUR
+Michael Folorunsho,Monza,M,28,Italy,42692,2220000,2780000,2027-06-30,Loan,560000,CM,2026-08-28,1,0,/player/michael-folorunsho-35833/,42692,EUR
+Ricardo Rodríguez,Torino,D,34,Switzerland,42692,2220000,2780000,2027-06-30,Active,560000,LB,2026-09-03,1,0,/player/ricardo-rodriguez-33841/,42692,EUR
+Andrea Colpani,Monza,F,27,Italy,42692,2220000,3700000,2028-06-30,Active,1480000,AM,2023-08-10,1,0,/player/andrea-colpani-36291/,42692,EUR
+Stephan El Shaarawy,Genoa,F,33,Italy,42692,2220000,2780000,2027-06-30,Active,560000,LW,2026-09-02,1,0,/player/stephan-el-shaarawy-33904/,42692,EUR
+Patric,Lazio,D,33,Spain,42692,2220000,2780000,2027-06-30,Active,560000,CB,2022-07-05,1,0,/player/patric-34076/,42692,EUR
+John Yeboah,Venezia,F,26,Ecuador,42692,2220000,2780000,2030-06-30,Active,560000,SS,2026-10-15,1,0,/player/john-yeboah-36700/,42692,EUR
+Jacopo Fazzini,Cagliari,M,23,Italy,42692,2220000,2780000,2027-06-30,Loan,560000,CM,2026-07-13,1,0,/player/jacopo-fazzini-37696/,42692,EUR
+Mohamed Fares,Lazio,D,30,Algeria,42692,2220000,2780000,2027-06-30,Active,560000,LB,2020-10-01,1,0,/player/mohamed-fares-35110/,42692,EUR
+Nathan Patterson,Torino,D,24,Scotland,42692,2220000,2780000,2029-06-30,Active,560000,RB,2026-09-01,1,0,/player/nathan-patterson-37180/,42692,EUR
+Nikola Krstović,Atalanta,F,26,Montenegro,41923,2180000,2560000,2030-06-30,Active,380000,CF,2025-08-20,1,0,/player/nikola-krstovic-36621/,41923,EUR
+Arijanet Murić,Sassuolo,GK,27,Kosovo,40962,2130000,2660000,2027-06-30,Active,530000,GK,2026-07-01,1,0,/player/arijanet-muric-36106/,40962,EUR
+Toma Bašić,Venezia,M,29,Croatia,39423,2050000,2560000,2029-06-30,Active,510000,CM,2026-07-01,1,0,/player/toma-basic-35394/,39423,EUR
+Zakaria Aboukhlal,Torino,F,26,Morocco,39231,2040000,2550000,2029-06-30,Active,510000,RW,2025-07-29,1,0,/player/zakaria-aboukhlal-36574/,39231,EUR
+Aleksandar Stanković,Inter Milan,M,21,Serbia,39231,2040000,2550000,2031-06-30,Active,510000,DM,2026-06-29,1,0,/player/aleksandar-stankovic-38567/,39231,EUR
+Warren Bondo,AC Milan,M,22,France,36923,1920000,2210000,2029-06-30,Active,290000,CM,2025-02-03,1,0,/player/warren-bondo-37879/,36923,EUR
+Lazar Samardžić,Atalanta,F,24,Serbia,36923,1920000,2400000,2029-06-30,Active,480000,AM,2025-07-01,1,0,/player/lazar-samardzic-37311/,36923,EUR
+Keinan Davis,Udinese,F,28,England,36923,1920000,2400000,2031-06-30,Active,480000,CF,2026-07-09,1,0,/player/keinan-davis-35839/,36923,EUR
+Gustav Isaksen,Lazio,F,25,Denmark,36923,1920000,2400000,2028-06-30,Active,480000,RW,2023-08-08,1,0,/player/gustav-isaksen-37000/,36923,EUR
+Yerry Mina,Cagliari,D,31,Colombia,36923,1920000,2400000,2028-06-30,Active,480000,CB,2025-05-22,1,0,/player/yerry-mina-34600/,36923,EUR
+Dodô,Fiorentina,D,27,Brazil,36923,1920000,2400000,2027-06-30,Active,480000,RB,2022-07-22,1,0,/player/dodo-36116/,36923,EUR
+Artem Dovbyk,Roma,F,29,Ukraine,35577,1850000,2780000,2029-06-30,Inactive,930000,CF,2024-08-02,1,0,/player/artem-dovbyk-35602/,35577,EUR
+Angeliño,Roma,D,29,Spain,35577,1850000,2310000,2028-06-30,Inactive,460000,LB,2024-07-01,1,0,/player/angelino-35434/,35577,EUR
+Marco Sportiello,Atalanta,GK,34,Italy,35577,1850000,2310000,2028-06-30,Active,460000,GK,2025-07-18,1,0,/player/marco-sportiello-33734/,35577,EUR
+Máximo Perrone,Como,M,23,Argentina,35577,1850000,2310000,2029-06-30,Active,460000,DM,2025-07-18,1,0,/player/maximo-perrone-37628/,35577,EUR
+Mattia Liberali,Como,F,19,Italy,35577,1850000,2310000,2031-06-30,Active,460000,AM,2026-07-15,1,0,/player/mattia-liberali-39178/,35577,EUR
+Daniele Ghilardi,Roma,D,23,Italy,35577,1850000,2310000,2030-06-30,Active,460000,CB,2026-07-01,1,0,/player/daniele-ghilardi-37627/,35577,EUR
+Marco Brescianini,Fiorentina,M,26,Italy,35577,1850000,2310000,2030-06-30,Active,460000,CM,2026-07-01,1,0,/player/marco-brescianini-36545/,35577,EUR
+Robin Gosens,Fiorentina,D,32,Germany,35577,1850000,2310000,2028-06-30,Inactive,460000,LB,2025-07-01,1,0,/player/robin-gosens-34520/,35577,EUR
+Luca Marianucci,Napoli,D,22,Italy,35577,1850000,2130000,2030-06-30,Active,280000,CB,2025-07-01,1,0,/player/luca-marianucci-38191/,35577,EUR
+Alberto Dossena,Como,D,27,Italy,35577,1850000,2310000,2028-06-30,Active,460000,CB,2024-07-01,1,0,/player/alberto-dossena-36081/,35577,EUR
+Alisson Santos,Napoli,F,23,Brazil,35577,1850000,2130000,2030-06-30,Active,280000,LW,2026-07-01,1,0,/player/alisson-santos-37526/,35577,EUR
+Duje Caleta-Car,Sassuolo,D,29,Croatia,35577,1850000,2310000,2028-06-30,Active,460000,CB,2026-09-01,1,0,/player/duje-caleta-car-35325/,35577,EUR
+Reda Belahyane,Lazio,M,22,Morocco,35577,1850000,2130000,2029-06-30,Active,280000,DM,2025-02-03,1,0,/player/reda-belahyane-38139/,35577,EUR
+Tomas Bobcek,Frosinone,F,24,Slovakia,35577,1850000,2310000,2031-06-30,Active,460000,CF,2026-08-28,1,0,/player/tomas-bobcek-37142/,35577,EUR
+Tommaso Pobega,Bologna,M,27,Italy,35577,1850000,2310000,2028-06-30,Active,460000,CM,2026-07-01,1,0,/player/tommaso-pobega-36356/,35577,EUR
+Pietro Comuzzo,Torino,D,21,Italy,35577,1850000,2410000,2027-06-30,Loan,560000,CB,2026-07-29,1,0,/player/pietro-comuzzo-38403/,35577,EUR
+Nicolò Casale,Bologna,D,28,Italy,35577,1850000,2310000,2028-06-30,Active,460000,CB,2025-07-01,1,0,/player/nicolo-casale-35840/,35577,EUR
+Sandro Kulenović,Torino,F,26,Croatia,35577,1850000,2310000,2029-06-30,Active,460000,CF,2026-07-01,1,0,/player/sandro-kulenovic-36498/,35577,EUR
+Saúl Coco,Torino,D,27,Equatorial Guinea,35577,1850000,2310000,2029-06-30,Active,460000,CB,2026-01-27,1,0,/player/saul-coco-36200/,35577,EUR
+Pasquale Mazzocchi,Venezia,D,31,Italy,35577,1850000,2310000,2027-06-30,Loan,460000,RB,2026-08-31,1,0,/player/pasquale-mazzocchi-34907/,35577,EUR
+Jesper Karlström,Udinese,M,31,Sweden,35577,1850000,2310000,2028-06-30,Active,460000,DM,2026-05-07,1,0,/player/jesper-karlstrom-34871/,35577,EUR
+Mërgim Vojvoda,Udinese,D,31,Kosovo,35577,1850000,2310000,2028-06-30,Active,460000,RB,2026-07-18,1,0,/player/mergim-vojvoda-34731/,35577,EUR
+Odilon Kossounou,Atalanta,D,25,Cote d'Ivoire,35577,1850000,2310000,2029-06-30,Active,460000,CB,2025-07-01,1,0,/player/odilon-kossounou-36895/,35577,EUR
+Jesper Lindstrøm,Napoli,F,26,Denmark,32115,1670000,1920000,2028-06-30,Inactive,250000,RW,2023-08-29,1,0,/player/jesper-lindstrom-36585/,32115,EUR
+Christian Kabasele,Udinese,D,35,Belgium,32115,1670000,2090000,2027-06-30,Active,420000,CB,2026-05-28,1,0,/player/christian-kabasele-33293/,32115,EUR
+Davide Zappacosta,Atalanta,M,34,Italy,32115,1670000,2090000,2028-06-30,Active,420000,RM,2021-08-24,1,0,/player/davide-zappacosta-33766/,32115,EUR
+Simon Sohm,Venezia,M,25,Switzerland,32115,1670000,2090000,2027-06-30,Loan,420000,CM,2026-08-02,1,0,/player/simon-sohm-36992/,32115,EUR
+Marc Oliver Kempf,Como,D,31,Germany,32115,1670000,2090000,2029-06-30,Active,420000,CB,2026-08-28,1,0,/player/marc-oliver-kempf-34727/,32115,EUR
+Isak Hien,Atalanta,D,27,Sweden,32115,1670000,2090000,2028-06-30,Active,420000,CB,2024-01-02,1,0,/player/isak-hien-36173/,32115,EUR
+Patrick Ciurria,Monza,M,31,Italy,30192,1570000,1960000,2028-06-30,Active,390000,RM,2026-02-18,1,0,/player/patrick-ciurria-34739/,30192,EUR
+Hassane Kamara,Udinese,D,32,Cote d'Ivoire,29615,1540000,1920000,2028-06-30,Active,380000,LB,2026-07-22,1,0,/player/hassane-kamara-34398/,29615,EUR
+Josh Doig,Sassuolo,D,24,Scotland,29615,1540000,1920000,2028-06-30,Active,380000,LB,2024-01-20,1,0,/player/josh-doig-37394/,29615,EUR
+Juan Jesus,Venezia,D,35,Brazil,28462,1480000,1850000,2027-06-30,Active,370000,CB,2026-08-31,1,0,/player/juan-jesus-33399/,28462,EUR
+Willem Geubbels,Lecce,F,25,France,28462,1480000,1850000,2030-06-30,Active,370000,CF,2026-08-02,1,0,/player/willem-geubbels-37119/,28462,EUR
+Matteo Pessina,Monza,M,29,Italy,28462,1480000,1700000,2027-06-30,Active,220000,CM,2023-07-01,1,0,/player/matteo-pessina-35541/,28462,EUR
+Nadir Zortea,Bologna,D,27,Italy,28462,1480000,1850000,2029-06-30,Active,370000,RB,2025-08-20,1,0,/player/nadir-zortea-36330/,28462,EUR
+Pietro Terracciano,AC Milan,GK,36,Italy,28462,1480000,1850000,2027-06-30,Active,370000,GK,2025-07-18,1,0,/player/pietro-terracciano-32940/,28462,EUR
+Kevin Carlos,Cagliari,F,25,Spain,28462,1480000,1850000,2027-06-30,Loan,370000,CF,2026-08-10,1,0,/player/kevin-carlos-36991/,28462,EUR
+Matteo Darmian,Bologna,D,36,Italy,28462,1480000,1850000,2027-06-30,Active,370000,RB,2026-10-08,1,0,/player/matteo-darmian-32844/,28462,EUR
+Cristian Volpato,Sassuolo,F,22,Australia,28462,1480000,1850000,2031-06-30,Active,370000,AM,2026-10-21,1,0,/player/cristian-volpato-37940/,28462,EUR
+Florian Grillitsch,Frosinone,M,31,Austria,28462,1480000,1850000,2027-06-30,Active,370000,DM,2026-08-12,1,0,/player/florian-grillitsch-34918/,28462,EUR
+Francesco Camarda,AC Milan,F,18,Italy,28462,1480000,1850000,2031-06-30,Active,370000,CF,2026-07-24,1,0,/player/francesco-camarda-39517/,28462,EUR
+Pierluigi Gollini,Roma,GK,31,Italy,28462,1480000,1850000,2027-06-30,Active,370000,GK,2025-01-24,1,0,/player/pierluigi-gollini-34776/,28462,EUR
+Filippo Terracciano,AC Milan,D,23,Italy,28462,1480000,1850000,2028-06-30,Active,370000,CB,2024-01-08,1,0,/player/filippo-terracciano-37660/,28462,EUR
+Daniel Bîrligea,Frosinone,F,26,Romania,28462,1480000,1850000,2027-06-30,Loan,370000,CF,2026-08-27,1,0,/player/daniel-birligea-36635/,28462,EUR
+Jens Odgaard,Bologna,F,27,Denmark,28462,1480000,1850000,2029-06-30,Active,370000,AM,2026-02-16,1,0,/player/jens-odgaard-36250/,28462,EUR
+Marco Carnesecchi,Atalanta,GK,26,Italy,28462,1480000,1850000,2028-06-30,Active,370000,GK,2024-02-06,1,0,/player/marco-carnesecchi-36708/,28462,EUR
+Zé Pedro,Cagliari,D,29,Portugal,28462,1480000,1850000,2028-06-30,Active,370000,CB,2025-09-01,1,0,/player/ze-pedro-35587/,28462,EUR
+Willy Kambwala,Como,D,22,France,28462,1480000,1850000,2027-06-30,Loan,370000,CB,2026-08-26,1,0,/player/willy-kambwala-38224/,28462,EUR
+Franco Israel,Torino,GK,26,Uruguay,28462,1480000,1850000,2028-06-30,Active,370000,GK,2025-07-27,1,0,/player/franco-israel-36638/,28462,EUR
+Sebastian Walukiewicz,Sassuolo,D,26,Poland,28462,1480000,1850000,2027-06-30,Active,370000,RB,2026-07-01,1,0,/player/sebastian-walukiewicz-36621/,28462,EUR
+Gvidas Gineitis,Torino,M,22,Lithuania,28462,1480000,1850000,2029-06-30,Active,370000,CM,2025-07-10,1,0,/player/gvidas-gineitis-38092/,28462,EUR
+Matteo Cancellieri,Lazio,F,24,Italy,28462,1480000,1850000,2027-06-30,Active,370000,RW,2023-07-01,1,0,/player/matteo-cancellieri-37299/,28462,EUR
+Elia Caprile,Cagliari,GK,25,Italy,27115,1410000,1760000,2029-06-30,Active,350000,GK,2025-07-01,1,0,/player/elia-caprile-37128/,27115,EUR
+Emanuele Valeri,Parma,D,27,Italy,26731,1390000,1850000,2028-06-30,Active,460000,LB,2025-09-16,1,0,/player/emanuele-valeri-36136/,26731,EUR
+Alphadjo Cissè,AC Milan,F,19,Italy,26731,1390000,1740000,2030-06-30,Active,350000,AM,2026-02-02,1,0,/player/alphadjo-cisse-39012/,26731,EUR
+Ismaël Koné,Sassuolo,M,24,Canada,26731,1390000,1740000,2030-06-30,Active,350000,CM,2026-02-02,1,0,/player/ismael-kone-37423/,26731,EUR
+Mandela Keita,Parma,M,24,Belgium,26731,1390000,1740000,2029-06-30,Active,350000,DM,2024-08-30,1,0,/player/mandela-keita-37386/,26731,EUR
+Wladimiro Falcone,Lecce,GK,31,Italy,25000,1300000,1620000,2029-06-30,Active,320000,GK,2026-10-06,1,0,/player/wladimiro-falcone-34801/,25000,EUR
+Giorgi Chakvetadze,Udinese,F,27,Georgia,25000,1300000,1620000,2030-06-30,Active,320000,AM,2026-07-06,1,0,/player/giorgi-chakvetadze-36401/,25000,EUR
+Oumar Solet,Udinese,D,26,France,25000,1300000,1620000,2027-06-30,Active,320000,CB,2025-01-02,1,0,/player/oumar-solet-36563/,25000,EUR
+Kike Pérez,Venezia,M,29,Spain,25000,1300000,1630000,2027-06-30,Active,330000,CM,2025-01-29,1,0,/player/kike-perez-35475/,25000,EUR
+Joël Monteiro,Lecce,M,27,Switzerland,25000,1300000,1620000,2029-06-30,Active,320000,LM,2026-08-31,1,0,/player/joel-monteiro-36377/,25000,EUR
+Antoine Hainaut,Venezia,D,24,France,25000,1300000,1620000,2030-06-30,Active,320000,RB,2026-11-26,1,0,/player/antoine-hainaut-37305/,25000,EUR
+Kevin Akpoguma,Frosinone,D,31,Nigeria,25000,1300000,1620000,2028-06-30,Active,320000,CB,2026-08-01,1,0,/player/kevin-akpoguma-34808/,25000,EUR
+Jurgen Ekkelenkamp,Udinese,M,26,Netherlands,25000,1300000,1620000,2029-06-30,Active,320000,CM,2024-08-06,1,0,/player/jurgen-ekkelenkamp-36621/,25000,EUR
+Aleksa Terzić,Frosinone,D,27,Serbia,25000,1300000,1620000,2029-06-30,Active,320000,LB,2026-08-14,1,0,/player/aleksa-terzic-36389/,25000,EUR
+Jan Ziolkowski,Monza,D,21,Poland,25000,1300000,1620000,2027-06-30,Loan,320000,CB,2026-08-31,1,0,/player/jan-ziolkowski-38508/,25000,EUR
+Johan Vásquez,Genoa,D,27,Mexico,24615,1280000,1600000,2028-06-30,Active,320000,CB,2025-09-11,1,0,/player/johan-vasquez-36090/,24615,EUR
+Pietro Pellegri,Torino,F,25,Italy,24615,1280000,1470000,2027-06-30,Active,190000,CF,2025-07-09,1,0,/player/pietro-pellegri-36967/,24615,EUR
+Lewis Ferguson,Bologna,M,27,Scotland,24615,1280000,1600000,2029-06-30,Active,320000,CM,2026-12-09,1,0,/player/lewis-ferguson-36396/,24615,EUR
+Nikola Moro,Bologna,M,28,Croatia,23846,1240000,1550000,2027-06-30,Active,310000,DM,2023-07-02,1,0,/player/nikola-moro-35866/,23846,EUR
+Nicholas Pierini,Sassuolo,F,28,Italy,23077,1200000,1500000,2027-06-30,Active,300000,RW,2024-08-30,1,0,/player/nicholas-pierini-36013/,23077,EUR
+Antonino Gallo,Lecce,D,26,Italy,23077,1200000,1500000,2029-06-30,Active,300000,LB,2026-09-18,1,0,/player/antonino-gallo-36530/,23077,EUR
+Matija Frigan,Parma,F,23,Croatia,23077,1200000,1500000,2030-06-30,Active,300000,CF,2025-08-15,1,0,/player/matija-frigan-37663/,23077,EUR
+Lucas Beltrán,Fiorentina,F,25,Argentina,22115,1150000,1320000,2028-06-30,Inactive,170000,CF,2023-08-14,1,0,/player/lucas-beltran-36979/,22115,EUR
+Nikita Contini,Napoli,GK,30,Italy,21346,1110000,1390000,2031-06-30,Active,280000,GK,2026-01-19,1,0,/player/nikita-contini-35206/,21346,EUR
+Cher Ndour,Fiorentina,M,22,Italy,21346,1110000,1390000,2029-06-30,Active,280000,CM,2025-02-03,1,0,/player/cher-ndour-38195/,21346,EUR
+Riccardo Sottil,Fiorentina,F,27,Italy,21346,1110000,1280000,2027-06-30,Active,170000,LW,2025-02-03,1,0,/player/riccardo-sottil-36314/,21346,EUR
+Filip Stanković,Venezia,GK,24,Serbia,21346,1110000,1280000,2030-06-30,Active,170000,GK,2026-08-22,1,0,/player/filip-stankovic-37312/,21346,EUR
+Davide Bartesaghi,AC Milan,D,20,Italy,21346,1110000,1390000,2030-06-30,Active,280000,LB,2025-05-21,1,0,/player/davide-bartesaghi-38715/,21346,EUR
+Mikael Egill Ellertsson,Genoa,M,24,Iceland,21346,1110000,1390000,2029-06-30,Active,280000,CM,2025-01-30,1,0,/player/mikael-egill-ellertsson-37326/,21346,EUR
+Jakub Piotrowski,Udinese,M,28,Poland,21346,1110000,1390000,2029-06-30,Active,280000,CM,2025-08-02,1,0,/player/jakub-piotrowski-35707/,21346,EUR
+Martin Vitík,Bologna,D,23,Czech Republic,21346,1110000,1390000,2029-06-30,Active,280000,CB,2025-07-06,1,0,/player/martin-vitik-37642/,21346,EUR
+Nicolò Cambiaghi,Bologna,F,25,Italy,21346,1110000,1390000,2029-06-30,Active,280000,LW,2024-07-12,1,0,/player/nicolo-cambiaghi-36888/,21346,EUR
+Rafik Belghali,Torino,D,24,Algeria,21346,1110000,1390000,2027-06-30,Loan,280000,RB,2026-09-01,1,0,/player/rafik-belghali-37414/,21346,EUR
+Nikola Stulic,Lecce,F,24,Serbia,21346,1110000,1390000,2029-06-30,Active,280000,CF,2025-08-27,1,0,/player/nikola-stulic-37142/,21346,EUR
+Cristiano Biraghi,Torino,D,34,Italy,21346,1110000,1390000,2028-06-30,Active,280000,LB,2026-09-14,1,0,/player/cristiano-biraghi-33848/,21346,EUR
+Omri Gandelman,Lecce,F,26,Israel,21346,1110000,1390000,2029-06-30,Active,280000,AM,2026-01-09,1,0,/player/omri-gandelman-36662/,21346,EUR
+Youssef Maleh,Lecce,M,28,Morocco,21346,1110000,1300000,2027-06-30,Active,190000,CM,2023-07-01,1,0,/player/youssef-maleh-36029/,21346,EUR
+Andrea Carboni,Monza,D,25,Italy,21346,1110000,1390000,2029-06-30,Active,280000,CB,2026-03-06,1,0,/player/andrea-carboni-36926/,21346,EUR
+Jay Idzes,Sassuolo,D,26,Indonesia,21346,1110000,1390000,2029-06-30,Active,280000,CB,2025-08-09,1,0,/player/jay-idzes-36679/,21346,EUR
+Dany Mota,Monza,F,28,Portugal,21346,1110000,1390000,2027-06-30,Active,280000,CF,2023-08-04,1,0,/player/dany-mota-35917/,21346,EUR
+Exequiel Zeballos,Monza,F,24,Argentina,21346,1110000,1390000,2030-06-30,Active,280000,RW,2026-09-01,1,0,/player/exequiel-zeballos-37370/,21346,EUR
+Idrissa Touré,Monza,M,28,Germany,21346,1110000,1390000,2028-06-30,Active,280000,RM,2026-08-21,1,0,/player/idrissa-toure-35914/,21346,EUR
+Daniel Boloca,Sassuolo,M,27,Italy,21346,1110000,1390000,2028-06-30,Active,280000,DM,2023-07-13,1,0,/player/daniel-boloca-36151/,21346,EUR
+Michel Ndary Adopo,Cagliari,M,26,France,21346,1110000,1390000,2029-06-30,Active,280000,CM,2025-07-01,1,0,/player/michel-ndary-adopo-36726/,21346,EUR
+Ricardo Mangas,Monza,D,28,Portugal,21346,1110000,1390000,2027-06-30,Loan,280000,LB,2026-07-24,1,0,/player/ricardo-mangas-35873/,21346,EUR
+Saba Goglichidze,Monza,D,22,Georgia,21346,1110000,1390000,2027-06-30,Loan,280000,CB,2026-09-01,1,0,/player/saba-goglichidze-38163/,21346,EUR
+Samuele Birindelli,Monza,D,27,Italy,21346,1110000,1390000,2028-06-30,Active,280000,RB,2026-06-02,1,0,/player/samuele-birindelli-36360/,21346,EUR
+Francesco Gelli,Frosinone,M,29,Italy,21346,1110000,1390000,2027-06-30,Active,280000,CM,2023-01-31,1,0,/player/francesco-gelli-35353/,21346,EUR
+Jesús Rodríguez,Como,F,20,Spain,21346,1110000,1390000,2030-06-30,Active,280000,LW,2025-07-02,1,0,/player/jesus-rodriguez-38677/,21346,EUR
+Álex Jiménez,Fiorentina,D,21,Spain,21346,1110000,1390000,2027-06-30,Loan,280000,RB,2026-07-13,1,0,/player/alex-jimenez-38480/,21346,EUR
+Pontus Almqvist,Parma,F,27,Sweden,21346,1110000,1390000,2027-06-30,Active,280000,RW,2024-08-13,1,0,/player/pontus-almqvist-36351/,21346,EUR
+Amir Richardson,Fiorentina,M,24,Morocco,21346,1110000,1390000,2029-06-30,Inactive,280000,CM,2024-08-12,1,0,/player/amir-richardson-37280/,21346,EUR
+Emil Holm,Bologna,D,26,Sweden,19808,1030000,1180000,2028-06-30,Active,150000,RB,2024-07-01,1,0,/player/emil-holm-36659/,19808,EUR
+Morten Frendrup,Genoa,M,25,Denmark,19808,1030000,1290000,2028-06-30,Active,260000,DM,2024-02-29,1,0,/player/morten-frendrup-36988/,19808,EUR
+Enzo Ebosse,Udinese,D,27,Cameroon,19808,1030000,1180000,2027-06-30,Active,150000,CB,2022-07-29,1,0,/player/enzo-ebosse-36230/,19808,EUR
+Adrián Bernabé,Parma,M,25,Spain,19808,1030000,1290000,2027-06-30,Active,260000,CM,2024-04-25,1,0,/player/adrian-bernabe-37037/,19808,EUR
+Christos Mandas,Lazio,GK,24,Greece,19808,1030000,1180000,2029-06-30,Active,150000,GK,2025-03-11,1,0,/player/christos-mandas-37151/,19808,EUR
+Torbjørn Heggem,Bologna,D,27,Norway,19615,1020000,1270000,2029-06-30,Active,250000,CB,2025-08-15,1,0,/player/torbjorn-heggem-36172/,19615,EUR
+Tommaso Baldanzi,Genoa,F,23,Italy,19231,1000000,1250000,2027-06-30,Loan,250000,AM,2026-06-19,1,0,/player/tommaso-baldanzi-37703/,19231,EUR
+El Bilal Touré,Parma,F,24,Mali,18462,960000,1100000,2027-06-30,Loan,140000,LW,2026-08-07,1,0,/player/el-bilal-toure-37167/,18462,EUR
+El Bilal Touré,Atalanta,F,24,Mali,18462,960000,1100000,2028-06-30,Inactive,140000,LW,2023-07-29,1,0,/player/el-bilal-toure-37167/,18462,EUR
+Lorenzo Montipò,Venezia,GK,30,Italy,17885,930000,1160000,2028-06-30,Active,230000,GK,2026-08-19,1,0,/player/lorenzo-montipo-35115/,17885,EUR
+Romano Floriani Mussolini,Lazio,D,23,Italy,17885,930000,1160000,2031-06-30,Active,230000,RB,2026-11-10,1,0,/player/romano-floriani-mussolini-37648/,17885,EUR
+Alessandro Zanoli,Udinese,D,25,Italy,17885,930000,1160000,2029-06-30,Active,230000,RB,2026-07-01,1,0,/player/alessandro-zanoli-36802/,17885,EUR
+Ivan Smolcic,Como,D,26,Croatia,17885,930000,1160000,2031-06-30,Active,230000,RB,2026-06-23,1,0,/player/ivan-smolcic-36755/,17885,EUR
+Milutin Osmajic,Genoa,F,27,Montenegro,17885,930000,1160000,2029-06-30,Active,230000,CF,2026-08-24,1,0,/player/milutin-osmajic-36366/,17885,EUR
+Armel Bella-Kotchap,Venezia,D,24,Germany,17885,930000,1160000,2030-06-30,Active,230000,CB,2026-07-01,1,0,/player/armel-bella-kotchap-37236/,17885,EUR
+Edoardo Goldaniga,Como,D,32,Italy,17885,930000,1160000,2028-06-30,Active,230000,CB,2025-07-28,1,0,/player/edoardo-goldaniga-34275/,17885,EUR
+Bartol Franjic,Venezia,D,26,Croatia,17885,930000,1300000,2027-06-30,Active,370000,CB,2026-07-01,1,0,/player/bartol-franjic-36539/,17885,EUR
+Assane Diao,Como,F,20,Senegal,17885,930000,1160000,2029-06-30,Active,230000,LW,2025-01-07,1,0,/player/assane-diao-38602/,17885,EUR
+Joël Schingtienne,Venezia,D,24,Belgium,17885,930000,1160000,2031-06-30,Active,230000,CB,2026-09-27,1,0,/player/joel-schingtienne-37482/,17885,EUR
+Jamil Siebert,Lecce,D,24,Germany,17885,930000,1160000,2028-06-30,Active,230000,CB,2025-08-22,1,0,/player/jamil-siebert-37348/,17885,EUR
+Adam Obert,Cagliari,D,24,Slovakia,17885,930000,1160000,2030-06-30,Active,230000,LB,2026-03-12,1,0,/player/adam-obert-37491/,17885,EUR
+Stefano Sabelli,Genoa,D,33,Italy,17885,930000,1160000,2028-06-30,Active,230000,RB,2026-04-13,1,0,/player/stefano-sabelli-33982/,17885,EUR
+Neto,Juventus,GK,37,Brazil,17885,930000,1160000,2027-06-30,Active,230000,GK,2026-09-28,1,0,/player/neto-32708/,17885,EUR
+Christian Ordóñez,Parma,M,22,Argentina,17885,930000,1160000,2030-06-30,Active,230000,CM,2025-07-01,1,0,/player/christian-ordonez-38192/,17885,EUR
+Viery,Fiorentina,D,21,Brazil,17885,930000,1160000,2031-06-30,Active,230000,CB,2026-07-01,1,0,/player/viery-38354/,17885,EUR
+Robinio Vaz,Roma,F,19,France,17885,930000,1160000,2030-06-30,Inactive,230000,CF,2026-01-14,1,0,/player/robinio-vaz-39130/,17885,EUR
+Eray Cömert,Torino,D,28,Switzerland,17885,930000,1160000,2028-06-30,Active,230000,CB,2026-07-29,1,0,/player/eray-comert-35830/,17885,EUR
+Daniel Bragança,Torino,M,27,Portugal,17885,930000,1160000,2027-06-30,Loan,230000,CM,2026-09-01,1,0,/player/daniel-braganca-36307/,17885,EUR
+Paul Mendy,Cagliari,F,19,Senegal,17885,930000,1160000,2032-06-30,Active,230000,CF,2026-10-29,1,0,/player/paul-mendy-39095/,17885,EUR
+Lorenzo Palmisani,Frosinone,GK,22,Italy,17885,930000,1160000,2031-06-30,Active,230000,GK,2026-09-21,1,0,/player/lorenzo-palmisani-38150/,17885,EUR
+Martin Baturina,Como,F,23,Croatia,17885,930000,1160000,2030-06-30,Active,230000,AM,2025-07-01,1,0,/player/martin-baturina-37668/,17885,EUR
+M'Bala Nzola,Cagliari,F,30,Angola,17885,930000,1160000,2027-06-30,Active,230000,CF,2026-09-01,1,0,/player/mbala-nzola-35295/,17885,EUR
+Alessio Cacciamani,Torino,M,19,Italy,17885,930000,1160000,2031-06-30,Active,230000,LM,2026-09-10,1,0,/player/alessio-cacciamani-39262/,17885,EUR
+Keita Baldé,Monza,F,31,Senegal,17885,930000,1170000,2027-06-30,Active,240000,LW,2025-06-04,1,0,/player/keita-balde-34766/,17885,EUR
+Ibrahim Sulemana,Sassuolo,M,23,Ghana,17885,930000,1070000,2027-06-30,Loan,140000,DM,2026-09-01,1,0,/player/ibrahim-sulemana-37763/,17885,EUR
+Demba Thiam,Monza,GK,28,Senegal,17885,930000,1170000,2028-06-30,Active,240000,GK,2025-07-08,1,0,/player/demba-thiam-35859/,17885,EUR
+Stefano Turati,Sassuolo,GK,25,Italy,17885,930000,1160000,2031-06-30,Active,230000,GK,2026-09-24,1,0,/player/stefano-turati-37139/,17885,EUR
+Tiago Gabriel,Lecce,D,21,Portugal,17885,930000,1160000,2030-06-30,Active,230000,CB,2026-09-17,1,0,/player/tiago-gabriel-38347/,17885,EUR
+Anass Salah-Eddine,Roma,D,24,Morocco,17885,930000,1070000,2028-06-30,Active,140000,LB,2025-02-03,1,0,/player/anass-salah-eddine-37274/,17885,EUR
+Alieu Njie,Fiorentina,F,21,Sweden,17885,930000,1160000,2027-06-30,Loan,230000,LW,2026-08-30,1,0,/player/alieu-njie-38486/,17885,EUR
+Edoardo Corvi,Parma,GK,25,Italy,17885,930000,1160000,2029-06-30,Active,230000,GK,2026-02-20,1,0,/player/edoardo-corvi-36973/,17885,EUR
+Thierry Correia,Venezia,D,27,Portugal,17885,930000,1160000,2027-06-30,Active,230000,RB,2026-07-02,1,0,/player/thierry-correia-36228/,17885,EUR
+Junior Messias,Genoa,F,35,Brazil,17885,930000,1300000,2027-06-30,Active,370000,RW,2026-06-26,1,0,/player/junior-messias-33371/,17885,EUR
+Lorenzo Bernasconi,Atalanta,M,22,Italy,17885,930000,1300000,2031-06-30,Active,370000,LM,2026-11-16,1,0,/player/lorenzo-bernasconi-37941/,17885,EUR
+Lorenzo Colombo,Genoa,F,24,Italy,17885,930000,1160000,2029-06-30,Active,230000,CF,2026-07-01,1,0,/player/lorenzo-colombo-37323/,17885,EUR
+Giacomo Calò,Frosinone,M,29,Italy,17885,930000,1160000,2029-06-30,Active,230000,DM,2026-08-31,1,0,/player/giacomo-calo-35466/,17885,EUR
+Unai Gómez,Udinese,F,23,Spain,17885,930000,1160000,2031-06-30,Active,230000,AM,2026-07-08,1,0,/player/unai-gomez-37766/,17885,EUR
+Vakoun Issouf Bayo,Udinese,F,29,Cote d'Ivoire,17885,930000,1160000,2028-06-30,Active,230000,CF,2024-08-29,1,0,/player/vakoun-issouf-bayo-35440/,17885,EUR
+Oliver Provstgaard,Lazio,D,23,Denmark,17885,930000,1160000,2029-06-30,Active,230000,CB,2025-02-03,1,0,/player/oliver-provstgaard-37776/,17885,EUR
+Maduka Okoye,Udinese,GK,27,Nigeria,17308,900000,1120000,2028-06-30,Active,220000,GK,2024-08-20,1,0,/player/maduka-okoye-36400/,17308,EUR
+Sandi Lovrić,Udinese,M,28,Slovenia,17308,900000,1030000,2027-06-30,Active,130000,CM,2022-07-01,1,0,/player/sandi-lovric-35882/,17308,EUR
+Boris Radunović,Cagliari,GK,30,Serbia,16731,870000,1090000,2029-06-30,Active,220000,GK,2021-07-14,1,0,/player/boris-radunovic-35211/,16731,EUR
+Mariano Troilo,Parma,D,23,Argentina,15962,830000,1040000,2030-06-30,Active,210000,CB,2025-08-21,1,0,/player/mariano-troilo-37800/,15962,EUR
+Ilias Koutsoupias,Frosinone,M,25,Greece,15962,830000,1040000,2027-06-30,Active,210000,CM,2025-07-01,1,0,/player/ilias-koutsoupias-37021/,15962,EUR
+Jayden Addai,Como,F,21,Netherlands,15962,830000,1040000,2030-06-30,Active,210000,RW,2025-07-04,1,0,/player/jayden-addai-38590/,15962,EUR
+Ridgeciano Haps,Venezia,D,33,Suriname,15962,830000,1040000,2028-06-30,Active,210000,LB,2026-07-01,1,0,/player/ridgeciano-haps-34132/,15962,EUR
+Adam Buksa,Udinese,F,30,Poland,15962,830000,1040000,2029-06-30,Inactive,210000,CF,2025-08-26,1,0,/player/adam-buksa-35258/,15962,EUR
+Hans Nicolussi Caviglia,Parma,M,26,Italy,15962,830000,1040000,2030-06-30,Active,210000,DM,2026-07-01,1,0,/player/hans-nicolussi-caviglia-36695/,15962,EUR
+Abdoulaye Ndiaye,Parma,D,24,Senegal,15962,830000,1040000,2029-06-30,Active,210000,CB,2025-08-04,1,0,/player/abdoulaye-ndiaye-37356/,15962,EUR
+Alessio Zerbin,Frosinone,M,27,Italy,15962,830000,1040000,2029-06-30,Active,210000,RM,2026-07-24,1,0,/player/alessio-zerbin-36222/,15962,EUR
+Alieu Fadera,Cagliari,F,24,The Gambia,15962,830000,1040000,2027-06-30,Loan,210000,LW,2026-08-21,1,0,/player/alieu-fadera-37198/,15962,EUR
+Lautaro Valenti,Parma,D,27,Argentina,14808,770000,960000,2027-06-30,Active,190000,CB,2024-06-25,1,0,/player/lautaro-valenti-36174/,14808,EUR
+Ivan Ilić,Torino,M,25,Serbia,14808,770000,960000,2027-06-30,Inactive,190000,CM,2023-07-01,1,0,/player/ivan-ilic-36967/,14808,EUR
+Valentin Antov,Monza,D,25,Bulgaria,14808,770000,960000,2027-06-30,Active,190000,CB,2026-06-03,1,0,/player/valentin-antov-36839/,14808,EUR
+Ivan Ilić,Lecce,M,25,Serbia,14808,770000,960000,2027-06-30,Loan,190000,CM,2026-08-27,1,0,/player/ivan-ilic-36967/,14808,EUR
+Jens Cajuste,Napoli,M,27,Sweden,14808,770000,890000,2028-06-30,Inactive,120000,DM,2023-08-10,1,0,/player/jens-cajuste-36382/,14808,EUR
+Kristian Thorstvedt,Sassuolo,M,27,Norway,14808,770000,960000,2027-06-30,Active,190000,CM,2022-07-12,1,0,/player/kristian-thorstvedt-36232/,14808,EUR
+Cyril Ngonge,Monza,F,26,Belgium,14808,770000,960000,2027-06-30,Loan,190000,RW,2026-08-28,1,0,/player/cyril-ngonge-36672/,14808,EUR
+Lassana Coulibaly,Lecce,M,30,Mali,14808,770000,960000,2027-06-30,Active,190000,CM,2024-08-14,1,0,/player/lassana-coulibaly-35165/,14808,EUR
+Ebenezer Akinsanmiro,Monza,M,21,Nigeria,14231,740000,930000,2027-06-30,Loan,190000,CM,2026-08-01,1,0,/player/ebenezer-akinsanmiro-38316/,14231,EUR
+Simone Cinquegrano,Sassuolo,M,22,Italy,14231,740000,930000,2032-06-30,Active,190000,RM,2026-09-17,1,0,/player/simone-cinquegrano-38163/,14231,EUR
+Antonio Raimondo,Frosinone,F,22,Italy,14231,740000,930000,2027-06-30,Loan,190000,CF,2026-07-07,1,0,/player/antonio-raimondo-38064/,14231,EUR
+Matías Moreno,Venezia,D,22,Argentina,14231,740000,850000,2027-06-30,Loan,110000,CB,2026-07-30,1,0,/player/matias-moreno-37888/,14231,EUR
+Laurs Skjellerup,Sassuolo,F,24,Denmark,14231,740000,930000,2029-06-30,Active,190000,CF,2025-01-20,1,0,/player/laurs-skjellerup-37480/,14231,EUR
+Vasilije Adžić,Sassuolo,F,20,Montenegro,14231,740000,930000,2027-06-30,Loan,190000,AM,2026-08-03,1,0,/player/vasilije-adzic-38849/,14231,EUR
+Darryl Bakola,Sassuolo,M,18,France,14231,740000,930000,2030-06-30,Active,190000,CM,2026-02-02,1,0,/player/darryl-bakola-39416/,14231,EUR
+Alberto Paleari,Torino,GK,34,Italy,14231,740000,930000,2027-06-30,Active,190000,GK,2025-10-31,1,0,/player/alberto-paleari-33845/,14231,EUR
+Benjamín Domínguez,Sassuolo,F,22,Argentina,14231,740000,930000,2027-06-30,Loan,190000,LW,2026-08-11,1,0,/player/benjamin-dominguez-37883/,14231,EUR
+Alessandro Deiola,Cagliari,M,31,Italy,14231,740000,930000,2029-06-30,Active,190000,CM,2025-04-08,1,0,/player/alessandro-deiola-34912/,14231,EUR
+Ebenezer Akinsanmiro,Inter Milan,M,21,Nigeria,14231,740000,930000,2029-06-30,Inactive,190000,CM,2024-07-01,1,0,/player/ebenezer-akinsanmiro-38316/,14231,EUR
+Roberto Gagliardini,Cagliari,M,32,Italy,14231,740000,930000,2027-06-30,Active,190000,CM,2026-08-31,1,0,/player/roberto-gagliardini-34431/,14231,EUR
+Gaetano Oristanio,Torino,F,23,Italy,14231,740000,930000,2027-06-30,Loan,190000,AM,2026-07-09,1,0,/player/gaetano-oristanio-37527/,14231,EUR
+David Romero,Parma,F,23,Argentina,14231,740000,930000,2031-06-30,Active,190000,CF,2026-08-14,1,0,/player/david-romero-37705/,14231,EUR
+Kian Fitz-Jim,Torino,M,23,Netherlands,14231,740000,930000,2029-06-30,Active,190000,CM,2026-07-31,1,0,/player/kian-fitz-jim-37807/,14231,EUR
+Danilo Veiga,Lecce,D,23,Portugal,14231,740000,930000,2029-06-30,Active,190000,RB,2026-12-09,1,0,/player/danilo-veiga-37524/,14231,EUR
+Víctor Valdepeñas,Fiorentina,D,19,Spain,14231,740000,930000,2027-06-30,Active,190000,CB,2026-07-31,1,0,/player/victor-valdepenas-39010/,14231,EUR
+Gabriele Bracaglia,Frosinone,D,23,Italy,14231,740000,930000,2029-06-30,Active,190000,LB,2026-09-23,1,0,/player/gabriele-bracaglia-37821/,14231,EUR
+Andrea Adorante,Venezia,F,26,Italy,14231,740000,930000,2028-06-30,Active,190000,CF,2025-07-12,1,0,/player/andrea-adorante-36561/,14231,EUR
+Bartosz Mrozek,Udinese,GK,26,Poland,14231,740000,930000,2030-06-30,Active,190000,GK,2026-08-28,1,0,/player/bartosz-mrozek-36579/,14231,EUR
+Idrissa Gueye,Udinese,F,19,Senegal,14231,740000,930000,2030-06-30,Active,190000,CF,2026-07-01,1,0,/player/idrissa-gueye-38976/,14231,EUR
+Lennon Miller,Udinese,M,20,Scotland,14231,740000,930000,2030-06-30,Active,190000,CM,2025-08-12,1,0,/player/lennon-miller-38954/,14231,EUR
+Jay Enem,Bologna,F,23,Netherlands,14231,740000,930000,2030-06-30,Active,190000,CF,2026-09-01,1,0,/player/jay-enem-37691/,14231,EUR
+Nicolò Bertola,Udinese,D,23,Italy,14231,740000,930000,2030-06-30,Active,190000,CB,2025-07-01,1,0,/player/nicolo-bertola-37703/,14231,EUR
+Matteo Palma,Udinese,D,18,Germany,14231,740000,930000,2031-06-30,Active,190000,CB,2026-07-20,1,0,/player/matteo-palma-39520/,14231,EUR
+Eivind Helland,Bologna,D,21,Norway,14231,740000,930000,2030-06-30,Active,190000,CB,2026-01-16,1,0,/player/eivind-helland-38467/,14231,EUR
+Mikel Amondarain,Bologna,M,21,Argentina,12500,650000,810000,2031-06-30,Active,160000,CM,2026-07-29,1,0,/player/mikel-amondarain-38358/,12500,EUR
+Alessandro Marcandalli,Genoa,D,23,Italy,12500,650000,810000,2029-06-30,Active,160000,CB,2022-07-01,1,0,/player/alessandro-marcandalli-37554/,12500,EUR
+Lion Lauberbach,Venezia,F,28,Germany,12500,650000,820000,2029-06-30,Active,170000,CF,2026-01-29,1,0,/player/lion-lauberbach-35841/,12500,EUR
+Gaby Jean,Lecce,D,26,France,12500,650000,810000,2027-06-30,Active,160000,CB,2024-08-26,1,0,/player/gaby-jean-36575/,12500,EUR
+Fali Candé,Sassuolo,D,28,Guinea-Bissau,12500,650000,810000,2029-06-30,Active,160000,CB,2025-08-10,1,0,/player/fali-cande-35819/,12500,EUR
+Luca Lipani,Sassuolo,M,21,Italy,12500,650000,810000,2031-06-30,Active,160000,DM,2026-11-04,1,0,/player/luca-lipani-38490/,12500,EUR
+Anthony Oyono,Frosinone,D,25,Gabon,12308,640000,800000,2029-06-30,Active,160000,RB,2026-10-13,1,0,/player/anthony-oyono-36993/,12308,EUR
+Oliver Christensen,Fiorentina,GK,27,Denmark,12308,640000,800000,2028-06-30,Active,160000,GK,2023-08-10,1,0,/player/oliver-christensen-36241/,12308,EUR
+Patrick Cutrone,Monza,F,28,Italy,12308,640000,800000,2029-06-30,Active,160000,CF,2026-07-01,1,0,/player/patrick-cutrone-35798/,12308,EUR
+Marin Šverko,Venezia,D,28,Croatia,12308,640000,830000,2028-06-30,Active,190000,CB,2025-12-17,1,0,/player/marin-sverko-35830/,12308,EUR
+Agustín Álvarez,Sassuolo,F,25,Uruguay,12308,640000,800000,2027-06-30,Inactive,160000,CF,2022-07-01,1,0,/player/agustin-alvarez-37030/,12308,EUR
+Kialonda Gaspar,Lecce,D,28,Angola,11346,590000,740000,2027-06-30,Active,150000,CB,2024-07-01,1,0,/player/kialonda-gaspar-35700/,11346,EUR
+Oussama El Azzouzi,Bologna,M,25,Morocco,11154,580000,670000,2027-06-30,Active,90000,DM,2023-07-20,1,0,/player/oussama-el-azzouzi-37040/,11154,EUR
+Seydou Fini,Frosinone,F,20,Italy,10769,560000,700000,2027-06-30,Loan,140000,RW,2026-07-12,1,0,/player/seydou-fini-38870/,10769,EUR
+Carlo Pinsoglio,Juventus,GK,36,Italy,10769,560000,700000,2027-06-30,Active,140000,GK,2026-02-26,1,0,/player/carlo-pinsoglio-32948/,10769,EUR
+Adrian Przyborek,Lazio,F,19,Poland,10769,560000,700000,2030-06-30,Active,140000,AM,2026-01-31,1,0,/player/adrian-przyborek-39083/,10769,EUR
+Franz-Ethan Meichtry,Genoa,M,21,Switzerland,10769,560000,700000,2030-06-30,Active,140000,CM,2026-07-01,1,0,/player/franz-ethan-meichtry-38541/,10769,EUR
+Cody Drameh,Genoa,D,24,England,10769,560000,700000,2027-06-30,Active,140000,RB,2026-09-01,1,0,/player/cody-drameh-37233/,10769,EUR
+Konan N’Dri,Lecce,F,25,Niger,10769,560000,700000,2027-06-30,Active,140000,RW,2025-02-02,1,0,/player/konan-n-rsquo-dri-36826/,10769,EUR
+Santiago Pierotti,Lecce,F,25,Argentina,10769,560000,700000,2027-06-30,Active,140000,RW,2024-01-16,1,0,/player/santiago-pierotti-36984/,10769,EUR
+Luis Hasa,Frosinone,M,22,Albania,10769,560000,700000,2030-06-30,Active,140000,CM,2026-07-24,1,0,/player/luis-hasa-37992/,10769,EUR
+Omari Forson,Monza,F,22,England,10769,560000,710000,2028-06-30,Active,150000,RW,2024-07-01,1,0,/player/omari-forson-38188/,10769,EUR
+Gabriele Calvani,Frosinone,D,22,Italy,10769,560000,700000,2027-06-30,Loan,140000,CB,2026-07-12,1,0,/player/gabriele-calvani-37998/,10769,EUR
+Anouar El Azzouzi,Frosinone,M,25,Morocco,10769,560000,700000,2029-06-30,Active,140000,CM,2026-07-13,1,0,/player/anouar-el-azzouzi-37040/,10769,EUR
+Giovanni Daffara,Parma,GK,21,Italy,10769,560000,700000,2031-06-30,Active,140000,GK,2026-07-01,1,0,/player/giovanni-daffara-38326/,10769,EUR
+Devis Vásquez,Roma,GK,28,Colombia,10769,560000,700000,2027-06-30,Active,140000,GK,2025-07-29,1,0,/player/devis-vasquez-35927/,10769,EUR
+Emanuele Lulli,Roma,D,19,Italy,10769,560000,700000,2031-06-30,Active,140000,RB,2026-10-26,1,0,/player/emanuele-lulli-39311/,10769,EUR
+Álex Valle,Como,D,22,Spain,10769,560000,700000,2029-06-30,Active,140000,LB,2025-07-01,1,0,/player/alex-valle-38102/,10769,EUR
+Raphael Kofler,Cagliari,D,21,Italy,10769,560000,700000,2027-06-30,Loan,140000,CB,2026-07-31,1,0,/player/raphael-kofler-38468/,10769,EUR
+Juan Rodríguez,Cagliari,D,21,Uruguay,10769,560000,700000,2030-06-30,Active,140000,CB,2025-09-01,1,0,/player/juan-rodriguez-38502/,10769,EUR
+Edoardo Pieragnolo,Sassuolo,D,23,Italy,10769,560000,700000,2029-06-30,Active,140000,LB,2024-10-16,1,0,/player/edoardo-pieragnolo-37624/,10769,EUR
+Gabriele Zappa,Cagliari,D,26,Italy,10769,560000,700000,2030-06-30,Inactive,140000,RB,2025-01-21,1,0,/player/gabriele-zappa-36516/,10769,EUR
+Lazar Jovanovic,Udinese,F,19,Serbia,10769,560000,700000,2031-06-30,Active,140000,RW,2026-09-01,1,0,/player/lazar-jovanovic-39051/,10769,EUR
+Sankhoun Diawara,AC Milan,D,20,France,10769,560000,700000,2031-06-30,Active,140000,CB,2026-07-28,1,0,/player/sankhoun-diawara-38730/,10769,EUR
+Redouane Halhal,Venezia,D,23,Morocco,10769,560000,700000,2030-06-30,Active,140000,CB,2026-08-01,1,0,/player/redouane-halhal-37685/,10769,EUR
+Richie Sagrado,Venezia,D,22,Belgium,10769,560000,710000,2028-06-30,Active,150000,RB,2024-08-03,1,0,/player/richie-sagrado-38016/,10769,EUR
+Christian Comotto,AC Milan,M,18,Italy,10769,560000,700000,2031-06-30,Active,140000,CM,2026-07-24,1,0,/player/christian-comotto-39563/,10769,EUR
+Emil Bohinen,Venezia,M,27,Norway,10577,550000,690000,2028-06-30,Inactive,140000,DM,2026-02-02,1,0,/player/emil-bohinen-36231/,10577,EUR
+Jesper Karlsson,Bologna,F,28,Sweden,9808,510000,640000,2028-06-30,Inactive,130000,LW,2023-08-23,1,0,/player/jesper-karlsson-36001/,9808,EUR
+Jay Robinson,Monza,F,19,England,8846,460000,580000,2027-06-30,Loan,120000,LW,2026-08-07,1,0,/player/jay-robinson-39156/,8846,EUR
+Cas Odenthal,Sassuolo,D,25,Netherlands,8846,460000,580000,2027-06-30,Active,120000,CB,2024-07-30,1,0,/player/cas-odenthal-36795/,8846,EUR
+Leonardo Colombo,Monza,M,21,Italy,8846,460000,570000,2029-06-30,Active,110000,DM,2026-02-19,1,0,/player/leonardo-colombo-38507/,8846,EUR
+Andrea Ghion,Sassuolo,M,26,Italy,8846,460000,580000,2029-06-30,Active,120000,DM,2024-12-20,1,0,/player/andrea-ghion-36579/,8846,EUR
+Robinho Junior,Genoa,F,18,Brazil,8846,460000,580000,2027-06-30,Active,120000,RW,2026-09-01,1,0,/player/robinho-junior-39433/,8846,EUR
+Simone Ghidotti,Parma,GK,26,Italy,8846,460000,580000,2027-06-30,Active,120000,GK,2026-09-01,1,0,/player/simone-ghidotti-36604/,8846,EUR
+Tommaso Martinelli,Fiorentina,GK,20,Italy,8846,460000,580000,2029-06-30,Inactive,120000,GK,2024-11-21,1,0,/player/tommaso-martinelli-38723/,8846,EUR
+Ilario Monterisi,Frosinone,D,24,Italy,8846,460000,580000,2027-06-30,Active,120000,CB,2023-07-14,1,0,/player/ilario-monterisi-37244/,8846,EUR
+Mattia Felici,Cagliari,F,25,Italy,8846,460000,580000,2027-06-30,Active,120000,LW,2024-07-10,1,0,/player/mattia-felici-36998/,8846,EUR
+Giorgio Cittadini,Frosinone,D,24,Italy,8846,460000,580000,2027-06-30,Active,120000,CB,2026-07-12,1,0,/player/giorgio-cittadini-37364/,8846,EUR
+Yeferson Paz,Sassuolo,D,24,Colombia,8846,460000,580000,2027-06-30,Active,120000,RB,2022-07-01,1,0,/player/yeferson-paz-37420/,8846,EUR
+Jacob Ondrejka,Parma,F,24,Sweden,8846,460000,580000,2029-06-30,Inactive,120000,LW,2025-01-23,1,0,/player/jacob-ondrejka-37501/,8846,EUR
+Kieron Bowie,Sassuolo,F,23,Scotland,8846,460000,580000,2027-06-30,Loan,120000,CF,2026-07-31,1,0,/player/kieron-bowie-37520/,8846,EUR
+Alessandro Gabrielloni,Como,F,32,Italy,8846,460000,580000,2028-06-30,Inactive,120000,CF,2023-05-17,1,0,/player/alessandro-gabrielloni-34525/,8846,EUR
+Adrian Lahdo,Como,M,18,Sweden,8846,460000,580000,2031-06-30,Active,120000,CM,2026-02-02,1,0,/player/adrian-lahdo-39442/,8846,EUR
+Nesta Elphege,Parma,F,25,France,8846,460000,580000,2030-06-30,Active,120000,CF,2026-01-30,1,0,/player/nesta-elphege-36900/,8846,EUR
+Ignace Van der Brempt,Sassuolo,D,24,Belgium,8846,460000,580000,2027-06-30,Loan,120000,RB,2026-08-30,1,0,/player/ignace-van-der-brempt-37347/,8846,EUR
+Amorim,Genoa,M,21,Brazil,8846,460000,580000,2030-06-30,Active,120000,CM,2026-01-29,1,0,/player/amorim-38490/,8846,EUR
+Benja Cremaschi,Parma,M,21,United States,8846,460000,580000,2031-06-30,Active,120000,CM,2026-07-01,1,0,/player/benja-cremaschi-38413/,8846,EUR
+Junior Ligue,Venezia,D,21,Switzerland,8846,460000,570000,2028-06-30,Active,110000,LB,2026-01-29,1,0,/player/junior-ligue-38432/,8846,EUR
+Enzo Tchato,Frosinone,D,23,Cameroon,8846,460000,580000,2030-06-30,Active,120000,RB,2026-08-25,1,0,/player/enzo-tchato-37583/,8846,EUR
+Toni Fernández,Venezia,F,18,Spain,8846,460000,580000,2027-06-30,Loan,120000,AM,2026-09-01,1,0,/player/toni-fernandez-39644/,8846,EUR
+Patrizio Masini,Frosinone,M,25,Italy,8846,460000,580000,2027-06-30,Loan,120000,CM,2026-08-10,1,0,/player/patrizio-masini-36918/,8846,EUR
+Rahim Alhassane,Bologna,D,24,Niger,8846,460000,580000,2030-06-30,Active,120000,LB,2026-07-20,1,0,/player/rahim-alhassane-37257/,8846,EUR
+Janis Antiste,Sassuolo,F,24,Martinique,8654,450000,520000,2028-06-30,Inactive,70000,CF,2022-08-31,1,0,/player/janis-antiste-37486/,8654,EUR
+Oier Zarraga,Udinese,M,27,Spain,8654,450000,560000,2027-06-30,Active,110000,CM,2023-07-01,1,0,/player/oier-zarraga-36164/,8654,EUR
+Sebastiano Desplanches,Frosinone,GK,23,Italy,7885,410000,510000,2027-06-30,Loan,100000,GK,2026-07-18,1,0,/player/sebastiano-desplanches-37691/,7885,EUR
+Franco Carboni,Parma,D,23,Argentina,7885,410000,510000,2030-06-30,Active,100000,LB,2026-07-02,1,0,/player/franco-carboni-37715/,7885,EUR
+Jacobo Ramón,Como,D,21,Spain,7885,410000,510000,2030-06-30,Active,100000,CB,2025-07-31,1,0,/player/jacobo-ramon-38358/,7885,EUR
+Thomas Kristensen,Atalanta,D,24,Denmark,7308,380000,480000,2027-06-30,Loan,100000,CB,2026-08-13,1,0,/player/thomas-kristensen-37273/,7308,EUR
+Thórir Jóhann Helgason,Venezia,M,25,Iceland,7308,380000,480000,2029-06-30,Active,100000,CM,2026-07-01,1,0,/player/thorir-johann-helgason-36797/,7308,EUR
+Emirhan İlkhan,Torino,M,22,Turkey,7308,380000,480000,2027-06-30,Active,100000,DM,2026-05-26,1,0,/player/emirhan-ilkhan-38139/,7308,EUR
+Rafa Obrador,Sassuolo,D,22,Spain,7115,370000,460000,2027-06-30,Loan,90000,LB,2026-08-14,1,0,/player/rafa-obrador-38041/,7115,EUR
+Giuseppe Ambrosino,Napoli,F,22,Italy,7115,370000,460000,2030-06-30,Inactive,90000,CF,2022-07-01,1,0,/player/giuseppe-ambrosino-37874/,7115,EUR
+Simone Lontani,Parma,F,18,Italy,7115,370000,460000,2030-06-30,Active,90000,CF,2026-07-01,1,0,/player/simone-lontani-39465/,7115,EUR
+Mauro Vigorito,Como,GK,36,Italy,7115,370000,460000,2027-06-30,Active,90000,GK,2025-05-21,1,0,/player/mauro-vigorito-33015/,7115,EUR
+Costantino Favasuli,Napoli,M,22,Italy,7115,370000,460000,2027-06-30,Loan,90000,RM,2026-08-19,1,0,/player/costantino-favasuli-38103/,7115,EUR
+Zito Luvumbo,Cagliari,F,24,Angola,7115,370000,460000,2029-06-30,Inactive,90000,RW,2024-12-30,1,0,/player/zito-luvumbo-37324/,7115,EUR
+Nicolas Galazzi,Monza,F,25,Italy,7115,370000,460000,2028-06-30,Inactive,90000,AM,2025-07-08,1,0,/player/nicolas-galazzi-36878/,7115,EUR
+Lorenzo Lucchesi,Monza,D,23,Italy,7115,370000,460000,2030-06-30,Active,90000,CB,2026-07-01,1,0,/player/lorenzo-lucchesi-37750/,7115,EUR
+Eddy Kouadio,Monza,D,20,Italy,7115,370000,460000,2027-06-30,Loan,90000,CB,2026-07-08,1,0,/player/eddy-kouadio-38844/,7115,EUR
+Matteo Cichella,Frosinone,M,20,Italy,7115,370000,460000,2027-06-30,Active,90000,DM,2025-07-02,1,0,/player/matteo-cichella-38629/,7115,EUR
+Niccolò Corrado,Frosinone,M,26,Italy,7115,370000,460000,2028-06-30,Inactive,90000,LM,2025-07-17,1,0,/player/niccolo-corrado-36604/,7115,EUR
+Alessandro Romano,Cagliari,M,20,Switzerland,7115,370000,460000,2027-06-30,Loan,90000,DM,2026-07-01,1,0,/player/alessandro-romano-38885/,7115,EUR
+Medon Berisha,Lecce,M,22,Albania,7115,370000,460000,2028-06-30,Active,90000,CM,2024-10-18,1,0,/player/medon-berisha-37915/,7115,EUR
+Lapo Siviero,Torino,GK,19,Italy,7115,370000,460000,2029-06-30,Active,90000,GK,2026-04-23,1,0,/player/lapo-siviero-39044/,7115,EUR
+Mihajlo Ilić,Bologna,D,23,Serbia,7115,370000,460000,2028-06-30,Inactive,90000,CB,2024-01-18,1,0,/player/mihajlo-ilic-37776/,7115,EUR
+Daniele Padelli,Udinese,GK,40,Italy,7115,370000,460000,2027-06-30,Active,90000,GK,2026-05-27,1,0,/player/daniele-padelli-31345/,7115,EUR
+Lorenzo De Silvestri,Bologna,D,38,Italy,7115,370000,460000,2027-06-30,Active,90000,RB,2026-07-07,1,0,/player/lorenzo-de-silvestri-32286/,7115,EUR
+Juan Arizala,Udinese,M,20,Colombia,7115,370000,460000,2030-06-30,Active,90000,LM,2026-01-06,1,0,/player/juan-arizala-38635/,7115,EUR
+David Puczka,Genoa,D,21,Austria,7115,370000,460000,2031-06-30,Active,90000,LB,2026-07-02,1,0,/player/david-puczka-38378/,7115,EUR
+Elias Havel,Genoa,F,23,Austria,7115,370000,460000,2030-06-30,Active,90000,CF,2026-07-10,1,0,/player/elias-havel-37727/,7115,EUR
+Daniel Fila,Venezia,F,23,Czech Republic,7115,370000,460000,2029-06-30,Inactive,90000,CF,2025-02-03,1,0,/player/daniel-fila-37489/,7115,EUR
+Samuel Wiafe,Genoa,M,18,Italy,7115,370000,460000,2030-06-30,Active,90000,CM,2026-07-02,1,0,/player/samuel-wiafe-39621/,7115,EUR
+Matteo Dagasso,Venezia,M,22,Italy,7115,370000,460000,2030-06-30,Active,90000,CM,2026-01-28,1,0,/player/matteo-dagasso-38078/,7115,EUR
+Matteo Grandi,Venezia,GK,33,Italy,7115,370000,460000,2028-06-30,Active,90000,GK,2025-11-24,1,0,/player/matteo-grandi-33889/,7115,EUR
+Dominik Drobnic,Parma,D,19,Slovenia,7115,370000,460000,2030-06-30,Active,90000,CB,2026-11-13,1,0,/player/dominik-drobnic-39177/,7115,EUR
+Lorenzo Torriani,AC Milan,GK,21,Italy,7115,370000,460000,2030-06-30,Active,90000,GK,2025-05-21,1,0,/player/lorenzo-torriani-38383/,7115,EUR
+Corrie Ndaba,Lecce,D,26,Ireland,6346,330000,410000,2028-06-30,Active,80000,LB,2025-07-28,1,0,/player/corrie-ndaba-36519/,6346,EUR
+Kornel Lisman,Venezia,F,20,Poland,6346,330000,410000,2030-06-30,Active,80000,LW,2026-06-29,1,0,/player/kornel-lisman-38768/,6346,EUR
+Oumar Ngom,Lecce,M,22,Mauritania,6346,330000,410000,2029-06-30,Active,80000,DM,2026-01-13,1,0,/player/oumar-ngom-38055/,6346,EUR
+Fedde Leysen,Sassuolo,D,23,Belgium,6346,330000,410000,2027-06-30,Loan,80000,CB,2026-08-21,1,0,/player/fedde-leysen-37811/,6346,EUR
+Ousmane Diallo,Parma,F,19,Spain,6346,330000,410000,2031-06-30,Active,80000,LW,2026-07-31,1,0,/player/ousmane-diallo-39245/,6346,EUR
+Sadik Fofana,Lecce,M,23,Togo,6346,330000,410000,2029-06-30,Active,80000,DM,2026-01-15,1,0,/player/sadik-fofana-37757/,6346,EUR
+Mohamed Kaba,Lecce,M,24,Guinea,6154,320000,400000,2027-06-30,Active,80000,CM,2023-08-14,1,0,/player/mohamed-kaba-37191/,6154,EUR
+Franz Stolz,Genoa,GK,25,Austria,5769,300000,370000,2027-06-30,Active,70000,GK,2024-01-27,1,0,/player/franz-stolz-36936/,5769,EUR
+Thomas Pompei,Atalanta,GK,20,Italy,5385,280000,349000,2027-06-30,Active,69000,GK,2026-09-01,1,0,/player/thomas-pompei-38902/,5385,EUR
+Seid Korac,Venezia,D,25,Luxembourg,5385,280000,349000,2029-06-30,Inactive,69000,CB,2025-07-04,1,0,/player/seid-korac-37184/,5385,EUR
+Edoardo Motta,Lazio,GK,21,Italy,5385,280000,349000,2030-06-30,Active,69000,GK,2026-01-27,1,0,/player/edoardo-motta-38365/,5385,EUR
+Joseph Liteta,Cagliari,M,20,Zambia,5385,280000,349000,2030-06-30,Active,69000,CM,2025-10-19,1,0,/player/joseph-liteta-38770/,5385,EUR
+Alessandro Plizzari,Venezia,GK,26,Italy,5385,280000,336000,2029-06-30,Inactive,56000,GK,2025-09-04,1,0,/player/alessandro-plizzari-36597/,5385,EUR
+Ale Gomes,Venezia,D,18,Spain,5385,280000,349000,2031-06-30,Active,69000,CB,2026-07-09,1,0,/player/ale-gomes-39492/,5385,EUR
+Adam Bakoune,Monza,D,20,Italy,5385,280000,350000,2027-06-30,Active,70000,RB,2025-07-05,1,0,/player/adam-bakoune-38754/,5385,EUR
+Paco Esteban,Lecce,F,20,Spain,5385,280000,349000,2030-06-30,Active,69000,CF,2026-10-09,1,0,/player/paco-esteban-38839/,5385,EUR
+Riyad Idrissi,Cagliari,D,21,Italy,5385,280000,349000,2030-06-30,Active,69000,LB,2025-10-07,1,0,/player/riyad-idrissi-38516/,5385,EUR
+Gustavo Varela,Monza,F,21,Portugal,5385,280000,349000,2030-06-30,Active,69000,CF,2026-07-27,1,0,/player/gustavo-varela-38382/,5385,EUR
+Diego Mascardi,Torino,GK,19,Italy,5385,280000,349000,2031-06-30,Active,69000,GK,2026-07-16,1,0,/player/diego-mascardi-38986/,5385,EUR
+Yael Trepy,Cagliari,F,20,France,5385,280000,349000,2030-06-30,Active,69000,CF,2026-02-19,1,0,/player/yael-trepy-38857/,5385,EUR
+Giorgio De Marzi,Roma,GK,19,United States,5385,280000,349000,2031-06-30,Active,69000,GK,2026-11-19,1,0,/player/giorgio-de-marzi-39190/,5385,EUR
+Lamine Fanne,Venezia,M,22,Spain,5385,280000,350000,2030-06-30,Active,70000,CM,2026-02-01,1,0,/player/lamine-fanne-38016/,5385,EUR
+Foe Ondoa,Monza,M,20,France,5385,280000,349000,2030-06-30,Active,69000,CM,2026-07-01,1,0,/player/foe-ondoa-38698/,5385,EUR
+Daniele Sommariva,Genoa,GK,29,Italy,5385,280000,349000,2027-06-30,Active,69000,GK,2025-07-09,1,0,/player/daniele-sommariva-35629/,5385,EUR
+Sebastian Otoa,Genoa,D,22,Denmark,5385,280000,349000,2028-06-30,Active,69000,CB,2025-01-16,1,0,/player/sebastian-otoa-38120/,5385,EUR
+Valeri Vladimirov,AC Milan,D,18,Bulgaria,5385,280000,349000,2029-06-30,Active,69000,CB,2026-09-02,1,0,/player/valeri-vladimirov-39604/,5385,EUR
+Federico Croci,Fiorentina,F,16,Italy,5385,280000,349000,2029-06-30,Active,69000,LW,2026-07-01,1,0,/player/federico-croci-40360/,5385,EUR
+Rareș Burnete,Lecce,F,22,Romania,5385,280000,349000,2027-06-30,Inactive,69000,CF,2024-07-29,1,0,/player/rares-burnete-38017/,5385,EUR
+Wisdom Amey,Frosinone,D,21,Italy,5385,280000,349000,2027-06-30,Active,69000,CB,2026-07-07,1,0,/player/wisdom-amey-38575/,5385,EUR
+Amar Fatah,Lecce,F,22,Sweden,5385,280000,349000,2029-06-30,Active,69000,LW,2026-08-25,1,0,/player/amar-fatah-38036/,5385,EUR
+Ali Dembélé,Lecce,D,22,France,5385,280000,349000,2027-06-30,Loan,69000,RB,2026-08-30,1,0,/player/ali-dembele-37991/,5385,EUR
+Abdou-Salam Konate,Parma,M,19,Senegal,5385,280000,349000,2029-06-30,Active,69000,CM,2026-07-22,1,0,/player/abdou-salam-konate-39046/,5385,EUR
+Giorgi Kvernadze,Frosinone,F,23,Georgia,5385,280000,350000,2028-06-30,Active,70000,LW,2024-07-01,1,0,/player/giorgi-kvernadze-37659/,5385,EUR
+Massimo Pessina,Bologna,GK,18,Italy,5385,280000,349000,2029-06-30,Active,69000,GK,2026-02-17,1,0,/player/massimo-pessina-39441/,5385,EUR
+Nicola Grandu,Cagliari,M,20,Italy,5385,280000,349000,2029-06-30,Active,69000,LM,2026-09-17,1,0,/player/nicola-grandu-38913/,5385,EUR
+Mathis Mout,Monza,M,19,Italy,5385,280000,349000,2027-06-30,Active,69000,CM,2026-07-01,1,0,/player/mathis-mout-39300/,5385,EUR
+Lorenzo Berardi,Venezia,M,20,Italy,5385,280000,349000,2031-06-30,Active,69000,LM,2026-07-01,1,0,/player/lorenzo-berardi-38812/,5385,EUR
+Luca Lezzerini,Fiorentina,GK,31,Italy,5385,280000,349000,2028-06-30,Active,69000,GK,2026-05-26,1,0,/player/luca-lezzerini-34782/,5385,EUR
+Ben Lhassine Kone,Frosinone,M,26,Cote d'Ivoire,5385,280000,349000,2029-06-30,Active,69000,CM,2026-07-01,1,0,/player/ben-lhassine-kone-36599/,5385,EUR
+Milos Jovic,Lecce,F,20,Serbia,5385,280000,349000,2029-06-30,Active,69000,CF,2025-08-29,1,0,/player/milos-jovic-38859/,5385,EUR
+Giuseppe Aurelio,Cagliari,D,26,Italy,5385,280000,349000,2029-06-30,Active,69000,LB,2026-08-10,1,0,/player/giuseppe-aurelio-36607/,5385,EUR
+Marco Bleve,Lecce,GK,30,Italy,5385,280000,349000,2028-06-30,Active,69000,GK,2026-08-19,1,0,/player/marco-bleve-34990/,5385,EUR
+Noel Törnqvist,Monza,GK,24,Sweden,5385,280000,349000,2027-06-30,Loan,69000,GK,2026-08-31,1,0,/player/noel-tornqvist-37288/,5385,EUR
+Omar Fayed,Frosinone,D,23,Egypt,5385,280000,349000,2030-06-30,Active,69000,CB,2026-08-19,1,0,/player/omar-fayed-37806/,5385,EUR
+Raffaele Di Gennaro,Inter Milan,GK,32,Italy,5385,280000,349000,2027-06-30,Active,69000,GK,2025-07-03,1,0,/player/raffaele-di-gennaro-34245/,5385,EUR
+Giacomo Satalino,Sassuolo,GK,27,Italy,5385,280000,349000,2027-06-30,Active,69000,GK,2026-08-06,1,0,/player/giacomo-satalino-36300/,5385,EUR
+Tommaso Corazza,Bologna,M,22,Italy,5385,280000,349000,2028-06-30,Inactive,69000,LM,2024-11-25,1,0,/player/tommaso-corazza-38167/,5385,EUR
+Riccardo Ciervo,Cagliari,F,24,Italy,5385,280000,349000,2027-06-30,Loan,69000,LW,2026-08-29,1,0,/player/riccardo-ciervo-37347/,5385,EUR
+Simone Panada,Venezia,M,24,Italy,5000,260000,325000,2030-06-30,Active,65000,DM,2026-01-22,1,0,/player/simone-panada-37409/,5000,EUR
+Andrea Luongo,Torino,M,18,Italy,4231,220000,276000,2029-06-30,Active,56000,CM,2026-07-01,1,0,/player/andrea-luongo-39494/,4231,EUR
+Matteo Pisseri,Frosinone,GK,34,Italy,4231,220000,276000,2027-06-30,Active,56000,GK,2025-09-02,1,0,/player/matteo-pisseri-33563/,4231,EUR
+Alen Sherri,Cagliari,GK,28,Albania,4231,220000,276000,2028-06-30,Active,56000,GK,2024-07-24,1,0,/player/alen-sherri-35779/,4231,EUR
+Agustín Albarracín,Cagliari,F,21,Uruguay,4231,220000,276000,2030-06-30,Inactive,56000,LW,2026-01-27,1,0,/player/agustin-albarracin-38593/,4231,EUR
+Joi Nuredini,Genoa,F,19,Albania,4231,220000,276000,2029-06-30,Active,56000,CF,2026-06-09,1,0,/player/joi-nuredini-39299/,4231,EUR
+Yanis Massolin,Cagliari,F,23,France,4231,220000,276000,2027-06-30,Loan,56000,AM,2026-08-31,1,0,/player/yanis-massolin-37519/,4231,EUR
+Alessio Pozzi,Venezia,GK,25,Italy,4231,220000,276000,2030-06-30,Active,56000,GK,2026-07-11,1,0,/player/alessio-pozzi-36874/,4231,EUR
+Sebastian Esposito,Lecce,D,21,Australia,4231,220000,276000,2027-06-30,Active,56000,CB,2024-07-01,1,0,/player/sebastian-esposito-38463/,4231,EUR
+Yvan Maye,Monza,D,20,France,4231,220000,276000,2027-06-30,Active,56000,CB,2026-08-25,1,0,/player/yvan-maye-38797/,4231,EUR
+Rufai Mohammed,Venezia,D,20,Ghana,4231,220000,276000,2027-06-30,Loan,56000,CB,2026-09-01,1,0,/player/rufai-mohammed-38791/,4231,EUR
+Simone Pafundi,Udinese,F,20,Italy,3654,190000,236000,2028-06-30,Inactive,46000,AM,2023-08-31,1,0,/player/simone-pafundi-38790/,3654,EUR
+Ivan Sulev,Cagliari,M,19,Bulgaria,3654,190000,236000,2029-06-30,Active,46000,CM,2026-07-01,1,0,/player/ivan-sulev-38971/,3654,EUR
+Vernon Addo,Lecce,D,21,Netherlands,3654,190000,236000,2028-06-30,Active,46000,LB,2024-07-01,1,0,/player/vernon-addo-38496/,3654,EUR
+Plamen Penev,Lecce,GK,18,Bulgaria,3654,190000,236000,2030-06-30,Active,46000,GK,2026-11-19,1,0,/player/plamen-penev-39560/,3654,EUR
+Demi Akarakiri,Cagliari,M,18,England,3654,190000,236000,2030-06-30,Active,46000,CM,2026-07-03,1,0,/player/demi-akarakiri-39354/,3654,EUR
+Michael Venturi,Venezia,D,27,Italy,3654,190000,246000,2027-06-30,Inactive,56000,CB,2025-08-13,1,0,/player/michael-venturi-36183/,3654,EUR
+Mohamed Malang Touré,Venezia,F,19,Senegal,3654,190000,236000,2027-06-30,Active,46000,CF,2026-07-01,1,0,/player/mohamed-malang-toure-39082/,3654,EUR
+Marlon Ubani,Lecce,D,21,Germany,3654,190000,236000,2029-06-30,Active,46000,RB,2025-07-01,1,0,/player/marlon-ubani-38437/,3654,EUR
+Marco Dalla Vecchia,Torino,M,21,Italy,3654,190000,236000,2028-06-30,Inactive,46000,CM,2026-08-25,1,0,/player/marco-dalla-vecchia-38396/,3654,EUR
+Ukko Happonen,Bologna,GK,19,Finland,3654,190000,236000,2027-06-30,Active,46000,GK,2026-07-01,1,0,/player/ukko-happonen-39154/,3654,EUR
+Niccolò Fortini,Torino,D,20,Italy,3654,190000,236000,2027-06-30,Loan,46000,LB,2026-08-21,1,0,/player/niccolo-fortini-38761/,3654,EUR
+Elijah Scott,Lecce,D,20,United States,3654,190000,236000,2027-06-30,Active,46000,CB,2026-07-01,1,0,/player/elijah-scott-38751/,3654,EUR
+Alexandru Borbei,Lecce,GK,23,Romania,3654,190000,236000,2028-06-30,Active,46000,GK,2024-06-05,1,0,/player/alexandru-borbei-37799/,3654,EUR
+Saná Fernandes,Lazio,F,20,Guinea-Bissau,3654,190000,236000,2027-06-30,Inactive,46000,LW,2022-09-01,1,0,/player/sana-fernandes-38786/,3654,EUR
+Giulio Vinciati,Udinese,F,19,Italy,3654,190000,236000,2029-06-30,Active,46000,CF,2026-05-29,1,0,/player/giulio-vinciati-39323/,3654,EUR
+James Abankwah,Udinese,D,22,Ireland,3654,190000,238000,2029-06-30,Active,48000,CB,2025-01-16,1,0,/player/james-abankwah-38002/,3654,EUR
+Filipe Bordon,Lazio,D,21,Brazil,3654,190000,236000,2028-06-30,Active,46000,CB,2024-07-01,1,0,/player/filipe-bordon-38527/,3654,EUR
+Federico Serra,Lazio,F,20,Italy,3654,190000,236000,2027-06-30,Active,46000,CF,2026-07-01,1,0,/player/federico-serra-38720/,3654,EUR
+Davide Renzetti,Lazio,GK,20,Italy,3654,190000,236000,2027-06-30,Active,46000,GK,2024-07-01,1,0,/player/davide-renzetti-38877/,3654,EUR
+Lorenzo Venturino,Genoa,F,20,Italy,3654,190000,236000,2029-06-30,Active,46000,RW,2025-01-15,1,0,/player/lorenzo-venturino-38890/,3654,EUR
+Antonio Casas,Venezia,F,26,Spain,3654,190000,236000,2028-06-30,Inactive,46000,CF,2025-07-13,1,0,/player/antonio-casas-36615/,3654,EUR
+Alessio Furlanetto,Lazio,GK,24,Italy,3654,190000,236000,2028-06-30,Active,46000,GK,2024-06-29,1,0,/player/alessio-furlanetto-37294/,3654,EUR
+Kevin Martins,Monza,F,21,Italy,3654,190000,236000,2028-06-30,Active,46000,RW,2025-09-01,1,0,/player/kevin-martins-38383/,3654,EUR
+Giorgio Vezzosi,Sassuolo,D,19,Italy,3654,190000,236000,2027-06-30,Active,46000,CB,2026-07-01,1,0,/player/giorgio-vezzosi-39096/,3654,EUR
+Aljaz Strajnar,Monza,GK,19,Slovenia,3269,170000,207000,2029-06-30,Active,37000,GK,2025-08-19,1,0,/player/aljaz-strajnar-39310/,3269,EUR
+Alejandro Cichero,Frosinone,F,20,Venezuela,3269,170000,212000,2027-06-30,Active,42000,CF,2025-07-02,1,0,/player/alejandro-cichero-38909/,3269,EUR
+Niko Kovač,Lecce,M,21,Bosnia-Herzegovina,3269,170000,212000,2029-06-30,Active,42000,DM,2026-07-01,1,0,/player/niko-kovac-38450/,3269,EUR
+Marcelo Vaz,Genoa,D,19,Guinea-Bissau,2885,150000,187000,2029-06-30,Active,37000,LB,2026-06-29,1,0,/player/marcelo-vaz-39294/,2885,EUR
+Valerio Farcomeni,Lazio,M,20,Italy,2885,150000,187000,2030-06-30,Active,37000,CM,2026-05-07,1,0,/player/valerio-farcomeni-38735/,2885,EUR
+Lorenzo Nyarko,Sassuolo,GK,18,Italy,2885,150000,187000,2027-06-30,Active,37000,GK,2026-07-01,1,0,/player/lorenzo-nyarko-39375/,2885,EUR
+Sascha Britschgi,Parma,D,20,Switzerland,2885,150000,187000,2030-06-30,Active,37000,RB,2025-08-26,1,0,/player/sascha-britschgi-38956/,2885,EUR
+Bruno Galassi,Lazio,D,19,Spain,2885,150000,187000,2029-06-30,Active,37000,CB,2026-07-17,1,0,/player/bruno-galassi-39120/,2885,EUR
+Mamedi Doucouré,Genoa,D,19,France,2885,150000,187000,2027-06-30,Active,37000,CB,2026-07-01,1,0,/player/mamedi-doucoure-39101/,2885,EUR
+Thomás De Martis,Parma,F,18,Argentina,2885,150000,187000,2027-06-30,Loan,37000,CF,2026-08-18,1,0,/player/thomas-de-martis-39625/,2885,EUR
+Olaf Gorter,Lecce,M,21,Netherlands,2885,150000,187000,2029-06-30,Active,37000,DM,2026-07-01,1,0,/player/olaf-gorter-38383/,2885,EUR
+Eldin Lolic,Frosinone,GK,22,Bosnia-Herzegovina,2885,150000,187000,2027-06-30,Active,37000,GK,2025-07-25,1,0,/player/eldin-lolic-38122/,2885,EUR
+Pasquale Mazzocchi,Napoli,D,30,Italy,,,,2028-06-30,Inactive,,RB,2026-08-31,1,1,/player/pasquale-mazzocchi-34907/,,EUR
+Dinis Rodrigues,Napoli,F,21,Portugal,,,,2027-06-30,Inactive,,CF,2026-08-31,1,1,/player/dinis-rodrigues-38547/,,EUR
+Vasilije Adžić,Juventus,F,20,Montenegro,,,,2029-06-30,Inactive,,AM,2024-07-01,1,1,/player/vasilije-adzic-38849/,,EUR
+João Mário,Juventus,D,26,Portugal,,,,2030-06-30,Inactive,,RB,2025-07-24,1,1,/player/joao-mario-36528/,,EUR
+Davide Frattesi,Inter Milan,M,26,Italy,,,,2028-06-30,Inactive,,CM,2024-07-01,1,1,/player/davide-frattesi-36425/,,EUR
+Moise Kean,Fiorentina,F,26,Italy,,,,2029-06-30,Inactive,,CF,2025-08-30,1,1,/player/moise-kean-36584/,,EUR
+Kristjan Asllani,Inter Milan,M,24,Albania,,,,2028-06-30,Inactive,,DM,2024-09-16,1,1,/player/kristjan-asllani-37324/,,EUR
+Thijs Dallinga,Bologna,F,25,Netherlands,,,,2028-06-30,Inactive,,CF,2024-07-23,1,1,/player/thijs-dallinga-36741/,,EUR
+Tommaso Rubino,Fiorentina,F,19,Italy,,,,2029-06-30,Inactive,,AM,-,1,1,/player/tommaso-rubino-39031/,,EUR
+Saad El Haddad,Venezia,F,21,Morocco,,,,2027-06-30,Inactive,,AM,2024-07-01,1,1,/player/saad-el-haddad-38557/,,EUR
+Alessandro Dellavalle,Torino,D,22,Italy,,,,2028-06-30,Inactive,,CB,2024-08-30,1,1,/player/alessandro-dellavalle-38118/,,EUR
+Andrés Cuenca,Como,D,19,Spain,,,,2030-06-30,Inactive,,CB,2026-07-01,1,1,/player/andres-cuenca-39244/,,EUR
+Gennaro Borrelli,Cagliari,F,26,Italy,,,,2029-06-30,Inactive,,CF,2025-07-10,1,1,/player/gennaro-borrelli-36595/,,EUR
+Alieu Fadera,Como,F,24,The Gambia,,,,2028-06-30,Inactive,,LW,2024-08-14,1,1,/player/alieu-fadera-37198/,,EUR
+Michele Di Gregorio,Juventus,GK,28,Italy,,,,2029-06-30,Inactive,,GK,2025-07-01,1,1,/player/michele-di-gregorio-35638/,,EUR
+Honest Ahanor,Atalanta,D,18,Italy,,,,2028-06-30,Inactive,,CB,2025-07-04,1,1,/player/honest-ahanor-39501/,,EUR
+Michael Folorunsho,Napoli,M,28,Italy,,,,2029-06-30,Inactive,,CM,2019-07-13,1,1,/player/michael-folorunsho-35833/,,EUR
+Daniel Maldini,Atalanta,F,24,Italy,,,,2029-06-30,Inactive,,AM,2025-02-01,1,1,/player/daniel-maldini-37175/,,EUR
+Zachary Athekame,AC Milan,D,21,Switzerland,,,,2030-06-30,Inactive,,RB,2025-08-15,1,1,/player/zachary-athekame-38334/,,EUR
+Simon Sohm,Fiorentina,M,25,Switzerland,,,,2030-06-30,Inactive,,CM,2025-08-04,1,1,/player/simon-sohm-36992/,,EUR
+Jacopo Fazzini,Fiorentina,M,23,Italy,,,,2030-06-30,Inactive,,CM,2025-07-01,1,1,/player/jacopo-fazzini-37696/,,EUR
+Emanuele Rao,Napoli,F,20,Italy,,,,2030-06-30,Inactive,,LW,2025-07-17,1,1,/player/emanuele-rao-38804/,,EUR
+Loïs Openda,Juventus,F,26,Belgium,,,,2030-06-30,Inactive,,CF,2026-07-01,1,1,/player/lois-openda-36572/,,EUR
+Roberto Piccoli,Fiorentina,F,25,Italy,,,,2030-06-30,Inactive,,CF,2025-08-25,1,1,/player/roberto-piccoli-36918/,,EUR
+Pietro Comuzzo,Fiorentina,D,21,Italy,,,,2029-06-30,Inactive,,CB,2025-05-15,1,1,/player/pietro-comuzzo-38403/,,EUR
+Santiago Gimenez,AC Milan,F,25,Mexico,,,,2029-06-30,Inactive,,CF,2025-02-03,1,1,/player/santiago-gimenez-36999/,,EUR
+Fabio Miretti,Juventus,M,22,Italy,,,,2028-06-30,Inactive,,CM,2024-07-17,1,1,/player/fabio-miretti-37836/,,EUR
+Samuele Ricci,AC Milan,M,24,Italy,,,,2029-06-30,Inactive,,DM,2025-07-03,1,1,/player/samuele-ricci-37124/,,EUR

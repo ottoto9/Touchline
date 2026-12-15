@@ -1,0 +1,531 @@
+player,club,position,age,country,gross_fixed_per_week_eur,gross_fixed_per_year_eur,gross_total_per_year_eur_incl_bonus,contract_expiry,status,gross_bonus_per_year_eur,position_detail,signed,capology_verified,wage_locked,capology_player_path,gross_fixed_per_week_local,local_currency
+Harry Kane,Bayern Munich,F,33,England,544231,28300000,35380000,2029-06-30,Active,7080000,CF,2026-11-05,1,0,/player/harry-kane-34178/,544231,EUR
+Jamal Musiala,Bayern Munich,F,23,Germany,439038,22830000,35280000,2030-06-30,Active,12450000,AM,2025-02-14,1,0,/player/jamal-musiala-37678/,439038,EUR
+Joshua Kimmich,Bayern Munich,M,31,Germany,384615,20000000,25000000,2029-06-30,Active,5000000,DM,2025-03-13,1,0,/player/joshua-kimmich-34738/,384615,EUR
+Dayot Upamecano,Bayern Munich,D,27,France,308462,16040000,22360000,2030-06-30,Active,6320000,CB,2026-02-13,1,0,/player/dayot-upamecano-36095/,308462,EUR
+Manuel Neuer,Bayern Munich,GK,40,Germany,290192,15090000,18860000,2027-06-30,Active,3770000,GK,2026-05-15,1,0,/player/manuel-neuer-31498/,290192,EUR
+Alphonso Davies,Bayern Munich,D,25,Canada,288462,15000000,20000000,2030-06-30,Active,5000000,LB,2025-02-04,1,0,/player/alphonso-davies-36832/,288462,EUR
+Luis Díaz,Bayern Munich,F,29,Colombia,269231,14000000,17500000,2029-06-30,Active,3500000,LW,2025-07-30,1,0,/player/luis-diaz-35443/,269231,EUR
+Michael Olise,Bayern Munich,F,24,France,259808,13510000,16890000,2029-06-30,Active,3380000,RW,2024-07-07,1,0,/player/michael-olise-37237/,259808,EUR
+Serge Gnabry,Bayern Munich,F,31,Germany,250000,13000000,15000000,2028-06-30,Active,2000000,SS,2026-02-05,1,0,/player/serge-gnabry-34894/,250000,EUR
+Jonathan Tah,Bayern Munich,D,30,Germany,230769,12000000,15000000,2029-06-30,Active,3000000,CB,2025-06-09,1,0,/player/jonathan-tah-35106/,230769,EUR
+Min-jae Kim,Bayern Munich,D,29,South Korea,230769,12000000,15000000,2028-06-30,Active,3000000,CB,2023-07-18,1,0,/player/min-jae-kim-35384/,230769,EUR
+Moussa Diaby,Bayer Leverkusen,F,27,France,217692,11320000,14150000,2031-06-30,Active,2830000,RW,2026-09-01,1,0,/player/moussa-diaby-36348/,217692,EUR
+Ismael Saibari,Bayern Munich,F,25,Morocco,192308,10000000,12500000,2031-06-30,Active,2500000,AM,2026-07-01,1,0,/player/ismael-saibari-36919/,192308,EUR
+Serhou Guirassy,Borussia Dortmund,F,30,Guinea,181346,9430000,11790000,2028-06-30,Active,2360000,CF,2024-07-18,1,0,/player/serhou-guirassy-35136/,181346,EUR
+Nico Schlotterbeck,Borussia Dortmund,D,26,Germany,181346,9430000,13960000,2031-06-30,Active,4530000,CB,2026-04-10,1,0,/player/nico-schlotterbeck-36495/,181346,EUR
+Konrad Laimer,Bayern Munich,D,29,Austria,181346,9430000,11790000,2029-06-30,Active,2360000,RB,2026-07-20,1,0,/player/konrad-laimer-35577/,181346,EUR
+Gregor Kobel,Borussia Dortmund,GK,28,Switzerland,174231,9060000,11320000,2028-06-30,Active,2260000,GK,2023-10-05,1,0,/player/gregor-kobel-35770/,174231,EUR
+Felix Nmecha,Borussia Dortmund,M,25,Germany,155962,8110000,10140000,2030-06-30,Active,2030000,CM,2026-03-11,1,0,/player/felix-nmecha-36809/,155962,EUR
+Nathaniel Brown,Bayern Munich,D,23,Germany,145192,7550000,9440000,2031-06-30,Active,1890000,LB,2026-07-03,1,0,/player/nathaniel-brown-37788/,145192,EUR
+David Raum,Leipzig,D,28,Germany,145192,7550000,9440000,2027-06-30,Active,1890000,LB,2022-07-31,1,0,/player/david-raum-35907/,145192,EUR
+Marcel Sabitzer,Borussia Dortmund,M,32,Austria,145192,7550000,9440000,2027-06-30,Active,1890000,CM,2023-07-24,1,0,/player/marcel-sabitzer-34410/,145192,EUR
+Patrik Schick,Bayer Leverkusen,F,30,Czech Republic,145192,7550000,9440000,2030-06-30,Active,1890000,CF,2025-08-04,1,0,/player/patrik-schick-35088/,145192,EUR
+Benjamin Henrichs,Leipzig,D,29,Germany,145192,7550000,9440000,2028-06-30,Active,1890000,RB,2024-05-17,1,0,/player/benjamin-henrichs-35484/,145192,EUR
+Edmond Tapsoba,Bayer Leverkusen,D,27,Burkina Faso,126923,6600000,8250000,2031-06-30,Active,1650000,CB,2026-04-29,1,0,/player/edmond-tapsoba-36193/,126923,EUR
+Lucas Vázquez,Bayer Leverkusen,D,35,Spain,126923,6600000,8250000,2027-06-30,Active,1650000,RB,2025-08-26,1,0,/player/lucas-vazquez-33420/,126923,EUR
+Josip Stanisic,Bayern Munich,D,26,Croatia,126923,6600000,8250000,2029-06-30,Active,1650000,RB,2024-06-27,1,0,/player/josip-stanisic-36618/,126923,EUR
+Miguel Gutiérrez,Bayer Leverkusen,D,25,Spain,126923,6600000,7590000,2031-06-30,Active,990000,LB,2026-08-05,1,0,/player/miguel-gutierrez-37099/,126923,EUR
+Emre Can,Borussia Dortmund,D,32,Germany,123462,6420000,9440000,2027-06-30,Active,3020000,CB,2026-03-20,1,0,/player/emre-can-34346/,123462,EUR
+Carney Chukwuemeka,Borussia Dortmund,M,22,Austria,119808,6230000,7790000,2030-06-30,Active,1560000,CM,2025-08-26,1,0,/player/carney-chukwuemeka-37914/,119808,EUR
+Robin Koch,Eintracht Frankfurt,D,30,Germany,116154,6040000,7360000,2030-06-30,Active,1320000,CB,2025-06-10,1,0,/player/robin-koch-35263/,116154,EUR
+Matthias Ginter,Freiburg,D,32,Germany,108846,5660000,7080000,2027-06-30,Active,1420000,CB,2022-07-01,1,0,/player/matthias-ginter-34353/,108846,EUR
+Willi Orbán,Leipzig,D,33,Hungary,108846,5660000,7080000,2027-06-30,Active,1420000,CB,2023-10-06,1,0,/player/willi-orban-33911/,108846,EUR
+Deniz Undav,Stuttgart,F,30,Germany,108846,5660000,7080000,2029-06-30,Active,1420000,CF,2026-06-01,1,0,/player/deniz-undav-35265/,108846,EUR
+Lukas Klostermann,Leipzig,D,30,Germany,108846,5660000,7080000,2028-06-30,Active,1420000,CB,2024-01-11,1,0,/player/lukas-klostermann-35219/,108846,EUR
+Aleksandar Pavlovic,Bayern Munich,M,22,Germany,108846,5660000,7080000,2029-06-30,Active,1420000,DM,2024-06-16,1,0,/player/aleksandar-pavlovic-38110/,108846,EUR
+Victor Boniface,Bayer Leverkusen,F,25,Nigeria,108846,5660000,6510000,2028-06-30,Active,850000,CF,2023-07-22,1,0,/player/victor-boniface-36883/,108846,EUR
+Ritsu Doan,Eintracht Frankfurt,F,28,Japan,108846,5660000,7080000,2030-06-30,Active,1420000,RW,2025-08-07,1,0,/player/ritsu-doan-35962/,108846,EUR
+Jobe Bellingham,Borussia Dortmund,M,20,England,101538,5280000,6600000,2030-06-30,Active,1320000,CM,2025-06-10,1,0,/player/jobe-bellingham-38618/,101538,EUR
+Aleix García,Bayer Leverkusen,M,29,Spain,101538,5280000,6600000,2029-06-30,Active,1320000,CM,2024-07-01,1,0,/player/aleix-garcia-35609/,101538,EUR
+Waldemar Anton,Borussia Dortmund,D,30,Germany,101538,5280000,6600000,2028-06-30,Active,1320000,CB,2024-07-08,1,0,/player/waldemar-anton-35266/,101538,EUR
+Philipp Lienhart,Freiburg,D,30,Austria,101538,5280000,6600000,2027-06-30,Active,1320000,CB,2023-06-01,1,0,/player/philipp-lienhart-35257/,101538,EUR
+Castello Lukeba,Leipzig,D,23,France,101538,5280000,6600000,2029-06-30,Active,1320000,CB,2024-10-23,1,0,/player/castello-lukeba-37607/,101538,EUR
+Julian Ryerson,Borussia Dortmund,D,28,Norway,97885,5090000,6360000,2028-06-30,Active,1270000,RB,2024-10-03,1,0,/player/julian-ryerson-35751/,97885,EUR
+Facundo Medina,Bayer Leverkusen,D,27,Argentina,97885,5090000,6360000,2031-06-30,Active,1270000,CB,2026-08-11,1,0,/player/facundo-medina-36308/,97885,EUR
+Raphael Onyedika,Eintracht Frankfurt,M,25,Nigeria,94423,4910000,6140000,2031-06-30,Active,1230000,DM,2026-08-02,1,0,/player/raphael-onyedika-37000/,94423,EUR
+Maximilian Mittelstädt,Stuttgart,D,29,Germany,94423,4910000,6140000,2028-06-30,Active,1230000,LB,2024-08-31,1,0,/player/maximilian-mittelstadt-35507/,94423,EUR
+Jonathan Burkardt,Eintracht Frankfurt,F,26,Germany,94423,4910000,6140000,2030-06-30,Active,1230000,CF,2025-07-04,1,0,/player/jonathan-burkardt-36718/,94423,EUR
+Lilian Brassier,Eintracht Frankfurt,D,26,France,90769,4720000,5900000,2031-06-30,Active,1180000,CB,2026-08-31,1,0,/player/lilian-brassier-36466/,90769,EUR
+Franck Honorat,Monchengladbach,F,30,France,90769,4720000,5900000,2029-06-30,Active,1180000,RW,2025-07-22,1,0,/player/franck-honorat-35288/,90769,EUR
+Maximilian Eggestein,Freiburg,M,29,Germany,90769,4720000,5900000,2027-06-30,Active,1180000,CM,2024-03-25,1,0,/player/maximilian-eggestein-35407/,90769,EUR
+Loïc Badé,Bayer Leverkusen,D,26,France,90769,4720000,5900000,2030-06-30,Active,1180000,CB,2025-08-21,1,0,/player/loic-bade-36627/,90769,EUR
+Maximilian Beier,Borussia Dortmund,F,23,Germany,90769,4720000,5900000,2029-06-30,Active,1180000,CF,2024-08-12,1,0,/player/maximilian-beier-37546/,90769,EUR
+Guéla Doué,Bayer Leverkusen,D,23,Cote d'Ivoire,90769,4720000,5900000,2031-06-30,Active,1180000,RB,2026-09-01,1,0,/player/guela-doue-37546/,90769,EUR
+Christopher Nkunku,Leipzig,F,28,France,90769,4720000,5900000,2027-06-30,Loan,1180000,CF,2026-08-25,1,0,/player/christopher-nkunku-35748/,90769,EUR
+Nathan Tella,Bayer Leverkusen,F,27,Nigeria,90769,4720000,5900000,2031-06-30,Active,1180000,RW,2026-03-24,1,0,/player/nathan-tella-36346/,90769,EUR
+Mark Flekken,Bayer Leverkusen,GK,33,Netherlands,90769,4720000,5900000,2028-06-30,Active,1180000,GK,2025-07-01,1,0,/player/mark-flekken-34133/,90769,EUR
+Martin Terrier,Bayer Leverkusen,F,29,France,90769,4720000,5900000,2029-06-30,Active,1180000,LW,2024-07-18,1,0,/player/martin-terrier-35493/,90769,EUR
+Ermedin Demirovic,Stuttgart,F,28,Bosnia-Herzegovina,90769,4720000,5900000,2028-06-30,Active,1180000,CF,2024-07-16,1,0,/player/ermedin-demirovic-35879/,90769,EUR
+Angelo Stiller,Stuttgart,M,25,Germany,87115,4530000,5660000,2028-06-30,Active,1130000,DM,2025-01-28,1,0,/player/angelo-stiller-36985/,87115,EUR
+Ramy Bensebaini,Borussia Dortmund,D,31,Algeria,87115,4530000,5660000,2027-06-30,Active,1130000,CB,2023-07-01,1,0,/player/ramy-bensebaini-34805/,87115,EUR
+Vincenzo Grifo,Freiburg,F,33,Italy,87115,4530000,5660000,2027-06-30,Active,1130000,LW,2026-08-19,1,0,/player/vincenzo-grifo-34066/,87115,EUR
+Christoph Baumgartner,Leipzig,F,27,Austria,83462,4340000,5420000,2028-06-30,Active,1080000,AM,2023-07-01,1,0,/player/christoph-baumgartner-36373/,83462,EUR
+Jonas Hofmann,Bayer Leverkusen,F,34,Germany,83462,4340000,5420000,2027-06-30,Active,1080000,AM,2023-07-05,1,0,/player/jonas-hofmann-33799/,83462,EUR
+Malik Tillman,Bayer Leverkusen,F,24,United States,79808,4150000,5190000,2030-06-30,Active,1040000,AM,2025-07-12,1,0,/player/malik-tillman-37404/,79808,EUR
+Maxime Estève,Leipzig,D,24,France,79808,4150000,5190000,2031-06-30,Active,1040000,CB,2026-07-17,1,0,/player/maxime-esteve-37402/,79808,EUR
+Fábio Silva,Borussia Dortmund,F,24,Portugal,79808,4150000,5190000,2030-06-30,Active,1040000,CF,2025-08-29,1,0,/player/fabio-silva-37456/,79808,EUR
+Ko Itakura,Monchengladbach,D,29,Japan,79808,4150000,5190000,2030-06-30,Active,1040000,CB,2026-08-20,1,0,/player/ko-itakura-35457/,79808,EUR
+Florian Neuhaus,Monchengladbach,M,29,Germany,76154,3960000,4950000,2027-06-30,Active,990000,CM,2023-07-28,1,0,/player/florian-neuhaus-35505/,76154,EUR
+Joey Veerman,Borussia Dortmund,M,27,Netherlands,72500,3770000,4340000,2031-06-30,Active,570000,CM,2026-08-18,1,0,/player/joey-veerman-36118/,72500,EUR
+Noah Atubolu,Eintracht Frankfurt,GK,24,Germany,72500,3770000,4710000,2027-06-30,Loan,940000,GK,2026-08-28,1,0,/player/noah-atubolu-37401/,72500,EUR
+Mario Götze,Eintracht Frankfurt,F,34,Germany,72500,3770000,5280000,2028-06-30,Active,1510000,AM,2026-04-01,1,0,/player/mario-gotze-33758/,72500,EUR
+Robert Andrich,Bayer Leverkusen,M,31,Germany,72500,3770000,4710000,2028-06-30,Active,940000,DM,2024-08-16,1,0,/player/robert-andrich-34599/,72500,EUR
+Jarell Quansah,Bayer Leverkusen,D,23,England,72500,3770000,4710000,2030-06-30,Active,940000,CB,2025-07-02,1,0,/player/jarell-quansah-37650/,72500,EUR
+Ibrahim Maza,Bayer Leverkusen,F,21,Algeria,72500,3770000,4150000,2031-06-30,Active,380000,AM,2026-11-30,1,0,/player/ibrahim-maza-38680/,72500,EUR
+Tim Kleindienst,Monchengladbach,F,31,Germany,72500,3770000,4710000,2029-06-30,Active,940000,CF,2025-11-06,1,0,/player/tim-kleindienst-34942/,72500,EUR
+Bryan Zaragoza,Bayern Munich,F,24,Spain,72500,3770000,4710000,2029-06-30,Inactive,940000,LW,2024-07-01,1,0,/player/bryan-zaragoza-37143/,72500,EUR
+Robin Hack,Monchengladbach,F,28,Germany,72500,3770000,4710000,2029-06-30,Active,940000,LW,2024-10-17,1,0,/player/robin-hack-36034/,72500,EUR
+Hiroki Ito,Bayern Munich,D,27,Japan,72500,3770000,4710000,2028-06-30,Active,940000,CB,2024-07-01,1,0,/player/hiroki-ito-36292/,72500,EUR
+Afonso Moreira,Bayer Leverkusen,F,21,Portugal,72500,3770000,4710000,2031-06-30,Active,940000,LW,2026-07-01,1,0,/player/afonso-moreira-38430/,72500,EUR
+Lennart Karl,Bayern Munich,F,18,Germany,72500,3770000,4710000,2029-06-30,Active,940000,AM,2026-02-22,1,0,/player/lennart-karl-39500/,72500,EUR
+Vladimír Coufal,Hoffenheim,D,34,Czech Republic,72500,3770000,4710000,2028-06-30,Active,940000,RB,2026-02-17,1,0,/player/vladimir-coufal-33838/,72500,EUR
+Ridle Baku,Leipzig,D,28,Germany,72500,3770000,4710000,2027-06-30,Active,940000,RB,2025-01-10,1,0,/player/ridle-baku-35893/,72500,EUR
+Fábio Vieira,Hamburg,F,26,Portugal,72500,3770000,4710000,2030-06-30,Active,940000,AM,2026-09-01,1,0,/player/fabio-vieira-36676/,72500,EUR
+Sacha Boey,Bayern Munich,D,25,France,72500,3770000,4340000,2028-06-30,Active,570000,RB,2024-01-28,1,0,/player/sacha-boey-36782/,72500,EUR
+Brajan Gruda,Leipzig,F,22,Germany,72500,3770000,4710000,2027-06-30,Loan,940000,AM,2026-07-13,1,0,/player/brajan-gruda-38138/,72500,EUR
+Niclas Füllkrug,Werder Bremen,F,33,Germany,72500,3770000,4340000,2027-06-30,Loan,570000,CF,2026-08-18,1,0,/player/niclas-fullkrug-34009/,72500,EUR
+Bernardo,Hoffenheim,D,31,Brazil,72500,3770000,4710000,2027-06-30,Active,940000,LB,2025-07-01,1,0,/player/bernardo-34833/,72500,EUR
+Koki Machida,Hoffenheim,D,29,Japan,72500,3770000,4710000,2029-06-30,Active,940000,CB,2025-07-01,1,0,/player/koki-machida-35667/,72500,EUR
+Giannis Konstantelias,Borussia Dortmund,F,23,Greece,72500,3770000,4340000,2031-06-30,Active,570000,AM,2026-08-17,1,0,/player/giannis-konstantelias-37685/,72500,EUR
+Andrej Kramaric,Hoffenheim,F,35,Croatia,68846,3580000,4480000,2028-06-30,Active,900000,SS,2026-05-02,1,0,/player/andrej-kramaric-33408/,68846,EUR
+Oliver Baumann,Hoffenheim,GK,36,Germany,68846,3580000,4480000,2028-06-30,Active,900000,GK,2025-08-01,1,0,/player/oliver-baumann-33026/,68846,EUR
+Konstantinos Karetsas,Borussia Dortmund,F,18,Greece,68846,3580000,4120000,2031-06-30,Active,540000,AM,2026-08-03,1,0,/player/konstantinos-karetsas-39405/,68846,EUR
+Chris Führich,Stuttgart,F,28,Germany,65385,3400000,4250000,2028-06-30,Active,850000,LW,2024-02-01,1,0,/player/chris-fuhrich-35804/,65385,EUR
+Grischa Prömel,Stuttgart,M,31,Germany,65385,3400000,4250000,2029-06-30,Active,850000,CM,2026-07-01,1,0,/player/grischa-promel-34708/,65385,EUR
+Nicolas Seiwald,Leipzig,M,25,Austria,65385,3400000,4250000,2028-06-30,Active,850000,DM,2023-07-01,1,0,/player/nicolas-seiwald-37015/,65385,EUR
+Ozan Kabak,Hoffenheim,D,26,Turkey,65385,3400000,4250000,2030-06-30,Active,850000,CB,2026-04-14,1,0,/player/ozan-kabak-36610/,65385,EUR
+Jan-Niklas Beste,Freiburg,F,27,Germany,65385,3400000,4250000,2030-06-30,Active,850000,RW,2025-01-31,1,0,/player/jan-niklas-beste-36164/,65385,EUR
+Felix Uduokhai,Union Berlin,D,28,Germany,65385,3400000,4250000,2027-06-30,Active,850000,CB,2026-08-27,1,0,/player/felix-uduokhai-35682/,65385,EUR
+Eliesse Ben Seghir,Bayer Leverkusen,F,21,Morocco,61731,3210000,4010000,2030-06-30,Active,800000,LW,2025-08-31,1,0,/player/eliesse-ben-seghir-38399/,61731,EUR
+Jens Stage,Werder Bremen,M,29,Denmark,61731,3210000,4010000,2028-06-30,Active,800000,CM,2024-11-18,1,0,/player/jens-stage-35377/,61731,EUR
+Jamie Leweling,Stuttgart,F,25,Germany,61731,3210000,4010000,2029-06-30,Active,800000,RW,2024-12-17,1,0,/player/jamie-leweling-36948/,61731,EUR
+Yuito Suzuki,Freiburg,F,24,Japan,61731,3210000,4010000,2027-06-30,Active,800000,SS,2025-07-01,1,0,/player/yuito-suzuki-37189/,61731,EUR
+Rocco Reitz,Leipzig,M,24,Germany,61731,3210000,4010000,2031-06-30,Active,800000,CM,2026-07-01,1,0,/player/rocco-reitz-37405/,61731,EUR
+Johan Bakayoko,Leipzig,F,23,Belgium,61731,3210000,4010000,2030-06-30,Active,800000,RW,2025-07-16,1,0,/player/johan-bakayoko-37731/,61731,EUR
+Jordy Makengo,Freiburg,D,25,France,58077,3020000,3770000,2028-06-30,Active,750000,LB,2025-07-07,1,0,/player/jordy-makengo-37106/,58077,EUR
+Thijs Dallinga,Koln,F,26,Netherlands,58077,3020000,3770000,2027-06-30,Loan,750000,CF,2026-08-17,1,0,/player/thijs-dallinga-36741/,58077,EUR
+Marco Friedl,Werder Bremen,D,28,Austria,58077,3020000,3770000,2028-06-30,Active,750000,CB,2025-04-18,1,0,/player/marco-friedl-35870/,58077,EUR
+Julian Chabot,Stuttgart,D,28,Germany,58077,3020000,3770000,2028-06-30,Active,750000,CB,2024-07-01,1,0,/player/julian-chabot-35838/,58077,EUR
+Luca Waldschmidt,Koln,F,30,Germany,58077,3020000,3770000,2027-06-30,Active,750000,CF,2024-07-01,1,0,/player/luca-waldschmidt-35204/,58077,EUR
+Daniel Svensson,Borussia Dortmund,D,24,Sweden,58077,3020000,3770000,2029-06-30,Active,750000,LB,2025-07-01,1,0,/player/daniel-svensson-37299/,58077,EUR
+Bilal El Khannouss,Stuttgart,F,22,Morocco,58077,3020000,3770000,2030-06-30,Active,750000,AM,2026-07-01,1,0,/player/bilal-el-khannouss-38117/,58077,EUR
+Neil El Aynaoui,Leipzig,M,25,Morocco,54423,2830000,3540000,2027-06-30,Loan,710000,CM,2026-09-01,1,0,/player/neil-el-aynaoui-37074/,54423,EUR
+Kevin Diks,Monchengladbach,D,29,Indonesia,54423,2830000,3540000,2030-06-30,Active,710000,CB,2025-07-01,1,0,/player/kevin-diks-35344/,54423,EUR
+Josha Vagnoman,Stuttgart,D,25,Germany,54423,2830000,3540000,2028-06-30,Active,710000,RB,2025-08-31,1,0,/player/josha-vagnoman-36871/,54423,EUR
+Kevin Stöger,Monchengladbach,F,33,Austria,54423,2830000,3540000,2027-06-30,Active,710000,AM,2024-07-01,1,0,/player/kevin-stoger-34208/,54423,EUR
+Joane Gadou,Borussia Dortmund,D,19,France,54423,2830000,3540000,2031-06-30,Active,710000,CB,2026-07-01,1,0,/player/joane-gadou-39099/,54423,EUR
+Nadiem Amiri,Mainz,M,29,Germany,54423,2830000,3540000,2028-06-30,Active,710000,CM,2024-05-21,1,0,/player/nadiem-amiri-35365/,54423,EUR
+Moritz Nicolas,Monchengladbach,GK,28,Germany,54423,2830000,3540000,2029-06-30,Active,710000,GK,2024-03-08,1,0,/player/moritz-nicolas-35724/,54423,EUR
+Patson Daka,Hamburg,F,27,Zambia,54423,2830000,3540000,2027-06-30,Active,710000,CF,2026-07-22,1,0,/player/patson-daka-36077/,54423,EUR
+Sebastiaan Bornauw,Hamburg,D,27,Belgium,54423,2830000,3540000,2027-06-30,Loan,710000,CB,2026-08-19,1,0,/player/sebastiaan-bornauw-36241/,54423,EUR
+Zakaria El Ouahdi,Hamburg,D,24,Morocco,54423,2830000,3540000,2031-06-30,Active,710000,RB,2026-09-01,1,0,/player/zakaria-el-ouahdi-37256/,54423,EUR
+Dan-Axel Zagadou,Stuttgart,D,27,France,54423,2830000,3540000,2027-06-30,Active,710000,CB,2026-07-02,1,0,/player/dan-axel-zagadou-36314/,54423,EUR
+Ragnar Ache,Koln,F,28,Germany,54423,2830000,3540000,2029-06-30,Active,710000,CF,2025-07-01,1,0,/player/ragnar-ache-36004/,54423,EUR
+Hee-chan Hwang,Schalke 04,F,30,South Korea,54423,2830000,3540000,2027-06-30,Loan,710000,CF,2026-09-01,1,0,/player/hee-chan-hwang-35090/,54423,EUR
+Atakan Karazor,Stuttgart,M,29,Turkey,54423,2830000,3540000,2028-06-30,Active,710000,DM,2024-06-12,1,0,/player/atakan-karazor-35351/,54423,EUR
+Mitchell Weiser,Werder Bremen,D,32,Germany,54423,2830000,3540000,2027-06-30,Active,710000,RB,2026-06-20,1,0,/player/mitchell-weiser-34445/,54423,EUR
+Andrej Ilic,Union Berlin,F,26,Serbia,54423,2830000,3540000,2027-06-30,Active,710000,CF,2026-08-20,1,0,/player/andrej-ilic-36619/,54423,EUR
+Christian Günter,Freiburg,D,33,Germany,54423,2830000,3540000,2027-06-30,Active,710000,LB,2026-02-04,1,0,/player/christian-gunter-34028/,54423,EUR
+Ellyes Skhiri,Koln,M,31,Tunisia,54423,2830000,3540000,2028-06-30,Active,710000,DM,2026-08-21,1,0,/player/ellyes-skhiri-34829/,54423,EUR
+Tom Bischof,Bayern Munich,M,21,Germany,54423,2830000,3540000,2029-06-30,Active,710000,CM,2025-06-09,1,0,/player/tom-bischof-38531/,54423,EUR
+Adam Hlozek,Hoffenheim,F,24,Czech Republic,54423,2830000,3540000,2029-06-30,Active,710000,CF,2024-08-17,1,0,/player/adam-hlozek-37462/,54423,EUR
+Ethan Nwaneri,Borussia Dortmund,F,19,England,54423,2830000,3540000,2027-06-30,Loan,710000,AM,2026-09-01,1,0,/player/ethan-nwaneri-39162/,54423,EUR
+Emmanuel Latte Lath,Union Berlin,F,27,Cote d'Ivoire,52692,2740000,3150000,2027-06-30,Loan,410000,CF,2026-08-02,1,0,/player/emmanuel-latte-lath-36162/,52692,EUR
+Niklas Stark,Werder Bremen,D,31,Germany,50769,2640000,3300000,2027-06-30,Active,660000,CB,2025-06-19,1,0,/player/niklas-stark-34803/,50769,EUR
+Jae-sung Lee,Mainz,F,34,South Korea,50769,2640000,3300000,2027-06-30,Active,660000,AM,2026-02-12,1,0,/player/jae-sung-lee-33826/,50769,EUR
+Alessio Castro-Montes,Koln,D,29,Belgium,50769,2640000,3300000,2028-06-30,Active,660000,RB,2025-09-01,1,0,/player/alessio-castro-montes-35567/,50769,EUR
+Steve Mounié,Augsburg,F,31,Benin,50769,2640000,3300000,2027-06-30,Active,660000,CF,2024-07-05,1,0,/player/steve-mounie-34606/,50769,EUR
+Timo Hübers,Koln,D,30,Germany,50769,2640000,3300000,2027-06-30,Active,660000,CB,2026-05-14,1,0,/player/timo-hubers-35266/,50769,EUR
+Senne Lynen,Werder Bremen,M,27,Belgium,50769,2640000,3300000,2030-06-30,Active,660000,DM,2025-07-18,1,0,/player/senne-lynen-36210/,50769,EUR
+Yussuf Poulsen,Hamburg,F,32,Denmark,50769,2640000,3300000,2027-06-30,Active,660000,CF,2025-07-13,1,0,/player/yussuf-poulsen-34500/,50769,EUR
+Robin Zentner,Mainz,GK,31,Germany,47115,2450000,3060000,2028-06-30,Active,610000,GK,2024-12-01,1,0,/player/robin-zentner-34635/,47115,EUR
+Terem Moffi,Hamburg,F,27,Nigeria,47115,2450000,3060000,2029-06-30,Active,610000,CF,2026-08-24,1,0,/player/terem-moffi-36305/,47115,EUR
+Valentin Gendrey,Hoffenheim,D,26,France,47115,2450000,3060000,2028-06-30,Active,610000,RB,2024-08-27,1,0,/player/valentin-gendrey-36698/,47115,EUR
+Silvan Widmer,Mainz,D,33,Switzerland,47115,2450000,3060000,2027-06-30,Active,610000,RB,2026-05-15,1,0,/player/silvan-widmer-34033/,47115,EUR
+Ezequiel Fernández,Bayer Leverkusen,M,24,Argentina,47115,2450000,3060000,2030-06-30,Active,610000,DM,2025-09-01,1,0,/player/ezequiel-fernandez-37462/,47115,EUR
+Philipp Treu,Freiburg,D,25,Germany,47115,2450000,3060000,2027-06-30,Active,610000,RB,2025-07-01,1,0,/player/philipp-treu-36863/,47115,EUR
+Michel Aebischer,Union Berlin,M,29,Switzerland,47115,2450000,3060000,2027-06-30,Active,610000,CM,2026-08-19,1,0,/player/michel-aebischer-35436/,47115,EUR
+Patrick Wimmer,Hoffenheim,F,25,Austria,47115,2450000,3060000,2031-06-30,Active,610000,RW,2026-07-01,1,0,/player/patrick-wimmer-37041/,47115,EUR
+Lorenz Assignon,Stuttgart,D,26,France,47115,2450000,3060000,2029-06-30,Active,610000,RB,2025-07-01,1,0,/player/lorenz-assignon-36699/,47115,EUR
+Marius Wolf,Augsburg,D,31,Germany,43462,2260000,2830000,2027-06-30,Active,570000,RB,2024-08-08,1,0,/player/marius-wolf-34846/,43462,EUR
+Nicolás Capaldo,Hamburg,D,27,Argentina,43462,2260000,2830000,2028-06-30,Active,570000,CB,2025-07-10,1,0,/player/nicolas-capaldo-36052/,43462,EUR
+Finn Dahmen,Augsburg,GK,28,Germany,43462,2260000,2830000,2027-06-30,Active,570000,GK,2025-05-02,1,0,/player/finn-dahmen-35881/,43462,EUR
+Chrislain Matsima,Augsburg,D,24,France,43462,2260000,2830000,2030-06-30,Active,570000,CB,2025-11-25,1,0,/player/chrislain-matsima-37391/,43462,EUR
+Albian Hajdari,Hoffenheim,D,23,Kosovo,43462,2260000,2830000,2031-06-30,Active,570000,CB,2026-04-24,1,0,/player/albian-hajdari-37759/,43462,EUR
+Maximilian Wöber,Schalke 04,D,28,Austria,43462,2260000,2830000,2027-06-30,Active,570000,CB,2026-07-22,1,0,/player/maximilian-wober-35830/,43462,EUR
+Jeffrey Gouweleeuw,Augsburg,D,35,Netherlands,43462,2260000,2830000,2027-06-30,Active,570000,CB,2026-01-30,1,0,/player/jeffrey-gouweleeuw-33429/,43462,EUR
+Said El Mala,Koln,F,20,Germany,43462,2260000,2830000,2031-06-30,Active,570000,LW,2026-08-20,1,0,/player/said-el-mala-38955/,43462,EUR
+Josip Juranovic,Union Berlin,D,31,Croatia,43462,2260000,2830000,2027-06-30,Active,570000,RB,2025-08-22,1,0,/player/josip-juranovic-34927/,43462,EUR
+Kristijan Jakic,Augsburg,M,29,Croatia,43462,2260000,2830000,2028-06-30,Active,570000,DM,2024-07-01,1,0,/player/kristijan-jakic-35564/,43462,EUR
+Shuto Machino,Monchengladbach,F,26,Japan,43462,2260000,2830000,2029-06-30,Active,570000,CF,2025-07-26,1,0,/player/shuto-machino-36433/,43462,EUR
+Marvin Schwäbe,Koln,GK,31,Germany,43462,2260000,2830000,2027-06-30,Active,570000,GK,2023-06-28,1,0,/player/marvin-schwabe-34814/,43462,EUR
+Tim Lemperle,Hoffenheim,F,24,Germany,43462,2260000,2830000,2031-06-30,Active,570000,CF,2026-05-21,1,0,/player/tim-lemperle-37292/,43462,EUR
+Ludovit Reis,Werder Bremen,M,26,Netherlands,43462,2260000,2830000,2029-06-30,Active,570000,CM,2026-08-14,1,0,/player/ludovit-reis-36678/,43462,EUR
+Benedict Hollerbach,Mainz,F,25,Germany,43462,2260000,2830000,2029-06-30,Active,570000,CF,2025-07-01,1,0,/player/benedict-hollerbach-37028/,43462,EUR
+Dominik Kohr,Mainz,D,32,Germany,43462,2260000,2830000,2028-06-30,Active,570000,CB,2025-04-11,1,0,/player/dominik-kohr-34365/,43462,EUR
+Antonio Nusa,Leipzig,F,21,Norway,43462,2260000,2830000,2029-06-30,Active,570000,LW,2024-08-13,1,0,/player/antonio-nusa-38459/,43462,EUR
+Borna Sosa,Koln,D,28,Croatia,41731,2170000,2710000,2027-06-30,Loan,540000,LB,2026-09-01,1,0,/player/borna-sosa-35816/,41731,EUR
+Marvin Friedrich,Union Berlin,D,30,Germany,40000,2080000,2600000,2027-06-30,Active,520000,CB,2026-07-01,1,0,/player/marvin-friedrich-35046/,40000,EUR
+Tiago Tomás,Stuttgart,F,24,Portugal,40000,2080000,2600000,2029-06-30,Active,520000,RW,2025-08-16,1,0,/player/tiago-tomas-37423/,40000,EUR
+Alexander Prass,Hoffenheim,M,25,Austria,40000,2080000,2600000,2028-06-30,Active,520000,LM,2024-08-05,1,0,/player/alexander-prass-37037/,40000,EUR
+Nicolas Kühn,Monchengladbach,F,26,Germany,40000,2080000,2600000,2027-06-30,Loan,520000,RW,2026-09-01,1,0,/player/nicolas-kuhn-36526/,40000,EUR
+Robert Skov,Union Berlin,M,30,Denmark,40000,2080000,2600000,2027-06-30,Active,520000,LM,2024-09-04,1,0,/player/robert-skov-35205/,40000,EUR
+Farès Chaïbi,Eintracht Frankfurt,F,23,Algeria,40000,2080000,2600000,2028-06-30,Active,520000,AM,2023-08-30,1,0,/player/fares-chaibi-37588/,40000,EUR
+Dzenan Pejcinovic,Stuttgart,F,21,Germany,40000,2080000,2600000,2031-06-30,Active,520000,CF,2026-08-10,1,0,/player/dzenan-pejcinovic-38398/,40000,EUR
+Jordan Torunarigha,Hamburg,D,29,Nigeria,40000,2080000,2600000,2028-06-30,Active,520000,CB,2025-07-01,1,0,/player/jordan-torunarigha-35649/,40000,EUR
+Stefan Posch,Mainz,D,29,Austria,40000,2080000,2600000,2027-06-30,Active,520000,CB,2026-08-12,1,0,/player/stefan-posch-35564/,40000,EUR
+Lukas Kübler,Freiburg,D,34,Germany,36346,1890000,2360000,2027-06-30,Active,470000,RB,2024-11-26,1,0,/player/lukas-kubler-33846/,36346,EUR
+Frederik Rönnow,Union Berlin,GK,34,Denmark,36346,1890000,2360000,2027-06-30,Active,470000,GK,2025-09-27,1,0,/player/frederik-ronnow-33820/,36346,EUR
+Sven Ulreich,Bayern Munich,GK,38,Germany,36346,1890000,2360000,2027-06-30,Active,470000,GK,2026-05-15,1,0,/player/sven-ulreich-32358/,36346,EUR
+Rani Khedira,Union Berlin,M,32,Tunisia,36346,1890000,2360000,2027-06-30,Active,470000,DM,2025-05-15,1,0,/player/rani-khedira-34361/,36346,EUR
+Robin Gosens,Schalke 04,D,32,Germany,36346,1890000,2360000,2027-06-30,Loan,470000,LB,2026-07-17,1,0,/player/robin-gosens-34520/,36346,EUR
+Edin Dzeko,Schalke 04,F,40,Bosnia-Herzegovina,36346,1890000,2640000,2027-06-30,Active,750000,CF,2026-08-03,1,0,/player/edin-dzeko-31488/,36346,EUR
+Phillipp Mwene,Mainz,D,32,Austria,36346,1890000,2360000,2027-06-30,Active,470000,LB,2026-02-05,1,0,/player/phillipp-mwene-34363/,36346,EUR
+Eric Martel,Mainz,M,24,Germany,36346,1890000,2360000,2027-06-30,Active,470000,DM,2026-07-01,1,0,/player/eric-martel-37375/,36346,EUR
+Anthony Caci,Mainz,D,29,France,36346,1890000,2360000,2028-06-30,Active,470000,RB,2025-10-28,1,0,/player/anthony-caci-35612/,36346,EUR
+David Møller Wolfe,Hamburg,D,24,Norway,36346,1890000,2360000,2027-06-30,Loan,470000,LB,2026-09-01,1,0,/player/david-moller-wolfe-37369/,36346,EUR
+Maarten Vandevoordt,Leipzig,GK,24,Belgium,36346,1890000,2360000,2030-06-30,Active,470000,GK,2026-02-09,1,0,/player/maarten-vandevoordt-37313/,36346,EUR
+Miro Muheim,Hamburg,D,28,Switzerland,36346,1890000,2360000,2027-06-30,Active,470000,LB,2024-03-19,1,0,/player/miro-muheim-35878/,36346,EUR
+Fisnik Asllani,Hoffenheim,F,24,Kosovo,36346,1890000,2360000,2029-06-30,Active,470000,CF,2025-07-13,1,0,/player/fisnik-asllani-37476/,36346,EUR
+Leon Avdullahu,Hoffenheim,M,22,Kosovo,36346,1890000,2360000,2031-06-30,Active,470000,DM,2026-04-29,1,0,/player/leon-avdullahu-38040/,36346,EUR
+Tom Krauß,Koln,M,25,Germany,36346,1890000,2360000,2029-06-30,Active,470000,DM,2026-07-01,1,0,/player/tom-krauss-37064/,36346,EUR
+Arijon Ibrahimovic,Augsburg,F,20,Germany,36346,1890000,2360000,2027-06-30,Loan,470000,LW,2026-09-01,1,0,/player/arijon-ibrahimovic-38697/,36346,EUR
+Christopher Trimmel,Union Berlin,D,39,Austria,36346,1890000,2360000,2027-06-30,Active,470000,RB,2026-01-20,1,0,/player/christopher-trimmel-31832/,36346,EUR
+Derrick Köhn,Union Berlin,D,27,Ghana,32692,1700000,2120000,2029-06-30,Active,420000,LB,2025-08-19,1,0,/player/derrick-kohn-36195/,32692,EUR
+Woo-yeong Jeong,Union Berlin,F,26,South Korea,32692,1700000,2120000,2027-06-30,Active,420000,AM,2025-07-01,1,0,/player/woo-yeong-jeong-36423/,32692,EUR
+Patrick Osterhage,Freiburg,M,26,Germany,32692,1700000,2120000,2027-06-30,Active,420000,DM,2024-07-01,1,0,/player/patrick-osterhage-36557/,32692,EUR
+Isac Lidberg,Monchengladbach,F,27,Sweden,32692,1700000,2120000,2030-06-30,Active,420000,CF,2026-07-01,1,0,/player/isac-lidberg-36046/,32692,EUR
+Janik Haberer,Union Berlin,M,32,Germany,32692,1700000,2120000,2027-06-30,Active,420000,CM,2024-10-24,1,0,/player/janik-haberer-34426/,32692,EUR
+Alexis Claude-Maurice,Augsburg,F,28,France,32692,1700000,2120000,2027-06-30,Active,420000,AM,2024-08-30,1,0,/player/alexis-claude-maurice-35952/,32692,EUR
+Ameen Al-Dakhil,Stuttgart,D,24,Belgium,32692,1700000,2120000,2028-06-30,Active,420000,CB,2024-08-27,1,0,/player/ameen-al-dakhil-37321/,32692,EUR
+Wael Mohya,Monchengladbach,F,17,Germany,32692,1700000,2120000,2027-06-30,Active,420000,AM,2025-07-06,1,0,/player/wael-mohya-39813/,32692,EUR
+Felix Agu,Werder Bremen,D,26,Nigeria,32692,1700000,2120000,2027-06-30,Active,420000,LB,2024-07-16,1,0,/player/felix-agu-36430/,32692,EUR
+Stefan Bell,Mainz,D,35,Germany,32692,1700000,2120000,2027-06-30,Active,420000,CB,2026-05-14,1,0,/player/stefan-bell-33474/,32692,EUR
+Gideon Mensah,Koln,D,28,Ghana,32692,1700000,2120000,2028-06-30,Active,420000,LB,2026-07-11,1,0,/player/gideon-mensah-35994/,32692,EUR
+András Schäfer,Union Berlin,M,27,Hungary,32692,1700000,2120000,2027-06-30,Active,420000,CM,2024-05-01,1,0,/player/andras-schafer-36263/,32692,EUR
+Nathan De Cat,Hoffenheim,M,18,Belgium,32692,1700000,2120000,2031-06-30,Active,420000,CM,2026-07-10,1,0,/player/nathan-de-cat-39648/,32692,EUR
+Dawid Kownacki,Werder Bremen,F,29,Poland,30769,1600000,2000000,2027-06-30,Active,400000,CF,2023-07-01,1,0,/player/dawid-kownacki-35503/,30769,EUR
+Can Uzun,Eintracht Frankfurt,F,20,Turkey,30769,1600000,2000000,2029-06-30,Active,400000,AM,2024-07-02,1,0,/player/can-uzun-38667/,30769,EUR
+Michael Gregoritsch,Augsburg,F,32,Austria,29038,1510000,1890000,2027-06-30,Active,380000,CF,2026-07-01,1,0,/player/michael-gregoritsch-34442/,29038,EUR
+Ransford-Yeboah Königsdörffer,Mainz,F,24,Ghana,29038,1510000,1890000,2027-06-30,Active,380000,CF,2026-07-01,1,0,/player/ransford-yeboah-konigsdorffer-37147/,29038,EUR
+Danny da Costa,Mainz,D,33,Germany,29038,1510000,1890000,2027-06-30,Active,380000,CB,2025-04-11,1,0,/player/danny-da-costa-34163/,29038,EUR
+Albert Sambi Lokonga,Hamburg,M,26,Belgium,29038,1510000,1890000,2028-06-30,Active,380000,CM,2025-09-01,1,0,/player/albert-sambi-lokonga-36455/,29038,EUR
+Rômulo,Leipzig,F,24,Brazil,29038,1510000,1890000,2030-06-30,Active,380000,CF,2025-08-15,1,0,/player/romulo-37295/,29038,EUR
+Justin Njinmah,Werder Bremen,F,25,Germany,29038,1510000,1890000,2028-06-30,Active,380000,RW,2024-06-13,1,0,/player/justin-njinmah-36845/,29038,EUR
+Joe Scally,Monchengladbach,D,23,United States,29038,1510000,1890000,2027-06-30,Active,380000,RB,2023-04-20,1,0,/player/joe-scally-37621/,29038,EUR
+Lukas Ullrich,Monchengladbach,D,22,Germany,29038,1510000,1890000,2029-06-30,Active,380000,LB,2026-01-08,1,0,/player/lukas-ullrich-38062/,29038,EUR
+Ezechiel Banzuzi,Leipzig,M,21,Netherlands,29038,1510000,1890000,2030-06-30,Active,380000,CM,2025-07-01,1,0,/player/ezechiel-banzuzi-38399/,29038,EUR
+Philipp Sander,Monchengladbach,M,28,Germany,29038,1510000,1890000,2028-06-30,Active,380000,DM,2024-07-01,1,0,/player/philipp-sander-35847/,29038,EUR
+Linton Maina,Koln,F,27,Germany,29038,1510000,1890000,2027-06-30,Active,380000,RW,2025-05-18,1,0,/player/linton-maina-36334/,29038,EUR
+Yukhym Konoplya,Monchengladbach,D,27,Ukraine,29038,1510000,1890000,2029-06-30,Active,380000,RB,2026-07-01,1,0,/player/yukhym-konoplya-36398/,29038,EUR
+Marco Grüll,Werder Bremen,F,28,Austria,29038,1510000,1890000,2027-06-30,Active,380000,LW,2024-07-01,1,0,/player/marco-grull-35982/,29038,EUR
+Kenan Karaman,Schalke 04,F,32,Turkey,29038,1510000,1890000,2028-06-30,Active,380000,AM,2024-07-05,1,0,/player/kenan-karaman-34398/,29038,EUR
+Loris Karius,Schalke 04,GK,33,Germany,29038,1510000,1740000,2028-06-30,Active,230000,GK,2026-06-09,1,0,/player/loris-karius-34142/,29038,EUR
+Nikola Katic,Schalke 04,D,29,Bosnia-Herzegovina,29038,1510000,1890000,2028-06-30,Active,380000,CB,2025-07-01,1,0,/player/nikola-katic-35348/,29038,EUR
+Han-Noah Massengo,Augsburg,M,25,France,29038,1510000,1890000,2030-06-30,Active,380000,CM,2025-07-15,1,0,/player/han-noah-massengo-37079/,29038,EUR
+Fabian Rieder,Augsburg,F,24,Switzerland,29038,1510000,1890000,2030-06-30,Active,380000,AM,2025-09-01,1,0,/player/fabian-rieder-37303/,29038,EUR
+Samuele Inácio,Borussia Dortmund,F,18,Italy,29038,1510000,1890000,2029-06-30,Active,380000,SS,2026-05-15,1,0,/player/samuele-inacio-39540/,29038,EUR
+Noël Aséko,Eintracht Frankfurt,M,20,Germany,29038,1510000,1890000,2031-06-30,Active,380000,DM,2026-07-18,1,0,/player/noel-aseko-38678/,29038,EUR
+Oliver Burke,Union Berlin,F,29,Scotland,29038,1510000,1890000,2029-06-30,Active,380000,CF,2025-07-01,1,0,/player/oliver-burke-35527/,29038,EUR
+Max Rosenfelder,Freiburg,D,23,Germany,29038,1510000,1890000,2027-06-30,Active,380000,CB,2024-11-28,1,0,/player/max-rosenfelder-37662/,29038,EUR
+Arthur,Werder Bremen,D,23,Brazil,29038,1510000,1890000,2027-06-30,Loan,380000,RB,2026-09-01,1,0,/player/arthur-37697/,29038,EUR
+Soufiane El-Faouzi,Schalke 04,M,24,Morocco,27308,1420000,1770000,2030-06-30,Active,350000,CM,2026-07-03,1,0,/player/soufiane-el-faouzi-37450/,27308,EUR
+Paul Nebel,Mainz,F,23,Germany,27308,1420000,1770000,2027-06-30,Active,350000,AM,2024-06-11,1,0,/player/paul-nebel-37539/,27308,EUR
+Tim Skarke,Union Berlin,F,29,Germany,27308,1420000,1770000,2027-06-30,Active,350000,CF,2024-09-20,1,0,/player/tim-skarke-35315/,27308,EUR
+Ron Schallenberg,Schalke 04,M,27,Germany,27308,1420000,1770000,2027-06-30,Active,350000,DM,2026-02-21,1,0,/player/ron-schallenberg-36074/,27308,EUR
+Assan Ouédraogo,Leipzig,M,20,Germany,25385,1320000,1650000,2029-06-30,Active,330000,CM,2024-07-01,1,0,/player/assan-ouedraogo-38846/,25385,EUR
+Marc Guiu,Leipzig,F,20,Spain,25385,1320000,1650000,2031-06-30,Active,330000,CF,2026-09-01,1,0,/player/marc-guiu-38721/,25385,EUR
+Marius Bülter,Koln,F,33,Germany,25385,1320000,1650000,2027-06-30,Active,330000,LW,2025-07-31,1,0,/player/marius-bulter-34057/,25385,EUR
+Young-woo Seol,Augsburg,D,27,South Korea,25385,1320000,1650000,2030-06-30,Active,330000,RB,2026-08-27,1,0,/player/young-woo-seol-36134/,25385,EUR
+Lennard Maloney,Mainz,M,26,United States,25385,1320000,1650000,2028-06-30,Active,330000,DM,2025-01-21,1,0,/player/lennard-maloney-36441/,25385,EUR
+Stanley Nsoki,Union Berlin,D,27,France,25385,1320000,1650000,2027-06-30,Active,330000,CB,2026-07-01,1,0,/player/stanley-nsoki-36259/,25385,EUR
+Enzo Leopold,Monchengladbach,M,26,Germany,25385,1320000,1650000,2030-06-30,Active,330000,CM,2026-07-01,1,0,/player/enzo-leopold-36730/,25385,EUR
+Nnamdi Collins,Eintracht Frankfurt,D,22,Germany,25385,1320000,1650000,2030-06-30,Active,330000,CB,2024-12-16,1,0,/player/nnamdi-collins-37996/,25385,EUR
+Eren Dinkçi,Werder Bremen,F,24,Turkey,25385,1320000,1650000,2027-06-30,Loan,330000,RW,2026-08-17,1,0,/player/eren-dinkci-37238/,25385,EUR
+Robin Fellhauer,Augsburg,M,28,Germany,25385,1320000,1650000,2029-06-30,Active,330000,DM,2025-07-01,1,0,/player/robin-fellhauer-35816/,25385,EUR
+Nicolai Remberg,Hamburg,M,26,Germany,25385,1320000,1650000,2028-06-30,Active,330000,DM,2025-07-01,1,0,/player/nicolai-remberg-36696/,25385,EUR
+Lukasz Poreba,Elversberg,M,26,Poland,25385,1320000,1650000,2029-06-30,Active,330000,DM,2026-07-01,1,0,/player/lukasz-poreba-36598/,25385,EUR
+Jonas Urbig,Bayern Munich,GK,23,Germany,25385,1320000,1650000,2029-06-30,Active,330000,GK,2025-01-27,1,0,/player/jonas-urbig-37841/,25385,EUR
+Fabian Bredlow,Stuttgart,GK,31,Germany,25385,1320000,1650000,2028-06-30,Active,330000,GK,2026-11-17,1,0,/player/fabian-bredlow-34760/,25385,EUR
+Alexander Meyer,Borussia Dortmund,GK,35,Germany,25385,1320000,1650000,2027-06-30,Active,330000,GK,2025-12-03,1,0,/player/alexander-meyer-33341/,25385,EUR
+Luka Lochoshvili,Koln,D,28,Georgia,25385,1320000,1650000,2029-06-30,Active,330000,CB,2026-07-02,1,0,/player/luka-lochoshvili-35944/,25385,EUR
+Ansgar Knauff,Eintracht Frankfurt,F,24,Germany,25385,1320000,1650000,2028-06-30,Active,330000,RW,2023-07-01,1,0,/player/ansgar-knauff-37266/,25385,EUR
+Robin Hranac,Hoffenheim,D,26,Czech Republic,25385,1320000,1650000,2028-06-30,Active,330000,CB,2024-08-25,1,0,/player/robin-hranac-36554/,25385,EUR
+Marvin Pieringer,Paderborn,F,26,Germany,25385,1320000,1650000,2027-06-30,Active,330000,CF,2026-08-26,1,0,/player/marvin-pieringer-36437/,25385,EUR
+Warmed Omari,Hamburg,D,26,Comoros,25385,1320000,1650000,2030-06-30,Active,330000,CB,2026-02-02,1,0,/player/warmed-omari-36639/,25385,EUR
+Adil Aouchiche,Schalke 04,F,24,Algeria,25385,1320000,1650000,2030-06-30,Active,330000,AM,2026-09-01,1,0,/player/adil-aouchiche-37452/,25385,EUR
+Dejan Ljubicic,Schalke 04,M,28,Austria,25385,1320000,1650000,2028-06-30,Active,330000,DM,2026-01-27,1,0,/player/dejan-ljubicic-35711/,25385,EUR
+Cedric Itten,Werder Bremen,F,29,Switzerland,25385,1320000,1650000,2029-06-30,Active,330000,CF,2026-07-01,1,0,/player/cedric-itten-35426/,25385,EUR
+Alexander Schlager,Werder Bremen,GK,30,Austria,25385,1320000,1650000,2029-06-30,Active,330000,GK,2026-07-10,1,0,/player/alexander-schlager-35096/,25385,EUR
+Phillip Tietz,Mainz,F,29,Germany,25385,1320000,1650000,2028-06-30,Active,330000,CF,2026-01-02,1,0,/player/phillip-tietz-35620/,25385,EUR
+Zeno Van Den Bosch,Union Berlin,D,23,Belgium,25385,1320000,1650000,2027-06-30,Active,330000,CB,2026-07-01,1,0,/player/zeno-van-den-bosch-37808/,25385,EUR
+Igor Matanovic,Freiburg,F,23,Croatia,25385,1320000,1650000,2027-06-30,Active,330000,CF,2025-07-09,1,0,/player/igor-matanovic-37711/,25385,EUR
+Jan Thielmann,Koln,F,24,Germany,23654,1230000,1540000,2028-06-30,Active,310000,RW,2025-08-02,1,0,/player/jan-thielmann-37402/,23654,EUR
+Janis Blaswich,Bayer Leverkusen,GK,35,Germany,23654,1230000,1540000,2027-06-30,Active,310000,GK,2025-08-11,1,0,/player/janis-blaswich-33360/,23654,EUR
+Amos Pieper,Werder Bremen,D,28,Germany,23654,1230000,1540000,2027-06-30,Active,310000,CB,2025-11-28,1,0,/player/amos-pieper-35812/,23654,EUR
+Albert Grønbaek,Hamburg,F,25,Denmark,21731,1130000,1410000,2030-06-30,Active,280000,AM,2026-07-01,1,0,/player/albert-gronbaek-37034/,21731,EUR
+Chuki,Werder Bremen,F,22,Spain,21731,1130000,1410000,2030-06-30,Active,280000,AM,2026-07-01,1,0,/player/chuki-38106/,21731,EUR
+Éric Ebimbe,Schalke 04,M,25,Cameroon,21731,1130000,1410000,2028-06-30,Active,280000,RM,2026-08-07,1,0,/player/eric-ebimbe-36851/,21731,EUR
+Ørjan Nyland,Leipzig,GK,35,Norway,21731,1130000,1410000,2028-06-30,Active,280000,GK,2026-08-04,1,0,/player/orjan-nyland-33126/,21731,EUR
+Janik Bachmann,Schalke 04,M,30,Germany,21731,1130000,1410000,2027-06-30,Active,280000,CM,2024-07-01,1,0,/player/janik-bachmann-35191/,21731,EUR
+Jens Castrop,Monchengladbach,M,23,South Korea,21731,1130000,1410000,2029-06-30,Active,280000,CM,2025-07-01,1,0,/player/jens-castrop-37831/,21731,EUR
+Cyriaque Irié,Freiburg,F,21,Burkina Faso,21731,1130000,1410000,2027-06-30,Active,280000,RW,2025-07-01,1,0,/player/cyriaque-irie-38523/,21731,EUR
+Silas Katompa Mvumpa,Mainz,F,27,Democratic Republic of the Congo,21731,1130000,1410000,2027-06-30,Active,280000,RW,2026-06-16,1,0,/player/silas-katompa-mvumpa-36074/,21731,EUR
+Mio Backhaus,Freiburg,GK,22,Germany,21731,1130000,1410000,2027-06-30,Active,280000,GK,2026-07-01,1,0,/player/mio-backhaus-38093/,21731,EUR
+Tom Rothe,Union Berlin,D,21,Germany,21731,1130000,1410000,2027-06-30,Active,280000,LB,2024-08-07,1,0,/player/tom-rothe-38289/,21731,EUR
+Hasan Kuruçay,Schalke 04,D,29,Turkey,21731,1130000,1410000,2027-06-30,Active,280000,CB,2025-07-29,1,0,/player/hasan-kurucay-35673/,21731,EUR
+Karl Hein,Werder Bremen,GK,24,Estonia,21731,1130000,1410000,2030-06-30,Active,280000,GK,2026-07-01,1,0,/player/karl-hein-37359/,21731,EUR
+Yannik Keitel,Augsburg,M,26,Germany,21731,1130000,1410000,2027-06-30,Loan,280000,DM,2026-06-23,1,0,/player/yannik-keitel-36571/,21731,EUR
+Bakery Jatta,Hamburg,M,28,The Gambia,21731,1130000,1410000,2029-06-30,Active,280000,RM,2024-01-14,1,0,/player/bakery-jatta-35952/,21731,EUR
+Daniel Heuer Fernandes,Hamburg,GK,33,Portugal,21731,1130000,1410000,2028-06-30,Active,280000,GK,2026-05-27,1,0,/player/daniel-heuer-fernandes-33921/,21731,EUR
+Daniel Elfadli,Hamburg,D,29,Libya,21731,1130000,1410000,2028-06-30,Inactive,280000,CB,2024-07-01,1,0,/player/daniel-elfadli-35526/,21731,EUR
+Timo Becker,Schalke 04,D,29,Germany,21731,1130000,1410000,2029-06-30,Active,280000,CB,2026-07-03,1,0,/player/timo-becker-35514/,21731,EUR
+Rav van den Berg,Koln,D,22,Netherlands,21731,1130000,1410000,2030-06-30,Active,280000,CB,2025-08-13,1,0,/player/rav-van-den-berg-38175/,21731,EUR
+Ísak Jóhannesson,Koln,M,23,Iceland,21731,1130000,1410000,2030-06-30,Active,280000,CM,2025-07-01,1,0,/player/isak-johannesson-37703/,21731,EUR
+Sven Michel,Paderborn,F,36,Germany,21731,1130000,1410000,2027-06-30,Active,280000,RW,2026-01-25,1,0,/player/sven-michel-33069/,21731,EUR
+Rayan Philippe,Paderborn,F,25,France,21731,1130000,1410000,2027-06-30,Loan,280000,RW,2026-09-01,1,0,/player/rayan-philippe-36822/,21731,EUR
+Laurin Ulrich,Paderborn,M,21,Germany,21731,1130000,1410000,2027-06-30,Loan,280000,CM,2026-08-16,1,0,/player/laurin-ulrich-38383/,21731,EUR
+Luca Reggiani,Borussia Dortmund,D,18,Italy,21731,1130000,1410000,2029-06-30,Active,280000,CB,2026-03-20,1,0,/player/luca-reggiani-39456/,21731,EUR
+Mats Rots,Hoffenheim,D,20,Netherlands,21731,1130000,1410000,2031-06-30,Active,280000,LB,2026-07-01,1,0,/player/mats-rots-38787/,21731,EUR
+Moussa N'Diaye,Werder Bremen,D,24,Senegal,21731,1130000,1410000,2027-06-30,Loan,280000,LB,2026-09-01,1,0,/player/moussa-n-diaye-37425/,21731,EUR
+Kauã Prates,Borussia Dortmund,D,18,Brazil,21731,1130000,1410000,2031-06-30,Active,280000,LB,2026-08-12,1,0,/player/kaua-prates-39672/,21731,EUR
+Kastriot Imeri,Union Berlin,M,26,Switzerland,21731,1130000,1410000,2027-06-30,Active,280000,LM,2026-09-01,1,0,/player/kastriot-imeri-36704/,21731,EUR
+Andrija Maksimovic,Leipzig,F,19,Serbia,21731,1130000,1410000,2030-06-30,Active,280000,AM,2025-07-16,1,0,/player/andrija-maksimovic-39238/,21731,EUR
+Moussa Sylla,Schalke 04,F,26,Mali,21731,1130000,1410000,2028-06-30,Active,280000,CF,2024-07-02,1,0,/player/moussa-sylla-36489/,21731,EUR
+Luca Sirch,Elversberg,D,27,Germany,21731,1130000,1410000,2029-06-30,Active,280000,CB,2026-07-21,1,0,/player/luca-sirch-36325/,21731,EUR
+Lukas Pinckert,Elversberg,D,26,Germany,21731,1130000,1410000,2028-06-30,Active,280000,CB,2025-08-15,1,0,/player/lukas-pinckert-36547/,21731,EUR
+Arthur Chaves,Hoffenheim,D,25,Brazil,21731,1130000,1410000,2029-06-30,Active,280000,CB,2025-07-17,1,0,/player/arthur-chaves-36920/,21731,EUR
+Leo Sauer,Stuttgart,F,20,Slovakia,21731,1130000,1410000,2031-06-30,Active,280000,LW,2026-07-29,1,0,/player/leo-sauer-38702/,21731,EUR
+Wouter Burger,Hoffenheim,M,25,Netherlands,20000,1040000,1300000,2027-06-30,Active,260000,DM,2026-08-04,1,0,/player/wouter-burger-36938/,20000,EUR
+Joël Schmied,Koln,D,27,Switzerland,20000,1040000,1300000,2029-06-30,Active,260000,CB,2025-01-13,1,0,/player/joel-schmied-36061/,20000,EUR
+Martin Adeline,Hamburg,F,22,France,20000,1040000,1300000,2030-06-30,Active,260000,AM,2026-07-13,1,0,/player/martin-adeline-37957/,20000,EUR
+Luca Pfeiffer,Elversberg,F,30,Germany,20000,1040000,1300000,2028-06-30,Active,260000,CF,2025-07-01,1,0,/player/luca-pfeiffer-35297/,20000,EUR
+Tom Zimmerschied,Elversberg,F,27,Germany,20000,1040000,1230000,2029-06-30,Active,190000,LW,2025-10-02,1,0,/player/tom-zimmerschied-36060/,20000,EUR
+Sebastian Sebulonsen,Koln,D,26,Norway,20000,1040000,1300000,2028-06-30,Active,260000,RB,2025-07-18,1,0,/player/sebastian-sebulonsen-36552/,20000,EUR
+Nikolas Nartey,Stuttgart,M,26,Denmark,20000,1040000,1300000,2028-06-30,Active,260000,CM,2026-05-15,1,0,/player/nikolas-nartey-36578/,20000,EUR
+Finn Jeltsch,Stuttgart,D,20,Germany,20000,1040000,1300000,2030-06-30,Active,260000,CB,2025-02-03,1,0,/player/finn-jeltsch-38915/,20000,EUR
+Marin Ljubicic,Union Berlin,F,24,Croatia,20000,1040000,1300000,2027-06-30,Active,260000,CF,2025-02-02,1,0,/player/marin-ljubicic-37315/,20000,EUR
+Cajetan Lenz,Hoffenheim,M,20,Germany,20000,1040000,1300000,2031-06-30,Active,260000,DM,2026-07-01,1,0,/player/cajetan-lenz-38884/,20000,EUR
+Timothy Chandler,Eintracht Frankfurt,D,36,United States,18077,940000,1180000,2027-06-30,Active,240000,RB,2026-06-25,1,0,/player/timothy-chandler-32961/,18077,EUR
+Jessic Ngankam,Eintracht Frankfurt,F,26,Germany,18077,940000,1180000,2028-06-30,Active,240000,CF,2023-07-14,1,0,/player/jessic-ngankam-36727/,18077,EUR
+Gift Emmanuel Orban,Hoffenheim,F,23,Nigeria,18077,940000,1180000,2029-06-30,Inactive,240000,CF,2025-01-02,1,0,/player/gift-emmanuel-orban-37454/,18077,EUR
+Adam Daghim,Hoffenheim,F,20,Denmark,18077,940000,1180000,2027-06-30,Active,240000,RW,2026-08-02,1,0,/player/adam-daghim-38623/,18077,EUR
+Nediljko Labrovic,Augsburg,GK,26,Croatia,18077,940000,1180000,2029-06-30,Active,240000,GK,2024-07-01,1,0,/player/nediljko-labrovic-36443/,18077,EUR
+Lutsharel Geertruida,Leipzig,D,26,Netherlands,18077,940000,1180000,2029-06-30,Inactive,240000,CB,2024-08-30,1,0,/player/lutsharel-geertruida-36725/,18077,EUR
+Rodrigo Ribeiro,Augsburg,F,21,Portugal,18077,940000,1180000,2031-06-30,Active,240000,CF,2026-07-01,1,0,/player/rodrigo-ribeiro-38470/,18077,EUR
+Bilal Nadir,Hamburg,M,22,Morocco,18077,940000,1180000,2029-06-30,Active,240000,CM,2026-07-24,1,0,/player/bilal-nadir-37953/,18077,EUR
+Yannik Engelhardt,Freiburg,M,25,Germany,18077,940000,1180000,2027-06-30,Active,240000,DM,2026-07-18,1,0,/player/yannik-engelhardt-36929/,18077,EUR
+Youri Regeer,Werder Bremen,M,23,Netherlands,18077,940000,1180000,2027-06-30,Loan,240000,DM,2026-08-31,1,0,/player/youri-regeer-37851/,18077,EUR
+Fabio Gruber,Mainz,D,24,Peru,18077,940000,1180000,2030-06-30,Active,240000,CB,2026-07-01,1,0,/player/fabio-gruber-37502/,18077,EUR
+Rihito Yamamoto,Freiburg,M,24,Japan,18077,940000,1180000,2027-06-30,Active,240000,DM,2026-07-01,1,0,/player/rihito-yamamoto-37237/,18077,EUR
+Kennet Eichhorn,Bayer Leverkusen,M,17,Germany,18077,940000,1180000,2031-06-30,Active,240000,DM,2026-07-01,1,0,/player/kennet-eichhorn-40021/,18077,EUR
+Keisuke Goto,Freiburg,F,21,Japan,18077,940000,1180000,2027-06-30,Active,240000,CF,2026-07-01,1,0,/player/keisuke-goto-38506/,18077,EUR
+Derry Scherhant,Freiburg,F,23,Germany,18077,940000,1180000,2027-06-30,Active,240000,LW,2025-07-01,1,0,/player/derry-scherhant-37570/,18077,EUR
+Montrell Culbreath,Bayer Leverkusen,F,19,Germany,18077,940000,1180000,2031-06-30,Active,240000,RW,2026-06-25,1,0,/player/montrell-culbreath-39323/,18077,EUR
+Fabio Chiarodia,Monchengladbach,D,21,Italy,18077,940000,1180000,2028-06-30,Active,240000,CB,2026-06-12,1,0,/player/fabio-chiarodia-38508/,18077,EUR
+Anthony Jung,Freiburg,D,34,Germany,18077,940000,1180000,2027-06-30,Active,240000,CB,2026-05-28,1,0,/player/anthony-jung-33545/,18077,EUR
+Leopold Querfeld,Union Berlin,D,22,Austria,18077,940000,1180000,2027-06-30,Active,240000,CB,2024-07-01,1,0,/player/leopold-querfeld-37975/,18077,EUR
+Olivier Deman,Werder Bremen,D,26,Belgium,18077,940000,1180000,2028-06-30,Active,240000,LB,2023-08-31,1,0,/player/olivier-deman-36622/,18077,EUR
+Aljoscha Kemlein,Union Berlin,M,22,Germany,18077,940000,1180000,2029-06-30,Active,240000,DM,2025-05-21,1,0,/player/aljoscha-kemlein-38201/,18077,EUR
+Steffen Tigges,Paderborn,F,28,Germany,18077,940000,1130000,2027-06-30,Active,190000,CF,2025-08-06,1,0,/player/steffen-tigges-36007/,18077,EUR
+Luca Jaquez,Stuttgart,D,23,Switzerland,18077,940000,1180000,2029-06-30,Active,240000,CB,2025-02-03,1,0,/player/luca-jaquez-37774/,18077,EUR
+Mertcan Ayhan,Schalke 04,D,19,Turkey,18077,940000,1180000,2030-06-30,Active,240000,CB,2026-07-29,1,0,/player/mertcan-ayhan-38968/,18077,EUR
+Younes Ebnoutalib,Eintracht Frankfurt,F,22,Germany,18077,940000,1180000,2031-06-30,Active,240000,CF,2026-01-01,1,0,/player/younes-ebnoutalib-37877/,18077,EUR
+Livan Burcu,Union Berlin,F,21,Turkey,16346,850000,1060000,2027-06-30,Active,210000,LW,2024-07-20,1,0,/player/livan-burcu/,16346,EUR
+Justin Lerma,Borussia Dortmund,F,18,Ecuador,16346,850000,1060000,2031-06-30,Active,210000,AM,2026-07-01,1,0,/player/justin-lerma-39573/,16346,EUR
+Felix Götze,Paderborn,D,28,Germany,16346,850000,1060000,2027-06-30,Active,210000,CB,2025-11-02,1,0,/player/felix-gotze-35837/,16346,EUR
+Florian Müller,Freiburg,GK,28,Germany,16346,850000,1060000,2027-06-30,Active,210000,GK,2026-02-24,1,0,/player/florian-muller-35747/,16346,EUR
+Finn Porath,Schalke 04,M,29,Germany,16346,850000,1060000,2027-06-30,Active,210000,RM,2025-08-21,1,0,/player/finn-porath-35484/,16346,EUR
+Adrian Gantenbein,Schalke 04,D,25,Switzerland,16346,850000,1060000,2028-06-30,Active,210000,RB,2024-07-01,1,0,/player/adrian-gantenbein-36999/,16346,EUR
+Kaishu Sano,Mainz,M,25,Japan,16346,850000,1060000,2028-06-30,Active,210000,DM,2024-07-03,1,0,/player/kaishu-sano-36890/,16346,EUR
+David Mokwa,Elversberg,F,22,France,16346,850000,1040000,2029-06-30,Active,190000,CF,2026-01-03,1,0,/player/david-mokwa-38110/,16346,EUR
+Ramon Hendriks,Stuttgart,D,25,Netherlands,16346,850000,1060000,2028-06-30,Active,210000,CB,2024-07-01,1,0,/player/ramon-hendriks-37090/,16346,EUR
+Lasse Günther,Elversberg,D,23,Germany,16346,850000,1060000,2030-06-30,Active,210000,LB,2026-06-25,1,0,/player/lasse-gunther-37701/,16346,EUR
+Oskar Wójcik,Werder Bremen,D,23,Poland,16346,850000,1060000,2031-06-30,Active,210000,CB,2026-07-09,1,0,/player/oskar-wojcik-37823/,16346,EUR
+Calvin Brackelmann,Augsburg,D,27,Germany,16346,850000,1060000,2030-06-30,Active,210000,CB,2026-07-01,1,0,/player/calvin-brackelmann-36394/,16346,EUR
+Maximilian Rohr,Elversberg,D,31,Germany,16346,850000,1060000,2028-06-30,Active,210000,CB,2025-05-06,1,0,/player/maximilian-rohr-34877/,16346,EUR
+Vitalie Becker,Schalke 04,D,21,Germany,14423,750000,940000,2030-06-30,Active,190000,LB,2026-08-18,1,0,/player/vitalie-becker-38414/,14423,EUR
+Nicolas Kristof,Elversberg,GK,26,Austria,14423,750000,940000,2029-06-30,Active,190000,GK,2026-07-01,1,0,/player/nicolas-kristof-36514/,14423,EUR
+Anton Kade,Augsburg,F,22,Germany,14423,750000,940000,2029-06-30,Active,190000,AM,2025-08-25,1,0,/player/anton-kade-38003/,14423,EUR
+David Herold,Monchengladbach,D,23,Germany,14423,750000,940000,2030-06-30,Active,190000,LB,2026-07-01,1,0,/player/david-herold-37672/,14423,EUR
+Niklas Lomb,Bayer Leverkusen,GK,33,Germany,14423,750000,940000,2027-06-30,Active,190000,GK,2024-04-08,1,0,/player/niklas-lomb-34178/,14423,EUR
+Malik Pimpong,Eintracht Frankfurt,F,18,Denmark,14423,750000,940000,2031-06-30,Active,190000,CF,2026-07-01,1,0,/player/malik-pimpong-39448/,14423,EUR
+Satoshi Tanaka,Schalke 04,M,24,Japan,14423,750000,940000,2030-06-30,Active,190000,DM,2026-07-01,1,0,/player/satoshi-tanaka-37481/,14423,EUR
+Max Finkgräfe,Leipzig,D,22,Germany,14423,750000,940000,2030-06-30,Active,190000,LB,2025-07-03,1,0,/player/max-finkgrafe-38073/,14423,EUR
+Max Moerstedt,Hoffenheim,F,20,Germany,14423,750000,940000,2030-06-30,Active,190000,CF,2026-01-08,1,0,/player/max-moerstedt-38732/,14423,EUR
+Jahmai Simpson-Pusey,Koln,D,20,England,14423,750000,940000,2030-06-30,Active,190000,CB,2026-07-01,1,0,/player/jahmai-simpson-pusey-38660/,14423,EUR
+Sebastian Klaas,Paderborn,M,28,Germany,14423,750000,940000,2027-06-30,Active,190000,CM,2024-10-11,1,0,/player/sebastian-klaas-35976/,14423,EUR
+Oliver Batista Meier,Paderborn,F,25,Germany,14423,750000,940000,2027-06-30,Active,190000,LW,2026-07-01,1,0,/player/oliver-batista-meier-36938/,14423,EUR
+Lukas Petkov,Elversberg,F,25,Bulgaria,14423,750000,940000,2027-06-30,Active,190000,RW,2024-08-21,1,0,/player/lukas-petkov-36831/,14423,EUR
+Cole Campbell,Elversberg,F,20,United States,14423,750000,940000,2030-06-30,Active,190000,RW,2026-07-09,1,0,/player/cole-campbell-38768/,14423,EUR
+Juma Bah,Augsburg,D,20,Sierra Leone,14423,750000,940000,2027-06-30,Loan,190000,CB,2026-09-01,1,0,/player/juma-bah-38818/,14423,EUR
+Maurice Krattenmacher,Elversberg,F,21,Germany,14423,750000,940000,2030-06-30,Active,190000,LW,2026-07-01,1,0,/player/maurice-krattenmacher-38575/,14423,EUR
+Rayan Philippe,Hamburg,F,25,France,14423,750000,940000,2029-06-30,Inactive,190000,RW,2025-07-02,1,0,/player/rayan-philippe-36822/,14423,EUR
+Skelly Alvero,Werder Bremen,M,24,France,14423,750000,940000,2028-06-30,Active,190000,DM,2024-07-01,1,0,/player/skelly-alvero-37380/,14423,EUR
+Amara Condé,Elversberg,M,29,Germany,14423,750000,940000,2028-06-30,Active,190000,DM,2025-07-01,1,0,/player/amara-conde-35436/,14423,EUR
+Marcel Hoffmeier,Paderborn,D,27,Germany,14423,750000,940000,2028-06-30,Active,190000,CB,2025-10-10,1,0,/player/marcel-hoffmeier-36356/,14423,EUR
+Sheraldo Becker,Mainz,F,31,Suriname,14423,750000,940000,2027-06-30,Active,190000,LW,2026-07-01,1,0,/player/sheraldo-becker-34739/,14423,EUR
+Bryan Lasme,Schalke 04,F,27,France,14423,750000,940000,2027-06-30,Active,190000,CF,2023-07-01,1,0,/player/bryan-lasme-36113/,14423,EUR
+Junior Adamu,Schalke 04,F,25,Austria,14423,750000,940000,2029-06-30,Active,190000,CF,2026-07-01,1,0,/player/junior-adamu-37048/,14423,EUR
+Sota Kawasaki,Mainz,M,25,Japan,14423,750000,940000,2027-06-30,Active,190000,CM,2026-07-01,1,0,/player/sota-kawasaki/,14423,EUR
+Noah Darvich,Elversberg,F,19,Germany,14423,750000,940000,2027-06-30,Loan,190000,AM,2026-07-01,1,0,/player/noah-darvich-38985/,14423,EUR
+Mario Vuskovic,Hamburg,D,25,Croatia,12692,660000,830000,2028-06-30,Active,170000,CB,2026-11-22,1,0,/player/mario-vuskovic-37211/,12692,EUR
+Lucas Höler,Freiburg,F,32,Germany,12692,660000,830000,2027-06-30,Active,170000,CF,2023-03-27,1,0,/player/lucas-holer-34525/,12692,EUR
+Leonidas Stergiou,Stuttgart,D,24,Switzerland,12692,660000,830000,2028-06-30,Active,170000,RB,2024-07-01,1,0,/player/leonidas-stergiou-37318/,12692,EUR
+Daiki Hashioka,Monchengladbach,D,27,Japan,12692,660000,830000,2027-06-30,Loan,170000,RB,2026-07-30,1,0,/player/daiki-hashioka-36297/,12692,EUR
+Kenny Quetant,Werder Bremen,F,20,France,12692,660000,830000,2030-06-30,Active,170000,CF,2026-07-01,1,0,/player/kenny-quetant-38915/,12692,EUR
+Mert Kömür,Augsburg,F,21,Germany,12692,660000,830000,2029-06-30,Active,170000,AM,2025-07-04,1,0,/player/mert-komur-38550/,12692,EUR
+Hennes Behrens,Augsburg,D,21,Germany,12692,660000,830000,2031-06-30,Active,170000,LB,2026-07-13,1,0,/player/hennes-behrens-38371/,12692,EUR
+Jano ter Horst,Paderborn,D,24,Germany,12692,660000,830000,2027-06-30,Active,170000,CB,2026-07-01,1,0,/player/jano-ter-horst-37426/,12692,EUR
+Ron-Robert Zieler,Koln,GK,37,Germany,12692,660000,830000,2027-06-30,Active,170000,GK,2025-07-07,1,0,/player/ron-robert-zieler-32551/,12692,EUR
+Otávio,Eintracht Frankfurt,D,20,Brazil,12692,660000,830000,2031-06-30,Active,170000,CB,2026-07-28,1,0,/player/otavio-38681/,12692,EUR
+Elias Baum,Eintracht Frankfurt,D,20,Germany,12692,660000,830000,2028-06-30,Active,170000,RB,2023-10-26,1,0,/player/elias-baum-38651/,12692,EUR
+Justin Diehl,Stuttgart,F,21,Germany,12692,660000,830000,2029-06-30,Active,170000,LW,2024-07-01,1,0,/player/justin-diehl-38318/,12692,EUR
+Oscar Højlund,Eintracht Frankfurt,M,21,Denmark,12692,660000,830000,2029-06-30,Active,170000,CM,2024-07-10,1,0,/player/oscar-hojlund-38356/,12692,EUR
+Kauã Santos,Eintracht Frankfurt,GK,23,Brazil,12692,660000,830000,2030-06-30,Active,170000,GK,2024-10-09,1,0,/player/kaua-santos-37722/,12692,EUR
+Immanuel Pherai,Hamburg,F,25,Suriname,12692,660000,830000,2027-06-30,Active,170000,AM,2023-07-01,1,0,/player/immanuel-pherai-37006/,12692,EUR
+Noahkai Banks,Augsburg,D,19,United States,12692,660000,830000,2029-06-30,Active,170000,CB,2025-06-23,1,0,/player/noahkai-banks-39052/,12692,EUR
+Christian Kofane,Bayer Leverkusen,F,20,Cameroon,12692,660000,830000,2029-06-30,Active,170000,CF,2025-07-11,1,0,/player/christian-kofane-38924/,12692,EUR
+Leopold Zingerle,Leipzig,GK,32,Germany,12692,660000,830000,2028-06-30,Active,170000,GK,2026-02-09,1,0,/player/leopold-zingerle-34434/,12692,EUR
+Santiago Castañeda,Paderborn,M,21,United States,10962,570000,710000,2027-06-30,Active,140000,DM,2026-08-26,1,0,/player/santiago-castaneda-38304/,10962,EUR
+Noel Futkeu,Elversberg,F,23,Germany,10962,570000,710000,2027-06-30,Loan,140000,CF,2026-08-15,1,0,/player/noel-futkeu-37596/,10962,EUR
+Mattes Hansen,Paderborn,D,22,Germany,10962,570000,710000,2027-06-30,Active,140000,CB,2024-02-01,1,0,/player/mattes-hansen-38122/,10962,EUR
+Patrick Drewes,Borussia Dortmund,GK,33,Germany,10962,570000,710000,2027-06-30,Active,140000,GK,2025-07-01,1,0,/player/patrick-drewes-34004/,10962,EUR
+Bara Sapoko Ndiaye,Bayern Munich,M,18,Senegal,10962,570000,710000,2031-06-30,Active,140000,CM,2026-08-10,1,0,/player/bara-sapoko-ndiaye-39447/,10962,EUR
+Imad Rondic,Koln,F,27,Bosnia-Herzegovina,10962,570000,710000,2029-06-30,Active,140000,CF,2025-02-03,1,0,/player/imad-rondic-36207/,10962,EUR
+Hugo Bolin,Monchengladbach,F,23,Sweden,10962,570000,710000,2030-06-30,Active,140000,LW,2026-07-01,1,0,/player/hugo-bolin-37826/,10962,EUR
+Tjark Scheller,Paderborn,D,24,Germany,10962,570000,710000,2027-06-30,Active,140000,CB,2024-07-01,1,0,/player/tjark-scheller-37268/,10962,EUR
+Jan Gyamerah,Elversberg,D,31,Ghana,10962,570000,710000,2027-06-30,Active,140000,RB,2025-07-04,1,0,/player/jan-gyamerah-34868/,10962,EUR
+Keke Topp,Werder Bremen,F,22,Germany,10962,570000,710000,2028-06-30,Active,140000,CF,2024-07-01,1,0,/player/keke-topp-38071/,10962,EUR
+Otto Stange,Hamburg,F,19,Germany,10962,570000,710000,2028-06-30,Active,140000,CF,2026-02-02,1,0,/player/otto-stange-39122/,10962,EUR
+Florian Le Joncour,Elversberg,D,31,France,10962,570000,710000,2027-06-30,Active,140000,CB,2024-10-11,1,0,/player/florian-le-joncour-34733/,10962,EUR
+Dennis Seimen,Stuttgart,GK,20,Germany,10962,570000,710000,2029-06-30,Active,140000,GK,2024-09-13,1,0,/player/dennis-seimen-38687/,10962,EUR
+Kevin Müller,Schalke 04,GK,35,Germany,10962,570000,710000,2027-06-30,Active,140000,GK,2026-07-08,1,0,/player/kevin-muller-33312/,10962,EUR
+Tidiam Gomis,Leipzig,F,20,France,10962,570000,710000,2029-06-30,Active,140000,LW,2025-02-03,1,0,/player/tidiam-gomis-38937/,10962,EUR
+Keita Kosugi,Eintracht Frankfurt,D,20,Japan,10962,570000,710000,2031-06-30,Active,140000,LB,2026-01-01,1,0,/player/keita-kosugi-38794/,10962,EUR
+Jannik Huth,Freiburg,GK,32,Germany,10962,570000,710000,2027-06-30,Active,140000,GK,2026-05-29,1,0,/player/jannik-huth-34439/,10962,EUR
+Luca Philipp,Hoffenheim,GK,25,Germany,10962,570000,710000,2027-06-30,Active,140000,GK,2026-06-18,1,0,/player/luca-philipp-36858/,10962,EUR
+David Santos Daiber,Bayern Munich,M,19,Portugal,10962,570000,710000,2030-06-30,Active,140000,DM,2026-03-23,1,0,/player/david-santos-daiber-39092/,10962,EUR
+Zento Uno,Monchengladbach,M,22,Japan,10962,570000,710000,2030-06-30,Active,140000,DM,2026-07-01,1,0,/player/zento-uno-37945/,10962,EUR
+Luca Schnellbacher,Elversberg,F,32,Germany,10962,570000,710000,2028-06-30,Active,140000,CF,2025-05-14,1,0,/player/luca-schnellbacher-34460/,10962,EUR
+Gabriel Vidovic,Paderborn,F,22,Croatia,10962,570000,710000,2027-06-30,Active,140000,LW,2026-08-18,1,0,/player/gabriel-vidovic-37956/,10962,EUR
+Nelson Weiper,Mainz,F,21,Germany,10962,570000,710000,2029-06-30,Inactive,140000,CF,2022-07-01,1,0,/player/nelson-weiper-38428/,10962,EUR
+Jeremy Arévalo,Stuttgart,F,21,Ecuador,10962,570000,710000,2031-06-30,Inactive,140000,CF,2026-01-02,1,0,/player/jeremy-arevalo-38430/,10962,EUR
+Florent Muslija,Freiburg,F,28,Kosovo,10577,550000,690000,2028-06-30,Active,140000,LW,2024-01-24,1,0,/player/florent-muslija-35982/,10577,EUR
+Tim Breithaupt,Augsburg,M,24,Germany,9808,510000,640000,2028-06-30,Active,130000,DM,2023-07-01,1,0,/player/tim-breithaupt-37294/,9808,EUR
+Mathieu Nguefack,Monchengladbach,M,18,Germany,9038,470000,590000,2027-06-30,Active,120000,CM,2026-08-09,1,0,/player/mathieu-nguefack-39582/,9038,EUR
+Emil Højlund,Schalke 04,F,21,Denmark,9038,470000,590000,2028-06-30,Active,120000,CF,2024-07-16,1,0,/player/emil-hojlund-38356/,9038,EUR
+Sander Tangvik,Hamburg,GK,23,Norway,9038,470000,590000,2030-06-30,Active,120000,GK,2026-01-22,1,0,/player/sander-tangvik-37589/,9038,EUR
+Jan Leszczyński,Monchengladbach,D,19,Poland,9038,470000,590000,2030-06-30,Active,120000,CB,2026-07-01,1,0,/player/jan-leszczynski-39184/,9038,EUR
+Uchenna Ogundu,Augsburg,F,20,Nigeria,9038,470000,590000,2031-06-30,Active,120000,CF,2026-02-02,1,0,/player/uchenna-ogundu-38849/,9038,EUR
+Jarzinho Malanga,Stuttgart,F,20,Germany,9038,470000,590000,2028-06-30,Active,120000,AM,2026-07-01,1,0,/player/jarzinho-malanga-38908/,9038,EUR
+Tobias Sippel,Monchengladbach,GK,38,Germany,9038,470000,590000,2027-06-30,Active,120000,GK,2026-03-30,1,0,/player/tobias-sippel-32224/,9038,EUR
+Raphael Obermair,Paderborn,M,30,Philippines,9038,470000,590000,2027-06-30,Active,120000,LM,2024-02-06,1,0,/player/raphael-obermair-35156/,9038,EUR
+Reigan Heskey,Koln,F,18,England,9038,470000,590000,2031-06-30,Active,120000,LW,2026-07-17,1,0,/player/reigan-heskey-39466/,9038,EUR
+Francis Onyeka,Elversberg,F,19,Germany,9038,470000,590000,2027-06-30,Loan,120000,AM,2026-07-01,1,0,/player/francis-onyeka-39201/,9038,EUR
+Luka Duric,Paderborn,M,23,Bosnia-Herzegovina,9038,470000,590000,2027-06-30,Active,120000,CM,2026-07-01,1,0,/player/luka-duric-37790/,9038,EUR
+Matheo Raab,Union Berlin,GK,27,Germany,9038,470000,590000,2027-06-30,Active,120000,GK,2025-07-11,1,0,/player/matheo-raab-36147/,9038,EUR
+Nicholas Mickelson,Elversberg,D,27,Thailand,9038,470000,590000,2027-06-30,Active,120000,LB,2025-07-03,1,0,/player/nicholas-mickelson-36365/,9038,EUR
+Felix Keidel,Elversberg,D,23,Germany,9038,470000,590000,2028-06-30,Active,120000,RB,2025-07-01,1,0,/player/felix-keidel-37786/,9038,EUR
+Christian Gomis,Schalke 04,F,25,Senegal,9038,470000,590000,2029-06-30,Inactive,120000,CF,2025-09-01,1,0,/player/christian-gomis-36747/,9038,EUR
+Luca Vozar,Schalke 04,M,19,Germany,9038,470000,590000,2029-06-30,Active,120000,DM,2026-09-17,1,0,/player/luca-vozar-39208/,9038,EUR
+Love Arrhov,Eintracht Frankfurt,F,18,Sweden,9038,470000,590000,2028-06-30,Active,120000,AM,2026-01-01,1,0,/player/love-arrhov-39585/,9038,EUR
+Tim Oermann,Bayer Leverkusen,D,22,Germany,9038,470000,590000,2029-06-30,Active,120000,CB,2025-07-01,1,0,/player/tim-oermann-37900/,9038,EUR
+Sima Suso,Augsburg,M,21,Germany,9038,470000,590000,2031-06-30,Active,120000,CM,2026-07-10,1,0,/player/sima-suso-38500/,9038,EUR
+Tom Baack,Paderborn,M,27,Germany,9038,470000,590000,2027-06-30,Active,120000,DM,2026-07-01,1,0,/player/tom-baack-36232/,9038,EUR
+Jens Grahl,Eintracht Frankfurt,GK,37,Germany,9038,470000,590000,2027-06-30,Active,120000,GK,2023-02-02,1,0,/player/jens-grahl-32408/,9038,EUR
+Alexander Røssing-Lelesiit,Hamburg,F,19,Norway,9038,470000,590000,2030-06-30,Active,120000,LW,2025-12-24,1,0,/player/alexander-rossing-lelesiit-39102/,9038,EUR
+Kofi Amoako,Hamburg,M,21,Germany,9038,470000,590000,2030-06-30,Active,120000,DM,2026-07-01,1,0,/player/kofi-amoako-38478/,9038,EUR
+Stefan Drljaca,Stuttgart,GK,27,Germany,8077,420000,520000,2027-06-30,Active,100000,GK,2024-07-01,1,0,/player/stefan-drljaca-36270/,8077,EUR
+Silas Ostrzinski,Borussia Dortmund,GK,22,Germany,7308,380000,470000,2027-06-30,Active,90000,GK,2025-06-18,1,0,/player/silas-ostrzinski-37944/,7308,EUR
+Jusuf Gazibegovic,Koln,D,26,Bosnia-Herzegovina,7308,380000,470000,2028-06-30,Inactive,90000,RB,2025-01-01,1,0,/player/jusuf-gazibegovic-36596/,7308,EUR
+Mikey Moore,Koln,F,19,England,7308,380000,470000,2027-06-30,Loan,90000,RW,2026-08-31,1,0,/player/mikey-moore-39305/,7308,EUR
+Paul Okon-Engstler,Koln,M,21,Australia,7308,380000,470000,2030-06-30,Active,90000,DM,2026-07-23,1,0,/player/paul-okon-engstler-38376/,7308,EUR
+Luis Engelns,Hoffenheim,M,19,Germany,7308,380000,470000,2027-06-30,Active,90000,DM,2026-02-02,1,0,/player/luis-engelns-39152/,7308,EUR
+Suleman Sani,Leipzig,F,20,Nigeria,7308,380000,470000,2031-06-30,Active,90000,LW,2026-01-13,1,0,/player/suleman-sani-38961/,7308,EUR
+Alexander Schwolow,Mainz,GK,34,Germany,7308,380000,470000,2027-06-30,Active,90000,GK,2026-07-30,1,0,/player/alexander-schwolow-33757/,7308,EUR
+Daniel Batz,Monchengladbach,GK,35,Germany,7308,380000,470000,2029-06-30,Active,90000,GK,2026-07-01,1,0,/player/daniel-batz-33250/,7308,EUR
+Jan Olschowsky,Monchengladbach,GK,24,Germany,7308,380000,470000,2027-06-30,Active,90000,GK,2023-02-07,1,0,/player/jan-olschowsky-37213/,7308,EUR
+Deniz Zeitler,Paderborn,F,19,Germany,7308,380000,470000,2027-06-30,Loan,90000,LW,2026-08-10,1,0,/player/deniz-zeitler-39064/,7308,EUR
+Markus Schubert,Paderborn,GK,28,Germany,7308,380000,470000,2028-06-30,Active,90000,GK,2026-06-09,1,0,/player/markus-schubert-35958/,7308,EUR
+Nahuel Noll,Paderborn,GK,23,Germany,7308,380000,470000,2027-06-30,Loan,90000,GK,2026-07-01,1,0,/player/nahuel-noll-37697/,7308,EUR
+Ruben Müller,Paderborn,D,21,Germany,7308,380000,470000,2027-06-30,Active,90000,RB,2025-07-01,1,0,/player/ruben-muller-38588/,7308,EUR
+Timur Gayret,Paderborn,M,28,Germany,7308,380000,470000,2029-06-30,Active,90000,CM,2026-07-01,1,0,/player/timur-gayret-36015/,7308,EUR
+Jeremiaha Maluze,Eintracht Frankfurt,D,21,Germany,7308,380000,470000,2031-06-30,Active,90000,CB,2026-07-01,1,0,/player/jeremiaha-maluze-38302/,7308,EUR
+Ayoube Amaimouni-Echghouyab,Eintracht Frankfurt,F,21,Morocco,7308,380000,470000,2031-06-30,Active,90000,RW,2026-01-02,1,0,/player/ayoube-amaimouni-echghouyab-38321/,7308,EUR
+Arthur Theate,Eintracht Frankfurt,D,26,Belgium,7308,380000,470000,2029-06-30,Inactive,90000,CB,2025-02-02,1,0,/player/arthur-theate-36671/,7308,EUR
+Amil Siljevic,Eintracht Frankfurt,GK,19,Bosnia-Herzegovina,7308,380000,470000,2029-06-30,Active,90000,GK,2026-06-17,1,0,/player/amil-siljevic-39101/,7308,EUR
+Marius Funk,Stuttgart,GK,30,Germany,7308,380000,470000,2028-06-30,Active,90000,GK,2026-07-01,1,0,/player/marius-funk-35065/,7308,EUR
+Filippo Mane,Borussia Dortmund,D,21,Italy,7308,380000,470000,2028-06-30,Active,90000,CB,2025-01-06,1,0,/player/filippo-mane-38419/,7308,EUR
+Almugera Kabar,Borussia Dortmund,D,20,Germany,7308,380000,470000,2028-06-30,Inactive,90000,LB,2025-02-20,1,0,/player/almugera-kabar-38874/,7308,EUR
+Dariusz Stalmach,Werder Bremen,M,20,Poland,7308,380000,470000,2027-06-30,Active,90000,DM,2026-07-01,1,0,/player/dariusz-stalmach-38694/,7308,EUR
+Markus Kolke,Werder Bremen,GK,36,Germany,7308,380000,470000,2027-06-30,Active,90000,GK,2026-06-16,1,0,/player/markus-kolke-33103/,7308,EUR
+Otto Ruoppi,Mainz,F,20,Finland,6538,340000,420000,2030-06-30,Active,80000,AM,2026-02-02,1,0,/player/otto-ruoppi-38748/,6538,EUR
+Mathis Albert,Borussia Dortmund,F,17,United States,6538,340000,420000,2027-06-30,Active,80000,LW,2026-07-01,1,0,/player/mathis-albert-39954/,6538,EUR
+Bruno Ogbus,Freiburg,D,20,Switzerland,6538,340000,420000,2027-06-30,Active,80000,CB,2024-09-30,1,0,/player/bruno-ogbus-38703/,6538,EUR
+Abdoul Koné,Leipzig,D,21,France,6154,320000,400000,2031-06-30,Active,80000,CB,2026-01-29,1,0,/player/abdoul-kone-38464/,6154,EUR
+Carl Klaus,Union Berlin,GK,32,Germany,5769,300000,380000,2027-06-30,Active,80000,GK,2026-05-16,1,0,/player/carl-klaus-34350/,5769,EUR
+Mussa Kaba,Borussia Dortmund,M,17,Germany,5385,280000,351000,2031-06-30,Active,71000,DM,2026-07-01,1,0,/player/mussa-kaba-39769/,5385,EUR
+Salim Musah,Werder Bremen,F,20,Germany,5385,280000,351000,2027-06-30,Active,71000,CF,2025-07-06,1,0,/player/salim-musah-38770/,5385,EUR
+Tiago Pereira Cardoso,Monchengladbach,GK,20,Luxembourg,5385,280000,351000,2027-06-30,Inactive,71000,GK,2022-07-01,1,0,/player/tiago-pereira-cardoso-38814/,5385,EUR
+Luis Seifert,Elversberg,D,22,Germany,5385,280000,351000,2028-06-30,Active,71000,CB,2025-07-01,1,0,/player/luis-seifert-38012/,5385,EUR
+Nyamekye Awortwie-Grant,Paderborn,D,26,Germany,5385,280000,351000,2027-06-30,Active,71000,CB,2026-07-01,1,0,/player/nyamekye-awortwie-grant-36745/,5385,EUR
+Ertugrul Yigit,Stuttgart,M,17,Germany,5385,280000,351000,2029-06-30,Active,71000,CM,2026-07-06,1,0,/player/ertugrul-yigit-39821/,5385,EUR
+Laurin Curda,Paderborn,M,24,Germany,5385,280000,351000,2027-06-30,Active,71000,RM,2025-04-21,1,0,/player/laurin-curda-37194/,5385,EUR
+Maximilian Kinzig,Mainz,GK,22,Germany,5385,280000,351000,2027-06-30,Active,71000,GK,2026-07-01,1,0,/player/maximilian-kinzig-37959/,5385,EUR
+Linus Güther,Union Berlin,F,16,Germany,5385,280000,351000,2028-06-30,Active,71000,LW,2026-07-01,1,0,/player/linus-guther-40276/,5385,EUR
+Samba Konaté,Leipzig,F,17,France,5385,280000,351000,2028-06-30,Active,71000,CF,2025-07-01,1,0,/player/samba-konate-39871/,5385,EUR
+Sean Dulic,Hoffenheim,D,21,Germany,5385,280000,351000,2030-06-30,Active,71000,CB,2026-07-01,1,0,/player/sean-dulic-38508/,5385,EUR
+Enzo dos Santos,Borussia Dortmund,M,17,Luxembourg,5385,280000,351000,2029-06-30,Active,71000,CM,2026-08-19,1,0,/player/enzo-dos-santos-39841/,5385,EUR
+Malek El Mala,Koln,F,21,Germany,5385,280000,351000,2031-06-30,Active,71000,CF,2026-08-20,1,0,/player/malek-el-mala-38444/,5385,EUR
+Kacper Potulski,Mainz,D,18,Poland,5385,280000,351000,2028-06-30,Active,71000,CB,2026-01-01,1,0,/player/kacper-potulski-39374/,5385,EUR
+Clemens Lippmann,Paderborn,M,20,Germany,5000,260000,326000,2027-06-30,Active,66000,RM,2026-07-01,1,0,/player/clemens-lippmann-38897/,5000,EUR
+Matthias Köbbing,Koln,GK,29,Germany,4808,250000,311000,2027-06-30,Active,61000,GK,2025-06-16,1,0,/player/matthias-kobbing-35578/,4808,EUR
+Frank Lehmann,Elversberg,GK,37,Germany,4423,230000,287000,2027-06-30,Active,57000,GK,2026-05-22,1,0,/player/frank-lehmann-32627/,4423,EUR
+Frederik Schmahl,Elversberg,M,23,Germany,4423,230000,287000,2027-06-30,Active,57000,CM,2024-07-01,1,0,/player/frederik-schmahl-37611/,4423,EUR
+Tristan Zobel,Paderborn,D,22,Germany,4423,230000,287000,2028-06-30,Active,57000,CB,2025-07-01,1,0,/player/tristan-zobel-37898/,4423,EUR
+Andrik Markgraf,Union Berlin,D,20,Germany,4423,230000,287000,2027-06-30,Active,57000,LB,2026-06-23,1,0,/player/andrik-markgraf-38783/,4423,EUR
+Tim Boss,Elversberg,GK,33,Germany,4423,230000,287000,2027-06-30,Active,57000,GK,2025-03-11,1,0,/player/tim-boss-34148/,4423,EUR
+Fritz Fleck,Monchengladbach,F,19,Germany,4423,230000,287000,2028-06-30,Active,57000,AM,2026-08-09,1,0,/player/fritz-fleck-39232/,4423,EUR
+Ndjicoura Bomba,Bayer Leverkusen,F,18,Mali,4423,230000,287000,2030-06-30,Active,57000,CF,2026-07-01,1,0,/player/ndjicoura-bomba-39519/,4423,EUR
+Viggo Gebel,Leipzig,F,18,Germany,4423,230000,287000,2028-06-30,Active,57000,AM,2026-07-01,1,0,/player/viggo-gebel-39408/,4423,EUR
+Tim Schnitzer,Augsburg,M,18,Germany,4423,230000,287000,2029-06-30,Active,57000,DM,2026-07-01,1,0,/player/tim-schnitzer-39485/,4423,EUR
+Benno Kaltefleiter,Leipzig,M,18,Germany,4423,230000,287000,2029-06-30,Active,57000,DM,2026-02-19,1,0,/player/benno-kaltefleiter-39492/,4423,EUR
+Gil Neves,Koln,M,18,Portugal,4423,230000,287000,2029-06-30,Active,57000,CM,2026-08-07,1,0,/player/gil-neves-39487/,4423,EUR
+Mick Schmetgens,Werder Bremen,D,18,Germany,4423,230000,287000,2029-06-30,Active,57000,CB,2025-12-10,1,0,/player/mick-schmetgens-39334/,4423,EUR
+Faik Sakar,Augsburg,F,18,Germany,4423,230000,287000,2030-06-30,Active,57000,LW,2026-07-01,1,0,/player/faik-sakar-39461/,4423,EUR
+Martin James,Koln,GK,18,France,3654,190000,237000,2029-06-30,Active,47000,GK,2026-07-24,1,0,/player/martin-james-39492/,3654,EUR
+Albert Millgramm,Paderborn,F,21,Germany,3654,190000,237000,2027-06-30,Active,47000,LW,2026-07-01,1,0,/player/albert-millgramm-38303/,3654,EUR
+Natnael Abraha,Hoffenheim,D,18,Germany,3654,190000,237000,2027-06-30,Active,47000,RB,2026-07-31,1,0,/player/natnael-abraha-39521/,3654,EUR
+Stefano Marino,Paderborn,F,22,Germany,3654,190000,237000,2027-06-30,Active,47000,CF,2026-05-05,1,0,/player/stefano-marino-38058/,3654,EUR
+Lúkas Petersson,Hoffenheim,GK,22,Iceland,3654,190000,237000,2027-06-30,Active,47000,GK,2026-01-12,1,0,/player/lukas-petersson-38026/,3654,EUR
+Jonah Sticker,Paderborn,D,22,Germany,3654,190000,237000,2027-06-30,Active,47000,CB,2025-09-01,1,0,/player/jonah-sticker-38115/,3654,EUR
+Bambasé Conté,Hoffenheim,F,23,Germany,3654,190000,237000,2027-06-30,Active,47000,AM,2026-07-14,1,0,/player/bambase-conte-37809/,3654,EUR
+Alynho Haidara,Mainz,F,18,Cote d'Ivoire,3654,190000,237000,2027-06-30,Active,47000,CF,2026-07-26,1,0,/player/alynho-haidara-39655/,3654,EUR
+Iaia Manco Danfa,Monchengladbach,F,19,Guinea-Bissau,3654,190000,237000,2028-06-30,Active,47000,CF,2026-08-09,1,0,/player/iaia-manco-danfa-39178/,3654,EUR
+Niklas Mohr,Paderborn,M,22,Germany,3654,190000,237000,2028-06-30,Active,47000,LM,2025-09-01,1,0,/player/niklas-mohr-38191/,3654,EUR
+Julien Friedrich,Union Berlin,F,19,Germany,3654,190000,237000,2027-06-30,Active,47000,LW,2024-12-23,1,0,/player/julien-friedrich-39033/,3654,EUR
+Shafiq Nandja,Hamburg,D,19,Germany,3269,170000,212000,2030-06-30,Active,42000,CB,2026-07-01,1,0,/player/shafiq-nandja-39097/,3269,EUR
+Rouven Tarnutzer,Freiburg,M,19,Switzerland,3269,170000,212000,2027-06-30,Active,42000,CM,2026-04-13,1,0,/player/rouven-tarnutzer-39287/,3269,EUR
+Tom Wisbereit,Augsburg,GK,18,Germany,3269,170000,212000,2030-06-30,Active,42000,GK,2026-07-14,1,0,/player/tom-wisbereit-39403/,3269,EUR
+Paul Erevbenagie,Werder Bremen,F,19,Germany,3269,170000,212000,2027-06-30,Active,42000,RW,2026-07-04,1,0,/player/paul-erevbenagie-39313/,3269,EUR
+Stefan Smarkalev,Werder Bremen,GK,19,Bulgaria,3269,170000,212000,2027-06-30,Active,42000,GK,2025-07-01,1,0,/player/stefan-smarkalev-39216/,3269,EUR
+Florian Pruhs,Paderborn,GK,20,Germany,3269,170000,212000,2027-06-30,Active,42000,GK,2026-03-18,1,0,/player/florian-pruhs-38754/,3269,EUR
+Fernando Dickes,Hamburg,GK,18,Germany,3269,170000,212000,2028-06-30,Active,42000,GK,2025-07-01,1,0,/player/fernando-dickes-39368/,3269,EUR
+Mekhi Gray,Union Berlin,F,19,Jamaica,3269,170000,212000,2027-06-30,Active,42000,CF,2026-07-01,1,0,/player/mekhi-gray-39132/,3269,EUR
+Berkay Yılmaz,Freiburg,D,21,Turkey,3269,170000,212000,2027-06-30,Active,42000,LB,2024-08-27,1,0,/player/berkay-yilmaz-38408/,3269,EUR
+Raif Adam,Elversberg,F,20,Germany,3269,170000,212000,2029-06-30,Active,42000,RW,2026-01-05,1,0,/player/raif-adam-38602/,3269,EUR
+Johannes Siebeking,Schalke 04,GK,20,Germany,2885,150000,188000,2029-06-30,Active,38000,GK,2025-07-01,1,0,/player/johannes-siebeking-38778/,2885,EUR
+Louis Lemke,Hamburg,D,16,Germany,2885,150000,188000,2028-06-30,Active,38000,LB,2026-01-01,1,0,/player/louis-lemke-40094/,2885,EUR
+Lasse Eickel,Paderborn,F,18,Germany,2885,150000,188000,2031-06-30,Active,38000,CF,2026-07-01,1,0,/player/lasse-eickel-39506/,2885,EUR
+Darwin Soylu,Werder Bremen,F,19,Turkey,2885,150000,188000,2027-06-30,Active,38000,AM,2026-07-01,1,0,/player/darwin-soylu-39164/,2885,EUR
+Joel Agyekum,Hamburg,D,21,Germany,2885,150000,188000,2027-06-30,Active,38000,CB,2025-07-01,1,0,/player/joel-agyekum-38419/,2885,EUR
+Elias Lahti,Hamburg,GK,17,Finland,2885,150000,188000,2028-06-30,Active,38000,GK,2026-07-01,1,0,/player/elias-lahti-39822/,2885,EUR
+Elias Etringer,Elversberg,GK,18,Germany,2885,150000,188000,2029-06-30,Active,38000,GK,2026-07-01,1,0,/player/elias-etringer-39410/,2885,EUR
+El Chadaille Bitshiabu,Leipzig,D,21,France,,,,2029-06-30,Inactive,,CB,2025-06-06,1,1,/player/el-chadaille-bitshiabu-38488/,,EUR
+Eljif Elmas,Leipzig,F,26,North Macedonia,,,,2028-06-30,Inactive,,AM,2024-01-01,1,1,/player/eljif-elmas-36427/,,EUR
+Noah Mbamba,Bayer Leverkusen,M,21,Belgium,,,,2029-06-30,Inactive,,CM,2026-08-08,1,1,/player/noah-mbamba-38357/,,EUR
+Noah Atubolu,Freiburg,GK,24,Germany,,,,2027-06-30,Inactive,,GK,2023-07-13,1,1,/player/noah-atubolu-37401/,,EUR
+Jeanuël Belocian,Bayer Leverkusen,D,21,France,,,190000,2029-06-30,Inactive,190000,CB,2024-07-01,1,1,/player/jeanuel-belocian-38400/,,EUR
+Yan Couto,Borussia Dortmund,D,24,Brazil,,,,2030-06-30,Inactive,,RB,2025-07-01,1,1,/player/yan-couto-37410/,,EUR
