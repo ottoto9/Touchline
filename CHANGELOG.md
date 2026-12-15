@@ -54,8 +54,19 @@ New card at the top of Club › Records:
 - **Result:** in testing, the summer free-agent pool went from up to 80 players rated 80+ (including 90-rated stars) to 0–5. All of them were signed before the window closed.
 - **Existing saves:** the backlog of free agents clears during your next transfer window.
 
+### Pre-contracts
+- **Opens in January:** AI clubs decide which expiring players to keep. Players they don't renew can sign a pre-contract with another club.
+- **Your offers:** open a player's profile and tap **Pre-contract (free in summer)**. You only agree his wage and contract length, with no fee. He joins you when the summer window opens, and his wage starts then.
+- **Willingness:** stars won't sign for a much smaller club. A ✍ marker shows players who have already agreed a move.
+- **AI clubs:** they sign pre-contracts too, so the best players go quickly. Good players only move to clubs of similar stature or bigger.
+- **Your own players:** from February, rival clubs can sign your expiring players on pre-contracts. You get an inbox warning in January listing them, so renew anyone you want to keep. If a player with a pre-contract is sold in January, the agreement is cancelled.
+
+### Search
+- **New Contract filter in Transfers › Search:** Ends this season, Ends next season, or Open to pre-contract.
+
 ### Other
 - Saves from 4.0 load automatically.
+- The negotiation header no longer shows a player's true overall before he has been scouted.
 - Fixed a layout bug where some buttons were stretched too wide.
 
 ### Balance (600 simulated seasons)

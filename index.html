@@ -54,7 +54,7 @@ tr.xi td:first-child{box-shadow:inset 3px 0 var(--gd)}tr.me{background:rgba(61,2
 .tag{display:inline-block;border-radius:3px;padding:0 4px;font:700 10px/15px var(--body);margin-left:4px;vertical-align:1px}.tag.inj{background:var(--lose);color:#fff}.tag.ls{background:var(--gd);color:#1b1500}.tag.un{background:#6b4cff;color:#fff}
 .tag.ln{background:#2b8cff;color:#fff}
 .mk{display:inline-block;min-width:13px;padding:0 3px;margin-left:3px;border-radius:3px;font:700 10px/14px var(--body);text-align:center;vertical-align:1px;background:#2a3340;color:#e6edf5;cursor:pointer}
-.mk-cap{background:#f5c542;color:#1b1500}.mk-inj{background:#ef5350;color:#fff}.mk-ln{background:#2b8cff;color:#fff}.mk-new{background:#18b8a0;color:#04211c}.mk-exp{background:#f0973c;color:#1f1200}.mk-hot{background:#1e9e50;color:#fff}.mk-cold{background:#5b7bd6;color:#fff}.mk-un{background:#6b4cff;color:#fff}.mk-ld{background:#3a4a5c;color:#fff}.mk-wk{background:#8a5cff;color:#fff}
+.mk-cap{background:#f5c542;color:#1b1500}.mk-inj{background:#ef5350;color:#fff}.mk-ln{background:#2b8cff;color:#fff}.mk-new{background:#18b8a0;color:#04211c}.mk-exp{background:#f0973c;color:#1f1200}.mk-pre{background:#6b4bd6;color:#fff}.mk-hot{background:#1e9e50;color:#fff}.mk-cold{background:#5b7bd6;color:#fff}.mk-un{background:#6b4cff;color:#fff}.mk-ld{background:#3a4a5c;color:#fff}.mk-wk{background:#8a5cff;color:#fff}
 .nm.mk-gold,td.mk-gold .nm{color:#f5c542;text-shadow:0 0 6px rgba(245,197,66,.55)}.nm.mk-silver,td.mk-silver .nm{color:#e3e8ef;text-shadow:0 0 6px rgba(227,232,239,.45)}td.mk-gold{box-shadow:inset 3px 0 0 #f5c542}td.mk-silver{box-shadow:inset 3px 0 0 #c7ced8}
 .brk{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 8px;-webkit-overflow-scrolling:touch}.bcol{flex:0 0 150px;display:flex;flex-direction:column;justify-content:space-around;scroll-snap-align:start}.bh{font:700 11px/16px var(--body);text-transform:uppercase;opacity:.7;margin-bottom:4px}
 .bt{position:relative;border:1px solid var(--ln);border-radius:6px;margin:5px 0;background:rgba(255,255,255,.02)}.bt:after{content:'';position:absolute;right:-15px;top:50%;width:14px;border-top:1px solid var(--ln)}.bcol:last-child .bt:after{display:none}.bt.tbd{opacity:.45}
@@ -919,7 +919,7 @@ function perfF(p){var f=1;if(p.c<0)return 1;if(p.l5&&p.l5.length>=3){var fa=p.l5
 function valTick(){var wk=S.slot%2===0;if(!wk)return;Object.values(S.P).forEach(function(p){if(p.c<-1)return;var v=valueOf(p);if(p.val!=null&&Math.abs(v-p.val)>=.01){p.vd=Math.round((v-p.val)*100)/100;p.vds=S.slot}if(p.vs==null)p.vs=v;p.val=v})}
 
 /* ---------- transfers: installments, amortization, board keeps part of sales ---------- */
-function doTransfer(p,to,fee,silent,wage){var from=p.c;fee=fee||0;var bk=bookVal(p);var sell=(p.cl&&p.cl.sell&&p.cl.sell.club!=null&&fee>0)?fee*p.cl.sell.pct/100:0;
+function doTransfer_46(p,to,fee,silent,wage){var from=p.c;fee=fee||0;var bk=bookVal(p);var sell=(p.cl&&p.cl.sell&&p.cl.sell.club!=null&&fee>0)?fee*p.cl.sell.pct/100:0;
  doTransfer_34(p,to,fee,silent,wage);
  if(fee>0&&to>=0){var d=r1(fee*.5),ct=C(to);ct.bal+=d;ct.fy.defer=(ct.fy.defer||0)+d;var dr=0;
   if(from>=0){var cf=C(from);dr=r1((fee-sell)*.5);cf.bal-=dr;cf.fy.sdefer=(cf.fy.sdefer||0)+dr;cf.fy.pp=(cf.fy.pp||0)+(fee-sell-bk)}
@@ -1455,7 +1455,7 @@ function playerOffer0(o){const n=S.neg,p=P(n.pid);n.rounds++;
  if(u>=D*.97)return completeDeal(o);
  n.pat-=u>=D*.85?.6:1.2;if(n.pat<=0){n.stage='dead';return say(p.n+' has ended talks.')}
  n.demand=Math.round(D*(u>=D*.85?.99:1.02));return say(p.n+"'s agent: he wants "+fmtK(n.demand)+' (or more in bonuses or a release clause).')}
-function completeDeal(o){const n=S.neg,p=P(n.pid);n.stage='done';
+function completeDeal_46(o){const n=S.neg,p=P(n.pid);n.stage='done';
  if(n.renew){p.wg=o.wage;p.ce=S.y+o.years;p.cl=Object.assign(p.cl||{},{rc:o.rc||0,appB:o.appB,goalB:o.goalB});p.rc=o.rc||0;p.mor=clamp(p.mor+15,0,100);p.askedLeave=0;return say(p.n+' has signed a new '+o.years+'-year deal at '+fmtK(o.wage)+'.')}
  const from=p.c;if(n.swap){const sw=P(n.swap);doTransfer(sw,from,0,true)}
  doTransfer(p,S.my,n.fee,false,o.wage);p.ce=S.y+o.years;p.cl={rc:o.rc||0,appB:o.appB,goalB:o.goalB,sell:n.sellOn&&from>=0?{club:from,pct:n.sellOn}:null};p.rc=o.rc||0;p.sk=1;
@@ -1487,7 +1487,7 @@ function seasonEnd_34(){const y=S.y;const sea=S.sea;S.lastTables=sea.lg.map(l=>s
  if(S.board.conf<25||pos>=o.lg+7){sack('The board has decided your results this season fell well short of the objectives.')}
  else if(S.board.conf>=80&&pos<=o.lg&&R()<.8){makeJobOffers(false);msg('job','Job offers','Your work has been noticed. Bigger clubs want to talk; you can stay or move.','job')}}
 function ordinal(n){const s=['th','st','nd','rd'],v=n%100;return n+(s[(v-20)%10]||s[v]||s[0])}
-function newYear(){loansSeasonEnd();const y=S.y;
+function newYear_46(){loansSeasonEnd();const y=S.y;
  // aging, decline, retire, contracts
  if(S.ac)acSeasonEnd();
  Object.values(S.P).forEach(p=>{p.a++;if(p.c===-2||p.c===-4){delete S.P[p.id];return}
@@ -1607,8 +1607,8 @@ function applySlider_34(pct){const c=C(S.my);const bill=wageBill(S.my);const roo
 function vTrans0(){let h=budgetPanel()+'<div class="seg">'+[['search','Search'],['short','Shortlist'],['scout','Scouts'],['deals','Deals'],['sell','Selling'],['loans','Loans']].map(([k,l])=>'<button data-a="ts" data-v="'+k+'" class="'+((U.ts||'search')===k?'on':'')+'">'+l+'</button>').join('')+'</div>';
  const ts=U.ts||'search';
  if(!inWindow(S.slot))h+='<div class="banner">Transfer window closed. Next: '+(S.slot<52?'January':'summer')+'. You can still scout and shortlist.</div>';
- if(ts==='search'){const f=U.tf;h+='<section class="card">'+searchChips(f)+'<div class="frow"><label class="fl">League<select data-a="tf" data-v="lg"><option value="-1">All</option>'+LGN.map((n,i)=>'<option value="'+i+'"'+(f.lg==i?' selected':'')+'>'+n+'</option>').join('')+'<option value="9"'+(f.lg==9?' selected':'')+'>Free agents</option></select></label><label class="fl">Pos<select data-a="tf" data-v="pos"><option value="">All</option>'+POS.map(p=>'<option'+(f.pos===p?' selected':'')+'>'+p+'</option>').join('')+'</select></label></div><div class="frow"><label class="fl">Max age<input type="number" data-a="tf" data-v="maxA" value="'+f.maxA+'"></label><label class="fl">Min OVR<input type="number" data-a="tf" data-v="minO" value="'+f.minO+'"></label><label class="fl">Max €M<input type="number" data-a="tf" data-v="maxF" value="'+(f.maxF||'')+'" placeholder="any"></label></div><label class="fl">Name<input type="search" data-a="tf" data-v="q" value="'+esc(f.q)+'" placeholder="Search players"></label></section>';
-  let rows=Object.values(S.P).filter(p=>p.c!==S.my&&p.c!==-2&&(f.lg==-1||(f.lg==9?p.c===-1:p.c>=0&&C(p.c).lg==f.lg))&&posMatch(p,f.pos)&&p.a<=f.maxA&&ovrV(p)>=f.minO&&(!f.maxF||valueOf(p)<=f.maxF)&&(!f.q||p.n.toLowerCase().includes(f.q.toLowerCase())));
+ if(ts==='search'){const f=U.tf;h+='<section class="card">'+searchChips(f)+'<div class="frow"><label class="fl">League<select data-a="tf" data-v="lg"><option value="-1">All</option>'+LGN.map((n,i)=>'<option value="'+i+'"'+(f.lg==i?' selected':'')+'>'+n+'</option>').join('')+'<option value="9"'+(f.lg==9?' selected':'')+'>Free agents</option></select></label><label class="fl">Pos<select data-a="tf" data-v="pos"><option value="">All</option>'+POS.map(p=>'<option'+(f.pos===p?' selected':'')+'>'+p+'</option>').join('')+'</select></label><label class="fl">Contract<select data-a="tf" data-v="ct"><option value="0">Any</option><option value="1"'+(f.ct==1?' selected':'')+'>Ends this season</option><option value="2"'+(f.ct==2?' selected':'')+'>Ends next season</option><option value="3"'+(f.ct==3?' selected':'')+'>Open to pre-contract</option></select></label></div><div class="frow"><label class="fl">Max age<input type="number" data-a="tf" data-v="maxA" value="'+f.maxA+'"></label><label class="fl">Min OVR<input type="number" data-a="tf" data-v="minO" value="'+f.minO+'"></label><label class="fl">Max €M<input type="number" data-a="tf" data-v="maxF" value="'+(f.maxF||'')+'" placeholder="any"></label></div><label class="fl">Name<input type="search" data-a="tf" data-v="q" value="'+esc(f.q)+'" placeholder="Search players"></label></section>';
+  let rows=Object.values(S.P).filter(p=>p.c!==S.my&&p.c!==-2&&(f.lg==-1||(f.lg==9?p.c===-1:p.c>=0&&C(p.c).lg==f.lg))&&posMatch(p,f.pos)&&p.a<=f.maxA&&ovrV(p)>=f.minO&&(!f.maxF||valueOf(p)<=f.maxF)&&(!f.ct||(p.c>=0&&(f.ct==1?p.ce<=S.y+1:f.ct==2?p.ce===S.y+2:(p.ce<=S.y+1&&p.nr43===S.y&&!p.pre43&&!p.loan&&S.slot>=52))))&&(!f.q||p.n.toLowerCase().includes(f.q.toLowerCase())));
   h+=playerTable(rows,'tsort')}
  if(ts==='short')h+=playerTable(S.short.map(P).filter(p=>p&&p.c!==S.my),'tsort');
  if(ts==='scout')h+=snetCard40()+'<section class="card"><h2>Scouting</h2><p class="sm mu">League sweep: send your chief scout to a league for two weeks ('+SP40.sweep+' points). He fully scouts six of the best young players there (under 25). To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+LGN[S.scout.l]+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+LGN.map((n,i)=>'<button class="btn ghost" data-a="sendscout" data-v="'+i+'">Sweep '+n+'</button>').join('')+'</div>')+'</section>';
@@ -1620,7 +1620,7 @@ const TCOLS=[['pos','Pos',p=>POS.indexOf(p.pos)],['n','Name',p=>p.n],['club','Cl
 function playerTable(rows,sk){const st=U[sk];sortRows(rows,TCOLS,st);const n=rows.length;rows=rows.slice(0,80);
  return '<section class="card np"><div class="tbl"><table class="dense"><thead><tr>'+TCOLS.map(c=>'<th data-a="'+sk+'" data-v="'+c[0]+'" class="'+(c[0]==='n'?'l stk':c[0]==='club'?'l':'')+(st.k===c[0]?' sorted':'')+'">'+c[1]+(st.k===c[0]?(st.d<0?'▼':'▲'):'')+'</th>').join('')+'</tr></thead><tbody>'+rows.map(p=>'<tr data-a="profile" data-v="'+p.id+'">'+TCOLS.map(c=>cell(c[0],p)).join('')+'</tr>').join('')+'</tbody></table></div><p class="sm mu pad">'+n+' players'+(n>80?' (showing 80; narrow the filters)':'')+'. ~ = rough estimate. Scout a player for his exact overall, attributes and potential.</p></section>'}
 /* ---------- negotiation ---------- */
-function negView0(){const n=S.neg;if(!n)return'';const p=P(n.pid);let h='<div class="neg"><div class="jr">'+posB(p.pos)+'<div><b>'+esc(p.n)+'</b><small>'+ovrTxt(p)+' OVR · '+potTxt(p)+' POT · age '+p.a+' · '+(p.c>=0?esc(C(p.c).name):'free agent')+'</small></div><b class="ovb" style="background:'+ovCol(p.ovr)+'">'+p.ovr+'</b></div>';
+function negView0(){const n=S.neg;if(!n)return'';const p=P(n.pid);let h='<div class="neg"><div class="jr">'+posB(p.pos)+'<div><b>'+esc(p.n)+'</b><small>'+ovrTxt(p)+' OVR · '+potTxt(p)+' POT · age '+p.a+' · '+(p.c>=0?esc(C(p.c).name):'free agent')+'</small></div><b class="ovb" style="background:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></div>';
  h+='<div class="steps"><span class="'+(n.stage==='club'?'on':'dn')+'">1 · Club fee</span><span class="'+(n.stage==='player'?'on':n.stage==='done'?'dn':'')+'">2 · Personal terms</span></div>';
  if(n.stage==='club'){const mine=squad(S.my).sort((a,b)=>b.ovr-a.ovr);h+='<p class="sm">Value '+fmtM(valueOf(p))+(p.rc?' · release clause '+fmtM(p.rc):'')+' · your budget '+fmtM(C(S.my).tb)+(n.rounds?' · <b>they want '+fmtM(n.ask)+'</b>':'')+' · patience '+pdots40(n.pat)+'</p>'+
   '<label class="fl">Fee (€M)<input id="nFee" type="number" step="0.5" min="0" value="'+n.offer.fee+'"></label><div class="frow"><label class="fl">Sell-on for them<select id="nSell">'+[0,10,15,20,25].map(v=>'<option value="'+v+'"'+(v===(n.offer.sellOn!=null?n.offer.sellOn:n.sellOn)?' selected':'')+'>'+v+'%</option>').join('')+'</select></label><label class="fl">Swap player<select id="nSwap"><option value="">None</option>'+mine.map(q=>'<option value="'+q.id+'"'+(q.id===n.offer.swap?' selected':'')+'>'+esc(q.n)+' ('+q.ovr+', '+fmtM(valueOf(q))+')</option>').join('')+'</select></label></div><button class="btn full" data-a="negclub">Submit bid</button>'}
@@ -2602,7 +2602,7 @@ function fillPlayer40(n){var p=P(n.pid),f=Object.assign({},n.offer);
  if(n.rival&&!n.renew){var rr=clubRep(n.rival.c)-clubRep(S.my);var need=n.rival.wage*(1+.08*Math.max(0,rr))*(rr<-.5?.92:1);f.wage=Math.max(f.wage,Math.ceil(need))}
  n.offer=f}
 function clubExtras40(n,sellOn,swapId){var p=P(n.pid),sw=swapId?P(swapId):null;return (sw?swapVal(sw,p.c):0)+sellOn/100*valueOf(p)*.6}
-function startNeg(pid,renew){var e=startNeg_401(pid,renew);if(e)return e;var n=S.neg;if(n&&renew){var m=rcPending40(pid);if(m&&!n.trig){n.trig={c:m.data.club,fee:m.data.fee,mid:m.id};n.demand=Math.round(Math.max(n.demand,P(pid).wg*1.3,wageFor(P(pid).ovr,C(m.data.club).lg)*1.1));n.offer.wage=Math.round(n.demand*.9);n.pat=PAT40}}return null}
+function startNeg_46(pid,renew){var e=startNeg_401(pid,renew);if(e)return e;var n=S.neg;if(n&&renew){var m=rcPending40(pid);if(m&&!n.trig){n.trig={c:m.data.club,fee:m.data.fee,mid:m.id};n.demand=Math.round(Math.max(n.demand,P(pid).wg*1.3,wageFor(P(pid).ovr,C(m.data.club).lg)*1.1));n.offer.wage=Math.round(n.demand*.9);n.pat=PAT40}}return null}
 function clubOffer(fee,sellOn,swapId){var n=S.neg,r=clubOffer_401(fee,sellOn,swapId);n=S.neg;
  if(n&&n.stage==='club'){n.offer.sellOn=sellOn;n.offer.swap=swapId||null;if(n.ask&&/counter|insulting|want/.test(r||''))n.offer.fee=Math.max(0,r1(n.ask-clubExtras40(n,sellOn,swapId)))}
  return r}
@@ -2610,7 +2610,7 @@ function playerOffer(o){var r=playerOffer_401(o),n=S.neg;if(!n)return r;
  if(n.stage==='player'&&(n.ctr||/'s agent:/.test(r||'')))fillPlayer40(n);
  if(n.trig){var m=S.inbox.find(function(x){return x.id===n.trig.mid});if(m&&!m.done){if(n.stage==='done'){m.done=1;m.res='He signed a new deal and stays';news(P(n.pid).n+' rejects '+C(n.trig.c).name+' and signs a new deal')}else if(n.stage==='dead')rcExec40(m)}}
  return r}
-function negView(){var h=negView_401(),n=S.neg;if(!n)return h;ensureRc40(n);var p=P(n.pid),v=valueOf(p);
+function negView_46(){var h=negView_401(),n=S.neg;if(!n)return h;ensureRc40(n);var p=P(n.pid),v=valueOf(p);
  var st={nFee:nice40(Math.max(.5,v*.05)),nW:nice40(Math.max(1,n.demand*.03)),nRC:nice40(Math.max(1,v*.1)),nAB:nice40(Math.max(1,n.demand*.05)),nGB:nice40(Math.max(1,n.demand*.05))};
  return h.replace(/<input id="(nFee|nW|nRC|nAB|nGB)" type="number"[^>]*>/g,function(inp,id){var s=st[id];return '<div class="stp"><button type="button" data-a="stp" data-v="'+id+'" data-s="-'+s+'" aria-label="Decrease">−</button>'+inp+'<button type="button" data-a="stp" data-v="'+id+'" data-s="'+s+'" aria-label="Increase">+</button></div>'})}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=stp]');if(!t)return;var el=document.getElementById(t.dataset.v);if(!el)return;var s=+t.dataset.s,a=Math.abs(s),v=parseFloat(el.value)||0;
@@ -2790,7 +2790,7 @@ function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var l=S.scout.l;S.s
 
 function cell(k,p){if(k==='ovr'){var kl=knowL(p);return'<td><b class="ovb'+(kl?'':' est')+'" style="background:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td>'}return cell_41(k,p)}
 function spBar40(){var sp=spS();return'<div class="spbar"><span>Scouting points</span><b>'+sp.pts+'</b><small>'+(inWindow(S.slot)?'':'next lump: '+(S.slot<52?'January':'summer')+' · ')+'+'+snetWk40(snet40().lvl)+' a week (up to '+SP40.cap+')</small></div>'}
-function vTrans(){var h=vTrans_41();return spBar40()+h}
+function vTrans(){var h=vTrans_41();return spBar40()+vTrans_46b(h)}
 function spCard40(p){if(!p||p.c===S.my||p.c<=-2)return'';var k=knowL(p);if(k>=2)return p.skY!=null&&p.c!==S.my?'<p class="sm mu">Scouted in '+p.skY+'-'+String(p.skY+1).slice(2)+'. The report stays valid until the end of the '+(p.skY+SP40.keep)+'-'+String(p.skY+SP40.keep+1).slice(2)+' season.</p>':'';
  return'<section class="card"><h3>Scouting</h3><p class="sm">'+(k===1?'Well known: his overall is public, but his attributes and exact potential need a scout report.':'Unscouted: his overall is a rough estimate'+(p.c>=0&&C(p.c).lg===C(S.my).lg?' (closer, because he plays in your league)':'')+'. Players at smaller clubs often turn out better than they look. Attributes and potential are unknown.')+'</p><div class="row"><button class="btn" data-a="scoutp" data-v="'+p.id+'">Scout ('+spCost40(p)+' pts)</button><small class="mu">You have '+spS().pts+' points</small></div></section>'}
 
@@ -2876,7 +2876,7 @@ function trainCard41(p){if(!p||p.c!==S.my||!S)return'';var s=st41(),tp=s.train.p
  h+='<div class="row"><button class="btn'+(focusOk41(p)?'':' ghost')+'" data-a="tfocus" data-v="'+p.id+'"'+(focusOk41(p)?'':' disabled')+'>Focus training ('+CP41.focus+')</button>'+(p.a>=30?'<button class="btn ghost" data-a="tvet" data-v="'+p.id+'"'+(p.vc===S.y?' disabled':'')+'>Veteran care ('+CP41.vet+')</button>':'')+'</div>';
  if(lo.length)h+='<div class="row"><select id="clq">'+lo.map(function(q){return'<option>'+q+'</option>'}).join('')+'</select><button class="btn ghost" data-a="tlearn" data-v="'+p.id+'">Learn position ('+CP41.learn+')</button></div>';
  return'<section class="card"><h3>Training</h3><p class="sm mu">Training points <b>'+tp+'</b>'+(p.vc===S.y?' · on a veteran programme':'')+'</p>'+h+'</section>'}
-function profileView(id){var h=profileView_42(id),p=P(id);if(p&&p.c===S.my){var t=trainCard41(p);var k=h.indexOf('<div class="tbl"><table class="dense"><thead><tr><th class="l">Season</th>');h=k>=0?h.slice(0,k)+t+h.slice(k):h+t}return h}
+function profileView(id){var h=profileView_42(id),p=P(id);if(p&&p.c!==S.my){var ob='<button class="btn" data-a="offer" data-v="'+id+'"';var oi=h.indexOf(ob);var pb=preButton46(p);if(pb){if(oi>=0){var ce=h.indexOf('</div>',oi)+6;h=h.slice(0,ce)+pb+h.slice(ce)}else h+=pb}}if(p&&p.c===S.my){var t=trainCard41(p);var k=h.indexOf('<div class="tbl"><table class="dense"><thead><tr><th class="l">Season</th>');h=k>=0?h.slice(0,k)+t+h.slice(k):h+t}return h}
 function vClub_44(){var h=vClub_42();if(U.club==='staff')h+=staffView41();return h}
 function slotTick_44(sl){try{spTick40(sl);stTick41(sl)}catch(e){console.error(e)}return slotTick_41(sl)}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t)return;var a=t.dataset.a,v=t.dataset.v,r=null;
@@ -2893,7 +2893,7 @@ function mrScan41(){const m=mr41(),R=S.myRes||[];const clubs=new Set((S.mgr&&S.m
   if(gf>=ga){m.cur++;if(!m.un||m.cur>m.un.n)m.un={n:m.cur,c,y:r.y}}else{m.cur=0}
   if(gf>ga){m.curW++;if(!m.win||m.curW>m.win.n)m.win={n:m.curW,c,y:r.y}}else{m.curW=0}}
  return m}
-function slotTick(sl){const r=slotTick_44(sl);try{mrScan41()}catch(e){console.error(e)}try{faMarket43(sl)}catch(e){console.error(e)}return r}
+function slotTick(sl){const r=slotTick_44(sl);try{mrScan41()}catch(e){console.error(e)}try{faMarket43(sl)}catch(e){console.error(e)}try{preRoll46(sl);preAI46(sl)}catch(e){console.error(e)}return r}
 function mrSeasons41(){const out=(S.hist||[]).map(x=>({y:x.y,c:x.club,pos:x.pos,W:x.W||0,D:x.D||0,L:x.L||0,Pts:x.Pts||0,GF:x.GF,GA:x.GA,tr:x.trophies||[],live:0}));
  try{const t=S.sea&&S.sea.lg[C(S.my).lg].tbl[S.my];if(t&&t.P>0&&!out.some(x=>x.y===S.y))out.push({y:S.y,c:S.my,pos:myPos(),W:t.W,D:t.D,L:t.L,Pts:t.Pts,GF:t.GF,GA:t.GA,tr:[],live:1})}catch(e){}
  return out}
@@ -2926,7 +2926,7 @@ function mrCard41(){const m=mrScan41(),ss=mrSeasons41();if(!ss.length)return'<se
 function vClub(){var h=vClub_44();if(U.club==='rec'){const i=h.indexOf('<section class="card"><h2>Records</h2>');if(i>=0)h=h.slice(0,i)+mrCard41()+h.slice(i);h=h.replace(/<li>Most points \(your clubs\):.*?<\/li>/,'').replace(/<li>Trophies won:.*?<\/li>/,'')}return h}
 
 /* ===== 4.1 contracts: AI clubs keep their key players; good free agents get signed ===== */
-function renewP43(p,c,over){const rk=rankIn(p,c.i);let b=rk<11?.98:rk<16?.88:.65;
+function renewP43_46(p,c,over){const rk=rankIn(p,c.i);let b=rk<11?.98:rk<16?.88:.65;
  if(p.a>=33)b*=.75;else if(p.a>=31)b*=.9;
  if(p.a<=23&&p.pot>=p.ovr+5)b=Math.max(b,.9);
  if(over)b*=rk<11?.95:.8;return b}
@@ -2934,7 +2934,7 @@ function faFits43(p,ci){const c=C(ci);if(ci===S.my||c.sq.length>=28)return false
  if(p.ovr<clubNeedsOvr(ci)+1)return false;
  const w=wageEst(p,c.lg)*1.1;return (wageBill(ci)+w)*52/1000<=wcapOf(c)*c.rev}
 function faPick43(p){const cand=S.clubs.filter(c=>faFits43(p,c.i));if(!cand.length)return null;
- const wt=cand.map(c=>Math.pow(2,clubRep(c.i)));let r=R()*wt.reduce((a,b)=>a+b,0),k=0;while(k<cand.length-1&&(r-=wt[k])>0)k++;return cand[k]}
+ const wt=cand.map(c=>Math.pow(3,clubRep(c.i)));let r=R()*wt.reduce((a,b)=>a+b,0),k=0;while(k<cand.length-1&&(r-=wt[k])>0)k++;return cand[k]}
 function faSign43(p){const c=faPick43(p);if(!c)return 0;doTransfer(p,c.i,0,true,Math.round(wageEst(p,c.lg)*(1+R()*.25)));return 1}
 function faMarket43(sl){
  if(sl<=17&&S.fa43y!==S.y){S.fa43y=S.y;/* pre-contracts: most good players leaving on a free have already agreed a move */
@@ -2943,6 +2943,67 @@ function faMarket43(sl){
  const fa=Object.values(S.P).filter(p=>p.c===-1&&p.ovr>=65&&!(S.neg&&S.neg.pid===p.id)).sort((a,b)=>b.ovr-a.ovr).slice(0,60);
  for(const p of fa){if(R()>.2)continue;
   faSign43(p)}}
+
+/* ===== 4.1 pre-contracts: from January, players in the last six months of a contract can agree a free move for the summer ===== */
+var PRE46={aiRate:.025,mineRate:.02};
+function preOpen46(){return S.slot>=52}
+function preEligible46(p){return p&&p.c>=0&&!p.loan&&p.ce<=S.y+1&&preOpen46()&&!p.pre43}
+/* January: AI clubs decide on their expiring players now, not at the end of the season */
+function preRoll46(sl){if(sl<52||S.rn46y===S.y)return;S.rn46y=S.y;try{const ex=squad(S.my).filter(p=>p&&!p.loan&&p.ce<=S.y+1&&!p.pre43);if(ex.length)msg('contract','Expiring contracts: rivals can now approach','These players are in the last six months of their contracts: '+ex.sort((a,b)=>b.ovr-a.ovr).map(p=>p.n).join(', ')+'. Other clubs can sign them on pre-contracts once the January window closes. Renew anyone you want to keep.')}catch(e){}
+ S.clubs.forEach(c=>{if(c.i===S.my)return;const over=wageBill(c.i)*52/1000>wcapOf(c)*c.rev;
+  squad(c.i).forEach(p=>{if(!p||p.loan||p.ce>S.y+1||p.pre43)return;
+   if(R()<renewP43(p,c,over)||c.sq.length<=20){p.ce=S.y+1+ri(1,4);if(!over)p.wg=Math.round(Math.max(p.wg,wageEst(p,c.lg)*(.95+R()*.2)))}else p.nr43=S.y})})}
+function preAgree46(p,to,o){p.pre43={c:to,y:S.y,wage:o.wage,years:o.years,cl:o.cl||null};
+ if(p.c===S.my)msg('contract',p.n+' agrees to leave',p.n+' has signed a pre-contract with '+C(to).name+'. He will leave on a free when his contract ends in the summer.');
+ news(p.n+' agrees to join '+C(to).name+' on a free in the summer')}
+function preAI46(sl){if(sl<52)return;
+ Object.values(S.P).forEach(p=>{if(!p||p.c<0||p.loan||p.pre43||p.ce>S.y+1||p.ovr<68)return;if(S.neg&&S.neg.pid===p.id&&S.neg.pre)return;
+  if(p.c===S.my){if(sl<62||R()>PRE46.mineRate)return;
+   const mine=clubRep(S.my),rk=rankIn(p,S.my);const cand=S.clubs.filter(c=>c.i!==S.my&&faFits43(p,c.i)&&(clubRep(c.i)>=mine-.5||rk>=11));if(!cand.length)return;
+   const c=cand.sort((a,b)=>clubRep(b.i)-clubRep(a.i))[Math.floor(R()*Math.min(3,cand.length))];preAgree46(p,c.i,{wage:Math.round(wageEst(p,c.lg)*(1+R()*.2)),years:p.a>=31?2:ri(3,4)});return}
+  if(p.nr43!==S.y||R()>PRE46.aiRate)return;
+  const from=p.c,fr=clubRep(from);const cand=S.clubs.filter(c=>c.i!==from&&faFits43(p,c.i)&&(p.ovr<76||clubRep(c.i)>=fr-(p.ovr>=82?.6:1)));if(!cand.length)return;
+  const wt=cand.map(c=>Math.pow(3,clubRep(c.i)));let r=R()*wt.reduce((a,b)=>a+b,0),k=0;while(k<cand.length-1&&(r-=wt[k])>0)k++;
+  const c=cand[k];preAgree46(p,c.i,{wage:Math.round(wageEst(p,c.lg)*(1+R()*.25)),years:p.a>=31?2:ri(3,4)})})}
+/* summer: agreed moves go through before contracts are processed */
+function preExec46(){const y=S.y;Object.values(S.P).forEach(p=>{const d=p&&p.pre43;if(!d)return;delete p.pre43;
+  if(d.y!==y||p.c===d.c||!S.clubs[d.c])return;const from=p.c;
+  if(p.loan){if(d.c===S.my)msg('contract','Pre-contract cancelled',p.n+' was out on loan and the deal fell through.');return}
+  doTransfer(p,d.c,0,true,d.wage);p.ce=y+1+d.years;p.nr43=0;
+  if(d.c===S.my){if(d.cl){p.cl=Object.assign({},d.cl);p.rc=d.cl.rc||0}p.sk=1;S.short=S.short.filter(x=>x!==p.id);
+   msg('transfer','Signed: '+p.n,p.n+' joins on a free from '+(from>=0?C(from).name:'free agency')+' on '+fmtK(d.wage)+' for '+d.years+' years.')}
+  else if(from===S.my)msg('transfer',p.n+' has left',p.n+' leaves on a free to join '+C(d.c).name+'.')})}
+function newYear(){try{preExec46()}catch(e){console.error(e)}return newYear_46()}
+function renewP43(p,c,over){if(p.nr43===S.y)return 0;return renewP43_46(p,c,over)}
+/* a sale in January voids a pre-contract */
+function doTransfer(p,to,fee,silent,wage){const d=p&&p.pre43;if(d&&to!==d.c){delete p.pre43;if(d.c===S.my)msg('contract','Pre-contract void',p.n+' moved to '+(to>=0?C(to).name:'another club')+', so his agreement with us is off.')}return doTransfer_46(p,to,fee,silent,wage)}
+/* the player's side: talks on wage and length only */
+function startPre46(pid){const p=P(pid);if(!p)return'Player not found';
+ if(S.neg&&S.neg.pid===pid&&S.neg.pre&&S.neg.stage!=='done'&&S.neg.stage!=='dead')return null;
+ if(p.pre43)return p.pre43.c===S.my?p.n+' has already agreed to join us in the summer.':p.n+' has already agreed to join '+C(p.pre43.c).name+'.';
+ if(!preEligible46(p))return'Pre-contracts open in January for players in the last six months of their contract.';
+ if(p.nr43!==S.y)return C(p.c).name+' are negotiating a new contract with '+p.n+'. He is not talking to other clubs.';
+ const w=willing(p);if(!w.ok)return w.why;
+ S.neg={pid,stage:'player',renew:false,pre:1,pat:PAT40,rounds:0,log:[],ask:0,fee:0,sellOn:0,swap:null,
+  demand:Math.round(wageFor(p.ovr,C(S.my).lg)*(w.prem||1)*(p.a>=30?1.1:1)*1.08),years:p.a>=31?2:4};
+ S.neg.offer={fee:0,wage:Math.round(S.neg.demand*.85),years:S.neg.years,rc:0,appB:0,goalB:0};
+ S.neg.log.push(p.n+' is out of contract in the summer. Agree terms now and he joins you on a free.');return null}
+function completeDeal(o){const n=S.neg;if(!n||!n.pre)return completeDeal_46(o);const p=P(n.pid);n.stage='done';
+ preAgree46(p,S.my,{wage:o.wage,years:o.years,cl:{rc:o.rc||0,appB:o.appB,goalB:o.goalB}});
+ msg('transfer','Pre-contract: '+p.n,p.n+' will join on a free from '+C(p.c).name+' in the summer, on '+fmtK(o.wage)+' for '+o.years+' years.');
+ return say('Agreed! '+p.n+' joins on a free in the summer.')}
+function startNeg(pid,renew){const p=P(pid);if(renew&&p&&p.pre43&&p.pre43.c!==S.my)return p.n+' has already agreed to join '+C(p.pre43.c).name+' in the summer.';
+ if(!renew&&p&&p.pre43)return p.pre43.c===S.my?p.n+' has already agreed to join us in the summer.':p.n+' has agreed to join '+C(p.pre43.c).name+' in the summer. '+C(p.c).name+' will not sell.';
+ return startNeg_46(pid,renew)}
+function negView(){let h=negView_46();const n=S.neg;if(n&&n.pre){const p=P(n.pid);h=h.replace('</small>',' · pre-contract</small>');
+  h=h.replace(/<div class="steps">[\s\S]*?<\/div>/,'<div class="steps"><span class="'+(n.stage==='done'?'dn':'on')+'">Pre-contract · personal terms</span></div>'+(n.stage!=='done'&&n.stage!=='dead'?'<p class="sm mu" style="margin:6px 0">No fee: he joins on a free when his contract at '+esc(C(p.c).name)+' ends in the summer. His wage starts then.</p>':''))}return h}
+function vTrans_46b(h){if(S.neg&&S.neg.pre)h=h.replace('data-a="offer" data-v="'+S.neg.pid+'">Resume','data-a="precon" data-v="'+S.neg.pid+'">Resume');return h}
+MARKERS.push({id:'pre',cls:'pre',txt:'✍',test:function(p){return!!p.pre43},lab:function(p){return'Agreed to join '+C(p.pre43.c).name+' on a free in the summer'}});
+function preButton46(p){if(!p||p.c===S.my||p.c<0)return'';
+ if(p.pre43)return'<p class="sm mu" style="margin:6px 0">'+(p.pre43.c===S.my?'Agreed to join us on a free in the summer.':'Agreed to join '+esc(C(p.pre43.c).name)+' on a free in the summer.')+'</p>';
+ if(!preEligible46(p))return'';
+ return'<div class="row"><button class="btn ghost" data-a="precon" data-v="'+p.id+'">Pre-contract (free in summer)</button></div>'}
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a="precon"]');if(!t)return;var e=startPre46(+t.dataset.v);if(e)toast(e);else{U.ov={t:'neg'};renderOv()}});
 
 boot40();
 </script>
