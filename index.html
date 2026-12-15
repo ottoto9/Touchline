@@ -137,7 +137,7 @@ tr.me{background:var(--ac)!important;color:var(--ac-ink)}tr.me td,tr.me .stk{bac
 tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-shadow:inset 4px 0 #1F5FAF}tr.pz td:first-child{box-shadow:inset 4px 0 #1E7A43}tr.po td:first-child{box-shadow:inset 4px 0 #B07800}tr.rz td:first-child{box-shadow:inset 4px 0 #B3261E}
 .pb{border-radius:0}.pb-GK{background:#E8B931}.pb-DF{background:#6FA8E8}.pb-MF{background:#5CC28A}.pb-FW{background:#EE7D6E}
 .ovb{border-radius:0;color:#fff}.tag,.mk{border-radius:0}.mk{background:#3A342D;color:#F1EDE4}
-.nm.mk-gold,td.mk-gold .nm{color:#8F5F00;text-shadow:none;font-weight:800}.nm.mk-silver,td.mk-silver .nm{color:#5E636B;text-shadow:none;font-weight:800}td.mk-gold{box-shadow:inset 4px 0 0 #B88A1E}td.mk-silver{box-shadow:inset 4px 0 0 #8E959E}
+.nm.mk-gold,td.mk-gold .nm{color:#8F5F00;text-shadow:none;font-weight:800}.nm.mk-silver,td.mk-silver .nm{color:#5E636B;text-shadow:none;font-weight:800}td.mk-gold{box-shadow:inset 4px 0 0 #B88A1E}.stk{overflow:hidden}td.stk:has(.tag) .nm{max-width:84px}td.mk-silver{box-shadow:inset 4px 0 0 #8E959E}
 .mk-pg{color:#8F5F00}.mk-ps{color:#5E636B}.mk-pb{color:#8A4B1C}
 .bt{border:1px solid var(--ln2);border-radius:0;background:var(--pn)}.bt:after{border-top:1px solid var(--ln2)}.bh{font-weight:800;letter-spacing:.1em;opacity:1;color:var(--ac)}.br.me{box-shadow:inset 4px 0 0 var(--ac)}
 .tstr b{font:400 26px var(--hd);color:var(--ac)}
@@ -1171,7 +1171,7 @@ function newWorld(myClub,mgr){
    p.wg=(rwg?Math.max(1,Math.round(+rwg)):Math.max(1,Math.round(wageEst(p,c.lg,p.val)*(.9+R()*.2))));if(rwg)p.rw=1;
    S.P[p.id]=p;cl.sq.push(p.id)})});
  Object.values(S.P).forEach(p=>{if(C(p.c).lg===0)p.rc=Math.round(p.val*ri(3,6)*10)/10;else if(R()<.15)p.rc=Math.round(p.val*ri(2,4)*10)/10;});
- S.clubs.forEach(c=>setBudgets(c.i,true));finInit();optS();eqTick40();lwsInit40();
+ S.clubs.forEach(c=>setBudgets(c.i,true));finInit();optS();eqTick40();lwsInit40();potFix40();
  newSeason(true);
  S.tac.xi=autoXI(S.my,S.tac.form);
  msg('board','Welcome to '+C(S.my).name,'The board welcomes you as manager. '+objText()+' Your transfer budget is '+fmtM(C(S.my).tb)+'. Use the budget slider on the Transfers screen to move money between transfers and wages.');
@@ -1504,7 +1504,7 @@ function newYear(){loansSeasonEnd();const y=S.y;
    if(f){doTransfer(f,c.i,0,true)}else{const pos=pick(POS);const o=Math.round(need-8+R()*6);const p=mkPlayer({n:youthName(),nat:'',a:ri(17,20),pos,ovr:o,pot:Math.max(clamp(o+ri(4,18),o,92),potRoll(o,c.pres)),st:genStats(pos,o),c:c.i,ce:y+4,wg:Math.round(wageEst({ovr:o,a:18,pot:o+8},c.lg)),yth:1});S.P[p.id]=p;c.sq.push(p.id)}}});
  try{proRel40()}catch(e){console.error(e)}
  finNewYear();
- S.y++;S.slot=0;try{trimSave40()}catch(e){}addMissingClubs();try{eqTick40();lwsInit40()}catch(e){console.error(e)}newSeason(false);S.board.warned=0;
+ S.y++;S.slot=0;try{trimSave40()}catch(e){}addMissingClubs();try{eqTick40();lwsInit40();potFix40()}catch(e){console.error(e)}newSeason(false);S.board.warned=0;
  Object.values(S.P).forEach(p=>p.val=valueOf(p));
  S.tac.xi=autoXI(S.my,S.tac.form);
  msg('board','New season '+S.y+'-'+String(S.y+1).slice(2),objText()+' Transfer budget: '+fmtM(C(S.my).tb)+'. The summer window is open.');
@@ -2487,7 +2487,7 @@ function exportCode40(){saveNow40();var j=SAVEJ;return GZ?gz(j).then(function(b)
 function importCode40(code){code=String(code||'').replace(/\s+/g,'');var m=/^TL4([ZJ]):([A-Za-z0-9+/=]+)$/.exec(code);if(!m)return Promise.reject(new Error('That is not a Touchline save code. Codes start with TL4.'));
  var p;try{var buf=unb64(m[2]);p=m[1]==='Z'?(GZ?gunz(buf).catch(function(){throw new Error('The code is damaged or incomplete.')}):Promise.reject(new Error('This browser cannot unpack compressed codes. Update iOS/Safari and try again.'))):Promise.resolve(new TextDecoder().decode(buf))}catch(e){return Promise.reject(new Error('The code is damaged or incomplete.'))}
  return p.then(function(j){var s;try{s=JSON.parse(j)}catch(e){throw new Error('The code is damaged or incomplete.')}if(!s||s.v!==VER||!s.clubs||!s.P)throw new Error('This code is not a Touchline career save.');
-  var keep=SAVEJ;SAVEJ=j;var sv=load();if(!sv){SAVEJ=keep;throw new Error('The save could not be loaded.')}S=sv;cupLink40(S.sea);saveNow40();return S})}
+  var keep=SAVEJ;SAVEJ=j;var sv=load();if(!sv){SAVEJ=keep;throw new Error('The save could not be loaded.')}S=sv;cupLink40(S.sea);try{potFix40()}catch(e){}saveNow40();return S})}
 function saveCard40(){var i=SAVEINFO;return '<section class="card"><h2>Save</h2><p class="sm mu">Your career saves on this device automatically after every Continue'+(i.store==='idb'?' (browser database'+(i.kb?', '+(i.kb>=1024?(i.kb/1024).toFixed(1)+' MB':i.kb+' KB')+(i.raw&&i.raw!==i.kb?' compressed':''):'')+')':i.store==='ls'?' (local storage)':'')+'.</p><button class="btn ghost full" data-a="savenow">Save now</button>'
  +'<h3 style="margin-top:14px">Back up or move your career</h3><p class="sm mu">iPhone and iPad Safari can delete a website\'s data after about a week without a visit. Export a save code now and then, keep it in Notes or Files, and import it here or on another device.</p>'
  +'<button class="btn ghost full" data-a="sxout">Export save code</button><button class="btn ghost full" data-a="sxin">Import save code</button></section>'}
@@ -2533,7 +2533,7 @@ function boot40(){var ls=null;try{ls=localStorage.getItem(SAVEKEY)}catch(e){}
    // move the 3.x save out of localStorage: write it to IndexedDB, read it back, and only then remove the old copy
    packSave(ls).then(function(rec){return idbDo('readwrite',function(st){return st.put(rec,'main')})}).then(function(){return idbDo('readonly',function(st){return st.get('main')})}).then(unpackSave)
     .then(function(back){if(back===ls){try{localStorage.removeItem(SAVEKEY)}catch(e){}SAVEINFO.store='idb'}}).catch(function(e){console.error('save move failed',e)})}
-  var sv=load();if(sv){S=sv;cupLink40(S.sea);try{lwsInit40()}catch(e){}U.tab='hub'}render()})}
+  var sv=load();if(sv){S=sv;cupLink40(S.sea);try{lwsInit40();potFix40()}catch(e){}U.tab='hub'}render()})}
 
 
 /* ===== Touchline 3.5 tail ===== */
@@ -2558,6 +2558,9 @@ function progTheme(t){var H=TT.helpers,PAPER='#F1EDE4',INK='#161412';
  var hsl=H.rgb2hsl(H.hex2rgb(ac)),g=0;while(H.contrast(H.hsl2hex(hsl),PAPER)<4.6&&g++<50)hsl[2]=Math.max(0,hsl[2]-.02);ac=H.hsl2hex(hsl);
  return '--ac:'+ac+';--ac-ink:#ffffff;--tint:'+hb+';--tint2:'+st+';--hdink:'+hk+';--cc:'+ac;}
 function applyTheme(){var t=TT.CLUBS[S.my];document.documentElement.setAttribute('style',progTheme(t));var m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(document.documentElement).getPropertyValue('--tint').trim()||'#161412'}
+/* ---------- 4.0.1: potential follows age (the source data gave many veterans potential above their rating) ---------- */
+function potCap40(a){return a>=30?0:a===29?1:a>=27?3:99}
+function potFix40(){if(!S||!S.P)return;Object.values(S.P).forEach(function(p){var c=potCap40(p.a);if(p.pot>p.ovr+c)p.pot=p.ovr+c;if(p.pot<p.ovr)p.pot=p.ovr})}
 boot40();
 </script>
 </body></html>
