@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.4.1
 
 ### Match screen
 - **Swipeable panels:** during a match the screen fits on one page. Swipe left and right (or tap the tabs) between Stats, Feed and Team while it's running. At half-time the panels are Team, Tactics, Stats and Feed.
