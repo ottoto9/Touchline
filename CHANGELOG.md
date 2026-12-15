@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.5
 
 ### Club Ops
 - New **Club Ops** tab in the bottom bar. It brings together everything you invest in off the pitch: Coaching, Training and Scouting.
