@@ -2,12 +2,25 @@
 
 ## Unreleased
 
-### Scouting
-- **Scour for talent** replaces the league sweep. You send your scout to a country instead of a league, and he covers its top two divisions: England, Spain, Germany, Italy and France report five top-flight players and three from the second tier. Portugal, the Netherlands, Belgium and the USA have one division, so they report six players. It costs 10 points, the same as a sweep.
-- Scour for talent only finds players you have no reports on. The old league sweep mostly turned up famous players you already had light reports on, so nothing new appeared.
-- Using Scour for talent on the same country again finds different players.
-- The scout report lists the players with their light-report ratings and marks second-division players with (D2). Tap a player to open his profile, or Open shortlist to see them all.
-- The report no longer reveals exact potential.
+### Scour for talent
+- **Scour for talent** replaces the league sweep. You send your chief scout to a country, and he covers its top two divisions (about two-thirds of the finds come from the top flight). He files light reports on players you have no reports on.
+- Pick what he looks for:
+  - **Pure Prospects (15–19):** 12 players for 10 points. A mix of the country's best teenagers and plenty who will not make it: more busts than gems. The scout's read on a teenager's potential leans optimistic, especially for the weaker ones.
+  - **Wunderkids (U23):** 6 high-potential players who are already decent (overall 68+), for 12 points. A higher floor, but fewer of them.
+  - **Late Bloomers (U28):** 10 players aged 22–27 who have not peaked, for 10 points. Leans toward late developers, but not only them.
+  - **Proven Talent (24–31):** 10 players at or near their peak, for 10 points. Better than most of your squad but not better than your best player.
+- Reports list the players and link to the new **Discoveries** list.
+
+### Discoveries
+- Club Ops › Scouting has a **Discoveries** list of every player your scouts have reported on. Filter it by Scour for talent type and by position, and sort it by potential, overall, age or newest.
+- Each row shows the player's report level and value, with a button to upgrade the report.
+
+### More scouting fog
+- **Unscouted players:** overall shows as a 10-point range. Value and potential are unknown.
+- **Light report:** overall within a 4-point range, the scout's read on potential, value ±25%.
+- **Half report:** exact overall, value ±10%. **Full report:** everything exact.
+- **Famous players:** now come with a free light report. You no longer see their exact overall and value without scouting them.
+- Light reports come only from Scour for talent. On a profile you can buy a half report (6 points) or a full report (8). If you already have a light report, they cost 2 and 4. Scouting in your own league is still cheaper.
 
 ## 4.5
 

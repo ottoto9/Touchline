@@ -180,6 +180,7 @@ tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-s
 .opc55{cursor:pointer}.oh55{display:flex;justify-content:space-between;align-items:baseline}.oh55 b{font-size:18px}.lv55{font-size:22px;font-weight:800}.lv55 small{font-size:12px;opacity:.6}.on55{font-weight:600;margin:2px 0 6px}.pips55{display:flex;gap:4px;margin-bottom:6px}.pips55 i{flex:1;height:6px;border-radius:3px;background:var(--ln)}.pips55 i.on{background:var(--ac)}.of55{display:flex;justify-content:space-between;align-items:center;font-size:13px}
 .nd55 h2{display:flex;align-items:center;gap:8px}.cnt55{background:var(--lose);color:#fff;border-radius:10px;font-size:12px;padding:1px 7px}.ni55{display:flex;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--ln);cursor:pointer}.ni55>div{flex:1;min-width:0}.ni55 b{display:block}.ni55 small{display:block;opacity:.75;font-size:12px;line-height:1.3}.ni55 .ic{font-size:18px;width:24px;text-align:center}
 .spbar .lk{margin-left:auto}
+.ph55{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.ph55 button{border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:8px;text-align:left;min-height:48px}.ph55 button.on{background:var(--ink);color:var(--bg)}.ph55 b{display:block;font-size:14px}.ph55 small{font-size:11px;opacity:.75}.dsub55{display:block;font-size:11px;opacity:.75}#disc55 td{padding-left:3px;padding-right:3px}#disc55 .btn.sm{padding:4px 7px;font-size:11px;line-height:1.15;min-height:0}#disc55 td.l{white-space:normal}
 .sw55{display:flex;flex-direction:column;align-items:flex-start;text-align:left}.sw55 small{font-size:11px;opacity:.7;font-weight:400;text-transform:none;letter-spacing:0}
 </style></head><body>
 <div id="app"><header id="hd"></header><main id="main"></main><div id="cont"></div><nav id="tabs"></nav></div><div id="ov"></div><div id="toast" role="status"></div>
@@ -1643,7 +1644,7 @@ function vTrans0(){let h=budgetPanel()+'<div class="seg">'+[['search','Search'],
  return h}
 const TCOLS=[['pos','Pos',p=>POS.indexOf(p.pos)],['n','Name',p=>p.n],['club','Club',p=>p.c>=0?C(p.c).short:'~'],['a','Age',p=>p.a],['ovr','OVR',p=>ovrV(p)],['pot','POT',p=>visPot(p)],['val','Value',p=>valueOf(p)]];
 function playerTable(rows,sk){const st=U[sk];sortRows(rows,TCOLS,st);const n=rows.length;rows=rows.slice(0,80);
- return '<section class="card np"><div class="tbl"><table class="dense"><thead><tr>'+TCOLS.map(c=>'<th data-a="'+sk+'" data-v="'+c[0]+'" class="'+(c[0]==='n'?'l stk':c[0]==='club'?'l':'')+(st.k===c[0]?' sorted':'')+'">'+c[1]+(st.k===c[0]?(st.d<0?'▼':'▲'):'')+'</th>').join('')+'</tr></thead><tbody>'+rows.map(p=>'<tr data-a="profile" data-v="'+p.id+'">'+TCOLS.map(c=>cell(c[0],p)).join('')+'</tr>').join('')+'</tbody></table></div><p class="sm mu pad">'+n+' players'+(n>80?' (showing 80; narrow the filters)':'')+'. ~ = rough estimate. Scout a player for his exact overall, attributes and potential.</p></section>'}
+ return '<section class="card np"><div class="tbl"><table class="dense"><thead><tr>'+TCOLS.map(c=>'<th data-a="'+sk+'" data-v="'+c[0]+'" class="'+(c[0]==='n'?'l stk':c[0]==='club'?'l':'')+(st.k===c[0]?' sorted':'')+'">'+c[1]+(st.k===c[0]?(st.d<0?'▼':'▲'):'')+'</th>').join('')+'</tr></thead><tbody>'+rows.map(p=>'<tr data-a="profile" data-v="'+p.id+'">'+TCOLS.map(c=>cell(c[0],p)).join('')+'</tr>').join('')+'</tbody></table></div><p class="sm mu pad">'+n+' players'+(n>80?' (showing 80; narrow the filters)':'')+'. Overall ranges are estimates: wide for unscouted players, narrow with a light report. Scout a player for his exact overall, value, attributes and potential.</p></section>'}
 /* ---------- negotiation ---------- */
 function negView0(){const n=S.neg;if(!n)return'';const p=P(n.pid);let h='<div class="neg"><div class="jr">'+posB(p.pos)+'<div><b>'+esc(p.n)+'</b><small>'+ovrTxt(p)+' OVR · '+potTxt(p)+' POT · age '+p.a+' · '+(p.c>=0?esc(C(p.c).name):'free agent')+'</small></div><b class="ovb" style="background:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></div>';
  h+='<div class="steps"><span class="'+(n.stage==='club'?'on':'dn')+'">1 · Club fee</span><span class="'+(n.stage==='player'?'on':n.stage==='done'?'dn':'')+'">2 · Personal terms</span></div>';
@@ -2792,12 +2793,12 @@ function spTick40(sl){var sp=spS();spExpire40(sl);spGrant40(sl);if(sl%2===0&&sp.
 function fame40(p){var r=p.c>=0?clubRep(p.c):2.5;return p.ovr+(r-4)*1.5}
 function famous40(p){return fame40(p)>=82||(p.a<=21&&p.ovr>=75&&p.pot>=87)}
 function knowL(p){if(!p||!S)return 2;if(p.c===S.my||p.c<=-2)return 2;if(p.loan&&(p.loan.f===S.my||p.loan.t===S.my))return 2;
- if(p.sk&&p.skY==null)p.skY=S.y;if(p.skY!=null&&S.y-p.skY<=SP40.keep){var L=p.skL||3;if(L>=3)return 2;if(L===2)return 1}return famous40(p)?1:0}
+ if(p.sk&&p.skY==null)p.skY=S.y;if(p.skY!=null&&S.y-p.skY<=SP40.keep){var L=p.skL||3;if(L>=3)return 2;if(L===2)return 1}return 0}
 var _ca40={k:null,m:{}};function clubAvg40(ci){var k=S.y*1000+(S.slot>>3);if(_ca40.k!==k){_ca40={k:k,m:{}}}var v=_ca40.m[ci];if(v==null){var o=S.clubs[ci].sq.map(function(id){return S.P[id]}).filter(function(q){return q&&!famous40(q)}).map(function(q){return q.ovr});v=_ca40.m[ci]=o.reduce(function(a,b){return a+b},0)/Math.max(1,o.length)}return v}
 function ovrEst40_old49(p){var r=ovrRaw40(p),m=p.c>=0?clubAvg40(p.c):r;return clamp(Math.round(r-.22*(r-m)),40,99)}
 function ovrRaw40_old49(p){var h=Math.imul((p.id|0)+1,2654435761)^Math.imul(S.y,40503);h=(h^(h>>>15))>>>0;var amp=p.c>=0&&C(p.c).lg===C(S.my).lg?5:9,o=Math.round(((h%9973)/9973-.5)*amp);return clamp(p.ovr+o,40,99)}
 function ovrV(p){return knowL(p)>=1?p.ovr:ovrEst40(p)}
-function ovrTxt(p){return knowL(p)>=1?String(p.ovr):'~'+ovrEst40(p)}
+function ovrTxt(p){if(knowL(p)>=1)return String(p.ovr);var c=ovrEst40(p),w=scD48(p)===1?2:5;return clamp(c-w,40,99)+'-'+clamp(c+w,40,99)}
 function potTxt_old49(p){var k=knowL(p);if(k===2)return String(p.pot);if(k===1){var lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}return'?'}
 function visPot_old49(p){var k=knowL(p);if(k===2)return p.pot;if(k===1)return Math.max(p.ovr,p.pot-3-(p.id%3));return 0}
 function potCol_old49(p){var k=knowL(p);if(k===0)return'var(--mu)';return ovCol(visPot(p))}
@@ -3055,16 +3056,16 @@ function negView_49(){var h=negView_48(),n=S.neg;if(!n||!n.renew)return h;var p=
  return bits.length?h.replace(/(<div class="steps">)/,'<p class="sm mu" style="margin:6px 0">'+bits.map(esc).join(' · ')+'</p>$1'):h}
 
 /* ===== 4.1 scouting depth: light / half / full reports, value ranges, and an asking-price edge for full reports ===== */
-var SC49={cost:{1:4,2:5,3:8},own:.75,famFull:6,range:{0:.35,1:.2,2:.1},ask:{0:1.10,1:1.06,2:1.03,3:.95},famAsk:1.03,name:{1:'Light',2:'Half',3:'Full'}};
-function scD48(p){if(!p||!S)return 3;if(knowL(p)>=2)return 3;if(p.skY!=null&&S.y-p.skY<=SP40.keep&&p.skL)return p.skL;return 0}
-function valKnown49(p){return!p||p.c===S.my||p.c<-1||scD48(p)>=3||famous40(p)}
-function scCostAt49(p,l){if(l<=0)return 0;var own=p.c===-1||(p.c>=0&&C(p.c).lg===C(S.my).lg);var c=famous40(p)?(l>=3?SC49.famFull:0):SC49.cost[l];return Math.max(1,Math.round(c*(own?SC49.own:1)))}
-function scCost49(p,l){var cur=famous40(p)?0:scD48(p);if(cur>=l)return 0;return Math.max(1,scCostAt49(p,l)-scCostAt49(p,cur))}
+var SC49={cost:{1:4,2:6,3:8},own:.75,famFull:6,range:{0:.35,1:.25,2:.1},ask:{0:1.10,1:1.06,2:1.03,3:.95},famAsk:1.03,name:{1:'Light',2:'Half',3:'Full'}};
+function scD48(p){if(!p||!S)return 3;if(knowL(p)>=2)return 3;if(p.skY!=null&&S.y-p.skY<=SP40.keep&&p.skL)return p.skL;return famous40(p)?1:0}
+function valKnown49(p){return!p||p.c===S.my||p.c<-1||scD48(p)>=3}
+function scCostAt49(p,l){if(l<=0)return 0;var own=p.c===-1||(p.c>=0&&C(p.c).lg===C(S.my).lg);var c=SC49.cost[l];return Math.max(1,Math.round(c*(own?SC49.own:1)))}
+function scCost49(p,l){var cur=scD48(p);if(cur>=l)return 0;return Math.max(1,scCostAt49(p,l)-scCostAt49(p,cur))}
 function spCost40(p){return scCost49(p,3)}
 function scBias49(p){var h=Math.imul((p.id|0)+7,2246822519)^Math.imul(S.y,3266489917);h=(h^(h>>>13))>>>0;return(h%10007)/10007-.5}
 function valMid49(p,v){var d=scD48(p),w=SC49.range[d]||0;return v*(1+scBias49(p)*w)}
 function rangeTxt49(p,v){if(valKnown49(p))return fmtM(v);var d=scD48(p),w=SC49.range[d],c=valMid49(p,v);return fmtM(Math.max(.1,c*(1-w)))+'–'+fmtM(c*(1+w))}
-function valTxt49(p){return rangeTxt49(p,valueOf(p))}
+function valTxt49(p){if(!valKnown49(p)&&scD48(p)<1)return'?';return rangeTxt49(p,valueOf(p))}
 function valSort49(p){var v=valueOf(p);return valKnown49(p)?v:valMid49(p,v)}
 function askM49(p){var d=scD48(p);if(d>=3)return SC49.ask[3];if(famous40(p))return Math.min(SC49.famAsk,SC49.ask[d]);return SC49.ask[d]}
 XSORT.ask=function(p){if(p.c<0)return 0;var a=askingPrice(p);return valKnown49(p)?a:valMid49(p,a)};
@@ -3074,11 +3075,11 @@ function cell(k,p){if(k==='val'&&p&&p.c!==S.my)return'<td>'+(valKnown49(p)?fmtM(
 function scoutMarkL49(p,l){var cur=scD48(p);l=Math.max(cur,l);p.skY=S.y;p.skL=l;if(l>=3)p.sk=1}
 function ovrRaw40(p){var h=Math.imul((p.id|0)+1,2654435761)^Math.imul(S.y,40503);h=(h^(h>>>15))>>>0;var d=scD48(p),amp=d===1?3:p.c>=0&&C(p.c).lg===C(S.my).lg?5:9,o=Math.round(((h%9973)/9973-.5)*amp);return clamp(p.ovr+o,40,99)}
 function ovrEst40(p){var r=ovrRaw40(p);if(scD48(p)===1)return r;var m=p.c>=0?clubAvg40(p.c):r;return clamp(Math.round(r-.22*(r-m)),40,99)}
-function potTxt(p){var k=knowL(p);if(k===2)return String(p.pot);if(k===1){var lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}if(scD48(p)===1){var l2=Math.max(40,p.pot-5-(p.id%5)),h2=Math.min(99,l2+10);return l2+'-'+h2}return'?'}
-function visPot(p){var k=knowL(p);if(k===2)return p.pot;if(k===1)return Math.max(p.ovr,p.pot-3-(p.id%3));if(scD48(p)===1)return Math.max(40,p.pot-5-(p.id%5));return 0}
+function potTxt(p){var k=knowL(p);if(k===2)return String(p.pot);if(k===1){var lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}if(scD48(p)===1){var c2=p.pot+hype55(p),l2=clamp(c2-5,40,94),h2=Math.min(99,l2+10);return l2+'-'+h2}return'?'}
+function visPot(p){var k=knowL(p);if(k===2)return p.pot;if(k===1)return Math.max(p.ovr,p.pot-3-(p.id%3));if(scD48(p)===1)return clamp(p.pot+hype55(p)-5,40,94);return 0}
 function potCol(p){if(knowL(p)===0&&scD48(p)<1)return'var(--mu)';return ovCol(visPot(p))}
 function scoutPlayer40(id,lvl){var p=P(id),sp=spS();lvl=lvl||3;if(!p)return'Player not found';
- if(famous40(p)&&lvl<3)lvl=3;var cur=scD48(p);if(cur>=lvl)return'Already scouted to that level';
+ var cur=scD48(p);if(cur>=lvl)return'Already scouted to that level';
  var c=scCost49(p,lvl);if(sp.pts<c)return'Not enough scouting points ('+c+' needed, you have '+sp.pts+'). More arrive every week.';
  sp.pts-=c;var g=spLog40();g.spent+=c;g.rep++;scoutMarkL49(p,lvl);if(!S.short.includes(p.id))S.short.push(p.id);save();
  if(lvl>=3)return'Full report on '+p.n+': OVR '+p.ovr+', potential '+p.pot+', value '+fmtM(valueOf(p))+(p.c>=0?', asking price '+fmtM(askingPrice(p)*SC49.ask[3]):'');
@@ -3093,18 +3094,18 @@ function spCard40(p){if(!p||p.c===S.my||p.c<=-2)return'';var d=scD48(p),fam=famo
  var st=d>=3?'Full report':d===2?'Half report':d===1?'Light report':fam?'Well known':'Unscouted';
  var know=d>=3?'You know everything: exact attributes, potential and value.'+(p.c>=0?' Clubs ask about '+Math.round((1-SC49.ask[3])*100)+'% less.':''):
   d===2?'Exact overall, potential within a few points, rough attributes and a value range of ±'+Math.round(SC49.range[2]*100)+'%.':
-  d===1?'Overall within a couple of points, a wide potential range and a value range of ±'+Math.round(SC49.range[1]*100)+'%.':
-  fam?'His overall and value are public. Attributes and exact potential need a full report.':'Overall is a rough estimate'+(p.c>=0&&C(p.c).lg===C(S.my).lg?' (closer, because he plays in your league)':'')+'. Potential and attributes are unknown, and his value is a ballpark (±'+Math.round(SC49.range[0]*100)+'%).';
+  d===1?(fam&&!p.skL?'A well-known name, so you have a light report for free. ':'')+'Overall within a few points, the scout\'s read on potential (a wide range, and young players can disappoint) and a value range of ±'+Math.round(SC49.range[1]*100)+'%.':
+  fam?'His overall and value are public. Attributes and exact potential need a full report.':'Overall is a rough 10-point band'+(p.c>=0&&C(p.c).lg===C(S.my).lg?' (a little closer, because he plays in your league)':'')+'. Potential, attributes and value are unknown.';
  var exp=(d>=1&&p.skY!=null)?' Report valid until the end of '+(p.skY+SP40.keep)+'-'+String(p.skY+SP40.keep+1).slice(2)+'.':'';
- var lv=fam?[3]:[1,2,3],btn=lv.filter(function(l){return l>d}).map(function(l){var c=scCost49(p,l);return'<button class="btn'+(l===3?'':' ghost')+'" data-a="scoutl" data-v="'+p.id+'" data-l="'+l+'">'+SC49.name[l]+' ('+c+(c===1?' pt':' pts')+')</button>'}).join('');
- return'<section class="card"><h3>Scouting · '+st+'</h3><p class="sm">'+know+exp+'</p>'+(btn?'<div class="row col">'+btn+'</div><p class="sm mu">You have '+spS().pts+' points. Light, half and full reports cost about 4, 5 and 8 points (less in your own league); upgrading pays the difference.</p>':'')+'</section>'}
+ var lv=[2,3],btn=lv.filter(function(l){return l>d}).map(function(l){var c=scCost49(p,l);return'<button class="btn'+(l===3?'':' ghost')+'" data-a="scoutl" data-v="'+p.id+'" data-l="'+l+'">'+SC49.name[l]+' ('+c+(c===1?' pt':' pts')+')</button>'}).join('');
+ return'<section class="card"><h3>Scouting · '+st+'</h3><p class="sm">'+know+exp+'</p>'+(btn?'<div class="row col">'+btn+'</div><p class="sm mu">You have '+spS().pts+' points. Half and full reports cost about 6 and 8 points, or 2 and 4 if you already have a light report (less in your own league). Light reports come from Scour for talent in Club Ops › Scouting.</p>':'')+'</section>'}
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a="scoutl"]');if(!t)return;var r=scoutPlayer40(+t.dataset.v,+t.dataset.l);toast(r);if(U.ov)renderOv();else render()});
 /* negotiation: asking price depends on what you know */
 function startNeg_50(pid,renew){var p=P(pid),fresh=!(S.neg&&S.neg.pid===pid&&!S.neg.renew&&S.neg.stage!=='done'&&S.neg.stage!=='dead');var e=startNeg_49(pid,renew);if(e)return e;var n=S.neg;
  if(fresh&&n&&!n.renew&&!n.pre&&p&&p.c>=0&&n.ask&&!n.skm){n.skm=askM49(p);n.ask=r1(n.ask*n.skm);n.offer.fee=Math.round(n.ask*.8*10)/10;
   var d=scD48(p);n.log.push(d>=3?'Your full scout report gives you an edge: '+C(p.c).short+' ask about '+Math.round((1-n.skm)*100)+'% less than they would otherwise.':'Without a full scout report, '+C(p.c).short+' are asking about '+Math.round((n.skm-SC49.ask[3])*100)+'% more than they would from a buyer who knows the player.')}
  return null}
-function negView_50(){var h=negView_49(),n=S.neg;if(n&&n.stage==='club'){var p=P(n.pid);if(p&&!valKnown49(p))h=h.replace('Value '+fmtM(valueOf(p)),'Value about '+valTxt49(p))}return h}
+function negView_50(){var h=negView_49(),n=S.neg;if(n&&n.stage==='club'){var p=P(n.pid);if(p&&!valKnown49(p))h=h.replace('Value '+fmtM(valueOf(p)),valTxt49(p)==='?'?'Value unknown':'Value about '+valTxt49(p))}return h}
 
 /* ===== 4.3 transfer windows: day by day, several talks at once, replies take time ===== */
 var TW50={reply:[1,2],flurry:6,keep:3};
@@ -3400,14 +3401,13 @@ document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.targe
  else if(a==='soff53x'){U.soff=null;renderOv()}});
 
 /* ---------- 4.5 Club Ops + mail on Home ---------- */
-function sweep55(){return'<section class="card"><h2>Scour for talent</h2><p class="sm mu">Send your chief scout to a country for two weeks ('+SP40.sweep+' points). He covers its top two divisions and files light reports on the best young players (under 25) you have no reports on: five from the top flight and three from the second tier, or six where there is one division. To scout one player, open his profile and tap Scout.</p>'+(S.scout?'<p>Scout is in '+CTY55[cty55(S.scout)].n+', reporting around '+fmtDate(S.scout.done)+'.</p>':'<div class="row col">'+CTY55.map(function(c,i){return'<button class="btn ghost sw55" data-a="sendscout" data-v="'+i+'">Scour '+c.n+'<small>'+c.l.map(function(l){return LGN[l]}).join(' + ')+'</small></button>'}).join('')+'</div>')+'</section>'}
 var OPS55=[['ov','All'],['coach','Coaching'],['train','Training'],['scout','Scouting']];
 function opsCard55(k,ti,lvl,nm,pts,ptl,txt){return'<section class="card opc55" data-a="ops55" data-v="'+k+'"><div class="oh55"><b>'+ti+'</b><span class="lv55">'+lvl+'<small>/5</small></span></div><div class="on55">'+esc(nm)+'</div><div class="pips55">'+[1,2,3,4,5].map(function(i){return'<i class="'+(i<=lvl?'on':'')+'"></i>'}).join('')+'</div><p class="sm mu">'+txt+'</p><div class="of55"><span>'+ptl+' <b>'+pts+'</b></span><span class="lk">Manage ›</span></div></section>'}
 function vOps(){var v=U.ops||'ov',s=st41(),n=snet40(),up=upk41(),sp=spS();
  var h='<div class="seg">'+OPS55.map(function(x){return'<button data-a="ops55" data-v="'+x[0]+'" class="'+(v===x[0]?'on':'')+'">'+x[1]+'</button>'}).join('')+'</div>';
  if(v==='coach')return h+deptCard41('coach');
  if(v==='train')return h+deptCard41('train');
- if(v==='scout')return h+spBar40()+snetCard40()+sweep55();
+ if(v==='scout')return h+spBar40()+sweep55()+discCard55()+snetCard40();
  h+='<section class="card"><h2>Club Ops</h2><p class="sm">Where your money goes off the pitch. Coaching improves the team, training improves individual players and scouting finds new ones. Upgrades come out of the transfer budget now and every season; cutting back below your usual staff saves money every season.</p><div class="kv"><div><span>Transfer budget</span><b>'+fmtM(C(S.my).tb)+'</b></div><div><span>Cost vs usual staff</span><b>'+(up?(up>0?'+':'−')+fmtM(Math.abs(up))+'/season':'None')+'</b></div></div></section>';
  h+=opsCard55('coach','Coaching',s.coach.lvl,DEPT41.coach.lv[s.coach.lvl],s.coach.pts,'Coaching points','Squad-wide growth, squad sessions and tactical drills before big games.');
  h+=opsCard55('train','Training',s.train.lvl,DEPT41.train.lv[s.train.lvl],s.train.pts,'Training points','Develop individual players: focus training, new positions, veteran care.');
@@ -3433,19 +3433,63 @@ addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest
 
 var CTY55=[{n:'England',l:[1,9]},{n:'Spain',l:[0,10]},{n:'Germany',l:[2,11]},{n:'Italy',l:[5,13]},{n:'France',l:[3,12]},{n:'Portugal',l:[6]},{n:'Netherlands',l:[7]},{n:'Belgium',l:[8]},{n:'USA',l:[4]}];
 function cty55(sc){if(sc&&sc.cty!=null)return sc.cty;var l=sc?sc.l:0;for(var i=0;i<CTY55.length;i++)if(CTY55[i].l.indexOf(l)>=0)return i;return 0}
-function sendScout(c){c=+c;var sp=spS(),k=CTY55[c];if(!k)return'Unknown country';if(S.scout)return'A scout is already out';if(sp.pts<SP40.sweep)return'Scour for talent needs '+SP40.sweep+' scouting points (you have '+sp.pts+').';
- sp.pts-=SP40.sweep;var g=spLog40();g.spent+=SP40.sweep;g.sweep++;S.scout={l:k.l[0],cty:c,done:S.slot+4};return'Scout sent to '+k.n+' ('+SP40.sweep+' points). Report in about 2 weeks.'}
-function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var c=cty55(S.scout),k=CTY55[c];S.scout=null;
- var two=k.l.length>1,pick=[];
- k.l.forEach(function(l,j){var want=two?(j===0?5:3):6;
-  var pool=Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&p.a<=24&&knowL(p)<1&&!scD48(p)}).sort(function(a,b){return(b.pot+R()*6)-(a.pot+R()*6)}).slice(0,want);
-  pick=pick.concat(pool)});
- pick.forEach(function(p){scoutMarkL49(p,1);if(!S.short.includes(p.id))S.short.push(p.id)});
- msg('scout','Scout report: '+k.n,pick.length?'Scour for talent in '+k.n+' turned up '+pick.length+' young player'+(pick.length>1?'s':'')+' we had no reports on'+(two?' in '+k.l.map(function(l){return LGN[l]}).join(' and '):'')+'. They are on your shortlist with light reports. Open a profile to scout deeper.':'Scour for talent in '+k.n+' turned up no young players we do not already know about.',null,{sw55:pick.map(function(p){return p.id})})}
+function hype55(p){var h=Math.imul((p.id|0)+11,2654435761);h=(h^(h>>>16))>>>0;var u=(h%1000)/1000;return p.a<=19?Math.round(-3+u*(p.pot<77?12:8)):p.a<=22?Math.round(-2+u*6):Math.round(-2+u*4)}
+var PH55={pro:{n:'Pure Prospects',a:'15–19',d:'Raw teenagers. A few will become stars, more will not make it.',k:12,c:10},
+ wun:{n:'Wunderkids',a:'U23',d:'Young players with high potential who are already decent. A higher floor, but fewer of them.',k:6,c:12},
+ lat:{n:'Late Bloomers',a:'U28',d:'Players who have not peaked yet. Leans toward late developers, but not only them.',k:10,c:10},
+ prv:{n:'Proven Talent',a:'24–31',d:'At or near their peak. Not better than your best player, but better than most of your squad.',k:10,c:10}};
+var PHO55=['pro','wun','lat','prv'];
+function sq55(){var o=C(S.my).sq.map(function(id){return S.P[id]}).filter(Boolean).map(function(p){return p.ovr}).sort(function(a,b){return b-a});return{best:o[0]||70,med:o[Math.min(o.length-1,8)]||65}}
+function phOk55(ph,p,q){var g=p.pot-p.ovr;
+ if(ph==='pro')return p.a<=19&&p.pot>=66;
+ if(ph==='wun')return p.a<=22&&p.pot>=82&&p.ovr>=68;
+ if(ph==='lat')return p.a>=22&&p.a<=27&&g>=3&&p.pot>=q.med-4;
+ return p.a>=24&&p.a<=31&&g<=2&&p.ovr>=q.med&&p.ovr<q.best}
+function phW55(ph,p,q){
+ if(ph==='wun')return Math.pow(Math.max(1,p.pot-80),1.5);
+ if(ph==='lat'){if(p.tmp==null)p.tmp=(R()-.5)*2;return(1+3*Math.max(0,p.tmp))*Math.max(1,p.pot-q.med+6)}
+ if(ph==='prv')return Math.max(1,p.ovr-q.med);
+ return Math.max(1,p.pot-62)}
+function wpick55(pool,n,w){var out=[],a=pool.slice();while(out.length<n&&a.length){var ws=a.map(w),t=ws.reduce(function(x,y){return x+y},0),r=R()*t,i=0;while(i<a.length-1&&(r-=ws[i])>0)i++;out.push(a.splice(i,1)[0])}return out}
+function pickPro55(pool,n){/* gems (pot 84+), solid (75-83) and busts (74 or less): more busts than gems */
+ var so=pool.slice().sort(function(a,b){return b.pot-a.pot}),ng=Math.ceil(so.length*.12),nb=Math.floor(so.length*.4),st={g:so.slice(0,ng),m:so.slice(ng,so.length-nb),b:so.slice(so.length-nb)},out=[];
+ for(var i=0;i<n;i++){var r=R(),k=r<.22?'g':r<.6?'m':'b';var o=['b','m','g'].filter(function(x){return st[x].length});if(!o.length)break;if(!st[k].length)k=o[0];
+  var x=wpick55(st[k],1,function(p){return Math.max(1,p.pot-62)})[0];st[k].splice(st[k].indexOf(x),1);out.push(x)}return out}
+function sweepCost55(ph){return(PH55[ph]||PH55.wun).c}
+function sendScout(c,ph){c=+c;ph=PH55[ph]?ph:(U.ph55||'wun');var sp=spS(),k=CTY55[c],cost=sweepCost55(ph);if(!k)return'Unknown country';if(S.scout)return'A scout is already out';if(sp.pts<cost)return'Scour for talent needs '+cost+' scouting points (you have '+sp.pts+').';
+ sp.pts-=cost;var g=spLog40();g.spent+=cost;g.sweep++;S.scout={l:k.l[0],cty:c,ph:ph,done:S.slot+4};return'Scout sent to '+k.n+' looking for '+PH55[ph].n+' ('+cost+' points). Report in about 2 weeks.'}
+function scoutTick(){if(!S.scout||S.slot<S.scout.done)return;var c=cty55(S.scout),k=CTY55[c],ph=PH55[S.scout.ph]?S.scout.ph:'wun',P5=PH55[ph];S.scout=null;
+ var q=sq55(),n=P5.k,two=k.l.length>1,pools=k.l.map(function(l){return Object.values(S.P).filter(function(p){return p.c>=0&&p.c!==S.my&&C(p.c).lg===l&&knowL(p)<1&&(!scD48(p)||(ph==='prv'&&!p.skL&&famous40(p)))&&phOk55(ph,p,q)})});
+ var want=two?[Math.round(n*2/3),n-Math.round(n*2/3)]:[n],pick=[];
+ pools.forEach(function(pool,j){var got=ph==='pro'?pickPro55(pool,want[j]):wpick55(pool,want[j],function(p){return phW55(ph,p,q)});pick=pick.concat(got)});
+ if(pick.length<n){var rest=[].concat.apply([],pools).filter(function(p){return pick.indexOf(p)<0});pick=pick.concat(ph==='pro'?pickPro55(rest,n-pick.length):wpick55(rest,n-pick.length,function(p){return phW55(ph,p,q)}))}
+ pick.forEach(function(p){scoutMarkL49(p,1);p.sc55={ph:ph,c:c,y:S.y,s:S.slot}});
+ msg('scout','Scout report: '+k.n+' · '+P5.n,pick.length?'Scour for talent in '+k.n+' turned up '+pick.length+' '+P5.n.toLowerCase()+(two?' in '+k.l.map(function(l){return LGN[l]}).join(' and '):'')+'. Each has a light report. Find them under Club Ops › Scouting › Discoveries, where half and full reports are cheaper for them.':'Scour for talent in '+k.n+' turned up no '+P5.n.toLowerCase()+' we do not already know about.',null,{sw55:pick.map(function(p){return p.id})})}
+/* Scouting tab: scour card */
+function sweep55(){var ph=U.ph55||'wun',P5=PH55[ph];
+ var h='<section class="card"><h2>Scour for talent</h2><p class="sm mu">Send your chief scout to a country for two weeks. He covers its top two divisions and files light reports on players you have no reports on. Pick what he looks for:</p><div class="ph55">'+PHO55.map(function(k){var x=PH55[k];return'<button class="'+(k===ph?'on':'')+'" data-a="ph55" data-v="'+k+'"><b>'+x.n+'</b><small>'+x.a+'</small></button>'}).join('')+'</div><p class="sm">'+P5.d+' <b>'+P5.k+' players · '+P5.c+' points.</b></p>';
+ if(S.scout)return h+'<p>Scout is in '+CTY55[cty55(S.scout)].n+' looking for '+(PH55[S.scout.ph]||PH55.wun).n+', reporting around '+fmtDate(S.scout.done)+'.</p></section>';
+ return h+'<div class="row col">'+CTY55.map(function(c,i){return'<button class="btn ghost sw55" data-a="sendscout" data-v="'+i+'">Scour '+c.n+'<small>'+c.l.map(function(l){return LGN[l]}).join(' + ')+'</small></button>'}).join('')+'</div></section>'}
+/* Discoveries */
+function disc55(){return Object.values(S.P).filter(function(p){return p.c!==S.my&&p.c>=-1&&p.skL>=1&&p.skY!=null&&S.y-p.skY<=SP40.keep})}
+function discCard55(){var f=U.df55||{ph:'all',pos:'',so:'pot',n:30};U.df55=f;var all=disc55();
+ var l=all.filter(function(p){return(f.ph==='all'||(p.sc55&&p.sc55.ph===f.ph))&&posMatch(p,f.pos)});
+ var so={pot:function(p){return-visPot(p)},ovr:function(p){return-ovrV(p)},age:function(p){return p.a},new:function(p){return p.sc55?-(p.sc55.y*100+p.sc55.s):0}}[f.so]||function(p){return-visPot(p)};
+ l.sort(function(a,b){return so(a)-so(b)});
+ var h='<section class="card np" id="disc55"><div class="ihd"><b>Discoveries <span class="mu">'+all.length+'</span></b></div><div style="padding:8px 10px 0"><div class="chips">'+[['all','All']].concat(PHO55.map(function(k){return[k,PH55[k].n]})).map(function(x){return'<button class="chip'+(f.ph===x[0]?' on':'')+'" data-a="df55" data-k="ph" data-v="'+x[0]+'">'+x[1]+'</button>'}).join('')+'</div><div class="row"><select id="dfpos">'+[['','All positions'],['G:GK','Goalkeepers'],['G:DEF','Defenders'],['G:MID','Midfielders'],['G:ATT','Attackers']].map(function(x){return'<option value="'+x[0]+'"'+(f.pos===x[0]?' selected':'')+'>'+x[1]+'</option>'}).join('')+'</select><select id="dfso">'+[['pot','Potential'],['ovr','Overall'],['age','Youngest'],['new','Newest']].map(function(x){return'<option value="'+x[0]+'"'+(f.so===x[0]?' selected':'')+'>Sort: '+x[1]+'</option>'}).join('')+'</select></div></div>';
+ if(!l.length)return h+'<p class="mu" style="padding:10px 12px">'+(all.length?'No discoveries match.':'No discoveries yet. Use Scour for talent above.')+'</p></section>';
+ h+='<div class="tbl"><table class="dense"><thead><tr><th>Pos</th><th class="l">Player</th><th>OVR</th><th>POT</th><th></th></tr></thead><tbody>'+l.slice(0,f.n).map(function(p){var d=scD48(p),nx=d<2?2:3,c=d>=3?0:scCost49(p,nx);
+  return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+'<small class="dsub55">'+p.a+' · '+(p.c>=0?esc(C(p.c).short)+(PARENT[C(p.c).lg]!=null?' (D2)':''):'Free')+'</small><small class="dsub55">'+SC49.name[d]+' · '+valTxt49(p)+'</small></td><td><b style="color:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td><td>'+(d>=3?'':'<button class="btn sm'+(nx===3?'':' ghost')+'" data-a="scoutl" data-v="'+p.id+'" data-l="'+nx+'">'+SC49.name[nx]+'<br>'+c+' pts</button>')+'</td></tr>'}).join('')+'</tbody></table></div>';
+ if(l.length>f.n)h+='<button class="btn ghost full" data-a="df55" data-k="n" data-v="'+(f.n+30)+'">Show more ('+(l.length-f.n)+')</button>';
+ return h+'</section>'}
+addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t||!S)return;var a=t.dataset.a,v=t.dataset.v;
+ if(a==='ph55'){U.ph55=v;render()}
+ else if(a==='df55'){var f=U.df55||{};if(t.dataset.k==='n')f.n=+v;else{f[t.dataset.k]=v;f.n=30}U.df55=f;render()}
+ else if(a==='sw55'){U.ov=null;U.tab='ops';U.ops='scout';render();var e=document.getElementById('disc55');if(e)e.scrollIntoView()}},true);
+addEventListener('change',function(ev){var t=ev.target;if(!S||!t||(t.id!=='dfpos'&&t.id!=='dfso'))return;var f=U.df55||{};if(t.id==='dfpos')f.pos=t.value;else f.so=t.value;f.n=30;U.df55=f;render()});
 var msgView_55=msgView;msgView=function(m){var h=msgView_55(m);if(!m||!m.data||!m.data.sw55||!m.data.sw55.length)return h;
- var t='<div class="tbl"><table class="dense"><tbody>'+m.data.sw55.map(function(id){var p=P(id);if(!p)return'';return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+' <small>'+p.a+' · '+(p.c>=0?esc(C(p.c).short)+(PARENT[C(p.c).lg]!=null?' (D2)':''):'Free')+'</small></td><td><b style="color:'+ovCol(p.ovr)+'">'+p.ovr+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td></tr>'}).join('')+'</tbody></table></div><button class="btn ghost full" data-a="sw55">Open shortlist</button>';
+ var t='<div class="tbl"><table class="dense"><tbody>'+m.data.sw55.map(function(id){var p=P(id);if(!p)return'';return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+' <small>'+p.a+' · '+(p.c>=0?esc(C(p.c).short)+(PARENT[C(p.c).lg]!=null?' (D2)':''):'Free')+'</small></td><td><b style="color:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td></tr>'}).join('')+'</tbody></table></div><button class="btn ghost full" data-a="sw55">View discoveries</button>';
  var k=h.lastIndexOf('</div>');return k>=0?h.slice(0,k)+t+h.slice(k):h+t};
-addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=sw55]');if(!t||!S)return;U.ov=null;U.tab='trans';U.ts='short';render();window.scrollTo(0,0)});
 
 boot40();
 </script>
