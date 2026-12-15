@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.6
 
 ### Scour for talent
 - **Scour for talent** replaces the league sweep. You send your chief scout to a country, and he covers its top two divisions (about two-thirds of the finds come from the top flight). He files light reports on players you have no reports on.
