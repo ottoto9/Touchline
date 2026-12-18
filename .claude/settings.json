@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "ponytail": { "source": { "source": "github", "repo": "DietrichGebert/ponytail" } },
+    "egm": { "source": { "source": "github", "repo": "google/elephant-goldfish-model" } },
+    "cc-skills": { "source": { "source": "github", "repo": "terrylica/cc-skills" } }
+  },
+  "enabledPlugins": {
+    "ponytail@ponytail": true,
+    "egm@egm": true,
+    "agent-reach@cc-skills": true,
+    "claude-code-setup@claude-plugins-official": true
+  }
+}
