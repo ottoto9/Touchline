@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.7
 
 ### Haptics
 - A light haptic tick when you tap a button, tab or menu item, including the match screen.
