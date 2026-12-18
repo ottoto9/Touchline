@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Haptics
+- A light haptic tick when you tap a button, tab or menu item, including the match screen.
+- Works on Android phones, and on iPhone with iOS 18 or later (in Safari or as a Home Screen app).
+- Turn it off in Club › Settings › Haptics. The setting is saved on your device.
+
 ## 4.6
 
 ### Scour for talent

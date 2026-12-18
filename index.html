@@ -1673,7 +1673,7 @@ function vClub_42(){const v=U.club;let h='<div class="seg">'+[['board','Board'],
   const last=S.hist[S.hist.length-1];if(last)h+='<section class="card"><h2>Awards '+last.y+'-'+String(last.y+1).slice(2)+'</h2><ul class="nl">'+last.awards.map(a=>'<li><b>'+LGN[a.l]+'</b>: champions '+esc(C(a.champ).short)+(a.cup!=null?' · cup '+esc(C(a.cup).short):'')+(a.boot?' · Golden Boot '+esc(a.boot.n)+' ('+a.boot.g+')':'')+(a.pots?' · Player of the Season '+esc(a.pots.n):'')+(a.ypy?' · Young Player '+esc(a.ypy.n):'')+'</li>').join('')+(last.clWin!=null?'<li><b>'+CLN+'</b>: '+esc(C(last.clWin).name)+'</li>':'')+'</ul></section>';
   h+='<section class="card"><h2>Champions roll</h2><ul class="nl">'+S.lgHist.map((a,l)=>'<li><b>'+LGN[l]+'</b>: '+(a.map(x=>x.y+' '+esc(C(x.c).short)).join(', ')||'-')+'</li>').join('')+'</ul></section>'}
  if(v==='rec'){const r=S.rec;h+='<section class="card"><h2>Records</h2><ul class="nl"><li>Biggest win: '+(r.bigWin?esc(r.bigWin.t)+' ('+r.bigWin.y+')':'-')+'</li><li>Most league goals in a season (all leagues): '+(r.mostGoals?esc(r.mostGoals.n)+' '+r.mostGoals.g+' ('+r.mostGoals.c+', '+r.mostGoals.y+')':'-')+'</li><li>Most points (your clubs): '+(r.mostPts?r.mostPts.p+' ('+esc(r.mostPts.c)+', '+r.mostPts.y+')':'-')+'</li><li>Trophies won: '+S.hist.reduce((a,x)=>a+x.trophies.length,0)+'</li></ul></section>'}
- if(v==='set')h+=saveCard40()+optCard()+'<section class="card"><h2>New career</h2><p class="sm mu">Starts over. Your current career will be replaced.</p><button class="btn ghost full" data-a="newcareer">Start a new career</button></section>';
+ if(v==='set')h+=saveCard40()+optCard()+hapCard55()+'<section class="card"><h2>New career</h2><p class="sm mu">Starts over. Your current career will be replaced.</p><button class="btn ghost full" data-a="newcareer">Start a new career</button></section>';
  return h}
 
 
@@ -3490,6 +3490,17 @@ addEventListener('change',function(ev){var t=ev.target;if(!S||!t||(t.id!=='dfpos
 var msgView_55=msgView;msgView=function(m){var h=msgView_55(m);if(!m||!m.data||!m.data.sw55||!m.data.sw55.length)return h;
  var t='<div class="tbl"><table class="dense"><tbody>'+m.data.sw55.map(function(id){var p=P(id);if(!p)return'';return'<tr data-a="profile" data-v="'+p.id+'"><td>'+posB(p.pos)+'</td><td class="l">'+esc(p.n)+' <small>'+p.a+' · '+(p.c>=0?esc(C(p.c).short)+(PARENT[C(p.c).lg]!=null?' (D2)':''):'Free')+'</small></td><td><b style="color:'+ovCol(ovrV(p))+'">'+ovrTxt(p)+'</b></td><td><span style="color:'+potCol(p)+'">'+potTxt(p)+'</span></td></tr>'}).join('')+'</tbody></table></div><button class="btn ghost full" data-a="sw55">View discoveries</button>';
  var k=h.lastIndexOf('</div>');return k>=0?h.slice(0,k)+t+h.slice(k):h+t};
+
+
+/* ---------- 4.7 haptics on menu taps ---------- */
+var HAP55={on:true,el:null};try{HAP55.on=localStorage.getItem('tl_hap')!=='0'}catch(e){}
+var IOS55=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+function hapEl55(){if(HAP55.el&&HAP55.el.isConnected)return HAP55.el;var l=document.createElement('label');l.setAttribute('aria-hidden','true');l.style.cssText='position:fixed;left:-200px;top:0;width:1px;height:1px;overflow:hidden;opacity:0';var i=document.createElement('input');i.type='checkbox';i.setAttribute('switch','');i.tabIndex=-1;l.appendChild(i);document.body.appendChild(l);HAP55.el=l;return l}
+function hap55(force){if(!HAP55.on&&!force)return;try{if(!IOS55&&navigator.vibrate){navigator.vibrate(8);return}if(IOS55)hapEl55().click()}catch(e){}}
+function hapCard55(){return'<section class="card"><h2>Haptics</h2><button class="btn ghost full" data-a="hap55">Haptics on taps: '+(HAP55.on?'On':'Off')+'</button><p class="sm mu">A light tick when you tap a button, tab or menu item. Works on Android phones, and on iPhone with iOS 18 or later in Safari or as a Home Screen app.</p></section>'}
+document.addEventListener('click',function(ev){var t=ev.target&&ev.target.closest&&ev.target.closest('[data-a],[data-xk]');if(!t||t.disabled||t.getAttribute('aria-disabled')==='true')return;
+ if(t.dataset.a==='hap55'){HAP55.on=!HAP55.on;try{localStorage.setItem('tl_hap',HAP55.on?'1':'0')}catch(e){}if(HAP55.on)hap55(1);render();return}
+ hap55()},true);
 
 boot40();
 </script>
