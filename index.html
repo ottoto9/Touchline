@@ -1790,7 +1790,7 @@ document.addEventListener('change',ev=>{const t=ev.target;const a=t.dataset&&t.d
  if(a==='form'){S.tac.form=t.value;S.tac.xi=autoXI(S.my,S.tac.form);if(S.ac)acSync();render()}
  if(a==='ment'){S.tac.ment=t.value;render()}
  if(a==='xi'){const i=+t.dataset.v,id=+t.value;S.tac.xi=validXI().slice();const xi=S.tac.xi;const j=xi.indexOf(id);if(j>=0)xi[j]=xi[i];xi[i]=id;render()}
- if(a==='tf'){const k=t.dataset.v;U.tf[k]=k==='q'?t.value:(parseFloat(t.value)||0);if(k==='maxA'&&!U.tf.maxA)U.tf.maxA=40;render()}
+ if(a==='tf'){const k=t.dataset.v;U.tf[k]=k==='q'||k==='pos'?t.value:(parseFloat(t.value)||0);if(k==='maxA'&&!U.tf.maxA)U.tf.maxA=40;render()}
  if(a==='cl'){U.comp.l=+t.value;render()}
  if(a==='slider'){applySlider(+t.value);save();render()}});
 document.addEventListener('input',ev=>{const t=ev.target;if(t.dataset&&t.dataset.a==='slider'){const c=C(S.my);const bill=wageBill(S.my);const room=(c.wb-bill)*52/1000;const total=Math.max(0,c.tb+room);const tb=total*t.value/100;$('#bT').textContent=fmtM(tb);$('#bW').textContent=fmtK(bill+(total-tb)*1000/52)}});
@@ -3496,9 +3496,9 @@ var msgView_55=msgView;msgView=function(m){var h=msgView_55(m);if(!m||!m.data||!
 var HAP55={on:true,el:null};try{HAP55.on=localStorage.getItem('tl_hap')!=='0'}catch(e){}
 var IOS55=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
 function hapEl55(){if(HAP55.el&&HAP55.el.isConnected)return HAP55.el;var l=document.createElement('label');l.setAttribute('aria-hidden','true');l.style.cssText='position:fixed;left:-200px;top:0;width:1px;height:1px;overflow:hidden;opacity:0';var i=document.createElement('input');i.type='checkbox';i.setAttribute('switch','');i.tabIndex=-1;l.appendChild(i);document.body.appendChild(l);HAP55.el=l;return l}
-function hap55(force){if(!HAP55.on&&!force)return;try{if(!IOS55&&navigator.vibrate){navigator.vibrate(8);return}if(IOS55)hapEl55().click()}catch(e){}}
+function hap55(force){if(!HAP55.on&&!force)return;try{if(!IOS55&&navigator.vibrate){navigator.vibrate(8);return}if(IOS55){var ae=document.activeElement;hapEl55().click();if(ae&&ae!==document.activeElement&&ae.focus)try{ae.focus({preventScroll:true})}catch(x){}else if(document.activeElement&&document.activeElement.hasAttribute&&document.activeElement.hasAttribute('switch'))document.activeElement.blur()}}catch(e){}}
 function hapCard55(){return'<section class="card"><h2>Haptics</h2><button class="btn ghost full" data-a="hap55">Haptics on taps: '+(HAP55.on?'On':'Off')+'</button><p class="sm mu">A light tick when you tap a button, tab or menu item. Works on Android phones, and on iPhone with iOS 18 or later in Safari or as a Home Screen app.</p></section>'}
-document.addEventListener('click',function(ev){var t=ev.target&&ev.target.closest&&ev.target.closest('[data-a],[data-xk]');if(!t||t.disabled||t.getAttribute('aria-disabled')==='true')return;
+document.addEventListener('click',function(ev){var t=ev.target&&ev.target.closest&&ev.target.closest('[data-a],[data-xk]');if(!t||t.disabled||t.getAttribute('aria-disabled')==='true'||/^(INPUT|SELECT|TEXTAREA|LABEL|OPTION)$/.test(t.tagName)||t.isContentEditable)return;
  if(t.dataset.a==='hap55'){HAP55.on=!HAP55.on;try{localStorage.setItem('tl_hap',HAP55.on?'1':'0')}catch(e){}if(HAP55.on)hap55(1);render();return}
  hap55()},true);
 
