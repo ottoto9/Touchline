@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 4.7.1
 
 ### Fixes
 - Transfer search: on iPhone, tapping a filter box or dropdown no longer loses focus, so you can type a name and change filters again. The haptic tick from 4.7 was stealing focus; form fields no longer tick.
