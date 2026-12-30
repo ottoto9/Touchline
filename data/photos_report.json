@@ -1,0 +1,205 @@
+{
+  "players": 6998,
+  "photos": 3017,
+  "by_league": {
+    "La Liga": {
+      "players": 515,
+      "photos": 223
+    },
+    "Premier League": {
+      "players": 510,
+      "photos": 408
+    },
+    "Bundesliga": {
+      "players": 467,
+      "photos": 254
+    },
+    "Ligue 1": {
+      "players": 463,
+      "photos": 245
+    },
+    "MLS": {
+      "players": 502,
+      "photos": 373
+    },
+    "Serie A": {
+      "players": 513,
+      "photos": 290
+    },
+    "Liga Portugal": {
+      "players": 467,
+      "photos": 100
+    },
+    "Eredivisie": {
+      "players": 459,
+      "photos": 113
+    },
+    "Belgian Pro League": {
+      "players": 467,
+      "photos": 140
+    },
+    "Championship": {
+      "players": 617,
+      "photos": 383
+    },
+    "Segunda": {
+      "players": 571,
+      "photos": 91
+    },
+    "2. Bundesliga": {
+      "players": 468,
+      "photos": 145
+    },
+    "Ligue 2": {
+      "players": 465,
+      "photos": 122
+    },
+    "Serie B": {
+      "players": 514,
+      "photos": 130
+    }
+  },
+  "rejected_license": [
+    {
+      "n": "Robert Navarro",
+      "file": "02d864cdee8dccc3267122430e44793a",
+      "license": "",
+      "why": "license"
+    },
+    {
+      "n": "Marash Kumbulla",
+      "file": "UEFA Europa Conference League CSKA Sofia - Roma, 2021-12-09 (Kumbulla).jpg",
+      "license": "GFDL",
+      "why": "license"
+    },
+    {
+      "n": "Marc Casadó",
+      "file": "Marc Casadó, durant la gira de pretemporada a EUA. (05-08-2024) (cropped).jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Julián Araujo",
+      "file": "D'esquerra a dreta, Julián Araujo i Marc Casadó, jugadors del FCBarcelona durant la gira de pretemporada a EUA. (05-08-2024) (cropped2).jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Alex Tóth",
+      "file": "Tothtur.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "András Schäfer",
+      "file": "Schäfer 2022.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Kenan Yıldız",
+      "file": "Kenan Yıldız in the international match (March 2025) (cropped).jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Álex Valle",
+      "file": "Alex Valle ACCI FCBARCELONA Turisme Catalunya gira pretemporada.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Tamás Nikitscher",
+      "file": "Nikitscherbih.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Márk Csinger",
+      "file": "Márk Csinger 2025.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Donát Bárány",
+      "file": "Donát Bárány 2025.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Edoardo Bove",
+      "file": "UEFA Europa Conference League CSKA Sofia - Roma, 2021-12-09 (Bove).jpg",
+      "license": "GFDL",
+      "why": "license"
+    },
+    {
+      "n": "Áron Yaakobishvili",
+      "file": "Áron Yaakobishvili 2025.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Fabian Reese",
+      "file": "Fabian reese.jpg",
+      "license": "GFDL 1.2",
+      "why": "license"
+    },
+    {
+      "n": "Bence Dárdai",
+      "file": "Dardaibtur2.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Pavao Pervan",
+      "file": "SC-ESV Parndorf 1919 vs. LASK Linz 2014-06-02 (024).jpg",
+      "license": "GFDL 1.2",
+      "why": "license"
+    },
+    {
+      "n": "Michael Heule",
+      "file": "2022-07-08 FC Wil 1900 2 -FC Gossau.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Branimir Hrgota",
+      "file": "Hrgotabmg.JPG",
+      "license": "Copyrighted free use",
+      "why": "license"
+    },
+    {
+      "n": "Márton Dárdai",
+      "file": "Dardaimned.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Krisztián Keresztes",
+      "file": "Krisztián Keresztes 2024.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Saîf-Eddine Khaoui",
+      "file": "Saîf-Eddine Khaoui.JPG",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Lorenzo Insigne",
+      "file": "Lorenzo Insigne 2021.jpg",
+      "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Andrea Belotti",
+      "file": "Andrea Belotti 2021.jpg",
+      "license": "Attribution",
+      "why": "license"
+    }
+  ],
+  "rejected_license_count": 23,
+  "skipped_identity": 3953,
+  "notes": "Dropped colliding name/nat/age keys and one wrong-sport Wikidata image."
+}

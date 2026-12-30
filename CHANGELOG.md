@@ -1,5 +1,13 @@
 # Changelog
 
+## 4.8
+
+### Pictures and badges
+- Real player photos where a freely licensed Wikimedia Commons image could be matched by name, age and nationality. Credits are on the player profile and in Club › Settings › Photo credits.
+- Everyone else, including academy players, gets a drawn face in the current club colours. The same player always gets the same face.
+- Club badges are richer original drawings, still not official crests.
+- Pictures show on the squad list, Starting XI, profiles, transfer search and negotiations. They do not reveal hidden scouting ratings.
+
 ## 4.7.1
 
 ### Fixes
