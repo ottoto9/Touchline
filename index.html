@@ -182,6 +182,22 @@ tr.xi td:first-child{box-shadow:inset 4px 0 var(--ac)}tr.cq td:first-child{box-s
 .spbar .lk{margin-left:auto}
 .ph55{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.ph55 button{border:1.5px solid var(--ink);background:transparent;color:var(--ink);padding:8px;text-align:left;min-height:48px}.ph55 button.on{background:var(--ink);color:var(--bg)}.ph55 b{display:block;font-size:14px}.ph55 small{font-size:11px;opacity:.75}.dsub55{display:block;font-size:11px;opacity:.75}#disc55 td{padding-left:3px;padding-right:3px}#disc55 .btn.sm{padding:4px 7px;font-size:11px;line-height:1.15;min-height:0}#disc55 td.l{white-space:normal}
 .sw55{display:flex;flex-direction:column;align-items:flex-start;text-align:left}.sw55 small{font-size:11px;opacity:.7;font-weight:400;text-transform:none;letter-spacing:0}
+.calw55{margin:0 0 12px}.calh55{display:flex;justify-content:space-between;align-items:baseline;margin:0 2px 4px}.calh55 b{font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.cal55{position:relative;height:88px;overflow:hidden;perspective:520px;border:2px solid var(--ink);background:var(--pn2);cursor:pointer;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(90deg,transparent,#000 14%,#000 86%,transparent)}
+.cal55:after{content:'';position:absolute;left:50%;top:4px;bottom:4px;width:calc(100%/7);transform:translateX(-50%);border:2px solid var(--ac);pointer-events:none}
+.cal55.sim{margin:4px 0 10px}.ct55{position:absolute;inset:0}
+.cd55{position:absolute;left:50%;top:7px;height:74px;display:flex;flex-direction:column;align-items:center;gap:1px;text-align:center;will-change:transform;line-height:1.05}
+.cd55 small{font-size:9.5px;letter-spacing:.08em;opacity:.7}.cd55 small.mo{font-size:8.5px}.cd55 b{font-size:22px;font-weight:800}.cd55.we b{opacity:.85}
+.cd55.win:before{content:'';position:absolute;left:8%;right:8%;bottom:-3px;height:3px;background:var(--ac);opacity:.55}
+.cd55.now b{color:var(--ac)}
+.r55{display:inline-block;font-size:9.5px;font-weight:800;padding:1px 3px;line-height:1.2;color:#fff;background:var(--gd)}.r55.W{background:var(--win)}.r55.L{background:var(--lose)}
+.m55{display:inline-flex;align-items:center;gap:2px;font-size:10px;font-weight:800}.m55 i{font-style:normal}
+.dl55{font-size:8px;font-weight:800;letter-spacing:.04em;color:#fff;background:var(--lose);padding:1px 3px}.wo55{font-size:8px;font-weight:800;letter-spacing:.04em;color:var(--ac)}
+.mnav55{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.mnav55 b{font-size:15px}
+.cm55{display:grid;grid-template-columns:repeat(7,1fr);gap:2px}.cw55{text-align:center;font-size:11px;font-weight:700;opacity:.6;padding:2px 0}
+.cc55{min-height:54px;border:1px solid var(--ln);padding:2px;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10px;position:relative}.cc55 i{font-style:normal;font-size:11px;align-self:flex-start;opacity:.75}.cc55.pad{border:0}
+.cc55.win{background:color-mix(in srgb,var(--ac) 12%,transparent)}.cc55.past{opacity:.7}.cc55.now{outline:2px solid var(--ac);outline-offset:-2px;opacity:1}.cc55.now i{font-weight:800;opacity:1}
+.cleg55{margin-top:8px}.csw55{display:inline-block;width:12px;height:10px;background:color-mix(in srgb,var(--ac) 25%,transparent);vertical-align:middle}
 </style></head><body>
 <div id="app"><header id="hd"></header><main id="main"></main><div id="cont"></div><nav id="tabs"></nav></div><div id="ov"></div><div id="toast" role="status"></div>
 <script>/* ===== TOUCHLINE 4.0 DATA: new leagues and second divisions (see the README files under data/) ===== */
@@ -1655,7 +1671,7 @@ function negView0(){const n=S.neg;if(!n)return'';const p=P(n.pid);let h='<div cl
  if(n.stage==='done'||n.stage==='dead')h+='<button class="btn full" data-a="close">Close</button>';
  h+='<ul class="log">'+n.log.slice().reverse().map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>';return h}
 /* ---------- competitions ---------- */
-function vComps0(){const v=U.comp.v;let l=U.comp.l==null?C(S.my).lg:U.comp.l;if(v==='cup')l=cupOf(l);let h='<div class="seg">'+[['table','Table'],['fix','Fixtures'],['cup','Cup'],['cl',CLN],['top','Stats']].map(([k,n])=>'<button data-a="cv" data-v="'+k+'" class="'+(v===k?'on':'')+'">'+n+'</button>').join('')+'</div>';
+function vComps0(){const v=U.comp.v;let l=U.comp.l==null?C(S.my).lg:U.comp.l;if(v==='cup')l=cupOf(l);let h='<div class="seg">'+[['table','Table'],['fix','Fixtures'],['cal','Calendar'],['cup','Cup'],['cl',CLN],['top','Stats']].map(([k,n])=>'<button data-a="cv" data-v="'+k+'" class="'+(v===k?'on':'')+'">'+n+'</button>').join('')+'</div>';
  if(v!=='cl'&&v!=='fix')h+='<select data-a="cl" class="wide">'+LGN.map((n,i)=>v==='cup'&&PARENT[i]!=null?'':'<option value="'+i+'"'+(i===l?' selected':'')+'>'+(v==='cup'?CUPN[i]:n)+'</option>').join('')+'</select>';
  if(v==='table'){const rows=sortTbl(S.sea.lg[l].tbl);h+='<section class="card np"><div class="tbl"><table class="dense lt"><thead><tr><th>#</th><th class="l">Club</th><th>P</th><th>W</th><th>D</th><th>L</th><th>GD</th><th>Pts</th><th class="l">Form</th></tr></thead><tbody>'+rows.map((r,i)=>'<tr data-a="clubov" data-v="'+r.c+'" class="'+(r.c===S.my?'me':'')+zoneCls40(l,i,rows.length)+'"><td>'+(i+1)+'</td><td class="l">'+crest(r.c,16)+' '+esc(C(r.c).short)+'</td><td>'+r.P+'</td><td>'+r.W+'</td><td>'+r.D+'</td><td>'+r.L+'</td><td>'+(r.GF-r.GA)+'</td><td><b>'+r.Pts+'</b></td><td class="l fm">'+r.fm.split('').map(x=>'<i class="'+x+'">'+x+'</i>').join('')+'</td></tr>').join('')+'</tbody></table></div><p class="sm mu pad">'+zoneTxt40(l)+'</p></section>'}
  if(v==='fix'){const res=(S.myRes||[]).filter(r=>r.y===S.y);let up=[];for(let s=S.slot+1;s<=SEASON_END&&up.length<8;s++)for(const e of S.sea.ev[s]||[]){if(e.t==='END')continue;const f=peekFix(e);if(f)up.push({s,e,f})}
@@ -2275,7 +2291,7 @@ function simTick(){var st=U.sim;if(!st||st.paused)return;if(st.cancel){simFinish
   if(S.pendingUser){LASTMY=null;quickSimUser();simRecord(st)}
   else{var r=advance(1);if(r==='job'){simPause(st,null,'job');return}if(r==='season'&&S.slot===SEASON_END){st.posEnd=myPosSafe();simPause(st,null,'season');return}}
   var m=simStop(st);if(m){simPause(st,m);return}}
- var el=document.querySelector('#simbar');if(el)el.style.width=Math.round(((S.y*94+S.slot)-st.t0)/st.tot*100)+'%';var tx=document.querySelector('#simtx');if(tx)tx.textContent=fmtDate(S.slot)+' · '+st.w+'W '+st.d+'D '+st.l+'L';setTimeout(simTick,0)}
+ var el=document.querySelector('#simbar');if(el)el.style.width=Math.round(((S.y*94+S.slot)-st.t0)/st.tot*100)+'%';var tx=document.querySelector('#simtx');if(tx)tx.textContent=fmtDate(S.slot)+' · '+st.w+'W '+st.d+'D '+st.l+'L';setTimeout(simTick,SIMPACE55)}
 function simPause(st,m,why){st.paused=1;st.mid=S.mid;save();
  if(why==='job'){U.ov=null;U.tab='hub';render();toast('Job news: decide before you continue the sim.');return}
  if(why==='season'){U.ov=null;U.tab='hub';render();toast('Season over! Awards are in your mail. Tap Continue sim when ready.');return}
@@ -3501,6 +3517,57 @@ function hapCard55(){return'<section class="card"><h2>Haptics</h2><button class=
 document.addEventListener('click',function(ev){var t=ev.target&&ev.target.closest&&ev.target.closest('[data-a],[data-xk]');if(!t||t.disabled||t.getAttribute('aria-disabled')==='true'||/^(INPUT|SELECT|TEXTAREA|LABEL|OPTION)$/.test(t.tagName)||t.isContentEditable)return;
  if(t.dataset.a==='hap55'){HAP55.on=!HAP55.on;try{localStorage.setItem('tl_hap',HAP55.on?'1':'0')}catch(e){}if(HAP55.on)hap55(1);render();return}
  hap55()},true);
+
+/* ---------- 4.8 calendar: a ticking week wheel and a full season calendar ---------- */
+var SIMPACE55=50;var CAL55={f:null,y:null,k:-1,t0:0,raf:0,lo:null,hi:null,ek:null,ev:null};
+var WD55=['SUN','MON','TUE','WED','THU','FRI','SAT'],MN55=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+function calDay55(){try{return today50()}catch(e){return 0}}
+function calDate55(i){return new Date(+slotDate(0,S.y)+i*864e5)}
+function calEv55(){var key=S.y+':'+S.slot+':'+(S.wd||0)+':'+((S.myRes||[]).length)+':'+(S.pendingUser?1:0);if(CAL55.ek===key)return CAL55.ev;var ev={},td=calDay55();
+ for(var s=S.slot;s<=SEASON_END;s++){var es=S.sea.ev[s]||[];for(var j=0;j<es.length;j++){var e=es[j];if(e.t==='END')continue;var f;try{f=peekFix(e)}catch(x){f=null}if(!f)continue;var d=dIdx50(s,0);if(d<td)continue;var hm=f[0]===S.my,op=hm?f[1]:f[0];(ev[d]=ev[d]||{}).m={op:op,h:hm,c:compShort55(e)}}}
+ (S.myRes||[]).forEach(function(r){if(r.y!==S.y||r.sl==null)return;var d=dIdx50(r.sl,0),me=r.h===S.my,gf=me?r.hg:r.ag,ga=me?r.ag:r.hg,res=gf>ga?'W':gf<ga?'L':(r.pen===S.my?'W':r.pen!=null?'L':'D');var o=ev[d]=ev[d]||{};o.r={res:res,s:gf+'-'+ga,op:me?r.a:r.h,h:me,c:r.comp||''};delete o.m});
+ var dl1=dIdx50(17,0),jo=dIdx50(52,0),dl2=dIdx50(61,0);(ev[dl1]=ev[dl1]||{}).dl=1;(ev[dl2]=ev[dl2]||{}).dl=1;(ev[jo]=ev[jo]||{}).wo=1;var se=dIdx50(SEASON_END,0);(ev[se]=ev[se]||{}).se=1;
+ CAL55.ek=key;CAL55.ev=ev;return ev}
+function compShort55(e){try{var n=compName(e);return n.length>18?n.split(' · ')[0]:n}catch(x){return''}}
+function inWinDay55(d){return d<=dIdx50(17,0)||(d>=dIdx50(52,0)&&d<=dIdx50(61,0))}
+function calCell55(i){var dt=calDate55(i),e=calEv55()[i]||{},b='';
+ if(e.r)b='<span class="r55 '+e.r.res+'">'+e.r.res+' '+e.r.s+'</span>';
+ else if(e.m)b='<span class="m55">'+(e.m.op>=0?crest(e.m.op,14):'?')+'<i>'+(e.m.h?'H':'A')+'</i></span>';
+ else if(e.dl)b='<span class="dl55">DEADLINE</span>';else if(e.wo)b='<span class="wo55">WINDOW</span>';else if(e.se)b='<span class="wo55">LAST DAY</span>';
+ return'<div class="cd55'+(inWinDay55(i)?' win':'')+(dt.getUTCDay()%6===0?' we':'')+'" data-d="'+i+'"><small>'+WD55[dt.getUTCDay()]+'</small><b>'+dt.getUTCDate()+'</b><small class="mo">'+MN55[dt.getUTCMonth()]+'</small>'+b+'</div>'}
+function calStrip55(){var td=calDay55(),dt=calDate55(td);return'<section class="calw55"><div class="calh55"><b>'+dt.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'})+'</b><button class="lk" data-a="cal55">Calendar ›</button></div><div class="cal55" data-a="cal55"><div class="ct55"></div></div></section>'}
+/* animator: ticks one day at a time toward today, faster for longer jumps */
+function calKick55(){if(!S)return;if(!CAL55.raf)CAL55.raf=requestAnimationFrame(calFrame55)}
+function calFrame55(now){CAL55.raf=0;var els=document.querySelectorAll('.cal55');if(!els.length||!S)return;var tg=calDay55(),simOn=!!document.querySelector('#simbar'),dt=Math.min(100,now-(CAL55.lt||now));CAL55.lt=now;
+ if(CAL55.f==null||CAL55.y!==S.y||tg<CAL55.f-.01){CAL55.f=tg;CAL55.y=S.y;CAL55.k=tg;CAL55.t0=now;CAL55.tg=tg}else if(tg-CAL55.f>45){CAL55.f=tg-6;CAL55.k=tg-6;CAL55.t0=now;CAL55.tg=null}
+ if(simOn){/* sims: spin smoothly to keep up */if(CAL55.f<tg){CAL55.f=Math.min(tg,CAL55.f+Math.max(.03,(tg-CAL55.f)*Math.min(1,dt/90)))}CAL55.k=Math.floor(CAL55.f);CAL55.t0=now;CAL55.tg=tg}
+ else{/* everything else: tick one day at a time; the whole jump takes about 1.5 s */
+  if(CAL55.tg!==tg){if(CAL55.f===CAL55.k)CAL55.t0=now;CAL55.tg=tg;CAL55.T=Math.max(40,Math.min(230,1500/Math.max(1,tg-CAL55.k)))}
+  if(CAL55.f<tg){var T=CAL55.T||200,p=(now-CAL55.t0)/T;if(p>=1){CAL55.k++;CAL55.t0=now;CAL55.f=CAL55.k}else CAL55.f=CAL55.k+(1-Math.pow(1-p,3));if(CAL55.k>=tg){CAL55.f=tg;CAL55.k=tg}}}
+ els.forEach(function(el){calPaint55(el,CAL55.f)});
+ if(CAL55.f<tg||simOn)CAL55.raf=requestAnimationFrame(calFrame55)}
+function calPaint55(el,f){var ct=el.firstChild;if(!ct)return;var W=el.clientWidth/7,lo=Math.floor(f)-4,hi=Math.ceil(Math.max(f,calDay55()))+4,key=lo+':'+hi+':'+CAL55.ek;
+ if(el._k!==key){var h='';for(var i=lo;i<=hi;i++)h+=calCell55(i);ct.innerHTML=h;el._k=key}
+ var cs=ct.children;for(var j=0;j<cs.length;j++){var c=cs[j],d=+c.dataset.d-f,a=Math.abs(d);if(a>4){c.style.visibility='hidden';continue}c.style.visibility='';c.style.width=W+'px';c.style.marginLeft=(-W/2)+'px';
+  c.style.transform='translateX('+(d*W*.98)+'px) rotateY('+(d*-16)+'deg) scale('+(1-Math.min(.3,.07*a))+')';c.style.opacity=Math.max(0,1-.2*a);c.classList.toggle('now',a<.5)}}
+/* full calendar */
+function calMonth55(m){var y=S.y+(m>=6?1:0),mo=(6+m)%12,first=new Date(Date.UTC(S.y+((6+m)>=12?1:0),mo,1)),dim=new Date(Date.UTC(first.getUTCFullYear(),mo+1,0)).getUTCDate(),base=+slotDate(0,S.y),td=calDay55(),ev=calEv55();
+ var off=(first.getUTCDay()+6)%7,h='<div class="mnav55"><button class="btn sm ghost" data-a="cm55" data-v="'+(m-1)+'"'+(m<=0?' disabled':'')+'>‹</button><b>'+first.toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'})+'</b><button class="btn sm ghost" data-a="cm55" data-v="'+(m+1)+'"'+(m>=11?' disabled':'')+'>›</button></div><div class="cm55">'+['M','T','W','T','F','S','S'].map(function(x){return'<div class="cw55">'+x+'</div>'}).join('');
+ for(var k=0;k<off;k++)h+='<div class="cc55 pad"></div>';
+ for(var dd=1;dd<=dim;dd++){var i=Math.round((Date.UTC(first.getUTCFullYear(),mo,dd)-base)/864e5),e=ev[i]||{},b='';
+  if(e.r)b='<span class="r55 '+e.r.res+'">'+e.r.s+'</span>'+(e.r.op>=0?crest(e.r.op,14):'');else if(e.m)b=(e.m.op>=0?crest(e.m.op,16):'<span class="mu">TBD</span>')+'<small>'+(e.m.h?'H':'A')+'</small>';else if(e.dl)b='<span class="dl55">DL</span>';else if(e.wo)b='<span class="wo55">Opens</span>';
+  h+='<div class="cc55'+(inWinDay55(i)?' win':'')+(i===td?' now':'')+(i<td?' past':'')+'"><i>'+dd+'</i>'+b+'</div>'}
+ return h+'</div><p class="sm mu cleg55"><span class="csw55"></span> Transfer window · <span class="r55 W">W</span><span class="r55 D">D</span><span class="r55 L">L</span> results · crests are upcoming matches (H home, A away) · DL deadline day</p>'}
+function calMonthNow55(){var d=calDate55(calDay55());return Math.max(0,Math.min(11,(d.getUTCFullYear()-S.y)*12+d.getUTCMonth()-6))}
+var renderOv_55=renderOv;renderOv=function(){var o=U.ov,el=$('#ov');if(o&&o.t==='cal55'){if(o.m==null)o.m=calMonthNow55();el.className='on';el.innerHTML='<div class="sheet"><div class="shd"><b>Calendar</b><button class="x" data-a="close" aria-label="Close">✕</button></div><div class="sbody">'+calMonth55(o.m)+'</div></div>';return}
+ renderOv_55();if(o&&o.t==='sim'){var mt=el.querySelector('.meter');if(mt&&!el.querySelector('.cal55'))mt.insertAdjacentHTML('beforebegin','<div class="cal55 sim"><div class="ct55"></div></div>')}calKick55()};
+var render_55=render;render=function(){render_55();calKick55()};
+var vHub_55=vHub;vHub=function(){return calStrip55()+vHub_55()};
+var vComps_55=vComps;vComps=function(){if(U.comp&&U.comp.v==='cal'){U.comp.v='fix';var h=vComps_55();U.comp.v='cal';var k=h.indexOf('</div>');h=h.slice(0,k+6).replace('data-v="fix" class="on"','data-v="fix" class=""').replace('data-v="cal" class=""','data-v="cal" class="on"');if(U.cm55==null)U.cm55=calMonthNow55();return h+'<section class="card">'+calMonth55(U.cm55)+'</section>'}return vComps_55()};
+addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a]');if(!t||!S)return;var a=t.dataset.a,v=t.dataset.v;
+ if(a==='cal55'){U.ov={t:'cal55'};renderOv()}
+ else if(a==='cm55'){var m=Math.max(0,Math.min(11,+v));if(U.ov&&U.ov.t==='cal55'){U.ov.m=m;renderOv()}else{U.cm55=m;render()}}});
+addEventListener('resize',function(){document.querySelectorAll('.cal55').forEach(function(el){el._k=null});calKick55()});
 
 boot40();
 </script>

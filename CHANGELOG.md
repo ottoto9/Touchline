@@ -1,5 +1,16 @@
 # Changelog
 
+## Unreleased
+
+### Calendar
+- **Week wheel on Home:** a week of days curves around a fixed "today" frame at the top of Home. Whenever time passes (Continue, a day or week in the transfer window, a match), it ticks forward one day at a time. A single day takes about a quarter of a second; a long jump takes about 1.5 seconds.
+- Days show your fixtures (opponent crest, home or away), results (W/D/L and the score), transfer deadline day and the January window opening. Transfer-window days are underlined.
+- **Sims:** "Sim to next window" shows the wheel spinning through the days, with results appearing as matches are played. The sim is now paced so you can watch it: about 1.5 seconds for half a season.
+- **Full calendar:** tap the wheel, or open Comps › Calendar, for a month grid of the season (July to June) with fixtures, results, window days and deadline days. Use the arrows to change month.
+
+### Fixes
+- Removed four screenshots that had been committed to the repository by mistake.
+
 ## 4.7.1
 
 ### Fixes
