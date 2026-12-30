@@ -7,6 +7,7 @@
 - Everyone else, including academy players, gets a drawn face in the current club colours. The same player always gets the same face.
 - Club badges are richer original drawings, still not official crests.
 - Pictures show on the squad list, Starting XI, profiles, transfer search and negotiations. They do not reveal hidden scouting ratings.
+- Club badges and player pictures now use an original Ultimate Team-style treatment: glossy badges in each club's colours, and shield cards whose bronze, silver, gold or elite tier follows only the overall the manager is allowed to see.
 
 ## 4.7.1
 
