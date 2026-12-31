@@ -81,52 +81,59 @@ tr.xi td:first-child{box-shadow:inset 3px 0 var(--gd)}tr.me{background:rgba(61,2
 .obj{margin:0;padding-left:18px;display:grid;gap:6px}.obj li.ok::marker{color:var(--win)}.obj li.no::marker{color:var(--lose)}.bigp{font:800 44px var(--hd)}
 #toast{position:fixed;left:50%;bottom:140px;transform:translateX(-50%) translateY(20px);background:#eef3f8;color:#0b1118;padding:10px 16px;border-radius:10px;font-weight:600;opacity:0;transition:.25s;pointer-events:none;z-index:30;max-width:90%;text-align:center}#toast.on{opacity:1;transform:translateX(-50%)}
 .crest{flex:none;vertical-align:middle;filter:drop-shadow(0 1px 1px rgba(0,0,0,.28))}
-.pic,.pcard{position:relative;display:inline-block;flex:none;vertical-align:middle}
-.pcard{width:22px;height:30px;clip-path:polygon(12% 0,88% 0,100% 10%,100% 78%,50% 100%,0 78%,0 10%);background:#3a342c;box-shadow:inset 0 0 0 1px rgba(255,255,255,.25)}
-.pcard.bronze{background:linear-gradient(160deg,#e2b07a,#8a5428 55%,#5c3416)}
-.pcard.silver{background:linear-gradient(160deg,#f4f7fb,#9aa6b5 55%,#5d6874)}
-.pcard.gold{background:linear-gradient(160deg,#fff1b0,#d4a017 52%,#8a6410)}
-.pcard.elite{background:linear-gradient(160deg,#2a2114,#8a6410 40%,#f3d56a 70%,#3a2a10)}
-.pcard.scout{background:linear-gradient(160deg,#d5d0c6,#7d776c 60%,#3f3b36)}
-.pcard .pcph{position:absolute;left:4%;right:4%;top:28%;bottom:4%;overflow:hidden}
-.pcard .pcph svg,.pcard .pcph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 8%;display:block}
-.pcard .pcph:after{content:'';position:absolute;left:0;right:0;bottom:0;height:28%;background:linear-gradient(transparent,rgba(20,14,8,.28))}
-.pcard .pcrt,.pcard .pcpos{position:absolute;left:2px;z-index:1;font:800 8px/1 var(--hd);color:#1a1208;text-shadow:0 0 2px #fff,0 1px 1px rgba(255,255,255,.8)}
-.pcard .pcrt{top:1px;font-size:9px}
-.pcard .pcpos{top:11px;font-size:7px;letter-spacing:.02em}
-.pcard.elite .pcrt,.pcard.elite .pcpos,.pcard.scout .pcrt,.pcard.scout .pcpos{color:#fff8ea;text-shadow:0 1px 1px #000}
-.picc{display:flex;align-items:center;gap:5px;min-width:0}
+.pic,.plist,.pcard{position:relative;display:inline-block;flex:none;vertical-align:middle}
+.plist{width:30px;height:30px;border-radius:50%;overflow:hidden;background:#c8c2b8;box-shadow:inset 0 0 0 1px rgba(20,14,8,.18)}
+.plist svg,.plist img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%;display:block}
+.plist svg{padding:3px 2px 0;box-sizing:border-box}
+.picc{display:flex;align-items:center;gap:6px;min-width:0}
 .picc .nm{max-width:118px}
-.stk:has(.pcard){max-width:152px}
-.pcard .pcph img,.futcard .fcph img{-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}
-.futcard .fcph{border-radius:48% 48% 42% 42%/36% 36% 52% 52%;box-shadow:inset 0 0 0 2px rgba(255,248,230,.45),0 10px 18px rgba(20,12,4,.28)}
-.futcard:before{content:'';position:absolute;inset:7px 10px 18px;border:1px solid rgba(255,248,230,.28);pointer-events:none;clip-path:polygon(6% 0,94% 0,100% 7%,100% 84%,50% 100%,0 84%,0 7%)}
-.futcard{width:min(100%,320px);margin:0 auto 10px;padding:14px 14px 16px;clip-path:polygon(7% 0,93% 0,100% 6%,100% 86%,50% 100%,0 86%,0 6%);background:linear-gradient(165deg,#fff4c4,#d4a017 48%,#7a5610);color:#1a1208;position:relative}
-.futcard.bronze{background:linear-gradient(165deg,#f0c49a,#a86a34 50%,#6a3c1c);color:#fff8f0}
-.futcard.silver{background:linear-gradient(165deg,#ffffff,#b7c2cf 52%,#6d7886);color:#161412}
-.futcard.gold{background:linear-gradient(165deg,#fff6cc,#e0b325 50%,#8d6812);color:#1a1208}
-.futcard.elite{background:linear-gradient(165deg,#1c160e,#6e5014 38%,#f0d36a 68%,#2a2010);color:#fff6dc}
-.futcard.scout{background:linear-gradient(165deg,#ece7dc,#8d877c 55%,#3e3a34);color:#fff}
-.futcard .fctop{display:flex;justify-content:space-between;align-items:flex-start;gap:8px}
-.futcard .fcr{font:400 42px/.85 var(--hd)}
-.futcard .fcp{display:block;font:800 13px var(--body);letter-spacing:.08em}
-.futcard .fcph{width:168px;height:176px;margin:-2px auto 0;position:relative;overflow:hidden}
-.futcard .fcph svg,.futcard .fcph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 12%;display:block}
-.futcard .fcph:after{content:'';position:absolute;left:0;right:0;bottom:0;height:38%;background:linear-gradient(transparent,rgba(20,14,8,.35))}
-.futcard h2{font-size:22px;text-align:center;margin:8px 0 0}
-.futcard .fcmeta{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:4px;font-size:12px}
-.futcard .fcst{display:grid;grid-template-columns:repeat(3,1fr);gap:4px 8px;margin-top:8px;text-align:center}
-.futcard .fcst b{display:block;font:400 20px/1 var(--hd)}
-.futcard .fcst span{font-size:10px;letter-spacing:.08em;opacity:.8}
-.futcard .piccred{text-align:center;color:inherit;opacity:.9}
-.futcard .piccred a{color:inherit;text-decoration:underline}
-.xt .pcard{width:44px;height:56px}
-.xt .pcard .pcrt{font-size:13px;top:2px;left:4px}
-.xt .pcard .pcpos{font-size:9px;top:15px;left:4px}
-.xt .pcard .pcph{top:30%;bottom:5%}
-.xr .pcard,.jr .pcard,.ssr .pcard{margin-right:2px}
+.stk:has(.plist){max-width:148px}
+.pcard,.futcard{--ink:#1a1208;--mute:rgba(26,18,8,.72);position:relative;color:var(--ink);isolation:isolate}
+.pcard{width:54px;height:74px;clip-path:polygon(7% 0,74% 0,100% 11%,100% 86%,50% 100%,0 86%,0 11%);background:linear-gradient(165deg,#f3d7b0,#8d4e24)}
+.pcard.bronze,.futcard.bronze{background:linear-gradient(160deg,#f6d7b0 0%,#d08a4e 38%,#8d4e24 72%,#5c3014 100%)}
+.pcard.silver,.futcard.silver{background:linear-gradient(160deg,#ffffff 0%,#d5dee8 36%,#8e9aab 70%,#5c6774 100%);--ink:#12151a;--mute:rgba(18,21,26,.7)}
+.pcard.gold,.futcard.gold{background:linear-gradient(160deg,#fff4c4 0%,#f0c84a 32%,#c4921c 64%,#7a5810 100%)}
+.pcard.elite,.futcard.elite{background:linear-gradient(165deg,#2a2418 0%,#12100c 42%,#3a2e14 72%,#0c0b09 100%);--ink:#f6e7b8;--mute:rgba(246,231,184,.78);box-shadow:0 0 16px rgba(232,196,96,.35)}
+.pcard.scout,.futcard.scout{background:linear-gradient(165deg,#ece7de 0%,#b7b1a6 48%,#6f6a62 100%);--ink:#161412;--mute:rgba(22,20,18,.7)}
+.pcard:before,.futcard:before{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.42),transparent 28%,transparent 62%,rgba(255,255,255,.16)),repeating-linear-gradient(135deg,rgba(255,255,255,.05) 0 2px,transparent 2px 5px);mix-blend-mode:soft-light}
+.pcard:after,.futcard:after{content:'';position:absolute;inset:3px;pointer-events:none;border:1px solid rgba(255,248,230,.55);clip-path:polygon(7% 0,74% 0,100% 11%,100% 86%,50% 100%,0 86%,0 11%)}
+.pcard .pcrt,.pcard .pcpos{position:absolute;left:5px;z-index:2;font:800 11px/1 var(--hd);color:var(--ink);text-shadow:0 1px 0 rgba(255,255,255,.35)}
+.pcard .pcrt{top:5px;font-size:15px}
+.pcard .pcpos{top:20px;font-size:8px;letter-spacing:.06em}
+.pcard .pcph{position:absolute;right:-4px;top:4px;width:46px;height:54px;z-index:1}
+.pcard .pcph svg,.pcard .pcph img,.futcard .fcph svg,.futcard .fcph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 8%;display:block}
+.pcard .pcph img,.futcard .fcph img{-webkit-mask-image:linear-gradient(90deg,transparent 0%,transparent 6%,#000 36%,#000 100%),radial-gradient(ellipse 90% 92% at 58% 32%,#000 46%,rgba(0,0,0,.35) 70%,transparent 86%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0%,transparent 6%,#000 36%,#000 100%),radial-gradient(ellipse 90% 92% at 58% 32%,#000 46%,rgba(0,0,0,.35) 70%,transparent 86%);mask-composite:intersect}
+.pcard .pcph svg{object-fit:contain;padding:4px 2px 0}
+.futcard{width:min(100%,312px);min-height:430px;margin:0 auto 10px;padding:16px 14px 28px;clip-path:polygon(6% 0,76% 0,100% 7%,100% 88%,50% 100%,0 88%,0 7%);overflow:hidden}
+.futcard .fcrail{position:absolute;left:16px;top:16px;z-index:3;display:flex;flex-direction:column;align-items:center;gap:5px;width:62px}
+.futcard .fcr{font:400 46px/.8 var(--hd);color:var(--ink);letter-spacing:-.02em}
+.futcard .fcr.rng{font-size:22px;line-height:1}
+.futcard .fcp{font:800 13px var(--body);letter-spacing:.12em;color:var(--ink)}
+.futcard .fcflag,.futcard .fccrest{width:28px;height:20px;display:grid;place-items:center}
+.futcard .fccrest .crest,.futcard .fccrest img{width:26px;height:30px;object-fit:contain}
+.futcard .fcph{position:absolute;right:-18px;top:2px;width:236px;height:250px;z-index:1;overflow:hidden}
+.futcard .fcph img{transform:scale(1.42);transform-origin:center 12%}
+.pcard .pcph{overflow:hidden}
+.pcard .pcph img{transform:scale(1.32);transform-origin:center 10%}
+.futcard .fcph svg{object-fit:contain;padding:28px 36px 0;opacity:.95}
+.futcard.elite .fcph svg{filter:brightness(1.25)}
+.futcard.silver .fcph svg,.futcard.scout .fcph svg,.futcard.gold .fcph svg,.futcard.bronze .fcph svg{filter:brightness(.72)}
+.futcard .fcname{position:relative;z-index:3;margin:228px 8px 0;padding:6px 8px;text-align:center;font:800 20px/1.05 var(--hd);letter-spacing:.06em;text-transform:uppercase;color:#1a1208;background:linear-gradient(180deg,rgba(255,248,230,.92),rgba(232,214,170,.88));box-shadow:0 1px 0 rgba(255,255,255,.4)}
+.futcard.elite .fcname,.futcard.bronze .fcname{color:#1a1208}
+.futcard .fcmeta{position:relative;z-index:3;text-align:center;margin-top:4px;font-size:11px;color:var(--mute)}
+.futcard .fcst{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;margin:8px 16px 0;padding-top:6px;border-top:1px solid rgba(26,18,8,.22)}
+.futcard.elite .fcst{border-top-color:rgba(246,231,184,.35)}
+.futcard .fcst div{display:flex;align-items:baseline;justify-content:center;gap:6px}
+.futcard .fcst b{font:400 18px/1 var(--hd);color:var(--ink)}
+.futcard .fcst span{font:800 11px var(--body);letter-spacing:.08em;color:var(--mute)}
+.futcard .fcst .div{border-left:1px solid rgba(26,18,8,.2);padding-left:8px}
+.xt .pcard{width:54px;height:74px}
+.xr .plist,.jr .plist,.ssr .plist{margin-right:2px}
 .piccred{margin:8px 0 0}
 .piccred a{color:var(--ac)}
+.flag{display:block;width:26px;height:18px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.25);overflow:hidden}
+.cpackin{display:none}
+img.crest.cpack{object-fit:contain;background:transparent}
 .credlist{max-height:50vh;overflow:auto;display:grid;gap:8px}
 .credlist div{font-size:12.5px;border-bottom:1px dotted var(--ln2);padding-bottom:6px}
 
@@ -895,14 +902,12 @@ const SERIEA_RAW = { italy: { n: 'Italy', lg: 'Serie A', mod: 1, rows: [
     s = s || 40; const id = 'cr' + (++_cid), hsh = crestHash(t);
     const main = crestMain(t), accent = (t.c2 && t.c2 !== main) ? t.c2 : (t.c3 || '#F4F0E6');
     const shapes = [
-      'M32 2 60 12v22c0 18-13 30-28 36C17 64 4 52 4 34V12Z',
-      'M32 3a29 29 0 1 1 0 58 29 29 0 1 1 0-58',
-      'M12 5h40a7 7 0 0 1 7 7v28a7 7 0 0 1-7 7H40L32 68 24 47H12a7 7 0 0 1-7-7V12a7 7 0 0 1 7-7Z',
-      'M32 2 61 16v20L32 70 3 36V16Z',
-      'M8 8h48l-3 38-21 22-21-22Z',
-      'M32 2 56 13v20c0 17-11 28-24 35C19 61 8 50 8 33V13Z',
-      'M32 3 57 16v22L32 69 7 38V16Z',
-      'M6 7h52v36L46 66H18L6 43Z'
+      'M32 3 58 13v20c0 16-12 27-26 33C18 60 6 49 6 33V13Z',
+      'M32 4 57 15v18c0 15-11 26-25 32C18 59 7 48 7 33V15Z',
+      'M10 8h44v28c0 14-10 24-22 30C20 60 10 50 10 36Z',
+      'M32 3 59 16v18L32 68 5 34V16Z',
+      'M8 10h48l-2 30-22 24-22-24Z',
+      'M32 3 56 14v19c0 15-10 26-24 32C18 59 8 48 8 33V14Z'
     ];
     const body = shapes[hsh % shapes.length];
     const ink = contrast(accent, main) >= 1.8 ? accent : (contrast('#ffffff', main) >= 2.6 ? '#ffffff' : '#1a1208');
@@ -926,11 +931,11 @@ const SERIEA_RAW = { italy: { n: 'Italy', lg: 'Serie A', mod: 1, rows: [
     else band = '<path d="M0 0h64v14H0Z" fill="' + accent + '" opacity=".92"/>';
     const plate = contrast('#140f0a', main) >= 3.2 ? '#140f0a' : '#f6f0e2';
     const txt = contrast('#fff8ea', plate) >= 4 ? '#fff8ea' : '#1a1208';
-    const fs = t.short.length > 3 ? 11 : 13;
+    const fs = t.short.length > 3 ? 10 : 13;
     const small = s < 34;
     const label = small
-      ? '<text x="32" y="41" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="' + (t.short.length > 3 ? 18 : 22) + '" fill="' + (contrast('#fff8ea', main) >= 3 ? '#fff8ea' : '#1a1208') + '" stroke="' + (contrast('#fff8ea', main) >= 3 ? 'rgba(0,0,0,.4)' : 'rgba(255,255,255,.5)') + '" stroke-width=".8" paint-order="stroke">' + t.short + '</text>'
-      : '<rect x="14" y="39" width="36" height="13" rx="2" fill="' + plate + '" fill-opacity=".94"/><text x="32" y="48.6" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="' + fs + '" fill="' + txt + '">' + t.short + '</text>';
+      ? '<text x="32" y="40" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="' + (t.short.length > 3 ? 15 : 20) + '" fill="' + (contrast('#fff8ea', main) >= 3 ? '#fff8ea' : '#1a1208') + '" stroke="' + (contrast('#fff8ea', main) >= 3 ? 'rgba(0,0,0,.4)' : 'rgba(255,255,255,.5)') + '" stroke-width=".8" paint-order="stroke">' + t.short + '</text>'
+      : '<rect x="16" y="38" width="32" height="12" rx="2" fill="' + plate + '" fill-opacity=".94"/><text x="32" y="47.2" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="800" font-size="' + fs + '" fill="' + txt + '">' + t.short + '</text>';
     return '<svg class="crest" width="' + s + '" height="' + Math.round(s * 1.14) + '" viewBox="0 0 64 72" aria-hidden="true">' +
       '<defs>' +
       '<clipPath id="' + id + 'c"><path d="' + body + '"/></clipPath>' +
@@ -1638,7 +1643,8 @@ function newYear_46(){loansSeasonEnd();const y=S.y;
 /* ================= UI ================= */
 const U={tab:'hub',sq:'players',sort:{k:'ovr',d:-1},tsort:{k:'ovr',d:-1},tf:{lg:-1,pos:'',maxA:40,minO:0,maxF:0,q:''},comp:{v:'table',l:null},club:'board',ov:null,toast:null,ibox:null};
 const $=s=>document.querySelector(s);
-const crest=(ci,s)=>TT.crestSVG(TT.CLUBS[ci],s||22);
+function clubKey(c){var s=String(c&&c.name||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');return s}
+function crest(ci,s){s=s||22;var c=TT.CLUBS[ci],url=c&&window.CRESTURL&&CRESTURL[clubKey(c)];if(url)return '<img class="crest cpack" src="'+url+'" width="'+s+'" height="'+Math.round(s*1.14)+'" alt="">';return TT.crestSVG(c,s)}
 function ovCol(o){return o>=85?'#e8c766':o>=80?'#3ddc97':o>=75?'#8fd16a':o>=70?'#d9d36a':o>=65?'#e8a15a':'#e07a6a'}
 function statCol(v){return v>=85?'#3ddc97':v>=75?'#8fd16a':v>=65?'#d9d36a':v>=50?'#e8a15a':'#e07a6a'}
 function potTxt_old49(p){if(p.c===S.my||p.sk||p.c===-2)return String(p.pot);const lo=Math.max(p.ovr,p.pot-3-(p.id%3)),hi=Math.min(99,lo+6);return lo+'-'+hi}
@@ -1772,7 +1778,7 @@ function vClub_42(){const v=U.club;let h='<div class="seg">'+[['board','Board'],
   const last=S.hist[S.hist.length-1];if(last)h+='<section class="card"><h2>Awards '+last.y+'-'+String(last.y+1).slice(2)+'</h2><ul class="nl">'+last.awards.map(a=>'<li><b>'+LGN[a.l]+'</b>: champions '+esc(C(a.champ).short)+(a.cup!=null?' · cup '+esc(C(a.cup).short):'')+(a.boot?' · Golden Boot '+esc(a.boot.n)+' ('+a.boot.g+')':'')+(a.pots?' · Player of the Season '+esc(a.pots.n):'')+(a.ypy?' · Young Player '+esc(a.ypy.n):'')+'</li>').join('')+(last.clWin!=null?'<li><b>'+CLN+'</b>: '+esc(C(last.clWin).name)+'</li>':'')+'</ul></section>';
   h+='<section class="card"><h2>Champions roll</h2><ul class="nl">'+S.lgHist.map((a,l)=>'<li><b>'+LGN[l]+'</b>: '+(a.map(x=>x.y+' '+esc(C(x.c).short)).join(', ')||'-')+'</li>').join('')+'</ul></section>'}
  if(v==='rec'){const r=S.rec;h+='<section class="card"><h2>Records</h2><ul class="nl"><li>Biggest win: '+(r.bigWin?esc(r.bigWin.t)+' ('+r.bigWin.y+')':'-')+'</li><li>Most league goals in a season (all leagues): '+(r.mostGoals?esc(r.mostGoals.n)+' '+r.mostGoals.g+' ('+r.mostGoals.c+', '+r.mostGoals.y+')':'-')+'</li><li>Most points (your clubs): '+(r.mostPts?r.mostPts.p+' ('+esc(r.mostPts.c)+', '+r.mostPts.y+')':'-')+'</li><li>Trophies won: '+S.hist.reduce((a,x)=>a+x.trophies.length,0)+'</li></ul></section>'}
- if(v==='set')h+=saveCard40()+optCard()+hapCard55()+photoCreditsCard()+'<section class="card"><h2>New career</h2><p class="sm mu">Starts over. Your current career will be replaced.</p><button class="btn ghost full" data-a="newcareer">Start a new career</button></section>';
+ if(v==='set')h+=saveCard40()+optCard()+hapCard55()+crestPackCard()+photoCreditsCard()+'<section class="card"><h2>New career</h2><p class="sm mu">Starts over. Your current career will be replaced.</p><button class="btn ghost full" data-a="newcareer">Start a new career</button></section>';
  return h}
 
 
@@ -2579,8 +2585,8 @@ function addMissingClubs(){var added=0,dy=Math.max(0,S.y-2026),lgs={};for(var i=
 
 /* ---------- 4.0 saves: IndexedDB (no 5 MB limit), gzip, automatic move from localStorage, export/import codes ---------- */
 var SAVEJ=null, IDBP=null, SVQ=0, SVBUSY=0, SAVEINFO={store:'',kb:0,at:0}, GZ=typeof CompressionStream==='function'&&typeof DecompressionStream==='function';
-function idb40(){if(IDBP)return IDBP;IDBP=new Promise(function(res,rej){if(!window.indexedDB)return rej(new Error('IndexedDB is not available'));var rq;try{rq=indexedDB.open('touchline',1)}catch(e){return rej(e)}
- rq.onupgradeneeded=function(){rq.result.createObjectStore('saves')};rq.onsuccess=function(){res(rq.result)};rq.onerror=function(){rej(rq.error)};rq.onblocked=function(){rej(new Error('IndexedDB blocked'))}});
+function idb40(){if(IDBP)return IDBP;IDBP=new Promise(function(res,rej){if(!window.indexedDB)return rej(new Error('IndexedDB is not available'));var rq;try{rq=indexedDB.open('touchline',2)}catch(e){return rej(e)}
+ rq.onupgradeneeded=function(){var db=rq.result;if(!db.objectStoreNames.contains('saves'))db.createObjectStore('saves');if(!db.objectStoreNames.contains('crests'))db.createObjectStore('crests')};rq.onsuccess=function(){res(rq.result)};rq.onerror=function(){rej(rq.error)};rq.onblocked=function(){rej(new Error('IndexedDB blocked'))}});
  IDBP.catch(function(){IDBP=null});return IDBP}
 function idbDo(mode,fn){return idb40().then(function(db){return new Promise(function(res,rej){var tx=db.transaction('saves',mode),rq=fn(tx.objectStore('saves')),out;if(rq)rq.onsuccess=function(){out=rq.result};tx.oncomplete=function(){res(out)};tx.onerror=tx.onabort=function(){rej(tx.error||new Error('IndexedDB transaction failed'))}})})}
 function gz(str){return new Response(new Blob([str]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer()}
@@ -3602,43 +3608,30 @@ document.addEventListener('click',function(ev){var t=ev.target&&ev.target.closes
  hap55()},true);
 
 /* ===== 4.8 player pictures: Commons photos + drawn faces ===== */
-function picHash(p){var s=(p&&p.id||0)+'|'+(p&&p.n||'')+'|'+(p&&p.nat||''),h=2166136261;for(var i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619)}return h>>>0}
-function picClub(p){if(p&&p.c>=0&&TT.CLUBS[p.c])return TT.CLUBS[p.c];if(typeof S!=='undefined'&&S&&S.my!=null&&TT.CLUBS[S.my])return TT.CLUBS[S.my];return{c1:'#3A342D',c2:'#F1EDE4',c3:null,pat:'plain'}}
 var _photoAmb=null,_photoAmbN=-1;
 function photoKey(p){var y=(typeof S!=='undefined'&&S&&S.y)?S.y:2026;return p.n+'|'+p.nat+'|'+(p.a-(y-2026))}
 function photoAmbSet(){if(!S||!S.P)return{};if(_photoAmb&&_photoAmbN===S.nid)return _photoAmb;var cnt={},amb={};Object.keys(S.P).forEach(function(id){var p=S.P[id];if(!p||p.yth||!p.nat||!p.n)return;var k=photoKey(p);cnt[k]=(cnt[k]||0)+1});Object.keys(cnt).forEach(function(k){if(cnt[k]>1)amb[k]=1});_photoAmb=amb;_photoAmbN=S.nid;return amb}
 function photoRec(p){var M=window.TL_PHOTOS;if(!M||!p||p.yth||!p.n||!p.nat)return null;var k=photoKey(p);if(photoAmbSet()[k])return null;return M[k]||null}
 function photoURL(file,w){return 'https://commons.wikimedia.org/wiki/Special:FilePath/'+encodeURIComponent(String(file).replace(/ /g,'_'))+'?width='+(w||96)}
-function faceSVG(p,s){
- var h=picHash(p),club=picClub(p),c1=club.c1||'#3A342D',c2=club.c2||'#F1EDE4';
- var skins=['#F6D7C4','#E8BC9C','#D09A72','#B57A52','#8C5538','#6A3E2A','#C9956E','#F0CDB6'];
- var hairs=['#1A1410','#3C281C','#6A452C','#B89562','#D9C7A0','#8B9096','#2C2A28','#7A3A2A'];
- var skin=skins[h%skins.length], hair=hairs[(h>>>3)%hairs.length];
- var shade=skins[Math.min(skins.length-1,(h%skins.length)+1)];
- var age=p&&p.a||24, young=age<=19, old=age>=33;
- if(old&&((h>>>4)&1)) hair=hairs[5];
- var hairStyle=(h>>>6)%(young?6:8), beard=!young&&((h>>>9)%(old?3:5)===0);
- var id='fc'+(p&&p.id||0)+'x'+(h%997);
- var jaw=15.2+((h>>>12)%4)*0.7, eye=1.15+((h>>>14)%3)*0.08;
- var hairPath='';
- if(hairStyle===0) hairPath='<path d="M24 38c0-13 8-18 16-18s16 5 16 18c-3-8-8-11-16-11s-13 3-16 11Z" fill="'+hair+'"/>';
- else if(hairStyle===1) hairPath='<path d="M23 42c1-16 8-21 17-21s16 6 17 21c-4-10-9-13-17-13s-13 3-17 13Z" fill="'+hair+'"/>';
- else if(hairStyle===2) hairPath='<path d="M23 40c1-15 8-20 17-20s16 5 17 20v8c-2-10-8-14-17-14s-15 4-17 14Z" fill="'+hair+'"/><path d="M23 40c-2 6-1 12 2 14 1-6 1-10-2-14Zm34 0c2 6 1 12-2 14-1-6-1-10 2-14Z" fill="'+hair+'"/>';
- else if(hairStyle===3) hairPath='<path d="M24 36c3-12 9-16 16-16s14 4 16 16c-2-6-7-10-16-10s-14 4-16 10Z" fill="'+hair+'"/><path d="M25 36c1 8 0 12-1 14" fill="none" stroke="'+hair+'" stroke-width="3" stroke-linecap="round"/>';
- else if(hairStyle===4) hairPath='<path d="M25 34c4-10 9-13 15-13s12 3 15 13c-4-6-8-8-15-8s-11 2-15 8Z" fill="'+hair+'"/>';
- else if(hairStyle===5) hairPath='<path d="M22 48c0-20 8-26 18-26s18 6 18 26c-2-12-8-16-18-16s-16 4-18 16Z" fill="'+hair+'"/><path d="M22 46c-1 8 1 14 4 16M58 46c1 8-1 14-4 16" fill="none" stroke="'+hair+'" stroke-width="4" stroke-linecap="round"/>';
- else if(hairStyle===6) hairPath='<path d="M26 33c3-8 8-11 14-11s11 3 14 11c-4-5-8-7-14-7s-10 2-14 7Z" fill="'+hair+'"/>';
- else hairPath='<path d="M24 38c2-12 8-16 16-16s14 4 16 16c-5-7-10-9-16-9s-11 2-16 9Z" fill="'+hair+'"/>';
- var kit='<path d="M8 98c5-20 16-28 32-28s27 8 32 28Z" fill="'+c1+'"/><path d="M33 70h14l-3 12H36Z" fill="'+c2+'"/>';
- if(club.pat==='stripes') kit+='<path d="M20 98c1-16 4-24 9-26v26Zm22 0V72c5 2 8 10 9 26Z" fill="'+c2+'"/>';
- else if(club.pat==='hoops') kit+='<path d="M12 84h56v5H12Zm2 10h52v5H14Z" fill="'+c2+'"/>';
- var head='M40 24c'+(jaw+1)+' 0 '+(jaw+4)+' 8 '+(jaw+4)+' 19 0 11-5 19-11 22-2.2 1.4-'+(jaw*0.7)+' 1.4-'+(jaw*1.15)+' 0-6-3-11-11-11-22 0-11 '+(jaw-1)+'-19 '+(jaw+1)+'-19Z';
- return '<svg viewBox="8 8 64 86" width="'+s+'" height="'+s+'" aria-hidden="true" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="'+id+'b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e7dccb"/><stop offset="1" stop-color="#8a7d6e"/></linearGradient><radialGradient id="'+id+'s" cx="36%" cy="30%" r="68%"><stop offset="0" stop-color="#fff" stop-opacity=".32"/><stop offset="1" stop-color="#000" stop-opacity=".16"/></radialGradient><clipPath id="'+id+'"><rect x="8" y="8" width="64" height="86"/></clipPath></defs><g clip-path="url(#'+id+')"><rect x="8" y="8" width="64" height="86" fill="url(#'+id+'b)"/>'+kit+'<path d="M34 64c1.5 7 10.5 7 12 0v9H34Z" fill="'+skin+'"/><ellipse cx="'+(40-jaw-1)+'" cy="44" rx="3.1" ry="4.8" fill="'+skin+'"/><ellipse cx="'+(40+jaw+1)+'" cy="44" rx="3.1" ry="4.8" fill="'+skin+'"/><path d="'+head+'" fill="'+skin+'"/><path d="'+head+'" fill="url(#'+id+'s)"/><ellipse cx="33" cy="50" rx="4.6" ry="2.8" fill="'+shade+'" opacity=".2"/><ellipse cx="47" cy="50" rx="4.6" ry="2.8" fill="'+shade+'" opacity=".2"/>'+(beard?'<path d="M28 50c3 13 21 13 24 0v7c-4 8-20 8-24 0Z" fill="'+hair+'" opacity=".78"/>':'')+hairPath+'<path d="M29.2 37.2c2.4-1.6 6.2-1.6 8.2.2M42.6 37.4c2-1.8 5.8-1.8 8.2-.2" fill="none" stroke="'+hair+'" stroke-width="1.35" stroke-linecap="round"/><ellipse cx="33.2" cy="42.2" rx="2.35" ry="1.85" fill="#f7f4ee"/><ellipse cx="46.8" cy="42.2" rx="2.35" ry="1.85" fill="#f7f4ee"/><circle cx="33.4" cy="42.3" r="'+eye+'" fill="#2a211c"/><circle cx="47" cy="42.3" r="'+eye+'" fill="#2a211c"/><circle cx="33.9" cy="41.8" r=".42" fill="#fff"/><circle cx="47.5" cy="41.8" r=".42" fill="#fff"/><path d="M40 43.6c.5 3.4.2 5.6-.3 6.8" fill="none" stroke="rgba(80,48,32,.34)" stroke-width="1.15" stroke-linecap="round"/><path d="M35.2 56.4c2.6 1.7 7 1.7 9.6 0" fill="none" stroke="#8a4540" stroke-width="1.25" stroke-linecap="round"/></g></svg>';
+function silSVG(s){
+ return '<svg class="sil" viewBox="0 0 80 96" width="'+(s||48)+'" height="'+(s||48)+'" aria-hidden="true"><circle cx="40" cy="30" r="17" fill="#6d6860"/><path d="M12 94c3-24 14-34 28-34s25 10 28 34Z" fill="#6d6860"/><circle cx="40" cy="30" r="17" fill="none" stroke="#f4f0e8" stroke-opacity=".35" stroke-width="1.2"/></svg>';
+}
+function natFlag(nat){
+ var F={BRA:['#009c3b','#ffdf00','v'],ENG:['#ffffff','#cf142b','c'],FRA:['#0055a4','#ffffff','#ef4135'],GER:['#000000','#dd0000','#ffce00'],ESP:['#aa151b','#f1bf00','#aa151b'],ITA:['#009246','#ffffff','#ce2b37'],NED:['#ae1c28','#ffffff','#21468b'],POR:['#006600','#ff0000','v'],BEL:['#000000','#fdda24','#ef3340'],ARG:['#74acdf','#ffffff','#74acdf'],SWE:['#006aa7','#fecc00','c'],NOR:['#ba0c2f','#00205b','c'],SCO:['#005eb8','#ffffff','c'],WAL:['#ffffff','#d30731','h'],IRL:['#169b62','#ffffff','#ff883e'],USA:['#b22234','#ffffff','h'],MEX:['#006847','#ffffff','#ce1126'],URU:['#ffffff','#0038a8','h'],COL:['#fcd116','#003893','#ce1126'],CRO:['#ff0000','#ffffff','#171796'],SUI:['#ff0000','#ffffff','c'],AUT:['#ed2939','#ffffff','#ed2939'],DEN:['#c60c30','#ffffff','c'],POL:['#ffffff','#dc143c','h'],CZE:['#ffffff','#d7141a','h2'],SRB:['#c6363c','#0c4076','#ffffff'],TUR:['#e30a17','#ffffff','c'],MAR:['#c1272d','#006233','c'],SEN:['#00853f','#fdef42','#e31b23'],NGA:['#008751','#ffffff','#008751'],GHA:['#ce1126','#fcd116','#006b3f'],CIV:['#f77f00','#ffffff','#009e60'],CMR:['#007a5e','#ce1126','#fcd116'],EGY:['#ce1126','#ffffff','#000000'],JPN:['#ffffff','#bc002d','c'],KOR:['#ffffff','#cd2e3a','c'],AUS:['#00008b','#ffffff','c'],CAN:['#ff0000','#ffffff','#ff0000'],UKR:['#0057b7','#ffd700','h'],GRE:['#0d5eaf','#ffffff','h'],HUN:['#ce2939','#ffffff','#477050'],ROU:['#002b7f','#fcd116','#ce1126'],SVK:['#ffffff','#0b4ea2','#ee1c25'],SVN:['#ffffff','#0000ff','#ff0000'],BIH:['#002395','#fecb00','v'],ALB:['#e41e20','#000000','c'],ISL:['#02529c','#ffffff','c'],FIN:['#ffffff','#003580','c'],CHI:['#ffffff','#d52b1e','h'],PAR:['#d52b1e','#ffffff','#0038a8'],ECU:['#ffdd00','#034ea2','#ed1c24'],PER:['#d91023','#ffffff','#d91023'],VEN:['#ffcc00','#00247d','#cf142b'],CRC:['#002b7f','#ffffff','#ce1126'],JAM:['#009b3a','#fed100','#000000'],RSA:['#007a4d','#ffb612','#de3831'],TUN:['#e70013','#ffffff','c'],ALG:['#006233','#ffffff','v'],IRN:['#239f40','#ffffff','#da0000'],KSA:['#006c35','#ffffff','h'],QAT:['#8a1538','#ffffff','v'],NZL:['#00247d','#cc142b','c'],ISR:['#ffffff','#0038b8','h'],BUL:['#ffffff','#00966e','#d62612'],GEO:['#ffffff','#ff0000','c'],ARM:['#d90012','#0033a0','#f2a800'],UZB:['#1eb53a','#ffffff','#0099b5'],MLI:['#14b53a','#fcd116','#ce1126'],GUI:['#ce1126','#fcd116','#009460'],COD:['#007fff','#f7d618','#ce1021'],ANG:['#cc092f','#000000','h'],MOZ:['#009639','#000000','#ffd100'],ZAM:['#198a00','#ef7d00','#000000'],GAB:['#009e60','#fcd116','#3a75c4'],BEN:['#008751','#fcd116','#e8112d'],BFA:['#ef2b2d','#009e49','h'],TOG:['#006a4e','#ffce00','h'],NIG:['#e05206','#ffffff','#0db02b'],SLE:['#1eb53a','#ffffff','#0072c6'],LBR:['#bf0a30','#ffffff','h'],HAI:['#00209f','#d21034','h'],HON:['#0073cf','#ffffff','#0073cf'],SLV:['#0f47af','#ffffff','#0f47af'],GUA:['#4997d0','#ffffff','#4997d0'],PAN:['#ffffff','#d21034','c'],BOL:['#d52b1e','#f9e300','#007934'],CUB:['#002a8f','#ffffff','h'],DOM:['#002d62','#ce1126','c'],TRI:['#da1a35','#000000','v'],SUR:['#377e3f','#ffffff','#b40a2d'],CUW:['#002b7f','#f9e814','h'],CPV:['#003893','#ffffff','#cf2027'],GNB:['#ce1126','#fcd116','#009e49'],GAM:['#ce1126','#0c1c8c','#3a7728'],MTN:['#006233','#ffc400','c'],LBY:['#e70013','#000000','#239e46'],IRQ:['#ce1126','#ffffff','#000000'],JOR:['#000000','#ffffff','#007a3d'],LBN:['#ed1c24','#ffffff','#ed1c24'],PLE:['#000000','#ffffff','#007a3d'],SYR:['#ce1126','#ffffff','#000000'],YEM:['#ce1126','#ffffff','#000000'],OMA:['#ffffff','#db161b','#008000'],UAE:['#00732f','#ffffff','#000000'],KUW:['#007a3d','#ffffff','#ce1126'],BHR:['#ffffff','#ce1126','v'],INA:['#ff0000','#ffffff','h'],IDN:['#ff0000','#ffffff','h'],THA:['#a51931','#f4f5f8','#2d2a4a'],VIE:['#da251d','#ff0','c'],PHI:['#0038a8','#ce1126','h'],MAS:['#cc0001','#ffffff','h'],SGP:['#ef3340','#ffffff','h'],CHN:['#de2910','#ffde00','c'],IND:['#ff9933','#ffffff','#138808'],PAK:['#01411c','#ffffff','v'],BAN:['#006a4e','#f42a41','c'],AFG:['#000000','#d32011','#007a36'],NEP:['#dc143c','#003893','v'],SRI:['#ffb700','#8d153a','v'],MGL:['#c4272f','#015197','v'],PRK:['#024fa2','#ed1c27','h'],TPE:['#fe0000','#000095','c'],HKG:['#de2910','#ffffff','c'],MAC:['#00785e','#ffffff','c'],FIJ:['#68bfe5','#ffffff','c'],PNG:['#000000','#ce1126','v'],SAM:['#ce1126','#002b7f','c'],TGA:['#c10000','#ffffff','c'],VAN:['#d21034','#009543','h'],SOL:['#0051ba','#215b33','v'],FSM:['#75b2dd','#ffffff','c'],PLW:['#4aadd6','#ffde00','c'],MHL:['#003893','#ffffff','#dd7500'],KIR:['#ce1126','#003f87','h'],NRU:['#002b7f','#ffc61e','h'],TUV:['#5b97d1','#ffce00','c'],COK:['#00247d','#ffffff','c'],NIU:['#fcd116','#00247d','c'],AND:['#0018a8','#fedf00','#d0103a'],MON:['#ce1126','#ffffff','h'],SMR:['#ffffff','#5eb6e4','h'],LIE:['#002b7f','#cf0921','h'],MLT:['#ffffff','#cf142b','v'],CYP:['#ffffff','#d57800','c'],LUX:['#ed2939','#ffffff','#00a1de'],MKD:['#d20000','#ffe600','c'],MNE:['#c40308','#d4af37','c'],KVX:['#244aa5','#d0a650','c'],MDA:['#0046ae','#ffd200','#cc092f'],BLR:['#c8313e','#4aa657','h'],EST:['#0072ce','#000000','#ffffff'],LVA:['#9e3039','#ffffff','#9e3039'],LTU:['#fdb913','#006a44','#c1272d'],RUS:['#ffffff','#0039a6','#d52b1e'],KAZ:['#00afca','#fec50c','c'],KGZ:['#e8112d','#ffef00','c'],TJK:['#cc0000','#ffffff','#006600'],TKM:['#00843d','#ffffff','c'],AZE:['#00b5e2','#ef3340','#509e2f'],GEO2:['#ffffff','#ff0000','c']};
+ var spec=F[nat]||['#d9d3c7','#8d877c','h'];
+ var a=spec[0], b=spec[1]||a, c=spec[2]||b, mode=spec[3]||spec[2];
+ if(spec.length===3 && (spec[2]==='h'||spec[2]==='v'||spec[2]==='c'||spec[2]==='h2')){ mode=spec[2]; c=b; }
+ var body;
+ if(mode==='v') body='<rect width="9" height="18" fill="'+a+'"/><rect x="9" width="8" height="18" fill="'+b+'"/><rect x="17" width="9" height="18" fill="'+c+'"/>';
+ else if(mode==='c') body='<rect width="26" height="18" fill="'+a+'"/><rect x="11" width="4" height="18" fill="'+b+'"/><rect y="7" width="26" height="4" fill="'+b+'"/>';
+ else if(mode==='h2') body='<rect width="26" height="9" fill="'+a+'"/><rect y="9" width="26" height="9" fill="'+b+'"/><path d="M0 0 11 9 0 18Z" fill="#11457e"/>';
+ else body='<rect width="26" height="6" fill="'+a+'"/><rect y="6" width="26" height="6" fill="'+b+'"/><rect y="12" width="26" height="6" fill="'+c+'"/>';
+ return '<svg class="flag" viewBox="0 0 26 18" aria-hidden="true">'+body+'</svg>';
 }
 function cardTier(p){
  if(!p||!S||knowL(p)<1) return 'scout';
  var o=p.ovr;
- if(o>=88) return 'elite';
+ if(o>=87) return 'elite';
  if(o>=75) return 'gold';
  if(o>=65) return 'silver';
  return 'bronze';
@@ -3649,19 +3642,17 @@ function cardRating(p){
  return ovrTxt(p);
 }
 function portraitInner(p,s){
- var rec=photoRec(p), face=faceSVG(p,s);
- var img=rec?'<img src="'+photoURL(rec[0], Math.max(80,s*2))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'';
- return face+img;
+ var rec=photoRec(p);
+ var img=rec?'<img src="'+photoURL(rec[0], Math.max(96,s*2))+'" alt="" loading="lazy" decoding="async" onerror="this.remove()">':'';
+ return silSVG(s)+img;
 }
 function picHTML(p,s){
  if(!p) return '';
- var tier=cardTier(p), rating=cardRating(p);
- if(String(rating).indexOf('-')>=0) rating='';
- return '<span class="pcard '+tier+'" aria-hidden="true">'+(rating?'<span class="pcrt">'+esc(rating)+'</span>':'')+'<span class="pcpos">'+esc(p.pos||'')+'</span><span class="pcph">'+portraitInner(p,s||26)+'</span></span>';
+ return '<span class="plist" aria-hidden="true">'+portraitInner(p,s||30)+'</span>';
 }
 function pitchCard(p,slot,e){
  var tier=cardTier(p);
- return '<span class="pcard '+tier+'" aria-hidden="true"><span class="pcrt">'+esc(String(e))+'</span><span class="pcpos">'+esc(slot||p.pos||'')+'</span><span class="pcph">'+portraitInner(p,46)+'</span></span>';
+ return '<span class="pcard '+tier+'" aria-hidden="true"><span class="pcrt">'+esc(String(e))+'</span><span class="pcpos">'+esc(slot||p.pos||'')+'</span><span class="pcph">'+portraitInner(p,52)+'</span></span>';
 }
 function statShown(p,i){
  if(knowL(p)>=2) return String(p.st[i]);
@@ -3669,22 +3660,44 @@ function statShown(p,i){
  return '?';
 }
 function futProfile(p){
- var face=p.pos==='GK'?GKFACE:FACE, tier=cardTier(p);
+ var face=p.pos==='GK'?GKFACE:FACE, tier=cardTier(p), rating=cardRating(p);
  var club=p.c>=0?C(p.c).name:(p.c===-2?'Academy':'Free agent');
- var h='<div class="futcard '+tier+'"><div class="fctop"><div><b class="fcr">'+esc(cardRating(p))+'</b><span class="fcp">'+esc(p.pos)+'</span></div>'+(p.c>=0?crest(p.c,28):'')+'</div>';
- h+='<div class="fcph">'+portraitInner(p,148)+'</div>';
- h+='<h2>'+pName(p)+'</h2><div class="fcmeta"><span>'+esc(club)+' · Age '+p.a+'</span><span>'+esc(p.nat||'')+'</span></div>';
- h+='<div class="fcst">'+p.st.map(function(v,i){return '<div><b>'+statShown(p,i)+'</b><span>'+face[i]+'</span></div>'}).join('')+'</div>';
+ var order=[0,3,1,4,2,5];
+ var h='<div class="futcard '+tier+'"><div class="fcrail"><b class="fcr'+(String(rating).indexOf('-')>=0?' rng':'')+'">'+esc(rating)+'</b><span class="fcp">'+esc(p.pos)+'</span><span class="fcflag">'+natFlag(p.nat)+'</span>'+(p.c>=0?'<span class="fccrest">'+crest(p.c,26)+'</span>':'')+'</div>';
+ h+='<div class="fcph">'+portraitInner(p,180)+'</div>';
+ h+='<div class="fcname">'+esc(p.n)+pMarks(p)+'</div><div class="fcmeta">'+esc(club)+' · Age '+p.a+' · '+esc(p.nat||'')+'</div>';
+ h+='<div class="fcst">'+order.map(function(i,n){return '<div'+(n%2?' class="div"':'')+'><b>'+statShown(p,i)+'</b><span>'+face[i]+'</span></div>'}).join('')+'</div>';
  h+='</div>'+photoCredit(p);
  return h;
 }
 function photoCredit(p){var r=photoRec(p);if(!r)return '';return '<p class="sm mu piccred">Photo: '+esc(r[1])+' · '+esc(r[2])+' · <a href="'+esc(r[3])+'" target="_blank" rel="noopener noreferrer">Wikimedia Commons</a></p>'}
-function photoCreditsCard(){var M=window.TL_PHOTOS||{},n=Object.keys(M).length;return '<section class="card"><h2>Photo credits</h2><p class="sm mu">Real player photos come from Wikimedia Commons and are used only under free licences (CC0, public domain, CC BY, CC BY-SA). Everyone else has a drawn face. Club badges are original drawings, not official crests.</p><p class="sm">'+n+' freely licensed photos are mapped.</p><button class="btn ghost full" data-a="piccred">Open photo credits</button></section>'}
+function photoCreditsCard(){var M=window.TL_PHOTOS||{},n=Object.keys(M).length;return '<section class="card"><h2>Photo credits</h2><p class="sm mu">Real player photos come from Wikimedia Commons and are used only under free licences (CC0, public domain, CC BY, CC BY-SA). Everyone else has the same grey silhouette. Club badges are original drawings, not official crests.</p><p class="sm">'+n+' freely licensed photos are mapped.</p><button class="btn ghost full" data-a="piccred">Open photo credits</button></section>'}
 function photoCreditsView(){var M=window.TL_PHOTOS||{}, seen={}, rows=[];Object.keys(M).sort().forEach(function(k){var r=M[k], id=r[0];if(seen[id])return;seen[id]=1;rows.push('<div><b>'+esc(k.split('|')[0])+'</b><br>'+esc(r[1])+' · '+esc(r[2])+' · <a href="'+esc(r[3])+'" target="_blank" rel="noopener noreferrer">Source</a></div>')});
- return '<p class="sm mu">Each photo is credited to its author and licence. Drawn faces are original to Touchline.</p><div class="credlist">'+(rows.join('')||'<p class="mu">No photo map loaded.</p>')+'</div>'}
+ return '<p class="sm mu">Each photo is credited to its author and licence. Players without a photo use one shared silhouette.</p><div class="credlist">'+(rows.join('')||'<p class="mu">No photo map loaded.</p>')+'</div>'}
 var renderOv_pic=renderOv;
 renderOv=function(){var o=U.ov;if(o&&o.t==='piccred'){var el=$('#ov');el.className='on';el.innerHTML='<div class="sheet"><div class="shd"><b>Photo credits</b><button class="x" data-a="close" aria-label="Close">✕</button></div><div class="sbody">'+photoCreditsView()+'</div></div>';return}renderOv_pic()};
 document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=piccred]');if(!t)return;U.ov={t:'piccred'};renderOv()});
+
+/* ===== on-device crest pack: stays in IndexedDB, never in saves ===== */
+window.CRESTURL=window.CRESTURL||{};
+var CRESTN=0;
+function crestIdb(mode,fn){return idb40().then(function(db){return new Promise(function(res,rej){var tx=db.transaction('crests',mode),rq=fn(tx.objectStore('crests')),out;if(rq)rq.onsuccess=function(){out=rq.result};tx.oncomplete=function(){res(out)};tx.onerror=tx.onabort=function(){rej(tx.error||new Error('Crest pack storage failed'))}})})}
+function crestPackCard(){return '<section class="card"><h2>Crest pack</h2><p class="sm mu">Load your own club crests from this device. They stay in this browser and are not included in save codes. Files are matched by club key, for example liverpool.png. A missing file keeps the drawn crest.</p><p class="sm">'+(CRESTN?CRESTN+' clubs matched.':'No crest pack loaded.')+'</p><input class="cpackin" id="cpackf" type="file" accept=".zip,.png,.svg,.webp,.jpg,.jpeg,image/png,image/svg+xml,image/webp,image/jpeg" multiple><button class="btn ghost full" data-a="cpack">Load crest pack</button><button class="btn ghost full" data-a="cpackx">Remove crest pack</button><button class="btn ghost full" data-a="cpackt">Download crest template</button></section>'}
+function crestTemplateCsv(){var rows=[['key','name','league','short']];TT.CLUBS.forEach(function(c,i){rows.push([clubKey(c),c.name,(TT.LG[c.lg]&&TT.LG[c.lg].lg)||'',c.short])});return rows.map(function(r){return r.map(function(v){v=String(v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}).join(',')}).join('\n')}
+function crestStem(name){return String(name||'').split('/').pop().replace(/\.[^.]+$/,'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
+function crestExtOk(name){return /\.(png|svg|webp|jpe?g)$/i.test(name||'')}
+function u8(buf){return buf instanceof Uint8Array?buf:new Uint8Array(buf)}
+async function inflateRaw(bytes){if(typeof DecompressionStream!=='function')throw new Error('This browser cannot unpack zip files');var ds=new DecompressionStream('deflate-raw');var stream=new Blob([bytes]).stream().pipeThrough(ds);return new Uint8Array(await new Response(stream).arrayBuffer())}
+async function readZip(buf){var u=u8(buf),dv=new DataView(u.buffer,u.byteOffset,u.byteLength),eocd=-1,i,out=[];for(i=u.length-22;i>=0&&i>=u.length-65557;i--){if(dv.getUint32(i,true)===0x06054b50){eocd=i;break}}if(eocd<0)throw new Error('That zip file could not be read');var count=dv.getUint16(eocd+10,true),p=dv.getUint32(eocd+16,true);for(i=0;i<count;i++){if(p+46>u.length||dv.getUint32(p,true)!==0x02014b50)throw new Error('That zip file could not be read');var method=dv.getUint16(p+10,true),comp=dv.getUint32(p+20,true),nlen=dv.getUint16(p+28,true),xlen=dv.getUint16(p+30,true),clen=dv.getUint16(p+32,true),local=dv.getUint32(p+42,true),name=new TextDecoder().decode(u.subarray(p+46,p+46+nlen));p+=46+nlen+xlen+clen;if(/\/$/.test(name)||/(^|\/)__MACOSX\//.test(name)||/(^|\/)\./.test(name))continue;if(local+30>u.length||dv.getUint32(local,true)!==0x04034b50)continue;var lnlen=dv.getUint16(local+26,true),lxlen=dv.getUint16(local+28,true),start=local+30+lnlen+lxlen,data=u.subarray(start,start+comp);if(method===0)out.push({name:name,data:data});else if(method===8)out.push({name:name,data:await inflateRaw(data)})}return out}
+function mimeOf(name){if(/\.svg$/i.test(name))return 'image/svg+xml';if(/\.webp$/i.test(name))return 'image/webp';if(/\.png$/i.test(name))return 'image/png';return 'image/jpeg'}
+async function crestFilesFrom(fileList){var files=[],manifest=null;for(var i=0;i<fileList.length;i++){var f=fileList[i];if(/\.zip$/i.test(f.name)){var entries=await readZip(await f.arrayBuffer());entries.forEach(function(e){if(/manifest\.json$/i.test(e.name)){try{manifest=JSON.parse(new TextDecoder().decode(e.data))}catch(err){}}else if(crestExtOk(e.name))files.push({name:e.name.split('/').pop(),blob:new Blob([e.data],{type:mimeOf(e.name)})})})}else if(/manifest\.json$/i.test(f.name)){try{manifest=JSON.parse(await f.text())}catch(err){}}else if(crestExtOk(f.name))files.push({name:f.name,blob:f})}return {files:files,manifest:manifest}}
+function crestIndex(){var by={};TT.CLUBS.forEach(function(c){by[clubKey(c)]=c});return by}
+async function applyCrestPack(fileList){var pack=await crestFilesFrom(fileList),by=crestIndex(),picked={};pack.files.forEach(function(f){var stem=crestStem(f.name);if(by[stem])picked[stem]=f.blob});if(pack.manifest&&typeof pack.manifest==='object'){Object.keys(pack.manifest).forEach(function(k){var key=crestStem(k),fn=String(pack.manifest[k]||'').split('/').pop();var hit=pack.files.find(function(f){return f.name===fn||crestStem(f.name)===crestStem(fn)});if(by[key]&&hit)picked[key]=hit.blob})}var keys=Object.keys(picked);if(!keys.length)throw new Error('No files matched a club key');await crestIdb('readwrite',function(st){st.clear();keys.forEach(function(k){st.put(picked[k],k)});return null});await loadCrestPack();return keys.length}
+async function loadCrestPack(){Object.keys(CRESTURL).forEach(function(k){try{URL.revokeObjectURL(CRESTURL[k])}catch(e){}});CRESTURL={};CRESTN=0;if(!window.indexedDB)return;try{var db=await idb40();if(!db.objectStoreNames.contains('crests'))return;var keys=await crestIdb('readonly',function(st){return st.getAllKeys()});for(var i=0;i<(keys||[]).length;i++){var blob=await crestIdb('readonly',function(st){return st.get(keys[i])});if(blob){CRESTURL[keys[i]]=URL.createObjectURL(blob);CRESTN++}}}catch(e){console.error(e)}}
+async function clearCrestPack(){try{await crestIdb('readwrite',function(st){st.clear();return null})}catch(e){}await loadCrestPack()}
+document.addEventListener('click',function(ev){var t=ev.target.closest&&ev.target.closest('[data-a=cpack],[data-a=cpackx],[data-a=cpackt]');if(!t)return;var a=t.getAttribute('data-a');if(a==='cpack'){var inp=document.getElementById('cpackf');if(inp)inp.click()}else if(a==='cpackx'){clearCrestPack().then(function(){toast('Crest pack removed');render()})}else if(a==='cpackt'){var blob=new Blob([crestTemplateCsv()],{type:'text/csv'});var url=URL.createObjectURL(blob);var ael=document.createElement('a');ael.href=url;ael.download='crest-pack-template.csv';ael.click();setTimeout(function(){URL.revokeObjectURL(url)},1000)}});
+document.addEventListener('change',function(ev){var inp=ev.target;if(!inp||inp.id!=='cpackf'||!inp.files||!inp.files.length)return;applyCrestPack(inp.files).then(function(n){toast(n+' clubs matched');render()}).catch(function(e){toast(e.message||'Could not load crest pack')});inp.value=''});
+loadCrestPack().then(function(){if(CRESTN&&typeof render==='function'&&S)render()});
 
 boot40();
 </script>

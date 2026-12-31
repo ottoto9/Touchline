@@ -1,22 +1,22 @@
 {
   "players": 6998,
-  "photos": 3017,
+  "photos": 3205,
   "by_league": {
     "La Liga": {
       "players": 515,
-      "photos": 223
+      "photos": 230
     },
     "Premier League": {
       "players": 510,
-      "photos": 408
+      "photos": 437
     },
     "Bundesliga": {
       "players": 467,
-      "photos": 254
+      "photos": 260
     },
     "Ligue 1": {
       "players": 463,
-      "photos": 245
+      "photos": 248
     },
     "MLS": {
       "players": 502,
@@ -24,31 +24,31 @@
     },
     "Serie A": {
       "players": 513,
-      "photos": 290
+      "photos": 303
     },
     "Liga Portugal": {
       "players": 467,
-      "photos": 100
+      "photos": 102
     },
     "Eredivisie": {
       "players": 459,
-      "photos": 113
+      "photos": 220
     },
     "Belgian Pro League": {
       "players": 467,
-      "photos": 140
+      "photos": 146
     },
     "Championship": {
       "players": 617,
-      "photos": 383
+      "photos": 390
     },
     "Segunda": {
       "players": 571,
-      "photos": 91
+      "photos": 93
     },
     "2. Bundesliga": {
       "players": 468,
-      "photos": 145
+      "photos": 150
     },
     "Ligue 2": {
       "players": 465,
@@ -56,7 +56,7 @@
     },
     "Serie B": {
       "players": 514,
-      "photos": 130
+      "photos": 131
     }
   },
   "rejected_license": [
@@ -112,6 +112,12 @@
       "n": "Tamás Nikitscher",
       "file": "Nikitscherbih.jpg",
       "license": "Attribution",
+      "why": "license"
+    },
+    {
+      "n": "Remko Pasveer",
+      "file": "PSV Eindhoven, Teamcamp Bad Erlach, July 2014 (141).jpg",
+      "license": "GFDL 1.2",
       "why": "license"
     },
     {
@@ -199,7 +205,6 @@
       "why": "license"
     }
   ],
-  "rejected_license_count": 23,
-  "skipped_identity": 3953,
-  "notes": "Dropped colliding name/nat/age keys and one wrong-sport Wikidata image."
+  "rejected_license_count": 24,
+  "skipped_identity": 3767
 }

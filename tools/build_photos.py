@@ -53,7 +53,7 @@ NAT_QIDS = {
     "KVX": ["Q1246"], "LBY": ["Q1016"], "LCA": ["Q760"], "LEB": ["Q822"], "LTU": ["Q37"],
     "LUX": ["Q32"], "LVA": ["Q211"], "MAD": ["Q1019"], "MAR": ["Q1028"], "MDA": ["Q217"],
     "MEX": ["Q96"], "MKD": ["Q221"], "MLI": ["Q912"], "MLT": ["Q233"], "MNE": ["Q236"],
-    "MOZ": ["Q1029"], "MTN": ["Q1025"], "NED": ["Q55"], "NGA": ["Q1033"], "NIG": ["Q1032"],
+    "MOZ": ["Q1029"], "MTN": ["Q1025"], "NED": ["Q55", "Q29999"], "NGA": ["Q1033"], "NIG": ["Q1032"],
     "NIR": ["Q26", "Q145"], "NOR": ["Q20"], "NZL": ["Q664"], "PAN": ["Q804"], "PAR": ["Q733"],
     "PER": ["Q419"], "PHI": ["Q928"], "PLE": ["Q219060", "Q23792"], "POL": ["Q36"],
     "POR": ["Q45"], "QAT": ["Q846"], "ROU": ["Q218"], "RSA": ["Q258"], "RUS": ["Q159"],
@@ -428,6 +428,14 @@ def match_players(players, people):
         # Unique id
         uniq = {p["id"]: p for p in fitted}
         fitted = list(uniq.values())
+        # Prefer an exact birth year. A one-year miss is accepted only when the
+        # current club also agrees, so a same-name player of a nearby age cannot win.
+        exact = [p for p in fitted if year_of(p["dob"]) == byear]
+        if exact:
+            fitted = exact
+        elif " " not in pl["n"].strip():
+            # A one-word name plus a one-year age miss is too easy to attach to the wrong person.
+            fitted = [p for p in fitted if club_ok(pl, p)]
         if len(fitted) > 1:
             clubbed = [p for p in fitted if club_ok(pl, p)]
             if len(clubbed) == 1:
@@ -573,6 +581,18 @@ def main():
         print(f"people after recovery {len(people)}", flush=True)
 
     matches, skipped = match_players(players, people)
+    # Game mononym "Alisson" is the Liverpool keeper. The bare Wikidata label
+    # "Alisson" belongs to a different Brazilian player born a year later.
+    for pl in players:
+        key = pl["n"] + "|" + pl["nat"] + "|" + str(pl["a"])
+        if key != "Alisson|BRA|34":
+            continue
+        matches[key] = {
+            "player": pl,
+            "person": {"id": "Q18237361"},
+            "file": "Alisson Becker Brazil V Morocco 13 June 2026-117 (cropped).jpg",
+        }
+        skipped = [s for s in skipped if not (s.get("n") == "Alisson" and s.get("nat") == "BRA" and s.get("a") == 34)]
     # Two current players can share name, nationality and age. A photo keyed that way
     # would show the same face for both, so those keys are dropped.
     key_counts = {}

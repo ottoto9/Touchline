@@ -14,7 +14,13 @@ Club > Settings has **Export save code** and **Import save code** for backups or
 
 Player data comes from the files under `data/` (see the README files there). `tools/merge_data_40.py` is the one-off script that merged them into `index.html`.
 
-`data/photos.js` maps players to freely licensed Wikimedia Commons photos. Rebuild it with `python3 tools/build_photos.py`. The game still runs if that file is missing: every player then gets a drawn face.
+`data/photos.js` maps players to freely licensed Wikimedia Commons photos. Rebuild it with `python3 tools/build_photos.py`. The game still runs if that file is missing: every player then gets the same grey silhouette.
+
+## Crest pack
+
+Club > Settings > **Load crest pack** accepts a `.zip` or image files (PNG, SVG, WebP, JPG) from the device. Name each file with the club key from `tools/crest-pack-template.csv`, for example `liverpool.png`. A `manifest.json` may map club keys to filenames. **Download crest template** saves that list from the game.
+
+The pack is stored only in this browser's IndexedDB. It survives reloads, stays out of career saves and save codes, and is never uploaded. **Remove crest pack** deletes it. Clubs without a matching file keep the original drawn crest.
 
 ## Home screen
 
