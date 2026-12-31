@@ -11,6 +11,7 @@
 - Player cards use an original modern shield layout: rating and position, flag and crest, a large feathered photo or silhouette, a name band, and six stats in two columns. List rows use a small round portrait.
 - Photo matching now treats Dutch nationality correctly, rejects a one-word name that only matches a nearby birth year, and uses a verified portrait of Alisson Becker.
 - Club > Settings can load a crest pack from the device. The pack stays in this browser and is not part of save codes. `tools/crest-pack-template.csv` lists every club key.
+- Player photos fade into the card colour on the left and under the name band, including on Starting XI mini-cards.
 
 ## 4.7.1
 
