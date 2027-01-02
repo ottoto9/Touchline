@@ -1,0 +1,273 @@
+key,name,league,short
+real-madrid,Real Madrid,La Liga,RMA
+fc-barcelona,FC Barcelona,La Liga,BAR
+atletico-madrid,Atlético Madrid,La Liga,ATM
+athletic-club,Athletic Club,La Liga,ATH
+villarreal,Villarreal,La Liga,VIL
+real-betis,Real Betis,La Liga,BET
+real-sociedad,Real Sociedad,La Liga,RSO
+celta-vigo,Celta Vigo,La Liga,CEL
+rayo-vallecano,Rayo Vallecano,La Liga,RAY
+osasuna,Osasuna,La Liga,OSA
+valencia,Valencia,La Liga,VAL
+sevilla,Sevilla,La Liga,SEV
+espanyol,Espanyol,La Liga,ESP
+getafe,Getafe,La Liga,GET
+levante,Levante,La Liga,LEV
+alaves,Alavés,La Liga,ALA
+deportivo-la-coruna,Deportivo La Coruña,La Liga,DEP
+elche,Elche,La Liga,ELC
+malaga,Málaga,La Liga,MAL
+racing-santander,Racing Santander,La Liga,RAC
+manchester-city,Manchester City,Premier League,MCI
+arsenal,Arsenal,Premier League,ARS
+liverpool,Liverpool,Premier League,LIV
+manchester-united,Manchester United,Premier League,MUN
+chelsea,Chelsea,Premier League,CHE
+tottenham-hotspur,Tottenham Hotspur,Premier League,TOT
+aston-villa,Aston Villa,Premier League,AVL
+newcastle-united,Newcastle United,Premier League,NEW
+crystal-palace,Crystal Palace,Premier League,CRY
+brighton-hove-albion,Brighton & Hove Albion,Premier League,BHA
+nottingham-forest,Nottingham Forest,Premier League,NFO
+brentford,Brentford,Premier League,BRE
+sunderland,Sunderland,Premier League,SUN
+afc-bournemouth,AFC Bournemouth,Premier League,BOU
+everton,Everton,Premier League,EVE
+fulham,Fulham,Premier League,FUL
+leeds-united,Leeds United,Premier League,LEE
+ipswich-town,Ipswich Town,Premier League,IPS
+coventry-city,Coventry City,Premier League,COV
+hull-city,Hull City,Premier League,HUL
+bayern-munich,Bayern Munich,Bundesliga,FCB
+borussia-dortmund,Borussia Dortmund,Bundesliga,BVB
+rb-leipzig,RB Leipzig,Bundesliga,RBL
+bayer-leverkusen,Bayer Leverkusen,Bundesliga,B04
+vfb-stuttgart,VfB Stuttgart,Bundesliga,VFB
+tsg-hoffenheim,TSG Hoffenheim,Bundesliga,TSG
+eintracht-frankfurt,Eintracht Frankfurt,Bundesliga,SGE
+sc-freiburg,SC Freiburg,Bundesliga,SCF
+mainz-05,Mainz 05,Bundesliga,M05
+borussia-monchengladbach,Borussia Mönchengladbach,Bundesliga,BMG
+fc-augsburg,FC Augsburg,Bundesliga,FCA
+werder-bremen,Werder Bremen,Bundesliga,SVW
+union-berlin,Union Berlin,Bundesliga,UNB
+1-fc-koln,1. FC Köln,Bundesliga,FCK
+hamburger-sv,Hamburger SV,Bundesliga,HSV
+schalke-04,Schalke 04,Bundesliga,S04
+sv-elversberg,SV Elversberg,Bundesliga,ELV
+sc-paderborn-07,SC Paderborn 07,Bundesliga,SCP
+paris-saint-germain,Paris Saint-Germain,Ligue 1,PSG
+as-monaco,AS Monaco,Ligue 1,MON
+stade-rennais,Stade Rennais,Ligue 1,REN
+olympique-lyonnais,Olympique Lyonnais,Ligue 1,OL
+olympique-de-marseille,Olympique de Marseille,Ligue 1,OM
+losc-lille,LOSC Lille,Ligue 1,LIL
+rc-lens,RC Lens,Ligue 1,LEN
+rc-strasbourg,RC Strasbourg,Ligue 1,STR
+paris-fc,Paris FC,Ligue 1,PFC
+ogc-nice,OGC Nice,Ligue 1,NIC
+stade-brestois,Stade Brestois,Ligue 1,BST
+angers-sco,Angers SCO,Ligue 1,ANG
+toulouse-fc,Toulouse FC,Ligue 1,TFC
+aj-auxerre,AJ Auxerre,Ligue 1,AUX
+fc-lorient,FC Lorient,Ligue 1,LOR
+le-havre-ac,Le Havre AC,Ligue 1,LEH
+estac-troyes,ESTAC Troyes,Ligue 1,TRO
+le-mans-fc,Le Mans FC,Ligue 1,LEM
+inter-miami-cf,Inter Miami CF,MLS,MIA
+new-york-city-fc,New York City FC,MLS,NYC
+los-angeles-fc,Los Angeles FC,MLS,LAF
+columbus-crew,Columbus Crew,MLS,CLB
+houston-dynamo-fc,Houston Dynamo FC,MLS,HOU
+chicago-fire-fc,Chicago Fire FC,MLS,CHI
+nashville-sc,Nashville SC,MLS,NSH
+seattle-sounders-fc,Seattle Sounders FC,MLS,SEA
+orlando-city-sc,Orlando City SC,MLS,ORL
+fc-cincinnati,FC Cincinnati,MLS,CIN
+new-england-revolution,New England Revolution,MLS,NER
+la-galaxy,LA Galaxy,MLS,LAG
+portland-timbers,Portland Timbers,MLS,POR
+austin-fc,Austin FC,MLS,AUS
+fc-dallas,FC Dallas,MLS,DAL
+atlanta-united-fc,Atlanta United FC,MLS,ATL
+d-c-united,D.C. United,MLS,DCU
+sporting-kansas-city,Sporting Kansas City,MLS,SKC
+new-york-red-bulls,New York Red Bulls,MLS,NYR
+philadelphia-union,Philadelphia Union,MLS,PHI
+inter-milan,Inter Milan,Serie A,INT
+juventus,Juventus,Serie A,JUV
+napoli,Napoli,Serie A,NAP
+ac-milan,AC Milan,Serie A,MIL
+as-roma,AS Roma,Serie A,ROM
+atalanta,Atalanta,Serie A,ATA
+como,Como,Serie A,COM
+lazio,Lazio,Serie A,LAZ
+fiorentina,Fiorentina,Serie A,FIO
+bologna,Bologna,Serie A,BOL
+torino,Torino,Serie A,TOR
+sassuolo,Sassuolo,Serie A,SAS
+udinese,Udinese,Serie A,UDI
+genoa,Genoa,Serie A,GEN
+venezia,Venezia,Serie A,VEN
+monza,Monza,Serie A,MNZ
+parma,Parma,Serie A,PAR
+cagliari,Cagliari,Serie A,CAG
+lecce,Lecce,Serie A,LEC
+frosinone,Frosinone,Serie A,FRO
+fc-porto,FC Porto,Liga Portugal,FCP
+benfica,Benfica,Liga Portugal,BEN
+sporting-cp,Sporting CP,Liga Portugal,SPO
+braga,Braga,Liga Portugal,BRG
+famalicao,Famalicão,Liga Portugal,FAM
+estoril,Estoril,Liga Portugal,EST
+arouca,Arouca,Liga Portugal,ARO
+vitoria-guimaraes,Vitória Guimarães,Liga Portugal,VSC
+rio-ave,Rio Ave,Liga Portugal,RAV
+casa-pia,Casa Pia,Liga Portugal,CPI
+alverca,Alverca,Liga Portugal,ALV
+gil-vicente,Gil Vicente,Liga Portugal,GIL
+estrela-da-amadora,Estrela da Amadora,Liga Portugal,EDA
+nacional,Nacional,Liga Portugal,NAC
+moreirense,Moreirense,Liga Portugal,MOR
+maritimo,Marítimo,Liga Portugal,MAR
+santa-clara,Santa Clara,Liga Portugal,SCL
+academico-de-viseu,Académico de Viseu,Liga Portugal,ACV
+psv,PSV,Eredivisie,PSV
+ajax,Ajax,Eredivisie,AJX
+feyenoord,Feyenoord,Eredivisie,FEY
+az-alkmaar,AZ Alkmaar,Eredivisie,AZA
+nec-nijmegen,NEC Nijmegen,Eredivisie,NEC
+fc-twente,FC Twente,Eredivisie,TWE
+fc-utrecht,FC Utrecht,Eredivisie,UTR
+sc-heerenveen,SC Heerenveen,Eredivisie,HEE
+go-ahead-eagles,Go Ahead Eagles,Eredivisie,GAE
+fc-groningen,FC Groningen,Eredivisie,GRO
+sparta-rotterdam,Sparta Rotterdam,Eredivisie,SPA
+fortuna-sittard,Fortuna Sittard,Eredivisie,FOR
+pec-zwolle,PEC Zwolle,Eredivisie,PEC
+willem-ii,Willem II,Eredivisie,WIL
+ado-den-haag,ADO Den Haag,Eredivisie,ADO
+excelsior,Excelsior,Eredivisie,EXC
+telstar,Telstar,Eredivisie,TEL
+cambuur,Cambuur,Eredivisie,CAM
+club-brugge,Club Brugge,Belgian Pro League,BRU
+anderlecht,Anderlecht,Belgian Pro League,AND
+genk,Genk,Belgian Pro League,GNK
+union-saint-gilloise,Union Saint-Gilloise,Belgian Pro League,USG
+gent,Gent,Belgian Pro League,GNT
+kv-mechelen,KV Mechelen,Belgian Pro League,MEC
+sint-truiden,Sint-Truiden,Belgian Pro League,STV
+standard-liege,Standard Liège,Belgian Pro League,STL
+antwerp,Antwerp,Belgian Pro League,ANT
+oh-leuven,OH Leuven,Belgian Pro League,OHL
+cercle-brugge,Cercle Brugge,Belgian Pro League,CER
+charleroi,Charleroi,Belgian Pro League,CHA
+kortrijk,Kortrijk,Belgian Pro League,KOR
+westerlo,Westerlo,Belgian Pro League,WES
+zulte-waregem,Zulte Waregem,Belgian Pro League,ZUL
+beveren,Beveren,Belgian Pro League,BEV
+lommel-sk,Lommel SK,Belgian Pro League,LOM
+raal-la-louviere,RAAL La Louvière,Belgian Pro League,RAL
+west-ham-united,West Ham United,Championship,WHU
+wolverhampton-wanderers,Wolverhampton Wanderers,Championship,WOL
+burnley,Burnley,Championship,BUR
+southampton,Southampton,Championship,SOU
+middlesbrough,Middlesbrough,Championship,MID
+birmingham-city,Birmingham City,Championship,BIR
+norwich-city,Norwich City,Championship,NOR
+sheffield-united,Sheffield United,Championship,SHU
+wrexham,Wrexham,Championship,WRE
+derby-county,Derby County,Championship,DER
+swansea-city,Swansea City,Championship,SWA
+stoke-city,Stoke City,Championship,STK
+watford,Watford,Championship,WAT
+west-bromwich-albion,West Bromwich Albion,Championship,WBA
+millwall,Millwall,Championship,MIW
+queens-park-rangers,Queens Park Rangers,Championship,QPR
+bristol-city,Bristol City,Championship,BRC
+preston-north-end,Preston North End,Championship,PNE
+cardiff-city,Cardiff City,Championship,CAR
+blackburn-rovers,Blackburn Rovers,Championship,BLB
+charlton-athletic,Charlton Athletic,Championship,CHA
+bolton-wanderers,Bolton Wanderers,Championship,BOW
+portsmouth,Portsmouth,Championship,POM
+lincoln-city,Lincoln City,Championship,LIN
+girona,Girona,Segunda División,GIR
+mallorca,Mallorca,Segunda División,MLL
+almeria,Almería,Segunda División,ALM
+las-palmas,Las Palmas,Segunda División,LPA
+real-oviedo,Real Oviedo,Segunda División,OVI
+leganes,Leganés,Segunda División,LEG
+real-valladolid,Real Valladolid,Segunda División,VLL
+granada,Granada,Segunda División,GRA
+cadiz,Cádiz,Segunda División,CAD
+sporting-gijon,Sporting Gijón,Segunda División,SPG
+castellon,Castellón,Segunda División,CAS
+eibar,Eibar,Segunda División,EIB
+burgos,Burgos,Segunda División,BUG
+albacete,Albacete,Segunda División,ALB
+tenerife,Tenerife,Segunda División,TEN
+cordoba,Córdoba,Segunda División,COR
+fc-andorra,FC Andorra,Segunda División,AND
+ceuta,Ceuta,Segunda División,CEU
+sabadell,Sabadell,Segunda División,SAB
+eldense,Eldense,Segunda División,ELD
+real-sociedad-b,Real Sociedad B,Segunda División,RSB
+celta-fortuna,Celta Fortuna,Segunda División,CFO
+vfl-wolfsburg,VfL Wolfsburg,2. Bundesliga,WOB
+1-fc-heidenheim,1. FC Heidenheim,2. Bundesliga,HDH
+fc-st-pauli,FC St. Pauli,2. Bundesliga,STP
+hannover-96,Hannover 96,2. Bundesliga,H96
+vfl-bochum,VfL Bochum,2. Bundesliga,BOC
+darmstadt-98,Darmstadt 98,2. Bundesliga,D98
+hertha-bsc,Hertha BSC,2. Bundesliga,HER
+1-fc-kaiserslautern,1. FC Kaiserslautern,2. Bundesliga,KAI
+holstein-kiel,Holstein Kiel,2. Bundesliga,KIE
+1-fc-nurnberg,1. FC Nürnberg,2. Bundesliga,NUR
+eintracht-braunschweig,Eintracht Braunschweig,2. Bundesliga,EBR
+greuther-furth,Greuther Fürth,2. Bundesliga,FUR
+karlsruher-sc,Karlsruher SC,2. Bundesliga,KSC
+dynamo-dresden,Dynamo Dresden,2. Bundesliga,DDR
+1-fc-magdeburg,1. FC Magdeburg,2. Bundesliga,MAG
+arminia-bielefeld,Arminia Bielefeld,2. Bundesliga,BIE
+vfl-osnabruck,VfL Osnabrück,2. Bundesliga,OSN
+energie-cottbus,Energie Cottbus,2. Bundesliga,COT
+fc-nantes,FC Nantes,Ligue 2,NTS
+as-saint-etienne,AS Saint-Étienne,Ligue 2,ASE
+stade-de-reims,Stade de Reims,Ligue 2,REI
+fc-metz,FC Metz,Ligue 2,MTZ
+montpellier-hsc,Montpellier HSC,Ligue 2,MPL
+red-star-fc,Red Star FC,Ligue 2,RDS
+grenoble-foot-38,Grenoble Foot 38,Ligue 2,GRE
+ea-guingamp,EA Guingamp,Ligue 2,GUI
+pau-fc,Pau FC,Ligue 2,PAU
+as-nancy-lorraine,AS Nancy-Lorraine,Ligue 2,NAN
+clermont-foot,Clermont Foot,Ligue 2,CLE
+stade-lavallois,Stade Lavallois,Ligue 2,LAV
+usl-dunkerque,USL Dunkerque,Ligue 2,DUN
+fc-sochaux-montbeliard,FC Sochaux-Montbéliard,Ligue 2,SOC
+fc-annecy,FC Annecy,Ligue 2,ANN
+dijon-fco,Dijon FCO,Ligue 2,DIJ
+rodez-af,Rodez AF,Ligue 2,ROD
+us-boulogne,US Boulogne,Ligue 2,BLG
+palermo,Palermo,Serie B,PLM
+sampdoria,Sampdoria,Serie B,SAM
+cremonese,Cremonese,Serie B,CRE
+hellas-verona,Hellas Verona,Serie B,VER
+pisa,Pisa,Serie B,PIS
+modena,Modena,Serie B,MOD
+avellino,Avellino,Serie B,AVE
+padova,Padova,Serie B,PAD
+catanzaro,Catanzaro,Serie B,CAT
+benevento,Benevento,Serie B,BEN
+mantova,Mantova,Serie B,MAN
+empoli,Empoli,Serie B,EMP
+sudtirol,Südtirol,Serie B,SUD
+cesena,Cesena,Serie B,CES
+vicenza,Vicenza,Serie B,VIC
+juve-stabia,Juve Stabia,Serie B,JST
+arezzo,Arezzo,Serie B,ARZ
+ascoli,Ascoli,Serie B,ASC
+virtus-entella,Virtus Entella,Serie B,ENT
+carrarese,Carrarese,Serie B,CRR

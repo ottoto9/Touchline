@@ -1,5 +1,18 @@
 # Changelog
 
+## 4.8
+
+### Pictures and badges
+- Real player photos where a freely licensed Wikimedia Commons image could be matched by name, age and nationality. Credits are on the player profile and in Club › Settings › Photo credits.
+- Everyone else, including academy players and photos that fail to load, gets the same grey head-and-shoulders silhouette.
+- Club badges are richer original drawings, still not official crests.
+- Pictures show on the squad list, Starting XI, profiles, transfer search and negotiations. They do not reveal hidden scouting ratings.
+- Club badges and player pictures now use an original Ultimate Team-style treatment: glossy badges in each club's colours, and shield cards whose bronze, silver, gold or elite tier follows only the overall the manager is allowed to see.
+- Player cards use an original modern shield layout: rating and position, flag and crest, a large feathered photo or silhouette, a name band, and six stats in two columns. List rows use a small round portrait.
+- Photo matching now treats Dutch nationality correctly, rejects a one-word name that only matches a nearby birth year, and uses a verified portrait of Alisson Becker.
+- Club > Settings can load a crest pack from the device. The pack stays in this browser and is not part of save codes. `tools/crest-pack-template.csv` lists every club key.
+- Player photos fade into the card colour on the left and under the name band, including on Starting XI mini-cards.
+
 ## 4.7.1
 
 ### Fixes
